@@ -1159,3 +1159,39 @@ Poniższy wykaz ma charakter podstawowy. Przed wykorzystaniem rozdziału w szkol
 - Narodowy Instytut Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego: https://niw.gov.pl/
 
 **Zastrzeżenie:** Rozdział ma charakter edukacyjny i porządkujący. Nie stanowi indywidualnej porady prawnej ani podatkowej. Przy konkretnych umowach, świadczeniach, grantach, działalności regulowanej i rozliczeniach należy przeprowadzić analizę aktualnego stanu prawnego oraz okoliczności danego podmiotu.
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia dostępności i zgodności tematycznej: 28 listopada 2026 r.**
+
+### Materiały wideo – YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **#silny3sektor – Działalność odpłatna pożytku publicznego i działalność gospodarcza w NGO** (15.06.2022) | YouTube – Fundacja RC; materiał przygotowany w ramach zadania współfinansowanego przez Narodowy Instytut Wolności – CRSO | Wyjaśnia różnicę między działalnością odpłatną pożytku publicznego a działalnością gospodarczą oraz omawia formalne warunki ich prowadzenia. Bezpośrednio wspiera części rozdziału dotyczące działalności statutowej, społecznej i gospodarczo użytecznej. | **Wysoka przydatność dydaktyczna** do uporządkowania pojęć. Materiał jest z 2022 r.; nie należy traktować go jako aktualnej porady prawnej. Szczegółowe wymogi trzeba sprawdzać w aktualnym tekście ustawy i późniejszych zmianach. | [Obejrzyj materiał](https://www.youtube.com/watch?v=fqLpyLYnYT0) |
+| **Webinarium „Działalność pożytku publicznego a organizacje pożytku publicznego”** (28.04.2021) | YouTube – Narodowy Instytut Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego | Omawia zakres i definicję działalności pożytku publicznego, rodzaje tej działalności, realizację zadań publicznych, warunki uzyskania statusu OPP oraz związane z nim przywileje i obowiązki. | **Wysoka wiarygodność instytucjonalna** i dobra wartość porządkująca. Nagranie jest starsze; kwestie proceduralne, progi i obowiązki należy konfrontować z aktualnym prawem. | [Obejrzyj webinarium](https://www.youtube.com/watch?v=PcN0A8yJDe4) |
+| **Poznajmy podmioty prawa cywilnego** (03.04.2025) | YouTube – kanał edukacyjny LEXTOK | Materiał wprowadzający do rozróżniania podmiotów prawa cywilnego; może uzupełnić część o osobie fizycznej, osobie prawnej i jednostce organizacyjnej. | **Przydatność uzupełniająca.** Opis nagrania nie pozwala potwierdzić kwalifikacji autora ani pełnego zakresu i poprawności wywodu. Nie zastępuje Kodeksu cywilnego ani komentarza prawniczego; używać wyłącznie jako powtórki pojęciowej. | [Obejrzyj materiał](https://www.youtube.com/watch?v=XtKJ7S4pFCk) |
+
+### Źródła pierwotne i urzędowe – teksty prawa
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **Ustawa z dnia 6 kwietnia 1984 r. o fundacjach – tekst jednolity ogłoszony w 2023 r.** | ELI – Dziennik Ustaw / Sejm RP | Podstawowe źródło dla celów fundacji, fundatora, statutu, zarządu, wpisu do KRS, uzyskania osobowości prawnej, reprezentacji i nadzoru. | **Źródło pierwotne o najwyższej randze.** Tekst jednolity z 2023 r. należy czytać łącznie z późniejszymi zmianami, w szczególności ustawą z 23.01.2026 r. (Dz.U. 2026 poz. 316), która weszła w życie 27.03.2026 r. | [Otwórz tekst aktu w ELI](https://eli.gov.pl/api/acts/DU/2023/166/text.html) |
+| **Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy o fundacjach oraz ustawy – Prawo o stowarzyszeniach** (Dz.U. 2026 poz. 316) | ELI – Dziennik Ustaw / Sejm RP | Późniejsza nowelizacja ustawy o fundacjach; konieczna do sprawdzenia, czy i w jakim zakresie zmieniła brzmienie przepisów przywołanych w rozdziale. | **Źródło pierwotne, obowiązujące od 27.03.2026 r.** Przed wykorzystaniem konkretnego przepisu należy odczytać przepisy zmieniające i przejściowe, a nie opierać się wyłącznie na tekście jednolitym z 2023 r. | [Otwórz nowelizację](https://eli.gov.pl/eli/DU/2026/316/ogl) |
+| **Ustawa z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie – tekst jednolity Dz.U. 2025 poz. 1338** | ELI – Dziennik Ustaw / Sejm RP | Podstawa rozróżnienia organizacji pozarządowych, działalności pożytku publicznego, działalności nieodpłatnej i odpłatnej oraz statusu OPP. | **Źródło pierwotne.** ELI wskazuje późniejszą zmianę po ogłoszeniu tekstu jednolitego; przy pracy na konkretnych przepisach należy sprawdzić również akty zmieniające i ich daty wejścia w życie. | [Otwórz tekst jednolity](https://eli.gov.pl/eli/DU/2025/1338/ogl) |
+| **Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny – tekst jednolity Dz.U. 2026 poz. 795** | ELI – Dziennik Ustaw / Sejm RP | Źródło dla zdolności prawnej i zdolności do czynności prawnych, osób fizycznych i prawnych, organów, przedstawicielstwa, pełnomocnictw, umów i odpowiedzialności. | **Źródło pierwotne; tekst jednolity ogłoszony w 2026 r.** ELI wskazuje stan prawny na 19.05.2026 r.; należy uwzględnić ewentualne późniejsze nowelizacje. | [Otwórz tekst jednolity](https://eli.gov.pl/eli/DU/2026/795/ogl) |
+| **Ustawa z dnia 6 marca 2018 r. – Prawo przedsiębiorców – tekst jednolity Dz.U. 2026 poz. 1484** | ELI – Dziennik Ustaw / Sejm RP | Pomaga ustalić ustawowe ramy działalności gospodarczej, w tym jej kwalifikację i granice względem innych form aktywności fundacji. | **Źródło pierwotne i aktualniejsze niż starsze wydania tekstu jednolitego.** Przy stosowaniu przepisów należy sprawdzić datę stanu prawnego oraz późniejsze zmiany. | [Otwórz tekst jednolity](https://eli.gov.pl/eli/DU/2026/1484/ogl) |
+
+### Wyniki wyszukiwania na pozostałych platformach
+
+- **Dailymotion:** sprawdzono wyniki dla polskich haseł dotyczących fundacji, osobowości prawnej i działalności NGO. Nie znaleziono bezpośredniego materiału o dostatecznej zgodności tematycznej i jakości; znalezione nagrania dotyczyły innych zagadnień albo jedynie ogólnie działalności fundacji.
+- **Vimeo:** nie znaleziono publicznego, indeksowanego nagrania odpowiadającego zakresowi rozdziału.
+- **Instagram:** nie znaleziono publicznego materiału o wystarczającej wartości dydaktycznej; krótkie treści bez możliwej do zweryfikowania podstawy prawnej pominięto.
+- **Pinterest:** nie znaleziono wiarygodnej, konkretnej planszy lub kolekcji, która wnosiłaby więcej niż aktualne źródła pierwotne.
+- **VKontakte:** nie znaleziono publicznego materiału dotyczącego polskiego prawa fundacji i podmiotów prawa cywilnego.
+- **Rutube:** znalezione materiały dotyczyły głównie rosyjskiego systemu prawnego albo tematów niezwiązanych z polskimi regulacjami; nie zostały włączone do kursu.
+
+**Wskazówka metodyczna:** nagrania wideo służą do objaśnienia i utrwalenia pojęć, natomiast rozstrzygające znaczenie dla kwalifikacji prawnej mają aktualne przepisy, ich nowelizacje oraz okoliczności konkretnej sprawy. Linkowanie do materiału nie oznacza zgody na jego pobieranie, kopiowanie ani ponowne publikowanie; należy przestrzegać praw autorskich i regulaminów platform.
