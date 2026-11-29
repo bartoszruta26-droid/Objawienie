@@ -672,6 +672,156 @@ Nazywa się je teologalnymi, ponieważ odnoszą człowieka bezpośrednio do Boga
 **Kan. 950.** Ostatecznym sprawdzianem dojrzałości cnót nie jest deklarowana wyższość moralna, lecz wzrost prawdy, wolności, sprawiedliwości, odpowiedzialności, ochrony życia i miłości. Cnota służy dobru osoby i wspólnoty; nigdy nie daje prawa do pogardy, przemocy ani zawłaszczenia sumienia drugiego człowieka.
 
 
+# TYTUŁ XVII — PEŁNA TABLICA WZAJEMNYCH RELACJI CNÓT, WAD I DOBR
+
+## Rozdział I — Zasady budowy tablicy
+
+**Kan. 951.** Niniejszy Tytuł ustanawia wspólną mapę czterech porządków, które należy rozpoznawać oddzielnie, a następnie zestawiać:
+1° siedem cnót podstawowych w przyjętym tu układzie: cztery kardynalne i trzy teologalne;
+2° cnoty pokrewne, szczegółowe i sprawności wspierające życie moralne;
+3° siedem wad głównych;
+4° siedem dóbr, potrzeb lub godziwych postaw, które bywają niesłusznie uznawane za wady z powodu podobieństwa zewnętrznego albo błędnego nazwania.
+
+**Kan. 952.** Tablica nie ustanawia równania „jedna cnota — jedna wada — jedno dobro”. Relacje są wielokierunkowe. Jedna cnota może przeciwdziałać kilku wadom, jedna wada może wymagać współdziałania wielu cnót, a jedno dobro może być chronione przez kilka cnót. Właściwe rozeznanie uwzględnia przedmiot czynu, intencję, środki, okoliczności, wolność, skutki i prawa osób.
+
+**Kan. 953.** Siedem dóbr przedstawionych w niniejszym Tytule nie stanowi nowego katalogu siedmiu cnót teologicznych ani kardynalnych. Są to nazwy konkretnych, godziwych obszarów ludzkiego życia:
+1° godność i zdrowa duma;
+2° stanowczość i sprawiedliwa obrona granic;
+3° spokój, odpoczynek i regeneracja;
+4° gospodarność i zabezpieczenie materialne;
+5° smak, koneserstwo i radość z przyjemności;
+6° higiena, pielęgnacja i fizjologia ciała;
+7° podziw, inspiracja i współradość z dobra drugiego człowieka.
+
+**Kan. 954.** Dobra te nie są automatycznie cnotami w ścisłym sensie teologicznym. Mogą być przejawami cnoty, jej przedmiotem, naturalną potrzebą, uprawnionym wyborem albo neutralną cechą. Przykładowo odpoczynek jest dobrem, a roztropność pomaga rozpoznać jego potrzebną miarę; stanowczość może być aktem męstwa i sprawiedliwości; gospodarność może wyrażać roztropność i sprawiedliwość. Nie wolno mieszać kategorii dobra, potrzeby, czynu i trwałej dyspozycji.
+
+## Rozdział II — Tablica główna siedmiu wad, cnót i dóbr
+
+**Kan. 955.** Poniższa tablica stanowi syntetyczną mapę relacji. Wskazane cnoty są szczególnie pomocne w rozeznawaniu danej wady, ale nie wyczerpują wszystkich możliwych powiązań.
+
+| Wada główna | Cnoty kardynalne i teologalne szczególnie zaangażowane | Cnoty pokrewne i sprawności wspierające | Dobro niesłusznie uznawane za wadę | Granica między dobrem a wypaczeniem |
+|---|---|---|---|---|
+| Pycha | Roztropność, sprawiedliwość, męstwo, wiara, miłość | Pokora, wdzięczność, prawdomówność, służebność, zdolność przyjmowania korekty | Godność i zdrowa duma | Godność uznaje prawdziwą wartość własną i cudzą; pycha buduje wyższość przez pogardę, dominację lub odrzucenie prawdy |
+| Gniew | Męstwo, umiarkowanie, roztropność, sprawiedliwość, miłość | Cierpliwość, łagodność, opanowanie, wytrwałość, sprawiedliwa odwaga | Stanowczość i obrona granic | Stanowczość chroni dobro proporcjonalnymi środkami; gniew wadliwy pielęgnuje odwet, zastrasza lub krzywdzi |
+| Acedia | Nadzieja, męstwo, roztropność, miłość, umiarkowanie | Pracowitość, wytrwałość, pilność, cierpliwość, troska o rytm życia | Spokój, odpoczynek i regeneracja | Odpoczynek służy odnowie sił i odpowiedzialności; acedia oznacza nieuporządkowaną rezygnację z rozpoznanego dobra, nie zaś chorobę czy potrzebę snu |
+| Chciwość | Sprawiedliwość, umiarkowanie, roztropność, miłość, wiara | Hojność, szczodrość, uczciwość, solidarność, odpowiedzialne zarządzanie | Gospodarność i zabezpieczenie materialne | Gospodarność chroni zasoby i zobowiązania; chciwość podporządkowuje ludzi i sprawiedliwość gromadzeniu korzyści |
+| Nieumiarkowanie | Umiarkowanie, roztropność, męstwo, miłość | Uważność, samokontrola, prostota, wdzięczność, troska o zdrowie | Smak, koneserstwo i przyjemność | Koneserstwo rozwija wiedzę i godziwą radość; nieumiarkowanie znosi wolność i miarę, powodując istotne zaniedbanie lub krzywdę |
+| Nieczystość | Umiarkowanie, sprawiedliwość, roztropność, miłość, męstwo | Czystość, wierność, szacunek, dyskrecja, odpowiedzialność, poszanowanie zgody | Higiena, pielęgnacja i fizjologia ciała | Higiena i fizjologia są dobrami cielesnymi; nieuporządkowanie dotyczy używania osoby, przymusu, naruszenia zgody lub zobowiązań |
+| Zazdrość | Miłość, sprawiedliwość, nadzieja, wiara, roztropność | Życzliwość, wdzięczność, wielkoduszność, współradość, bezinteresowność | Podziw, inspiracja i zdrowa ambicja | Podziw uznaje cudze dobro i może inspirować; zazdrość pragnie odebrania dobra, umniejsza lub sabotuje drugiego |
+
+**Kan. 956.** W kolumnie cnót podstawowych nie należy szukać wyłącznego lekarstwa. Na przykład pycha może być korygowana pokorą, lecz jej skutki dotyczą również sprawiedliwości, prawdomówności i miłości; chciwość wymaga nie tylko hojności, lecz także uczciwych reguł, sprawiedliwego wynagrodzenia i roztropnego zarządzania; zazdrość wymaga nie tylko życzliwości, lecz także sprawiedliwego uznania zasług i nadziei.
+
+## Rozdział III — Macierz siedmiu cnót podstawowych wobec siedmiu wad
+
+**Kan. 957.** Macierz poniższa wskazuje, w jaki sposób każda z siedmiu cnót podstawowych może wspierać rozeznanie i przezwyciężanie każdej z siedmiu wad. Znak „●” oznacza szczególnie bezpośredni związek formacyjny; znak „○” oznacza związek pomocniczy lub zależny od okoliczności. Oznaczenia są narzędziem dydaktycznym, a nie miarą ważności cnót ani oceną konkretnego człowieka.
+
+| Cnota | Pycha | Gniew | Acedia | Chciwość | Nieumiarkowanie | Nieczystość | Zazdrość |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Roztropność | ● | ● | ● | ● | ● | ● | ○ |
+| Sprawiedliwość | ● | ● | ○ | ● | ○ | ● | ● |
+| Męstwo | ○ | ● | ● | ○ | ● | ○ | ○ |
+| Umiarkowanie | ○ | ● | ○ | ● | ● | ● | ○ |
+| Wiara | ○ | ○ | ○ | ○ | ○ | ○ | ● |
+| Nadzieja | ○ | ○ | ● | ○ | ○ | ○ | ● |
+| Miłość | ● | ● | ● | ● | ○ | ● | ● |
+
+**Kan. 958.** Macierz nie oznacza, że cnota oznaczona znakiem „○” jest nieistotna ani że znak „●” automatycznie rozwiązuje problem. Na przykład wiara może wspierać każdą dziedzinę życia, lecz jej szczególna relacja z zazdrością w tej tablicy wynika z zakorzenienia wartości człowieka w Bogu, a nie w porównywaniu osiągnięć. Umiarkowanie może wspierać porządek majątkowy, lecz nie zastępuje sprawiedliwości wobec pracowników, wierzycieli i osób zależnych.
+
+**Kan. 959.** Wada nie jest diagnozą kliniczną ani opisem całej osobowości. Acedia w znaczeniu duchowym nie jest tożsama z depresją, wypaleniem lub zaburzeniem motywacji; nieumiarkowanie nie jest automatyczną nazwą choroby metabolicznej lub zaburzenia odżywiania; gniew nie jest diagnozą zaburzenia kontroli impulsów. W razie objawów chorobowych należy uwzględnić ocenę medyczną i psychologiczną, a nie zastępować jej osądem moralnym.
+
+## Rozdział IV — Macierz siedmiu dóbr wobec cnót i wad
+
+**Kan. 960.** Każde z siedmiu dóbr może być chronione przez kilka cnót, a jego wypaczenie może ujawniać się w więcej niż jednej wadzie. Poniższa macierz wskazuje podstawowe relacje:
+
+| Dobro | Cnoty, które szczególnie je porządkują i chronią | Wada, z którą bywa mylone | Możliwe rzeczywiste wypaczenie |
+|---|---|---|---|
+| Godność i zdrowa duma | Roztropność, sprawiedliwość, męstwo, wiara, miłość; pokora i wdzięczność | Pycha | Pogarda, wywyższanie się, przywłaszczanie zasług, odrzucanie korekty |
+| Stanowczość i obrona granic | Męstwo, sprawiedliwość, roztropność, umiarkowanie; cierpliwość i łagodność | Gniew | Zastraszanie, przemoc, odwet, poniżanie, karanie niewinnych |
+| Spokój, odpoczynek i regeneracja | Umiarkowanie, roztropność, nadzieja, miłość; cierpliwość i troska o zdrowie | Acedia | Świadome i trwałe zaniedbywanie istotnych obowiązków mimo realnej zdolności ich wykonania |
+| Gospodarność i zabezpieczenie materialne | Roztropność, sprawiedliwość, umiarkowanie, miłość; uczciwość i hojność | Chciwość | Wyzysk, oszustwo, zatrzymywanie należności, podporządkowanie relacji zyskowi |
+| Smak, koneserstwo i przyjemność | Umiarkowanie, roztropność, wdzięczność, miłość; uważność i prostota | Nieumiarkowanie | Utrata wolności, poważne szkody zdrowotne, marnotrawstwo lub zaniedbanie obowiązków |
+| Higiena, pielęgnacja i fizjologia | Roztropność, umiarkowanie, sprawiedliwość, miłość; czystość, troska o zdrowie i szacunek | Nieczystość | Przedmiotowe traktowanie osoby, brak zgody, przymus, naruszanie granic lub zobowiązań |
+| Podziw, inspiracja i współradość | Miłość, sprawiedliwość, nadzieja, wiara; życzliwość, wielkoduszność i wdzięczność | Zazdrość | Umniejszanie, sabotowanie, oszczerstwo lub życzenie drugiemu utraty dobra |
+
+**Kan. 961.** W szczególności higiena i fizjologia nie są moralnym przeciwieństwem czystości. Są odrębną dziedziną troski o ciało. Cnota czystości dotyczy sposobu przeżywania seksualności i relacji, z poszanowaniem godności, zgody, wierności i odpowiedzialności. Nie wolno przenosić oceny moralnej na normalne funkcje organizmu, chorobę, menstruację, wydzieliny, leczenie, zabiegi higieniczne ani konieczny dotyk medyczny.
+
+**Kan. 962.** Podobnie stanowczość nie jest wadą tylko dlatego, że ogranicza czyjąś swobodę nadużywania. Odmowa, zgłoszenie przemocy, dochodzenie należnego wynagrodzenia, ochrona dziecka lub przerwanie naruszenia mogą być aktami sprawiedliwości i męstwa. O ich wartości decydują fakty, cel, środki i proporcjonalność, a nie niezadowolenie osoby, której roszczenia zostają ograniczone.
+
+## Rozdział V — Cnoty pokrewne: mapa funkcji i granic
+
+**Kan. 963.** Cnoty pokrewne rozwijają i konkretyzują siedem cnót podstawowych. Nie należy ich pomijać, ale nie należy też dowolnie dopisywać ich do klasyfikacji kardynalnej lub teologalnej.
+
+| Cnota pokrewna lub sprawność | Główne powiązania | Jej właściwa funkcja | Pozór lub wypaczenie |
+|---|---|---|---|
+| Pokora | Roztropność, sprawiedliwość, wiara, miłość | Prawdziwe uznanie własnych możliwości, ograniczeń i zależności | Samoponiżenie albo uległość wobec krzywdy |
+| Cierpliwość | Męstwo, umiarkowanie, nadzieja, miłość | Wytrwałość bez niepotrzebnego odwetu i bez porzucania dobra | Bierne tolerowanie przemocy lub niekończące się odwlekanie |
+| Łagodność | Umiarkowanie, roztropność, miłość | Łączenie stanowczości z szacunkiem i opanowaniem | Uległość, przemilczanie krzywdy albo pozorna uprzejmość |
+| Hojność i szczodrość | Sprawiedliwość, umiarkowanie, miłość | Dobrowolne dzielenie się dobrami w granicach odpowiedzialności | Rozrzutność, wymuszanie darów lub zaniedbywanie osób zależnych |
+| Wdzięczność | Wiara, nadzieja, miłość, sprawiedliwość | Uznanie otrzymanego dobra i wkładu innych | Dług wdzięczności używany do wymuszania posłuszeństwa |
+| Pracowitość i pilność | Męstwo, roztropność, nadzieja | Rzetelne wykonywanie obowiązków i rozwijanie talentów | Pracoholizm, aktywizm, pogarda dla odpoczynku |
+| Czystość | Umiarkowanie, sprawiedliwość, roztropność, miłość | Uporządkowanie seksualności zgodnie z godnością i zobowiązaniami | Wstyd wobec ciała, kontrola innych, mylenie fizjologii z winą |
+| Życzliwość i współradość | Miłość, sprawiedliwość, nadzieja | Uznanie dobra bliźniego i gotowość do wspierania go | Schlebianie, nieszczerość lub zaprzeczanie rzeczywistej niesprawiedliwości |
+| Prawdomówność | Roztropność, sprawiedliwość, wiara, miłość | Wierne przedstawianie faktów z należytą dyskrecją | Brutalność, naruszanie poufności albo używanie prawdy do upokorzenia |
+| Wielkoduszność | Męstwo, nadzieja, miłość, roztropność | Podejmowanie znaczących celów w służbie dobra | Próżna wielkościowość, ryzykanctwo i lekceważenie innych |
+
+**Kan. 964.** Cnoty pokrewne nie powinny być używane jako narzędzia wymuszania jednostronnych zachowań. Cierpliwość nie oznacza obowiązku znoszenia przemocy; pokora nie oznacza rezygnacji z praw; hojność nie oznacza obowiązku finansowania cudzych nadużyć; pracowitość nie oznacza rezygnacji ze snu; czystość nie oznacza wstydu wobec ciała; łagodność nie oznacza milczenia wobec krzywdy.
+
+## Rozdział VI — Reguły poprawnej klasyfikacji
+
+**Kan. 965.** Aby uniknąć błędów klasyfikacyjnych, każde rozpoznawane zjawisko należy przypisać najpierw do właściwego poziomu:
+1° potrzeba — na przykład sen, pożywienie, higiena, bezpieczeństwo;
+2° emocja — na przykład gniew, lęk, radość, smutek;
+3° cecha lub temperament — na przykład spokój, żywiołowość, ostrożność;
+4° działanie — na przykład odmowa, oszczędzanie, odpoczynek, obrona;
+5° cnota — trwała dyspozycja do dobrego działania;
+6° wada — utrwalona nieuporządkowana skłonność;
+7° czyn moralny — konkretny wybór podlegający ocenie co do przedmiotu, intencji, okoliczności i dobrowolności;
+8° skutek lub szkoda — następstwo, które może wymagać ochrony i naprawienia niezależnie od pełnej oceny winy.
+
+**Kan. 966.** Nie wolno wyprowadzać wniosku o wadzie z samej nazwy, wyglądu, tonu głosu, pojedynczej emocji, posiadania dóbr, poziomu aktywności, stylu ubioru, stanu higieny, sposobu odżywiania, potrzeb fizjologicznych ani z odmiennego temperamentu.
+
+**Kan. 967.** W razie wątpliwości należy zastosować następującą kolejność:
+1° opisać sprawdzalne fakty bez etykietowania osoby;
+2° ustalić, czy chodzi o potrzebę, emocję, cechę, działanie, cnotę, wadę czy skutek;
+3° rozpoznać dobro, które mogło być zamierzone;
+4° zbadać, czy środki były godziwe i proporcjonalne;
+5° sprawdzić, czyje prawa, granice lub bezpieczeństwo zostały naruszone;
+6° uwzględnić stan zdrowia, wolność, wiedzę, zasoby i okoliczności;
+7° dobrać cnotę lub cnoty, które mogą wspierać poprawę;
+8° w razie rzeczywistej szkody określić ochronę i naprawę.
+
+**Kan. 968.** Nie wolno stosować tablicy jako testu diagnostycznego, narzędzia karania, klasyfikacji całej osobowości ani automatycznej podstawy wykluczenia ze wspólnoty. Jest to narzędzie edukacyjne i rozeznawcze, które wymaga osądu konkretnej sytuacji.
+
+## Rozdział VII — Zastosowanie w formacji osobistej, rodzinnej i wspólnotowej
+
+**Kan. 969.** Formacja osobista powinna rozpoczynać się od rozpoznania dobra, które człowiek chce chronić lub rozwijać. Następnie należy ustalić, jaka cnota może wesprzeć to dobro, jakie konkretne działanie jest możliwe i jak sprawdzić jego skutki bez popadania w perfekcjonizm.
+
+**Kan. 970.** W rodzinie należy uczyć dzieci, że godność nie jest pychą, stanowcza odmowa nie jest automatycznie gniewem, odpoczynek nie jest lenistwem, oszczędzanie nie jest chciwością, smakowanie nie jest nieumiarkowaniem, higiena nie jest nieczystością, a podziw nie jest zazdrością. Jednocześnie należy pokazywać, jak te dobra można przeżywać odpowiedzialnie.
+
+**Kan. 971.** W nauczaniu wspólnotowym zaleca się stosowanie studiów przypadków, w których rozdziela się fakty, intencje, środki, skutki i możliwe interpretacje. Uczestnicy powinni umieć wskazać więcej niż jedną cnotę potrzebną w danej sytuacji oraz wyjaśnić, dlaczego nie wolno automatycznie przypisać jednej wady.
+
+**Kan. 972.** W ocenie sytuacji konfliktowej należy najpierw chronić osoby i ustalić fakty, następnie rozpoznać prawa i obowiązki, a dopiero potem formułować ocenę moralną. Nie wolno zaczynać od nazwania osoby pyszną, gniewną, leniwą, chciwą, nieumiarkowaną, nieczystą lub zazdrosną, zanim nie zostanie zbadane jej konkretne zachowanie.
+
+**Kan. 973.** Celem formacji nie jest stworzenie człowieka pozbawionego emocji, potrzeb, przyjemności, ambicji i ograniczeń. Celem jest człowiek zdolny do prawdziwego poznania dobra, wolnego wyboru, odpowiedzialnego działania, ochrony innych i przyjmowania pomocy.
+
+## Rozdział VIII — Kanon syntezy i klucz do dalszego rozwoju
+
+**Kan. 974.** Pełna tablica wzajemnych relacji ma być czytana w następującym porządku:
+1° cnoty kardynalne i teologalne wskazują zasadnicze dyspozycje ku dobru;
+2° cnoty pokrewne przekładają te dyspozycje na konkretne postawy;
+3° siedem dóbr wskazuje rzeczywiste obszary życia, które należy chronić przed fałszywym oskarżeniem;
+4° siedem wad wskazuje typowe wypaczenia, które należy rozpoznawać bez utożsamiania ich z osobą;
+5° procedura rozeznania bada konkretny czyn i jego skutki, zamiast opierać się na skojarzeniu słownym.
+
+**Kan. 975.** Jedno dobro może wymagać kilku cnót, a jedna cnota może chronić wiele dóbr. Godność potrzebuje prawdy, sprawiedliwości i miłości; stanowczość potrzebuje męstwa i roztropności; odpoczynek potrzebuje umiarkowania i roztropności; gospodarność potrzebuje sprawiedliwości; koneserstwo potrzebuje umiarkowania; higiena potrzebuje troski o zdrowie i szacunku dla ciała; podziw potrzebuje miłości i wdzięczności.
+
+**Kan. 976.** Nie należy przypisywać człowiekowi wady tylko dlatego, że korzysta z dobra w sposób odmienny od oceniającego. Różnica temperamentu, kultury, wieku, zdrowia, sytuacji ekonomicznej lub obyczaju wymaga poznania kontekstu, a nie pochopnego osądu.
+
+**Kan. 977.** Nie należy również nazywać cnotą czynu krzywdzącego tylko dlatego, że został przedstawiony jako stanowczość, pokora, pracowitość, oszczędność, gorliwość, czystość lub miłość. O wartości działania rozstrzygają jego rzeczywista treść, godziwość środków, prawda, wolność, skutki i poszanowanie godności osób.
+
+**Kan. 978.** System cnót i wad pozostaje służebny wobec prawdy, sprawiedliwości, ochrony życia, wolności sumienia i miłości. Jego miarą jest wzrost dobra, a nie liczba przypisanych etykiet; jego owocem ma być dojrzałość, a nie lęk; jego metodą — rozeznanie, a nie potępienie.
+
+
 ## ZAKOŃCZENIE — O DOBRU, KTÓRE NIE JEST GRZECHEM
 
 Nie każda siła jest pychą. Nie każda złość jest winą. Nie każda cisza jest obojętnością. Nie każdy odpoczynek jest zaniedbaniem. Nie każda przyjemność jest nadużyciem. Nie każdy majątek jest chciwością. Nie każde piękno jest próżnością. Nie każda troska o ciało jest nieczystością. Nie każdy podziw jest zazdrością.
