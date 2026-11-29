@@ -256,3 +256,10 @@ Najważniejsze rozróżnienie brzmi:
 8. Konwencja o prawach i obowiązkach państw podpisana w Montevideo 26 grudnia 1933 r. – w zakresie kryteriów państwowości.
 
 **Uwaga redakcyjna:** przed wykorzystaniem opracowania w postępowaniu, wniosku o środki publiczne, dokumencie ustrojowym lub materiałach przedstawianych osobom trzecim należy sprawdzić aktualne brzmienie przepisów, przepisy szczególne właściwe dla danego funduszu oraz faktyczną podstawę umocowania reprezentanta.
+
+
+## 12. Rozwinięcie koncepcji jako projektu ustrojowego
+
+Szczegółowy model instytucjonalny, w którym Poseł Nieparlamentarny jest piastunem ustawowo ustanowionego organu służby publicznej, a urząd posiada odrębną jednostkę obsługującą należącą do sektora finansów publicznych, przedstawiono w osobnym rozdziale: [Projekt ustrojowy: poseł nieparlamentarny jako urząd służby publicznej, organ władzy i uczestnik bezpośredniego sprawowania suwerenności](08_8_4_projekt_ustrojowy_posel_nieparlamentarny_organ_sluzby_publicznej.md).
+
+Projekt ten rozwija koncepcję, ale nie zmienia opisu obowiązującego prawa. Naród pozostaje suwerenem jako wspólnota, a piastun wykonuje jedynie kompetencje wyraźnie przyznane przez prawo. Jednostka sektora finansów publicznych powinna być odrębnym podmiotem organizacyjno-prawnym obsługującym organ; nie jest nią osoba fizyczna sprawująca mandat.
