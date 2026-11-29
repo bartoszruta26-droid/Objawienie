@@ -1021,6 +1021,23 @@ a wszystkie trzy wymiary mają być spełniane w miłości, która nie pozwala a
 **Kan. 892.** Obie Księgi należy stosować łącznie: Księga XII wskazuje cel i zasadę jedności, Księga XCIX chroni przed błędnym rozpoznaniem dobra jako zła oraz przed usprawiedliwianiem rzeczywistego zła pozorem dobra.
 
 
+## Rozdział V — Pełna tablica relacji cnót, wad i dóbr
+
+**Kan. 893.** Szczegółową tablicę wzajemnych relacji czterech cnót kardynalnych, trzech cnót teologalnych, cnót pokrewnych, siedmiu wad głównych i siedmiu dóbr mylonych z wadami zawiera Tytuł XVII Księgi XCIX, kan. 951–978. Tytuł XVI Księgi XCIX, kan. 893–950, przedstawia odrębny system siedmiu cnót kardynalnych i teologalnych. Oba tytuły należy czytać łącznie, lecz nie utożsamiać ich klasyfikacji.
+
+**Kan. 894.** Księga XII zachowuje funkcję nadrzędnej ramy teologicznej i duchowej. Księga XCIX dostarcza szczegółowych narzędzi klasyfikacji i rozeznania. Tablice Księgi XCIX nie zmieniają katalogów cnót, Darów Ducha Świętego, charyzmatów ani pozostałych serii przedstawionych w Księdze XII.
+
+**Kan. 895.** W stosowaniu tablic należy odróżniać: dobro lub potrzebę, emocję, cechę temperamentu, konkretne działanie, trwałą cnotę, wadliwą skłonność, czyn moralny oraz jego skutek. Nie wolno przypisywać wady na podstawie samej nazwy, wyglądu, tonu głosu, pojedynczej emocji, fizjologii, choroby, odpoczynku ani odmiennego temperamentu.
+
+**Kan. 896.** W szczególności godność i zdrowa duma nie są pychą; stanowczość i obrona granic nie są same przez się gniewem; odpoczynek nie jest acedią; gospodarność nie jest chciwością; koneserstwo nie jest nieumiarkowaniem; higiena i fizjologia nie są nieczystością; podziw i współradość nie są zazdrością. Jednocześnie nazwanie działania cnotą nie usprawiedliwia przemocy, wyzysku, przymusu, poniżenia ani naruszenia praw.
+
+**Kan. 897.** W razie sporu należy najpierw ustalić fakty, przedmiot działania, intencję, środki, okoliczności, dobrowolność i skutki; następnie rozpoznać dobro, które miało być chronione, oraz prawa osób, których działanie dotyczyło. Ocenę moralną należy oddzielić od diagnozy medycznej lub psychologicznej. W razie choroby, przemocy lub zagrożenia pierwszeństwo mają odpowiednio pomoc specjalistyczna, bezpieczeństwo i ochrona pokrzywdzonych.
+
+**Kan. 898.** Celem tablicy nie jest mnożenie oskarżeń ani mechaniczne przypisywanie jednej wady do jednej cnoty. Celem jest precyzyjne rozpoznanie dobra, nazwanie rzeczywistego wypaczenia, dobranie właściwych cnót i podjęcie proporcjonalnego działania naprawczego.
+
+**Kan. 899.** Odesłanie do Księgi XCIX stanowi integralny element praktycznego stosowania niniejszego Tytułu XX. Przy nauczaniu, formacji rodzinnej i analizie przypadków należy korzystać z tablic głównych, macierzy cnót i wad, macierzy siedmiu dóbr oraz reguł klasyfikacji zawartych w kan. 951–978 Księgi XCIX.
+
+
 ## UWAGI REDAKCYJNE I ZASTRZEŻENIE
 
 1. Niniejsza redakcja porządkuje Księgę XII jako wewnętrzny projekt teologiczno-normatywny Kościoła Domowego. Nie jest oficjalnym dokumentem Kościoła katolickiego ani źródłem powszechnie obowiązującego prawa.
