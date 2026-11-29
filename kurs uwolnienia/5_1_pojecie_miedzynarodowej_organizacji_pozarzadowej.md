@@ -850,3 +850,88 @@ Przed wykorzystaniem opracowania do konkretnej rejestracji, umowy lub projektu n
 - wymagania państwa, w którym będą wykonywane czynności.
 
 **Data weryfikacji źródeł internetowych:** 25 listopada 2026 r.
+
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-29.** Materiały dobrano do zagadnień definicji NGO, odróżnienia organizacji pozarządowych od międzyrządowych, transgranicznego działania, uznawania osobowości prawnej, statusu konsultacyjnego oraz regulowania działalności zagranicznych NGO przez państwo przyjmujące. Nagrania mają charakter dydaktyczny lub ilustracyjny; w sprawach prawnych pierwszeństwo mają aktualne akty prawne i oficjalne rejestry.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *Webinar Applying for ECOSOC Consultative Status* (6 maja 2025 r.) | YouTube – NGO Branch, UN DESA, Organizacja Narodów Zjednoczonych; zakres globalny; język angielski | Pokazuje, jak organizacja pozarządowa ubiega się o formalny status konsultacyjny przy Radzie Gospodarczej i Społecznej ONZ oraz jakie relacje instytucjonalne może uzyskać. | **Wysoka przydatność.** Źródło instytucjonalne, prowadzone przez jednostkę ONZ obsługującą procedurę. Należy wyraźnie odróżnić status konsultacyjny ECOSOC od uzyskania osobowości prawnej w prawie międzynarodowym lub krajowym. Nie potwierdzono dostępności napisów ani ich języka. | [Otwórz nagranie](https://www.youtube.com/watch?v=dTsr55IwKk0) |
+| *Laws Regulating Foreign NGOs: Human Rights Implications* (wysłuchanie z 9 września 2025 r.) | YouTube – Tom Lantos Human Rights Commission, Kongres Stanów Zjednoczonych; perspektywa instytucji USA; język angielski | Przedstawia debatę o regulowaniu zagranicznego finansowania i działalności NGO, wolności zrzeszania się oraz skutkach różnych modeli kontroli państwowej. Wśród świadków byli m.in. Specjalna Sprawozdawczyni ONZ ds. wolności pokojowego zgromadzania się i zrzeszania oraz badacze akademiccy. | **Wysoka przydatność porównawcza.** Wysłuchanie publiczne z udziałem ekspertów, ale jest to debata prowadzona przez instytucję amerykańską i obejmuje różne stanowiska polityczne. Nie zastępuje analizy prawa państw omawianych podczas wysłuchania i nie opisuje prawa polskiego. Nie potwierdzono napisów. | [Otwórz nagranie](https://www.youtube.com/watch?v=gu4B6rgdKS4) |
+| *NGOs Explained in 90 Seconds* | YouTube – Public Interest Registry; materiał wskazany w zasobie edukacyjnym EDEA Junta de Andalucía; język angielski | Krótkie wprowadzenie do pojęcia NGO, dobrowolnego charakteru organizacji i możliwych poziomów działania: lokalnego, krajowego i międzynarodowego. | **Przydatność podstawowa.** Dobre jako wprowadzenie przed lekturą rozdziału, lecz materiał jest skrótowy i nie omawia konstrukcji prawnej, rejestracji ani uznawania osobowości prawnej. Nie potwierdzono napisów. | [Otwórz nagranie](https://www.youtube.com/watch?v=KvW2fRHErLA) |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *LE GRAND ENTRETIEN – Première Urgence Internationale : cinq questions à Thierry Mauricet* | Dailymotion – B SMART; Francja; język francuski | Studium rzeczywistej francuskiej organizacji humanitarnej działającej w wielu państwach. Wywiad z jej założycielem i dyrektorem pokazuje rozwój organizacji, połączenie dwóch podmiotów, strukturę centrali i personelu terenowego, źródła finansowania, audyty oraz rozliczalność wobec grantodawców. | **Wysoka przydatność jako studium przypadku.** W serwisie dostępna jest transkrypcja francuska. Dane liczbowe wypowiadane w nagraniu odnoszą się do okresu wskazanego w wywiadzie i nie powinny być traktowane jako aktualna statystyka organizacji. To wywiad, a nie opinia prawna ani źródło prawa. | [Otwórz nagranie](https://www.dailymotion.com/video/x99r47k) |
+
+#### Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *Helvetas / Empowering people and transforming lives* | Vimeo – Housatonic; organizacja: HELVETAS Swiss Intercooperation; Szwajcaria; opis w języku angielskim | Przykład prezentacji strategii organizacji społeczeństwa obywatelskiego działającej w obszarze rozwoju międzynarodowego i praw człowieka. Może posłużyć do omówienia komunikowania misji, celów i modelu działania organizacji. | **Przydatność uzupełniająca.** Materiał promocyjno-strategiczny dotyczący strategii na lata 2018–2020; nie jest analizą prawną, a jego aktualność operacyjna jest ograniczona. Język samej ścieżki dźwiękowej i dostępność napisów nie zostały potwierdzone. | [Otwórz nagranie](https://vimeo.com/268994909) |
+
+#### Bilibili
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *国际法（吉林大学） – 第55讲：跨国公司和非政府组织* („Prawo międzynarodowe”, wykład 55: korporacje transnarodowe i organizacje pozarządowe) | Bilibili – kopia udostępniona przez użytkownika; kurs źródłowy: Jilin University, wykład prof. He Zhipenga; Chiny; język chiński | Wykład omawia NGO w kontekście podmiotów i uczestników stosunków międzynarodowych oraz pozwala zestawić organizacje pozarządowe z korporacjami transnarodowymi i organizacjami międzyrządowymi. | **Wysoka przydatność merytoryczna, z zastrzeżeniem pochodzenia kopii.** Oficjalna strona China University MOOC potwierdza kurs Jilin University i wskazuje wykład 55 „跨国公司和非政府组织”; odnośnik Bilibili prowadzi do publicznej kolekcji z tym wykładem. Bilibili jest wtórnym udostępnieniem, a nie oficjalnym kanałem uczelni. Nie potwierdzono napisów ani ich języka. | [Kolekcja na Bilibili](https://www.bilibili.com/video/BV1Vb411M7xy/) · [oficjalna strona kursu Jilin University na China University MOOC](https://www.icourse163.org/course/JLU-1003782003?tid=1206281202) |
+
+### Źródła prawne, instytucjonalne i pierwotne
+
+#### Prawo polskie
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Ustawa o fundacjach; Prawo o stowarzyszeniach; ustawa o działalności pożytku publicznego i o wolontariacie; Prawo prywatne międzynarodowe | Elektroniczny Dziennik Ustaw – ELI; Rzeczpospolita Polska; język polski | Podstawowe krajowe ramy tworzenia fundacji i stowarzyszeń, kwalifikowania NGO, prowadzenia działalności pożytku publicznego oraz ustalania prawa właściwego dla osób prawnych i stosunków transgranicznych. | **Źródła pierwotne – podstawowe dla zastosowania w Polsce.** Należy sprawdzać aktualne brzmienie i późniejsze nowelizacje, a nie opierać się wyłącznie na dacie tekstu jednolitego. | [Ustawa o fundacjach](https://eli.gov.pl/api/acts/DU/2023/166/text.html) · [Prawo o stowarzyszeniach](https://eli.gov.pl/api/acts/DU/2020/2261/text.html) · [Ustawa o działalności pożytku publicznego i o wolontariacie](https://eli.gov.pl/api/acts/DU/2024/1491/text.html) · [Prawo prywatne międzynarodowe](https://eli.gov.pl/eli/DU/2023/503/ogl) |
+
+#### Rada Europy
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *Recommendation CM/Rec(2007)14 on the legal status of non-governmental organisations in Europe* | Rada Europy – Conference of INGOs; instrument przyjęty 10 października 2007 r.; język angielski, dostępne również wersje językowe | Zbiór standardów dotyczących tworzenia, osobowości prawnej, zarządzania, odpowiedzialności, finansowania i nadzoru nad NGO w państwach Rady Europy. | **Wysoka przydatność.** Źródło instytucjonalne i ważny standard interpretacyjny. Jest to rekomendacja Komitetu Ministrów, a nie konwencja ani samodzielnie obowiązująca ustawa; nie zastępuje prawa krajowego. | [Standardy prawne NGO i tekst rekomendacji](https://www.coe.int/en/web/ingo/legal-standards-for-ngos) |
+| *European Convention on the Recognition of the Legal Personality of International Non-Governmental Organisations*, ETS No. 124, oraz tabela podpisów i ratyfikacji | Rada Europy – Treaty Office; konwencja z 24 kwietnia 1986 r.; tekst angielski i francuski | Źródło pierwotne dla kryteriów objęcia konwencją i mechanizmu uznawania osobowości prawnej nabytej przez NGO w jednym państwie-stronie w pozostałych państwach-stronach. | **Kluczowe źródło pierwotne, ale o ograniczonym zakresie terytorialnym.** Tabela Treaty Office wskazuje stan na 21 listopada 2026 r.; Polska nie figuruje jako państwo-strona. Nie wolno więc przedstawiać mechanizmu konwencji jako automatycznie obowiązującego w Polsce. | [Tekst konwencji ETS 124](https://rm.coe.int/168007a67c) · [Tabela podpisów i ratyfikacji](https://www.coe.int/en/web/conventions/full-list;zur?module=signatures-by-treaty&treatynum=124) |
+
+#### Organizacja Narodów Zjednoczonych
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *Giving civil society a voice at the United Nations* oraz informacja ONZ o statusie konsultacyjnym ECOSOC | ONZ – UN DESA / NGO Branch; zakres globalny; język angielski | Wyjaśnia kryteria dopuszczenia NGO do relacji konsultacyjnej z ECOSOC, wymagania dotyczące rejestracji, reprezentatywności, przejrzystości i rozliczalności oraz praktyczne uprawnienia uczestnictwa w pracach ONZ. | **Wysoka przydatność instytucjonalna.** Status konsultacyjny tworzy określoną relację z organem ONZ, lecz sam w sobie nie jest równoznaczny z nadaniem organizacji osobowości prawnej w prawie międzynarodowym. Starsze strony ONZ mogą zawierać historyczne liczby organizacji lub terminy naboru; należy sprawdzać aktualne procedury. | [ONZ – relacje społeczeństwa obywatelskiego z ECOSOC](https://www.un.org/en/desa/giving-civil-society-voice-united-nations) · [ONZ – gdzie sprawdzić organizacje ze statusem konsultacyjnym](https://ask.un.org/faq/14475) |
+
+#### Unia Europejska
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *Proposal for a Directive on European cross-border associations*, COM(2023) 516, procedura 2023/0315(COD) | Komisja Europejska i Parlament Europejski – EUR-Lex / Legislative Observatory; Unia Europejska; język angielski | Przykład projektu regulacji, który ma ograniczać bariery w transgranicznym funkcjonowaniu stowarzyszeń w UE i ustanowić szczególny model europejskiego stowarzyszenia transgranicznego. | **Wysoka przydatność porównawcza i legislacyjna.** Według Legislative Observatory stan na 29 listopada 2026 r. to „Awaiting Council's 1st reading position”. Jest to nadal procedowany projekt, a nie obowiązująca forma prawna dostępna do rejestracji w Polsce. | [Projekt COM(2023) 516](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2023%3A0516%3AFIN) · [Aktualny przebieg procedury 2023/0315(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0315%28COD%29) |
+
+#### Chińska Republika Ludowa
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| *Law of the People's Republic of China on the Administration of Activities of Overseas Nongovernmental Organizations in the Mainland of China* | Stały Komitet Ogólnochińskiego Zgromadzenia Przedstawicieli Ludowych; tekst na portalu władz Pekinu; tłumaczenie angielskie na portalu władz prowincji Hunan; ChRL, część kontynentalna; język chiński i angielski | Pokazuje odrębny model państwa przyjmującego: definicję zagranicznej NGO, rejestrację przedstawicielstwa albo zgłoszenie działalności tymczasowej, rolę jednostki nadzorującej i zakres dopuszczalnej aktywności. Ustawa wskazuje także, że przedstawicielstwo zagranicznej NGO nie ma osobowości prawnej. | **Wysoka przydatność porównawcza.** To odrębny reżim prawny ChRL, a nie prawo polskie ani uniwersalny standard międzynarodowy. Tekst chiński jest tekstem podstawowym; angielskie tłumaczenie ma charakter informacyjny i nie powinno zastępować oryginału przy analizie prawnej. | [Tekst chiński – portal władz Pekinu](https://wb.beijing.gov.cn/home/zwxx/zcfg/flfg/202407/t20240704_3738056.html) · [Tłumaczenie angielskie – portal władz Hunan](https://gat.hunan.gov.cn/gat/jwfzfzz/flfg2/202409/t20240910_14734403.html) |
+
+#### Federacja Rosyjska
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Федеральный закон № 7-ФЗ «О некоммерческих организациях» – ustawa o organizacjach niekomercyjnych | Ministerstwo Sprawiedliwości Federacji Rosyjskiej; pomocniczo aktualizowany tekst ujednolicony w systemie Klerk; Federacja Rosyjska; język rosyjski | Definiuje rosyjską organizację niekomercyjną i reguluje m.in. działanie jednostek strukturalnych zagranicznych NGO, w tym oddziałów i przedstawicielstw. Pozwala porównać sposób, w jaki państwo siedziby i państwo przyjmujące określają status organizacji zagranicznej. | **Wysoka przydatność porównawcza, z kontrolą wersji.** To prawo Federacji Rosyjskiej, nie Polski. Strona Ministerstwa Sprawiedliwości jest źródłem urzędowym, natomiast tekst ujednolicony Klerk jest źródłem wtórnym; wskazuje wersję po zmianach obowiązujących od 1 września 2026 r. Przed praktycznym zastosowaniem trzeba zweryfikować tekst aktu i wszystkie późniejsze nowelizacje. | [Tekst na stronie Ministerstwa Sprawiedliwości FR](https://minjust.gov.ru/ru/events/44966/) · [Tekst ujednolicony – Klerk, stan od 1 września 2026 r.](https://klerk.systems/docs/fz_7_1996/date20260901/) |
+
+### Platformy sprawdzone bez materiału kwalifikującego się do dodania
+
+- **Instagram** – nie znaleziono publicznego, bezpośredniego materiału o potwierdzonym autorstwie i wartości dydaktycznej dotyczącego prawnego statusu międzynarodowych NGO.
+- **Pinterest** – wyniki miały głównie charakter ogólnych grafik i infografik bez wystarczającej weryfikacji autorstwa, daty lub podstaw prawnych; nie dodano ich jako źródeł.
+- **VKontakte** – nie znaleziono bezpośredniego publicznego materiału, którego autor, treść i aktualność można było wystarczająco zweryfikować.
+- **Rutube** – znaleziono nagranie zatytułowane „Курс НКО Лекция 3: Юридические аспекты деятельности”, ale kanał miał niewielką liczbę obserwujących, a kwalifikacje prowadzącego i podstawa merytoryczna nie były możliwe do potwierdzenia; materiał pominięto.
+- **Dailymotion, Vimeo i Bilibili** – dodano wyłącznie wskazane wyżej materiały o określonej wartości dydaktycznej; pozostałe wyniki ogólne lub promocyjne bez wyraźnego związku z tematem pominięto.
+
+**Zasada korzystania:** zamieszczenie odnośnika służy wskazaniu publicznego materiału do nauki i weryfikacji. Nie oznacza zgody na pobieranie, kopiowanie, dalsze rozpowszechnianie ani ponowne publikowanie materiału; należy przestrzegać praw autorskich i regulaminów właściwych platform.
