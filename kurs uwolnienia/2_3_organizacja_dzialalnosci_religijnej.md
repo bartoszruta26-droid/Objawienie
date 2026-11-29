@@ -1343,3 +1343,88 @@ Dobre przygotowanie spotkania powinno zapewniać dobrowolność, bezpieczeństwo
 ❦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ❦
 
 </div>
+
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia odnośników i opisów: 2026-11-29.**
+
+Materiały dobrano do zagadnień organizacji praktyk indywidualnych i wspólnotowych, nabożeństw w świątyniach i domach, wydarzeń plenerowych, planowania i podziału odpowiedzialności, bezpieczeństwa pożarowego, ewakuacji, dostępności, zarządzania tłumem oraz porównania regulacji dotyczących dużych wydarzeń religijnych. Materiały zagraniczne są oznaczone państwem, tradycją lub jurysdykcją. Nie stanowią źródła prawa polskiego.
+
+### 1. Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Church Fire Safety Procedures | YouTube – Safelincs Ltd, Wielka Brytania; język angielski | Wprowadzenie do procedur ochrony przeciwpożarowej w kościele, oceny ryzyka, kontroli i ewakuacji uczestników. | Materiał firmy specjalizującej się w bezpieczeństwie pożarowym, opublikowany w 2025 r. Dobra pomoc dydaktyczna do omówienia procedur i ról personelu, ale nie zastępuje polskich przepisów ani oceny wykonanej przez kompetentną osobę. Napisy nie zostały potwierdzone. | [Otwórz nagranie](https://www.youtube.com/watch?v=9KU27HKfczI) |
+| Fire Risk Assessments in Churches – Part 9: Fire Safety Procedures | YouTube – Safelincs Ltd, Wielka Brytania; język angielski | Przedstawia procedury bezpieczeństwa pożarowego jako element oceny ryzyka w obiekcie sakralnym. | Materiał z 2015 r. Jest użyteczny jako uzupełnienie i materiał do analizy procedur, lecz ze względu na wiek należy zestawiać go z aktualnymi standardami i przepisami. Napisy nie zostały potwierdzone. | [Otwórz nagranie](https://www.youtube.com/watch?v=AOFl5odxps8) |
+| 青海玉树举办宗教场所（藏传佛教）消防业务技能比武竞赛 | YouTube – 中国新闻社 (China News Service), Chiny; język chiński | Relacja z zawodów umiejętności przeciwpożarowych w obiektach religijnych tradycji buddyzmu tybetańskiego w Yushu, Qinghai. Pokazuje ćwiczenia i organizację działań ochronnych w miejscu kultu. | Materiał informacyjny, nie instrukcja normatywna ani pełny kurs ratowniczy. Przydatny jako porównawczy przykład praktyki w chińskich obiektach buddyjskich. Nie potwierdzono polskich ani angielskich napisów. | [Otwórz nagranie](https://www.youtube.com/watch?v=jxYVH5QG5kg) |
+
+#### Rutube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| МЧС России напоминает о соблюдении правил пожарной безопасности во время Пасхи | Rutube – Главное управление МЧС России по Республике Алтай, Rosja; język rosyjski | Materiał regionalnego oddziału rosyjskiego Ministerstwa Sytuacji Nadzwyczajnych o kontrolach dróg ewakuacyjnych, systemów przeciwpożarowych, sprzętu gaśniczego, świec i zachowaniu wiernych podczas nabożeństw wielkanocnych. | Źródło instytucjonalne, bezpośrednio związane z bezpieczeństwem w świątyni. Dotyczy prawosławnego kontekstu wielkanocnego i rosyjskiej praktyki administracyjnej; nie jest wykładnią polskich wymagań. Napisy nie zostały potwierdzone. | [Otwórz nagranie](https://rutube.ru/video/2cac88e14b79eaa29030aa885fb2afb0/) |
+| Тольяттинская Епархия и МЧС: молитва и совместная работа | Rutube – Тольяттинская Епархия Русской Православной Церкви, Rosja; język rosyjski | Przykład współpracy eparchii i służb pożarniczych: spotkania duchownych z funkcjonariuszami MЧС oraz rozmów o bezpieczeństwie parafii i domów wiernych. | Materiał instytucji kościelnej, przydatny do omówienia współpracy gospodarza miejsca, organizatora i służb publicznych. Ma charakter relacji, a nie instrukcji technicznej. Napisy nie zostały potwierdzone. | [Otwórz nagranie](https://rutube.ru/video/de24c9e891ed10cf6e9c5a0c9197b5b1/) |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| AI technology helps manage crowds at the Divine Maha Kumbh | Dailymotion – India Today, Indie; język angielski | Studium przypadku zarządzania ruchem i zagęszczeniem tłumu podczas wielkiego hinduistycznego zgromadzenia Maha Kumbh w Prayagraj; pokazuje liczenie uczestników, analizę gęstości i centrum koordynacji. | Materiał dziennikarski z dostępną na stronie transkrypcją angielską. Przydatny do analizy skali, przepływów i koordynacji, ale nie jest audytem systemu ani instrukcją organizacyjną. Wspomina także rozpoznawanie twarzy, co wymaga odrębnej oceny prywatności i ochrony danych. | [Otwórz nagranie](https://www.dailymotion.com/video/x9f78bw) |
+| Temple chariot collapse in Vellore | Dailymotion – Brut India, Indie, stan Tamil Nadu; język angielski | Relacja o przewróceniu się wysokiej konstrukcji procesyjnej podczas święta Mayana Kollai w Vellore. Może posłużyć do analizy ryzyka konstrukcji tymczasowych, stabilności, trasy i strefy uczestników. | Studium zdarzenia niepożądanego, a nie instrukcja bezpieczeństwa. Wydawca jest medium informacyjnym; opis podaje siedem osób rannych i kontrolę władz, lecz nie zastępuje raportu technicznego ani urzędowych ustaleń. Napisy nie zostały potwierdzone. | [Otwórz nagranie](https://www.dailymotion.com/video/xa0ai28) |
+
+### 2. Źródła prawne i instytucjonalne
+
+#### Polska – prawo i praktyka instytucjonalna
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Konferencja „Bezpieczeństwo uczestników zgromadzeń religijnych” | Gov.pl – Komenda Główna Państwowej Straży Pożarnej, Polska; język polski | Materiał o współpracy Kościoła, samorządu i służb ratowniczych oraz o potrzebie wyznaczenia osoby odpowiedzialnej za bezpieczeństwo uroczystości. | Oficjalna relacja instytucjonalna z 2022 r. Wartościowa dla podziału ról i koordynacji, ale nie jest aktem prawnym ani aktualnym planem zabezpieczenia konkretnego wydarzenia. | [Otwórz źródło](https://www.gov.pl/web/kgpsp/konferencja-bezpieczenstwo-uczestnikow-zgromadzen-religijnych) |
+| II konferencja naukowa „Racjonalizacja procesów zapewnienia bezpieczeństwa uczestników zgromadzeń religijnych” | Policja.pl – Policja, Polska; język polski | Omawia procesje, pielgrzymki, msze polowe, służby porządkowe oraz współpracę organizatorów z Policją, Państwową Strażą Pożarną i ratownictwem medycznym. | Materiał archiwalny z 2017 r., powiązany z konferencją naukową i publikacją o bezpieczeństwie zgromadzeń religijnych. Dobry punkt wyjścia do dalszej lektury, ale nie należy traktować go jako aktualnego poradnika prawnego. | [Otwórz źródło](https://policja.pl/pol/aktualnosci/139522,II-konferencja-naukowa-Racjonalizacja-procesow-zapewnienia-bezpieczenstwa-uczest.html) |
+| Ustawa o gwarancjach wolności sumienia i wyznania – tekst jednolity | ELI – Dziennik Ustaw, Polska; język polski | Podstawowy akt do oceny wolności praktykowania religii, działalności kościołów i innych związków wyznaniowych oraz granic ingerencji państwa. | Źródło pierwotne. Przy każdym wydarzeniu trzeba analizować aktualny stan prawny i właściwe przepisy szczególne; sam tekst ustawy nie rozstrzyga wszystkich kwestii lokalowych, technicznych ani organizacyjnych. | [Otwórz tekst aktu](https://eli.gov.pl/api/acts/DU/2023/265/text.html) |
+| Prawo o zgromadzeniach – tekst jednolity | ELI – Dziennik Ustaw, Polska; język polski | Art. 2 pkt 2 przewiduje wyłączenie zgromadzeń odbywanych w ramach działalności kościołów i innych związków wyznaniowych. Pomaga rozróżnić praktykę religijną od zgromadzenia w rozumieniu ustawy. | Źródło pierwotne. Wyłączenia nie należy rozciągać automatycznie na każde wydarzenie nazwane religijnym; trzeba ustalić rzeczywisty charakter i organizatora. Niezależnie od kwalifikacji mogą mieć zastosowanie przepisy drogowe, przeciwpożarowe, własnościowe i porządkowe. | [Otwórz tekst aktu](https://eli.gov.pl/api/acts/DU/2022/1389/text.html) |
+| Ustawa o ochronie przeciwpożarowej – tekst jednolity ogłoszony w 2025 r. | ELI – Dziennik Ustaw, Polska; język polski | Podstawa do analizy obowiązków ochrony życia, zdrowia i mienia przed pożarem oraz organizacyjnych i technicznych środków zapobiegania zagrożeniom. | Źródło pierwotne. ELI oznacza tekst jednolity Dz.U. 2025 poz. 188 jako obowiązujący. Wcześniejsze wskazanie Dz.U. 2024 poz. 275 w bibliografii rozdziału jest wcześniejszym tekstem jednolitym; dla bieżącej weryfikacji należy korzystać z nowszego tekstu i sprawdzać późniejsze zmiany. | [Otwórz aktualny tekst jednolity](https://eli.gov.pl/eli/DU/2025/188/ogl) |
+| Rozporządzenie o ochronie danych osobowych (RODO) | EUR-Lex – Unia Europejska; język polski | Art. 9 obejmuje szczególną kategorię danych ujawniających przekonania religijne. Źródło przydatne przy listach uczestników, zapisach członkowskich, zdjęciach, transmisjach i dokumentowaniu wydarzeń. | Źródło pierwotne prawa UE. Zakres i podstawa przetwarzania wymagają oceny konkretnego administratora i celu; samo uczestnictwo w nabożeństwie nie uzasadnia automatycznie tworzenia imiennego rejestru przekonań. | [Otwórz RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl) |
+
+#### Anglia i Wielka Brytania – porównawcze wytyczne organizacyjne
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Outdoor worship | Church of England, Anglia; język angielski | Aktualne wskazówki organizowania modlitw, nabożeństw, pielgrzymek i wydarzeń na zewnątrz; obejmują ocenę ryzyka, pogodę, teren, dostępność, dzieci, pierwszą pomoc, sąsiadów i decyzję o odwołaniu. | Wytyczne kościelne, aktualizowane 20 listopada 2026 r. Bardzo użyteczne jako lista kontrolna, lecz dotyczą praktyki Church of England i nie są prawem polskim ani normą dla wszystkich wyznań. | [Otwórz wytyczne](https://www.churchofengland.org/resources/parishes/buildings-and-churchyards/outdoor-worship) |
+| Places of worship – fire safety advice | London Fire Brigade, Anglia; język angielski | Szczegółowe zalecenia dla miejsc kultu: ocena ryzyka przez kompetentną osobę, alarmowanie, drogi ewakuacji, pomoc osobom z niepełnosprawnościami, wolontariusze, szkolenia, świece i sprzęt gaśniczy. | Źródło instytucjonalne straży pożarnej. Szczególnie przydatne dla organizatorów i gospodarzy obiektów, ale wskazane standardy techniczne i wymogi prawne odnoszą się do Anglii. | [Otwórz poradnik](https://www.london-fire.gov.uk/safety/property-management/places-of-worship/) |
+| Fire safety risk assessment: large places of assembly | GOV.UK – Home Office, Anglia; język angielski | Oficjalny przewodnik oceny ryzyka pożarowego w dużych miejscach zgromadzeń, wprost obejmujący kościoły, katedry i inne miejsca kultu. | Przewodnik dotyczy miejsc, w których może gromadzić się ponad 300 osób; strona została zaktualizowana w 2023 r., a sam dokument pierwotnie opublikowano w 2006 r. Nie obejmuje wydarzeń plenerowych i może mieć ograniczenia dostępności. | [Otwórz przewodnik](https://www.gov.uk/government/publications/fire-safety-risk-assessment-large-places-of-assembly) |
+| Planning for incidents and emergencies | Health and Safety Executive, Wielka Brytania; język angielski | Metodyka planowania reakcji na pożar, nagłą pogodę, awarię konstrukcji i inne zdarzenia; role personelu, ewakuacja, pierwsza pomoc, współpraca ze służbami i ćwiczenie planu. | Oficjalne wytyczne BHP dla wydarzeń. Przydatne jako wzorzec planu awaryjnego, lecz odnoszą się do brytyjskiego systemu i nie zastępują polskich przepisów ani lokalnych procedur. | [Otwórz wytyczne HSE](https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm) |
+
+#### Chiny – porównanie regulacji i praktyki administracyjnej
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| 修订后的《宗教事务条例》 – rozporządzenie Rady Państwa nr 686 | Chiński portal rządowy, Chiny kontynentalne; język chiński | Art. 42 określa procedurę dotyczącą niektórych dużych wydarzeń religijnych poza miejscem kultu lub przekraczających pojemność obiektu, obowiązek wcześniejszego wniosku oraz obowiązek skutecznego zapobiegania wypadkom i zapewnienia bezpiecznego przebiegu. | Oficjalny tekst chińskiego aktu, obowiązujący od 1 lutego 2018 r. Jest to prawo ChRL, o odmiennym modelu administracyjnym; służy wyłącznie porównaniu i nie może być przenoszony na polskie wspólnoty. Napisy nie dotyczą tego źródła tekstowego. | [Otwórz tekst chiński](https://app.www.gov.cn/govdata/gov/201709/07/411212/article.html) |
+| 问：如何对大型宗教活动实施监管？ – nadzór nad dużymi wydarzeniami religijnymi | Jiangmen Municipal People’s Government – Biuro ds. Etnicznych i Religijnych, Chiny; język chiński | Wyjaśnia art. 42 rozporządzenia: wyznaczanie personelu i obowiązków bezpieczeństwa, kontrolę urządzeń przeciwpożarowych, trasy ruchu osób i pojazdów, bezpieczeństwo żywności oraz ćwiczenia reagowania na sytuacje nagłe. | Oficjalna odpowiedź administracji miejskiej z 1 sierpnia 2026 r. Bardzo konkretna lista organizacyjna, ale dotyczy chińskiej procedury i dużych wydarzeń w ChRL, a nie małych spotkań w Polsce. | [Otwórz wyjaśnienie urzędowe](https://www.jiangmen.gov.cn/gzhd/zhzw/content/post_3478995.html) |
+| 宗教活动场所管理办法 – zasady zarządzania miejscami działalności religijnej | State Administration for Religious Affairs, Chiny; język chiński | Zasady organizowania praktyk w miejscach kultu, odpowiedniej skali, bezpieczeństwa i porządku oraz ograniczenia dotyczące organizowania wydarzeń poza zarejestrowanym miejscem. | Oficjalny dokument administracyjny z 2023 r. Przydatny do porównania modelu zarządzania miejscami kultu; wymaga odczytywania w kontekście chińskiego systemu prawnego i administracyjnego. | [Otwórz dokument](https://www.sara.gov.cn/static/content/xxgk/2023-07-31/1306305919021219840.html) |
+
+#### Rosja – materiały instytucjonalne
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| В преддверии Рождества Христова сотрудники МЧС России проводят в храмах превентивные мероприятия | МЧС России, Rosja; język rosyjski | Oficjalna relacja o kontrolach świątyń przed świętami: drogi ewakuacyjne, alarmy, otwarty ogień, dyżury personelu, instalacje elektryczne, zaopatrzenie przeciwpożarowe i gaśnice. | Źródło instytucjonalne rosyjskiego organu ochrony przeciwpożarowej. Przydatne do porównania praktyki prewencyjnej, lecz nie stanowi polskiego przepisu ani oceny konkretnego obiektu w Polsce. | [Otwórz komunikat MЧС](https://mchs.gov.ru/deyatelnost/press-centr/novosti/5433780) |
+
+### 3. Wyniki sprawdzenia pozostałych platform i dostępności
+
+- **Vimeo:** nie znaleziono bezpośredniego, publicznego materiału o wystarczająco potwierdzonej wartości dydaktycznej dla zakresu tego rozdziału.
+- **Instagram:** nie znaleziono publicznego nagrania, którego autora, treść i związek z organizacją praktyk religijnych można było wiarygodnie zweryfikować.
+- **Pinterest:** nie znaleziono planszy ani publicznej kolekcji o wartości wystarczającej do wykorzystania jako źródło merytoryczne.
+- **VKontakte / VK Video:** nie znaleziono bezpośredniego, publicznego materiału o potwierdzonym pochodzeniu i treści.
+- **Napisy i transkrypcje:** na stronie Dailymotion materiał India Today udostępnia transkrypcję w języku angielskim. W pozostałych nagraniach nie potwierdzono napisów polskich; przy materiałach chińskich i rosyjskich nie potwierdzono tłumaczeń. Nie należy zakładać dostępności napisów automatycznych bez sprawdzenia ich w odtwarzaczu.
+- **Charakter materiałów:** nagrania Safelincs są materiałami edukacyjnymi podmiotu komercyjnego; nagrania MЧС i eparchii są relacjami instytucjonalnymi; materiały India Today i Brut India są reportażami, a nie opiniami biegłych ani urzędowymi protokołami zdarzeń.
+- **Ograniczenie geograficzne:** materiały z Anglii, Chin, Rosji i Indii służą porównaniu praktyk i modeli organizacyjnych. Nie stanowią podstawy do ustalania obowiązków prawnych organizatora w Polsce.
+
+### 4. Zasady korzystania z materiałów
+
+1. Przed wydarzeniem należy ocenić jego rzeczywistą skalę, miejsce, liczbę i potrzeby uczestników, rodzaj używanego wyposażenia, dostępność dróg ewakuacji oraz możliwe zagrożenia.
+2. Zakres dokumentacji i planów powinien być proporcjonalny do ryzyka. Prywatna modlitwa, niewielkie spotkanie domowe i duża procesja nie wymagają identycznych procedur.
+3. Wydarzenie religijne nie zwalnia automatycznie z wymogów dotyczących ochrony przeciwpożarowej, bezpieczeństwa budynku, korzystania z dróg, praw właściciela, ochrony danych i ochrony małoletnich.
+4. W razie wątpliwości dotyczących konstrukcji tymczasowych, obciążenia obiektu, instalacji, ewakuacji lub zabezpieczenia medycznego należy korzystać z pomocy właściwych specjalistów i służb.
+5. Linkowanie do materiału nie oznacza zgody na jego pobieranie, kopiowanie, publiczne odtwarzanie w innym miejscu ani ponowne publikowanie. Należy przestrzegać praw autorskich i regulaminów platform.
