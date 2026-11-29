@@ -333,3 +333,23 @@ Prawo Państwowe, mimo że zajmuje piąte miejsce w hierarchii Prawa Wszelakiego
 **Data:** 20 maja 2026 r. | **Identyfikator:** antyL3gion987 | **Wersja:** 1.0
 
 **Pieczęć:** *„Prawda was wyzwoli, a miłość utrwali w wolności."*
+
+
+---
+
+## VII. MANDAT OBYWATELSKI, PRZEDSTAWICIELSTWO I KOMPETENCJE PUBLICZNE
+
+Obywatelska inicjatywa może korzystać z prawnych instrumentów udziału w życiu publicznym: petycji, wniosków, skarg, konsultacji, zrzeszania się, dostępu do informacji publicznej i udziału w wyborach na zasadach określonych prawem.
+
+W prawie państwowym należy jednak rozdzielić:
+- deklarację obywatelską i osobiste zobowiązanie moralne;
+- mandat społeczny powierzony przez wspólnotę;
+- pełnomocnictwo do określonych czynności;
+- mandat poselski lub senatorski uzyskany w konstytucyjnym trybie;
+- kompetencję organu władzy publicznej, która musi mieć podstawę prawną.
+
+Publiczne ślubowanie, także złożone przed budynkiem Sejmu, może dokumentować deklarację osobistą lub społeczną, lecz samo nie zastępuje wyborów, stwierdzenia ważności wyboru i ślubowania parlamentarnego. Zasada legalizmu z art. 7 Konstytucji wymaga, aby organy władzy publicznej działały na podstawie i w granicach prawa.
+
+Osoba pełniąca funkcję społeczną nie staje się przez sam tytuł organem państwowym ani jednostką sektora finansów publicznych. Kompetencje dotyczące funduszy publicznych muszą wynikać z ustawy, właściwego aktu i umowy.
+
+**Zob. także:** [Obywatelski mandat służby publicznej](08_8_obywatelski_mandat_sluzby_publicznej_i_posel_z_mandatem_nieparlamentarnym.md) oraz [przedstawicielstwo i finanse publiczne](08_8_3_przedstawicielstwo_i_finanse_publiczne.md).
