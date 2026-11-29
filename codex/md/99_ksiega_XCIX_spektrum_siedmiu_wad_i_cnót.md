@@ -447,6 +447,62 @@ Księga ma charakter duchowo-formacyjny i wewnętrznie normatywny dla projektu K
 
 ---
 
+
+# TYTUŁ XV — POWIĄZANIE Z KSIĘGĄ XII: SPEKTRUM PRAWDY, PIĘKNA, SPRAWIEDLIWOŚCI I MIŁOŚCI
+
+## Rozdział I — Miejsce Księgi XCIX w całym dziele
+
+**Kan. 880.** Niniejsza Księga jest praktycznym komentarzem rozeznawania do Księgi XII — Księgi Objawień. Księga XII opisuje nadrzędną drogę prawdy, piękna i sprawiedliwości w miłości Bożej; Księga XCIX rozpoznaje konkretne granice między cnotą, naturalną potrzebą, temperamentem, emocją, wadą i czynem wymagającym naprawy.
+
+**Kan. 881.** Księga XCIX nie jest korektą ani unieważnieniem Księgi XII. Rozwija jej wezwanie do rozeznania bez potępienia, próby uczynku, ochrony sumienia i naprawy szkody. Księga XII nadaje rozeznaniu cel, a Księga XCIX zapewnia mu precyzję pojęciową i praktyczną.
+
+**Kan. 882.** Siedem wad głównych nie stanowi odpowiednika siedmiu cnót domowych, siedmiu Darów Ducha Świętego ani siedmiu charyzmatów. Są to odrębne klasyfikacje, które mogą współdziałać, lecz nie wolno ich utożsamiać ani mechanicznie przyporządkowywać.
+
+## Rozdział II — Wspólny klucz: prawda, piękno i sprawiedliwość
+
+**Kan. 883.** Rozróżnienie każdej wady od dobra, z którym bywa mylona, należy przeprowadzać w świetle trzech wymiarów Księgi XII:
+1° prawda ustala rzeczywisty czyn, zamiar, okoliczności, wolność i skutek;
+2° piękno pomaga dostrzec dobro, harmonię, właściwą miarę i godziwą radość;
+3° sprawiedliwość chroni prawa, granice, godność, bezpieczeństwo i należną naprawę;
+miłość Boża jednoczy te wymiary i nie pozwala używać żadnego z nich do manipulacji.
+
+**Kan. 884.** Dlatego:
+1° dumę należy oceniać przez prawdę o godności, osiągnięciu i relacji z bliźnim, a nie przez samą pewność siebie;
+2° stanowczość należy oceniać przez jej cel ochronny i proporcjonalność, a nie przez samą siłę wypowiedzi;
+3° odpoczynek należy oceniać przez rzeczywiste potrzeby i obowiązki, a nie przez sam brak widocznej aktywności;
+4° gospodarność należy oceniać przez uczciwość pozyskania i używania dóbr, a nie przez sam fakt ich posiadania;
+5° koneserstwo należy oceniać przez wolność, miarę i skutki, a nie przez samą przyjemność;
+6° higienę należy rozumieć jako troskę o ciało, bez moralizowania fizjologii;
+7° podziw należy odróżniać od życzenia drugiemu utraty dobra.
+
+**Kan. 885.** Piękno nie jest wyłącznie estetyką, wyglądem, bogactwem ani przyjemnością. Obejmuje harmonię dobra, właściwą miarę, troskę, prawdę relacji i szacunek dla stworzonego życia.
+
+## Rozdział III — Siedem stopni rozeznania i naprawy
+
+**Kan. 886.** Siedem stopni jednego aktu opisanych w Tytule III Księgi XII może być stosowanych jako pomocnicza droga praktyczna:
+1° *ordo* — nazwać dokładnie sytuację i uporządkować pojęcia;
+2° *dispositio* — stworzyć bezpieczne warunki wysłuchania i ochrony;
+3° *completio* — uzupełnić wiedzę, zbadać skutki i obowiązki;
+4° *benedictio* — uznać godność osób i mówić bez upokorzenia;
+5° *sanctificatio* — skierować działanie ku zdrowiu, życiu i dobru;
+6° *resurrectio* — podjąć możliwą i bezpieczną naprawę oraz odbudowę;
+7° *caritas* — prowadzić całość w miłości bez przymusu i bez porzucania pokrzywdzonego.
+
+**Kan. 887.** Stopnie te nie zastępują procedur prawnych, medycznych, terapeutycznych ani ochronnych. Nie wolno używać ich do wymuszania przebaczenia, kontaktu ze sprawcą lub rezygnacji z należnych praw.
+
+## Rozdział IV — Wspólne stosowanie obu Ksiąg
+
+**Kan. 888.** Dla rozeznania godności, dumy i pychy należy łącznie stosować Tytuł II niniejszej Księgi oraz Tytuł I i IV Księgi XII.
+
+**Kan. 889.** Dla rozeznania stanowczości, gniewu, odpoczynku, gospodarności, koneserstwa, higieny i podziwu należy stosować odpowiednie Tytuły III–VIII niniejszej Księgi w świetle próby uczynku i rozeznania bez potępienia opisanych w Tytułach VIII i IX Księgi XII.
+
+**Kan. 890.** Dla oceny odpowiedzialności, szkody, ochrony sumienia i naprawy należy łącznie stosować Tytuły VIII–X Księgi XII oraz Tytuły I, X, XI i XIV niniejszej Księgi.
+
+**Kan. 891.** Zdanie o zniesieniu grzechu w Księdze XII należy czytać zgodnie z wyjaśnieniem zawartym w jej preambule: nie odbiera ono znaczenia prawdzie o krzywdzie, odpowiedzialności za czyn ani obowiązkowi naprawy. Księga XCIX nie może zaś zmienić rozeznania w potępianie osoby, piętnowanie jej tożsamości lub odbieranie jej godności.
+
+**Kan. 892.** Zasada wspólna obu Ksiąg brzmi: nie nazywać dobra złem z powodu podobieństwa, nie nazywać zła dobrem dla uniknięcia odpowiedzialności, nie utożsamiać człowieka z jego czynem i nie odrywać sprawiedliwości od miłości.
+
+
 ## ZAKOŃCZENIE — O DOBRU, KTÓRE NIE JEST GRZECHEM
 
 Nie każda siła jest pychą. Nie każda złość jest winą. Nie każda cisza jest obojętnością. Nie każdy odpoczynek jest zaniedbaniem. Nie każda przyjemność jest nadużyciem. Nie każdy majątek jest chciwością. Nie każde piękno jest próżnością. Nie każda troska o ciało jest nieczystością. Nie każdy podziw jest zazdrością.
