@@ -1742,3 +1742,75 @@ Odpowiedzialne finansowanie działalności religijnej wymaga połączenia wolno�
 ## ✦ STANDARD KOŃCOWY ✦
 
 **Darowizna religijna powinna być prawdziwa co do celu, prawidłowa co do stron, przejrzysta co do przepływu środków i rzetelna co do rozliczenia. Preferencja podatkowa jest konsekwencją spełnienia warunków prawa, a nie nagrodą za samo nazwanie wpłaty darowizną.**
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-29.**
+
+Zakres uzupełnienia obejmuje preferencje podatkowe darowizn na cele kultu religijnego w polskim PIT i CIT, dokumentowanie darowizn, odrębny reżim darowizn na kościelną działalność charytatywno-opiekuńczą oraz porównanie wybranych zagranicznych mechanizmów ulg i rozliczania wpłat na rzecz organizacji religijnych.
+
+**Zasada interpretacyjna:** polskie przepisy i objaśnienia Ministerstwa Finansów są punktem odniesienia dla rozliczeń w Polsce. Materiały z Wielkiej Brytanii, USA, Rosji i Chin pokazują odmienne systemy i nie mogą być traktowane jako źródło polskiego prawa. Należy rozróżniać co najmniej: darowiznę na cele kultu religijnego, darowiznę na działalność charytatywno-opiekuńczą kościelnej osoby prawnej, darowiznę na rzecz innej organizacji, osobistą darowiznę dla osoby fizycznej, zapłatę za świadczenie oraz wydatek zaliczony do kosztów uzyskania przychodów. Sama religijna nazwa wpłaty nie przesądza o prawie do odliczenia.
+
+### Polska – źródła urzędowe i akty prawne
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności / ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Darowizny na cele kultu religijnego PIT | podatki.gov.pl; Ministerstwo Finansów; Polska; aktualizacja 06.10.2026 | Oficjalne objaśnienie odbiorców i celów darowizny, limitu 6% dochodu lub przychodu, wspólnego limitu z określonymi innymi darowiznami, dokumentowania i wykazywania odliczenia | Najważniejsze aktualne źródło praktyczne dla PIT. Wyraźnie odróżnia darowizny na kult religijny od darowizn na działalność charytatywno-opiekuńczą kościelnej osoby prawnej, dla których przewidziano odrębne zasady. Objaśnienie nie zastępuje ustawy. | [Otwórz informację MF](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit) |
+| Darowizny na cele kultu religijnego CIT | podatki.gov.pl; Ministerstwo Finansów; Polska; aktualizacja 15.12.2025 | Objaśnia warunki odliczenia darowizny przez podatnika CIT, limit 10% dochodu, łączny limit dla określonych kategorii darowizn oraz dokumentowanie i formularze CIT-8/O i CIT-D | Oficjalne źródło administracji skarbowej. Szczególnie przydatne do porównania sytuacji osoby fizycznej i podatnika CIT. Przed rozliczeniem trzeba sprawdzić aktualne przepisy i formularze za dany rok. | [Otwórz informację MF](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-cit) |
+| Darowizny na działalność charytatywno-opiekuńczą CIT | podatki.gov.pl; Ministerstwo Finansów; Polska; aktualizacja 15.12.2025 | Przedstawia szczególny reżim darowizn na działalność charytatywno-opiekuńczą określonych kościelnych osób prawnych, odliczenie do wysokości dochodu oraz wymóg sprawozdania o przeznaczeniu darowizny w ciągu dwóch lat | Kluczowe źródło do odróżnienia tej preferencji od limitowanego odliczenia darowizn na cele kultu religijnego. Lista kościołów i podstaw prawnych jest określona przepisami; nie należy automatycznie rozszerzać tego reżimu na dowolny podmiot religijny. | [Otwórz informację MF](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-dzialalnosc-charytatywno-opiekuncza-cit) |
+| Ustawa o podatku dochodowym od osób fizycznych – tekst jednolity, Dz.U. 2026 poz. 592 | ELI; Sejm RP; Polska | Źródło pierwotne dla art. 26 ust. 1 pkt 9 oraz przepisów o dokumentowaniu i limitach odliczeń darowizn | Podstawowe źródło prawne dla PIT. ELI wskazuje późniejsze akty zmieniające tekst jednolity, dlatego przy rozliczeniu konkretnego roku należy sprawdzić historię zmian i przepisy przejściowe. | [Otwórz tekst aktu w ELI](https://eli.gov.pl/eli/DU/2026/592/ogl) |
+| Ustawa o podatku dochodowym od osób prawnych – tekst jednolity, Dz.U. 2026 poz. 554 | ELI; Sejm RP; Polska | Źródło pierwotne dla art. 17 i art. 18, w tym odliczeń darowizn oraz odrębnych zwolnień dochodu przeznaczonego na cele statutowe | Podstawowe źródło prawne dla CIT. ELI wykazuje akty zmieniające po ogłoszeniu tekstu jednolitego; trzeba sprawdzić ich zakres i daty wejścia w życie. Nie należy utożsamiać zwolnienia dochodu obdarowanego z odliczeniem darowizny przez darczyńcę. | [Otwórz tekst aktu w ELI](https://eli.gov.pl/eli/DU/2026/554/ogl) |
+| Ustawa o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolitej Polskiej | ELI; Sejm RP; Polska; w szczególności art. 55 ust. 7 | Pierwotna podstawa szczególnego wyłączenia darowizn na kościelną działalność charytatywno-opiekuńczą z podstawy opodatkowania darczyńcy, pod warunkiem pokwitowania i sprawozdania w okresie dwóch lat | Źródło pierwotne. Trzeba czytać aktualny tekst jednolity i przepisy podatkowe łącznie; historyczne brzmienie ustawy lub sam art. 55 ust. 7 nie powinny być stosowane bez uwzględnienia późniejszych zmian. | [Otwórz ustawę w ELI](https://eli.gov.pl/eli/DU/1989/154/ogl) |
+| Ustawa o stosunku Państwa do Polskiego Autokefalicznego Kościoła Prawosławnego | ELI; Sejm RP; Polska; w szczególności art. 40 ust. 7 tekstu jednolitego | Pokazuje analogiczne, odrębne rozwiązanie dotyczące darowizn na działalność charytatywno-opiekuńczą prawosławnej kościelnej osoby prawnej oraz wymóg dokumentowania przeznaczenia darowizny | Źródło pierwotne dla konkretnego związku wyznaniowego. Nie należy przenosić jego regulacji na inne kościoły bez sprawdzenia ich własnych ustaw. | [Otwórz ustawę w ELI](https://eli.gov.pl/eli/DU/1991/287/ogl) |
+
+### Materiały audiowizualne – YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności / ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| How to Donate to a Church or Charity | YouTube; Torchlight Tax; USA; 24.01.2026; język angielski | Praktyczne omówienie kwalifikacji kościoła lub organizacji jako odbiorcy darowizny, dokumentowania wpłat pieniężnych i rzeczowych, potwierdzeń dla darczyńców oraz świadczeń wzajemnych | Materiał komercyjnego podmiotu podatkowego, przedstawiony przez jego dyrektora, a nie przez IRS. Przydatny dydaktycznie jako instruktaż; twierdzenia prawne należy weryfikować w oficjalnych materiałach IRS. Napisy nie zostały potwierdzone w dostępnych metadanych. | [Otwórz nagranie](https://www.youtube.com/watch?v=1CidB8JqoEM) |
+| Gift Aid Small Donations Scheme and how it works 1 | YouTube; St Asaph Diocese; Walia, Zjednoczone Królestwo; 12.12.2022; język angielski | Przykład kościelnego wykorzystania brytyjskiego systemu Gift Aid Small Donations Scheme przy drobnych ofiarach | Materiał diecezjalny, nie urzędowa wykładnia HMRC. Nagranie jest starsze; szczegóły procedury należy sprawdzić w aktualnych wytycznych HMRC. Przydatne do zrozumienia praktyki organizacji religijnej. Napisy nie zostały potwierdzone. | [Otwórz nagranie](https://www.youtube.com/watch?v=ylGe1rhg7H4) |
+
+### Materiały audiowizualne – Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności / ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| How to submit Gift Aid claims to HMRC (UK only) | Vimeo; ChurchSuite; Zjednoczone Królestwo; język angielski | Demonstracja składania przez organizację religijną roszczenia Gift Aid do HMRC z użyciem modułu ewidencji wpłat | Instruktaż dostawcy oprogramowania, a nie źródło prawa. Przydatny do poznania przepływu dokumentacyjnego i praktyki organizacyjnej; interfejs i funkcje programu mogą się zmieniać. Data publikacji i napisy nie zostały potwierdzone w publicznym opisie. | [Otwórz nagranie](https://vimeo.com/924973972) |
+
+### Wielka Brytania – oficjalne porównanie mechanizmu Gift Aid
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności / ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Tax relief when you donate to a charity: Gift Aid | GOV.UK; HM Revenue & Customs; Zjednoczone Królestwo; język angielski | Wyjaśnia, że kwalifikowana organizacja może odzyskać dodatkowe 25 pensów od każdej darowanej funty, jeżeli darczyńca złoży deklarację Gift Aid i spełnia warunek odpowiedniej wysokości zapłaconego podatku | Oficjalne, aktualne objaśnienie administracji podatkowej. Mechanizm Gift Aid nie jest polskim odliczeniem darowizny od dochodu i nie może być stosowany do rozliczeń w Polsce. | [Otwórz wytyczne GOV.UK](https://www.gov.uk/donating-to-charity/gift-aid) |
+| Gift Aid: what donations charities and CASCs can claim on – Church collections | GOV.UK; HM Revenue & Customs; Zjednoczone Królestwo; język angielski | Wyjaśnia szczególną sytuację zbiórek w kościele przeznaczonych na rzecz innej organizacji oraz przypadek, w którym kościół tworzy własny fundusz zbiórkowy | Oficjalna instrukcja HMRC. Dobra do analizy, kto jest rzeczywistym odbiorcą i kto może wystąpić o Gift Aid. Dotyczy wyłącznie brytyjskiego systemu. | [Otwórz wytyczne HMRC](https://www.gov.uk/guidance/gift-aid-what-donations-charities-and-cascs-can-claim-on) |
+
+### Stany Zjednoczone – oficjalne źródło porównawcze
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności / ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Topic no. 506, Charitable contributions | IRS; Stany Zjednoczone; język angielski | Wyjaśnia warunki odliczenia darowizn na rzecz kwalifikowanych organizacji, wyłączenie prezentów dla osób fizycznych, wymogi dowodowe oraz zasady świadczeń wzajemnych; wskazuje też zmianę obowiązującą od roku podatkowego 2026 dla części darczyńców niekorzystających z odliczeń szczegółowych | Oficjalne źródło federalnej administracji podatkowej. Przydatne do porównania testu kwalifikowanego odbiorcy i dokumentowania, lecz progi, formularze i mechanizm amerykański nie obowiązują w Polsce. | [Otwórz Topic 506](https://www.irs.gov/taxtopics/tc506) |
+
+### Rosja – oficjalne porównanie
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności / ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Социальный вычет по расходам на благотворительность | Федеральная налоговая служба; Federacja Rosyjska; język rosyjski | Opisuje rosyjski społeczny odliczalny wydatek na cele dobroczynne, w tym darowizny na rzecz organizacji religijnych na wykonywanie działalności statutowej, warunki bezpośredniego przekazania i limit procentowy dochodu | Oficjalna strona FNS, przydatna do porównania katalogu odbiorców i dokumentowania. Na stronie nie potwierdzono daty ostatniej aktualizacji; przed wykorzystaniem należy sprawdzić aktualne brzmienie art. 219 rosyjskiego Kodeksu podatkowego. To prawo Federacji Rosyjskiej, nie Polski. | [Otwórz objaśnienie FNS](https://www.nalog.gov.ru/rn77/taxation/taxes/ndfl/nalog_vichet/soc_nv/soc_nv_blg/) |
+
+### Chiny – oficjalne porównanie zasad kwalifikowania darowizn
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności / ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| 个人通过公益性社会组织或国家机关的公益慈善事业捐赠个人所得税税前扣除 | Państwowa Administracja Podatkowa ChRL; Chiny; 11.08.2022; język chiński | Przedstawia możliwość odliczenia od podstawy opodatkowania darowizn na cele publiczne przekazywanych przez kwalifikowane chińskie organizacje pożytku publicznego lub organy państwowe, zasadniczo do 30% odpowiedniego dochodu | Oficjalne źródło administracji podatkowej ChRL. Nie jest szczególną ulgą dla każdej darowizny religijnej; przydatne do porównania wymogu kwalifikowanego pośrednika i celu publicznego. Nie obowiązuje w Polsce. | [Otwórz informację chińskiej administracji podatkowej](https://www.chinatax.gov.cn/chinatax/c102152/c5178885/content.html) |
+| 财政部 税务总局关于通过公益性群众团体的公益性捐赠税前扣除有关事项的公告 – 公告2021年第20号 | Państwowa Administracja Podatkowa ChRL; Ministerstwo Finansów i Państwowa Administracja Podatkowa; Chiny; 02.06.2021; język chiński | Określa warunki uzyskania kwalifikacji przez określone organizacje społeczne, w tym odrębną rachunkowość, minimalny udział wydatków na cele publiczne oraz publikowanie wykazów podmiotów uprawnionych | Oficjalny dokument normatywny. Pokazuje, że prawo do podatkowego odliczenia zależy także od statusu odbiorcy i formalnego potwierdzenia kwalifikacji. Nie przesądza, że każda wspólnota religijna w ChRL automatycznie spełnia te warunki. | [Otwórz dokument w bazie aktów podatkowych ChRL](https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202094/content.html) |
+
+### Wynik kontroli pozostałych platform i ograniczenia
+
+Oddzielnie przeszukano YouTube, Dailymotion, Vimeo, Instagram, Pinterest, VKontakte i Rutube, a także Bilibili oraz oficjalne źródła administracji podatkowych. YouTube i Vimeo dostarczyły trzy bezpośrednie nagrania o praktyce odliczeń i rozliczania darowizn religijnych. W publicznych wynikach Dailymotion, Instagramu, Pinteresta, VKontakte i Rutube nie znaleziono materiału o dostatecznie ścisłym związku z polskim odliczeniem darowizn religijnych lub z wiarygodną praktyką porównawczą; nie dodano przypadkowych filmów ani ogólnych stron wyników. W Bilibili nie potwierdzono odpowiedniego nagrania wideo, ale znaleziono oficjalne chińskie źródła tekstowe, które ujęto wyżej.
+
+W nagraniach anglojęzycznych nie potwierdzono dostępności napisów ani polskiego tłumaczenia. Nie odrzucano materiałów zagranicznych z powodu języka lub odmienności systemu; ograniczenia opisano przy poszczególnych pozycjach. W szczególności rosyjskie i chińskie regulacje przedstawiono wyłącznie jako porównanie, a nie jako prawo obowiązujące w Polsce.
+
+**Uwaga o aktualności:** teksty jednolite ustaw o PIT i CIT w ELI mają wykazane późniejsze akty zmieniające. Przed praktycznym zastosowaniem preferencji trzeba sprawdzić aktualny tekst przepisów, daty wejścia w życie zmian, właściwy rok podatkowy i formularze. Ustawa nowelizująca z 18.09.2026 r. (Dz.U. 2026 poz. 1371), obowiązująca zasadniczo od 05.11.2026 r., zmieniła wskazane w niej inne przepisy PIT i CIT, nie zaś podstawowe art. 26 PIT i art. 18 CIT omawiane w tym rozdziale.
+
+Linkowanie służy wyłącznie celom dydaktycznym i weryfikacyjnym. Nie oznacza zgody na pobieranie, kopiowanie ani ponowne publikowanie materiałów; należy respektować prawa autorskie i regulaminy platform.
