@@ -1836,3 +1836,58 @@ Przejrzystość nie jest przeciwieństwem zaufania. Jest jego trwałym fundament
 **KONIEC ROZDZIAŁU 4.1**
 
 </div>
+
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-29.** Zestaw obejmuje materiały instruktażowe oraz źródła pierwotne i urzędowe dotyczące umów, pokwitowań, dokumentowania wpłat pieniężnych i rzeczowych, ewidencji darczyńców, kontroli gotówki i rozliczania darowizn. Materiały zagraniczne służą porównaniu praktyk i systemów; nie zastępują polskich przepisów ani indywidualnej oceny prawnej.
+
+### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Managing charity finances | YouTube – The Charity Commission, Zjednoczone Królestwo | Krótkie wprowadzenie do obowiązków zarządczych związanych z zabezpieczeniem, ewidencją i prawidłowym wykorzystaniem środków organizacji. | Wysoka wiarygodność instytucjonalna. Materiał angielski, dotyczący przede wszystkim Anglii i Walii. Nie potwierdzono napisów; szczegóły należy sprawdzać w towarzyszącym poradniku CC. Nie przenosić brytyjskich obowiązków wprost na polskie fundacje. | [Obejrzyj nagranie](https://www.youtube.com/watch?v=8K7Ypsw3TYg) |
+| How To Write Nonprofit Donation Receipts | YouTube – Tim Jacquet, Government Contracting & Financing, USA | Instruktaż przygotowania potwierdzeń darowizn pieniężnych i rzeczowych, z omówieniem przykładowych pól i wzoru pokwitowania. | Materiał twórcy edukacyjnego, nie źródło urzędowe. Przydatny jako przykład konstrukcji dokumentu; amerykańskie wymogi podatkowe nie są polskim prawem. Publikacja z 2023 r.; napisów nie potwierdzono. | [Obejrzyj nagranie](https://www.youtube.com/watch?v=mL9DBer-xWA) |
+
+### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| EBP Mon Association : les règlements et remboursements | Dailymotion – Jean-Pierre Villatte, Francja | Demonstracja ewidencjonowania wpłaty oznaczonej jako darowizna, przypisania jej do kategorii przychodów, zachowania historii rozliczeń i wydrukowania potwierdzenia. | Praktyczny pokaz pracy z programem stowarzyszenia. Dostępna transkrypcja francuska. Materiał dotyczy starszej wersji EBP Mon Association 2016 i francuskiego otoczenia organizacyjno-podatkowego; przydatny jako demonstracja obiegu danych, nie jako wzór polskiego dokumentu podatkowego. | [Obejrzyj nagranie](https://www.dailymotion.com/video/x95uqbs) |
+
+### Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| How to Record In-Kind Donations—Without Costly Mistakes! | Vimeo – American Nonprofit Academy; Justine Townsend, Your Part-Time Controller, USA | Omawia wycenę, dokumentowanie, ujmowanie i raportowanie darowizn niepieniężnych, w tym rzeczy, wyposażenia, żywności, powierzchni i usług. | Wysoka przydatność dydaktyczna, rozmowa z ekspertką zajmującą się rachunkowością organizacji non profit. Podkreśla konieczność oparcia wyceny na możliwych do uzasadnienia danych i rozdzielenia potwierdzenia odbioru od wyceny podatkowej darczyńcy. Kontekst USA; napisów nie potwierdzono. | [Obejrzyj nagranie](https://vimeo.com/1227810635) |
+| Finance Unlocked for Nonprofits – Giving | Vimeo – Nonprofit Association of Washington, USA | Wyjaśnia różnice między źródłami finansowania, oczekiwaniami darczyńców i grantodawców oraz ograniczeniami dotyczącymi wykorzystania środków. | Materiał organizacji branżowej, przydatny przy rozdzielaniu darowizn celowych i pozostałych wpływów oraz przy dokumentowaniu zgodności wydatków z wolą darczyńcy. Kontekst stanu Waszyngton i USA. Potwierdzono napisy zamknięte oraz transkrypcję z opisami wizualnymi. | [Obejrzyj nagranie](https://vimeo.com/734047128) |
+
+### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Мастер-класс: Договор о благотворительной помощи (в форме пожертвования) | RUTUBE – Ассоциация «Юристы за гражданское общество», Federacja Rosyjska | Warsztat dotyczący umowy o pomocy dobroczynnej w formie darowizny; uzupełnia zagadnienia identyfikacji stron, określenia celu, przedmiotu i treści uzgodnień. | Źródło eksperckie organizacji prawników pracujących z rosyjskim sektorem NGO. Długi materiał warsztatowy w języku rosyjskim; napisów ani polskiego tłumaczenia nie potwierdzono. Omawia prawo i praktykę Federacji Rosyjskiej, wyłącznie porównawczo. | [Obejrzyj nagranie](https://rutube.ru/video/e7eaf23c8ed99884d79479171ab23227/) |
+| Все ли могут использовать ящики для сбора пожертвований? | RUTUBE – Ассоциация «Юристы за гражданское общество», Federacja Rosyjska | Krótki wykład prawniczki o warunkach korzystania z puszek do zbierania darowizn; przydatny do projektowania ewidencji numerów puszek, wydań, zwrotów, otwarć i protokołów przeliczenia gotówki. | Autorstwo przypisano prawniczce Julii Iljasowej z wyspecjalizowanej rosyjskiej organizacji. Język rosyjski; napisów nie potwierdzono. Zakres prawny Federacji Rosyjskiej nie jest prawem polskim. | [Obejrzyj nagranie](https://rutube.ru/video/db1887e392b0da58b2cd5cc968fb5bf2/) |
+
+### Źródła pierwotne i urzędowe – Polska
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Ustawa o rachunkowości – tekst jednolity, Dz.U. 2026 poz. 522 | Elektroniczny Dziennik Ustaw / ELI, Polska | Podstawa oceny dowodów księgowych, ich treści, rzetelności, kompletności, sprawdzalności i powiązania zapisów z dokumentacją źródłową, w szczególności art. 20–24. | Źródło pierwotne i urzędowe. Tekst jednolity ogłoszono w 2026 r., ze stanem prawnym wskazanym w obwieszczeniu na 26 marca 2026 r.; ELI wykazuje późniejsze akty zmieniające, dlatego przed zastosowaniem trzeba sprawdzić nowelizacje po tej dacie. | [Tekst jednolity w ELI](https://eli.gov.pl/eli/DU/2026/522/ogl) |
+| Kodeks cywilny – tekst jednolity, Dz.U. 2026 poz. 795 | Elektroniczny Dziennik Ustaw / ELI, Polska | Podstawa cywilnoprawnej analizy umowy darowizny, jej wykonania i polecenia darczyńcy, zwłaszcza art. 888, 890 i 893. | Źródło pierwotne i urzędowe. Przed użyciem wzoru należy sprawdzić aktualne brzmienie przepisów oraz formę wymaganą dla konkretnego przedmiotu darowizny. | [Tekst jednolity w ELI](https://eli.gov.pl/eli/DU/2026/795/ogl) |
+
+### Źródła instytucjonalne i porównawcze – inne jurysdykcje
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Internal financial controls for charities (CC8) | GOV.UK – Charity Commission, Anglia i Walia | Szczegółowe wskazówki dotyczące polityki przyjmowania darowizn, weryfikacji darczyńców, rejestracji wpływów, numerowania puszek, protokołowania przeliczenia gotówki, pokwitowań i uzgadniania płatności internetowych z wyciągiem bankowym. | Bardzo wysoka wartość instytucjonalna; aktualizacja 27 listopada 2024 r. Język angielski. Jurysdykcja Anglii i Walii; nie stanowi polskiej podstawy prawnej. | [Poradnik CC8](https://www.gov.uk/government/publications/internal-financial-controls-for-charities-cc8/internal-financial-controls-for-charities) |
+| Managing charity finances | GOV.UK – Charity Commission, Anglia i Walia | Praktyczne zasady prowadzenia dokumentacji wpływów i wydatków, przechowywania danych o aktywach i zobowiązaniach oraz przygotowywania sprawozdań. | Źródło urzędowe. Wskazuje m.in. na co najmniej sześcioletnie przechowywanie dokumentacji księgowej w opisanym systemie brytyjskim. Publikacja z 2020 r.; przed zastosowaniem sprawdzić aktualizacje. Język angielski, prawo Anglii i Walii. | [Poradnik Charity Commission](https://www.gov.uk/guidance/managing-charity-finances) |
+| Charitable organizations: substantiation and disclosure requirements | Internal Revenue Service, USA | Zasady potwierdzania darowizn na potrzeby amerykańskich odliczeń, w tym pisemne potwierdzenia dla darowizn co najmniej 250 USD, dokumentowanie wpłat pieniężnych i ujawnianie świadczeń wzajemnych. | Źródło urzędowe, aktualizowane przez IRS. Przydatne do porównania wymogów dowodowych i treści potwierdzeń. Kwoty, terminy i skutki podatkowe dotyczą wyłącznie federalnego prawa USA. Język angielski. | [IRS – substantiation and disclosure](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-organizations-substantiation-and-disclosure-requirements) |
+| Charitable organizations: substantiating noncash contributions | Internal Revenue Service, USA | Szczególne wymogi dokumentowania darowizn niepieniężnych, w tym wyceny, kwalifikowanej wyceny rzeczoznawczej w określonych przypadkach i formularza Form 8283. | Źródło urzędowe. Dobrze uzupełnia część rozdziału o wycenie przedmiotów, ale progi i formularze wynikają wyłącznie z prawa USA. Język angielski. | [IRS – noncash contributions](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-organizations-substantiating-noncash-contributions) |
+| 公益事业捐赠票据使用管理办法 – zasady używania i zarządzania dowodami darowizn na cele pożytku publicznego | Ministerstwo Finansów Chińskiej Republiki Ludowej, ChRL | Oficjalne zasady dotyczące dowodów darowizn: ich statusu jako pierwotnych dokumentów księgowych, formy papierowej i elektronicznej, numeracji, ewidencji, wystawiania na rzeczywistą kwotę pieniężną lub wartość godziwą darowizny niepieniężnej oraz archiwizacji. | Źródło pierwotne administracji finansowej ChRL, wydane w styczniu 2024 r. Szczególnie wartościowe porównanie organizacji obiegu dowodów. Tekst chiński; nie potwierdzono urzędowego przekładu polskiego. Zakres dotyczy jednostek kwalifikujących się do stosowania chińskich dowodów darowizn, a nie wszystkich organizacji w każdym państwie. | [Ministerstwo Finansów ChRL – 财综〔2024〕1号](https://www.mof.gov.cn/jrttts/202401/t20240126_3927483.htm) |
+
+### Wyniki wyszukiwania platform i ograniczenia
+
+Sprawdzono oddzielnie YouTube, Dailymotion, Vimeo, RUTUBE, Instagram, Pinterest, VKontakte oraz Bilibili. Dla YouTube, Dailymotion, Vimeo i RUTUBE znaleziono bezpośrednie materiały wskazane powyżej. Na Instagramie, Pintereście i VKontakte nie znaleziono publicznie indeksowanych, bezpośrednich materiałów o wystarczająco potwierdzonej wartości dydaktycznej dla tego rozdziału. W Bilibili znaleziono materiały o rachunkowości organizacji społecznych, ale dostępne wyniki miały oznaczenie treści generowanej przez AI albo nie pozwalały wystarczająco potwierdzić jakości i autorstwa; nie włączono ich do zestawu. Dla nagrań rosyjskojęzycznych i części anglojęzycznych dostępności napisów nie udało się potwierdzić.
+
+**Ważne rozróżnienie:** amerykańskie, brytyjskie, francuskie, rosyjskie i chińskie przykłady pokazują różne sposoby dokumentowania darowizn, ale nie określają obowiązków polskiej fundacji. W Polsce podstawą pozostają właściwe polskie przepisy, statut, zasady reprezentacji i rzeczywisty charakter czynności. Odnośniki służą wyłącznie celom edukacyjnym; samo ich zamieszczenie nie daje zgody na pobieranie, kopiowanie ani ponowne publikowanie nagrań lub materiałów.
