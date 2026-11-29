@@ -1605,3 +1605,60 @@ Każdy instrument finansowania powinien być:
 ---
 
 > **Zastrzeżenie końcowe:** materiał opisuje instrumenty finansowania na poziomie organizacyjnym. Szczegółowe różnice prawne pomiędzy dotacją, grantem i darowizną, w tym skutki podatkowe, obowiązki stron i zasady zwrotu, są rozwijane w kolejnym rozdziale 6.2. Przed podpisaniem konkretnej umowy należy zweryfikować aktualny tekst przepisów, dokumentację programu oraz kompetencje osób reprezentujących wszystkie strony.
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-29.**
+
+Dobór obejmuje materiały dotyczące projektowania instrumentu finansowania, przygotowania budżetu, składania wniosku, zawarcia umowy grantowej, uruchomienia środków, rozliczania kosztów oraz finansowania humanitarnego. Materiały zagraniczne służą porównaniu praktyk i systemów. Nie zastępują analizy polskich przepisów ani regulaminu konkretnego konkursu. W szczególności przepisy rosyjskie, amerykańskie i chińskie nie są prawem obowiązującym w Polsce.
+
+### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Jak обеспечить проекту необходимый и достаточный бюджет (Jak zapewnić projektowi niezbędny i wystarczający budżet) | YouTube — Fundusz Grantów Prezydenckich Federacji Rosyjskiej; Rosja; język rosyjski | Rozbudowany webinar o konstruowaniu budżetu projektu grantowego, wydatkach niepożądanych i niedopuszczalnych oraz sprawozdawczości finansowej | Źródło pierwotne organizatora konkursu, bardzo użyteczne dydaktycznie. Nagranie pochodzi z 2020 r. i dotyczy konkursu na 2021 r.; nie należy przenosić dawnych limitów ani reguł konkursowych na aktualne nabory. Napisów nie potwierdzono | [Obejrzyj nagranie](https://www.youtube.com/watch?v=-ZdoPWWrXHQ) |
+| [EN] CBPF Register to the OneGMS | YouTube — OCHA One Grant Management System, Organizacja Narodów Zjednoczonych; system globalny; język angielski | Instrukcja rejestracji organizacji partnerskiej w systemie obsługującym Country-Based Pooled Funds i Central Emergency Response Fund | Materiał instytucjonalny OCHA, przydatny do zrozumienia operacyjnej strony ubiegania się o środki humanitarne i raportowania. Dotyczy konkretnego systemu ONZ, a nie ogólnego prawa grantowego. Napisów nie potwierdzono | [Obejrzyj instruktaż](https://www.youtube.com/watch?v=dK0BbPTN6w0) |
+| Jak rozliczyć dotację? | YouTube — eDotacje; Polska; język polski | Krótki przegląd procesu rozliczenia otrzymanego dofinansowania | Materiał praktyczny prywatnego dostawcy usług, nie źródło prawa ani stanowisko organu. Może służyć jako wprowadzenie, ale każdą poradę trzeba sprawdzić z umową, regulaminem konkursu i aktualnymi przepisami. Napisów nie potwierdzono | [Obejrzyj materiał](https://www.youtube.com/watch?v=rXrZLsaH6hg) |
+
+### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Как переложить социальный проект в заявку. Заполняем раздел «Бюджет» | RUTUBE — Fundusz Grantów Prezydenckich Federacji Rosyjskiej; Rosja; język rosyjski | Ponad trzygodzinne szkolenie poświęcone budżetowi wniosku: wynagrodzeniom, podróżom, kosztom biurowym, sprzętowi, usługom, wydarzeniom, wkładowi własnemu i pytaniom grantobiorców | Oficjalny materiał grantodawcy, bezpośrednio związany z budżetowaniem. Aktualny przykład rosyjskiej praktyki konkursowej z 2026 r.; rosyjskie kategorie i limity nie są automatycznie stosowalne w Polsce. Napisów nie potwierdzono | [Obejrzyj szkolenie](https://rutube.ru/video/9c709de8b10e956bf87736b80bfcbdd9/) |
+| Первые шаги после победы (Pierwsze kroki po uzyskaniu grantu) | RUTUBE — Fundusz Grantów Prezydenckich Federacji Rosyjskiej; Rosja; język rosyjski | Webinar o zawarciu umowy, rachunku bankowym, podpisie elektronicznym, ograniczeniach wydatkowania, budżecie, zmianach w projekcie i sprawozdawczości | Materiał instytucjonalny z 2026 r.; szczególnie wartościowy dla etapu po przyznaniu finansowania. Opisuje rosyjskie procedury i bankowe rozwiązania, nie polskie. Napisów nie potwierdzono | [Obejrzyj webinar](https://rutube.ru/video/002c2a3d06bb0b978f7acfbc8a8cf811/) |
+
+### Materiały audiowizualne i przewodniki instytucji Unii Europejskiej
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Grant Management Process on the EU Funding & Tenders Portal | Portal Funding & Tenders — Komisja Europejska; UE; język angielski | Przedstawia cykl zarządzania grantem od ogłoszenia konkursu do płatności końcowej oraz narzędzia używane na kolejnych etapach | Źródło pierwotne instytucji zarządzającej programami UE, bardzo dobre do uporządkowania cyklu życia grantu. Szczegółowe warunki zależą od programu i umowy. Napisów nie potwierdzono | [Obejrzyj film Komisji Europejskiej](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/videos/support/dMXMd6_rbBQ) |
+| Horizon Dashboard for Lump Sum Evaluations | Portal Funding & Tenders — Komisja Europejska; program Horyzont Europa, UE; język angielski | Pokazuje zastosowanie narzędzia oceny budżetów ryczałtowych (lump sum) | Przydatny do porównania finansowania opartego na kwotach ryczałtowych z rozliczaniem kosztów rzeczywistych. Zakres specjalistyczny — Horyzont Europa; nie jest uniwersalną instrukcją dla wszystkich grantów. Napisów nie potwierdzono | [Obejrzyj film i materiały dotyczące lump sums](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/videos/support/PTcPc8qno1E) |
+| Horizon Europe Funding & Tenders Portal for Beginners | EURAXESS / Komisja Europejska; UE; język angielski | Nagranie wydarzenia wprowadzającego do wyszukiwania konkursów, rejestracji organizacji, składania wniosków, poszukiwania partnerów i korzystania z portalu | Materiał instytucjonalny. Strona EURAXESS została opublikowana 14.04.2025 r., ale sama informacja wskazuje, że wydarzenie pierwotnie odbyło się w 2021 r.; część elementów interfejsu mogła się zmienić. Napisów nie potwierdzono | [Otwórz stronę nagrania i agendę](https://euraxess.ec.europa.eu/worldwide/lac/horizon-europe-funding-tenders-portal-beginners) |
+| Lump sum funding in Horizon Europe — guidance | Portal Funding & Tenders — Komisja Europejska; UE; język angielski | Zestaw przewodników, filmów, tabel budżetowych i instrukcji raportowania dla finansowania ryczałtowego | Wysoka wartość dydaktyczna i instytucjonalna. Ułatwia porównanie budżetu ryczałtowego z kosztami rzeczywistymi, ale opisuje zasady konkretnego programu UE. Należy korzystać z wersji właściwej dla danego naboru | [Otwórz przewodnik Komisji Europejskiej](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/horizon/lump-sum/guidance) |
+
+### Źródła urzędowe, systemowe i porównawcze
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Applicant Training — Training Resources and Videos for Grants.gov | Grants.gov, administracja federalna USA; język angielski | Zestaw instrukcji i filmów o rejestracji, wyszukiwaniu konkursów, tworzeniu wniosku i korzystaniu z obszaru roboczego | Oficjalne materiały operatora federalnego systemu grantowego. Przydatne do porównania procedur aplikacyjnych i elektronicznej obsługi wniosków; nie opisują polskiego systemu. Napisy dla poszczególnych filmów należy sprawdzić w odtwarzaczu | [Otwórz materiały szkoleniowe](https://www.grants.gov/applicants/applicant-training.html) |
+| The Grant Lifecycle | Grants.gov, administracja federalna USA; język angielski | Rozdziela cykl grantowy na etap przed przyznaniem środków, etap decyzji i przyznania oraz etap realizacji, raportowania i zamknięcia | Oficjalny, przejrzysty schemat procesu; dobry materiał porównawczy do mapowania odpowiedzialności finansującego i grantobiorcy. Nie jest źródłem prawa polskiego | [Otwórz opis cyklu grantu](https://www.grants.gov/learn-grants/grants-101/the-grant-lifecycle) |
+| 2 CFR Part 200 — Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards (wydanie 2026) | U.S. Government Publishing Office, GovInfo; federalne prawo USA; język angielski | Reguluje m.in. rodzaje instrumentów federalnej pomocy finansowej, zarządzanie środkami, koszty kwalifikowalne, kontrolę i audyt | Pierwotny tekst federalnego aktu regulacyjnego w wydaniu 2026. Szczególnie przydatny do porównania grantów, umów współpracy, nagród o ustalonej kwocie i kontraktów oraz zasad kwalifikowalności kosztów. Obowiązuje w systemie federalnym USA, nie w Polsce | [Otwórz 2 CFR Part 200](https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xhtml/CFR-2026-title2-vol01-part200.html) |
+| OCHA Pooled Funds Data Hub | Biuro ONZ ds. Koordynacji Pomocy Humanitarnej (OCHA); system globalny; język angielski | Interaktywny zbiór danych o wpłatach darczyńców i alokacji środków CERF oraz Country-Based Pooled Funds, w tym finansowaniu agencji ONZ i organizacji pozarządowych | Źródło instytucjonalne o wysokiej wartości do analizy rzeczywistych przepływów finansowania humanitarnego, odbiorców głównych i dalszych grantów. Dane zależą od wybranego funduszu, kraju i roku; nie opisują polskich dotacji | [Otwórz Pooled Funds Data Hub](https://pfdata.unocha.org/) |
+| 2026年中央财政支持社会组织参与社会服务项目实施方案 — program centralnego finansowania organizacji społecznych | Ministerstwo Spraw Obywatelskich ChRL, dokument opublikowany w serwisie Shenzhen Municipal Civil Affairs Bureau; Chiny kontynentalne; język chiński | Pokazuje konstrukcję publicznego programu finansowania organizacji społecznych: typy projektów, kryteria kwalifikacji, dwuetapową ocenę, zatwierdzanie budżetu, wypłatę 70% i 30%, odrębną ewidencję, monitoring i audyt | Pierwotny dokument administracyjny ChRL z 2026 r., bardzo użyteczny jako porównanie modelu finansowania publicznego. Strona jest miejskim serwisem urzędowym publikującym pismo Ministerstwa; nie jest tłumaczeniem ani źródłem prawa polskiego. Nie potwierdzono urzędowego przekładu na polski lub angielski | [Otwórz dokument programu (中文)](https://mzj.sz.gov.cn/szmz/pc/zwgk/jcxxgk/zcqy/content/post_12771172.html) |
+
+### Wynik sprawdzenia pozostałych platform
+
+- **Dailymotion:** znaleziono materiały informacyjne i debatę o finansowaniu francuskich stowarzyszeń, lecz nie znaleziono bezpośredniego, wystarczająco dydaktycznego nagrania o konstrukcji lub rozliczaniu grantów; nie dodano pozycji.
+- **Vimeo:** nie znaleziono publicznego, bezpośredniego materiału o potwierdzonym autorstwie i odpowiedniej zgodności tematycznej.
+- **Instagram i Pinterest:** wyniki nie pozwoliły potwierdzić wartościowych, samodzielnych materiałów instytucjonalnych lub eksperckich; pominięto ogólne grafiki i treści promocyjne.
+- **VKontakte:** nie znaleziono publicznie indeksowanego, bezpośredniego nagrania o możliwym do zweryfikowania autorstwie i treści.
+- **Bilibili:** znalezione materiały dotyczące finansowania nauki lub projektów społecznych miały niepotwierdzoną wartość dla tematu, oznaczenia treści generowanej przez AI albo niezweryfikowane prawa do ponownego udostępnienia; nie włączono ich. Zamiast tego dodano oficjalny chiński dokument administracyjny z 2026 r.
+- **RUTUBE:** znaleziono i zweryfikowano dwa bezpośrednie nagrania oficjalnego Funduszu Grantów Prezydenckich Federacji Rosyjskiej.
+
+**Informacja o napisach:** dla większości wskazanych nagrań nie udało się potwierdzić dostępności napisów ani ich języka na podstawie publicznie dostępnych metadanych. Nie oznacza to, że napisy na pewno nie istnieją; należy sprawdzić ustawienia konkretnego odtwarzacza. Materiały rosyjsko- i chińskojęzyczne pozostawiono mimo braku potwierdzonego tłumaczenia, ponieważ wnoszą użyteczną wiedzę porównawczą.
+
+Linkowanie do materiałów nie oznacza zgody na ich pobieranie, kopiowanie, dalsze rozpowszechnianie ani ponowne publikowanie. Należy przestrzegać praw autorskich i regulaminów poszczególnych platform.
+
