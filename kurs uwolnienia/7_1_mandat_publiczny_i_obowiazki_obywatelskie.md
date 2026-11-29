@@ -1328,3 +1328,65 @@ Przed wykorzystaniem tego rozdziału do sporządzenia umowy, regulaminu, wniosku
 ❦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ❦
 
 </div>
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-29.** Dobór obejmuje materiały o mandacie parlamentarnym, pracy w izbie i w okręgu, kontaktach z wyborcami, obowiązkach obywatelskich oraz rozdzieleniu środków publicznych i organizacyjnych. Źródła prawne i urzędowe mają pierwszeństwo przy ustalaniu stanu prawa; nagrania parlamentarzystów, wywiady i reportaże pokazują praktykę, ale nie zastępują przepisów.
+
+### Materiały audio i dydaktyczne
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **Po co nam posłowie? – audiobook** | Zintegrowana Platforma Edukacyjna; Eduexpert / Evaco; Polska; język polski | Cztery części omawiają dzień pracy posła, pracę w terenie, pomoc obywatelom, biuro poselskie i możliwość kandydowania. Rozmowy z parlamentarzystami różnych ugrupowań. | **Wysoka przydatność dydaktyczna.** Materiał ma odtwarzacz audio i wersję tekstową, więc można pracować także z transkrypcją. Licencja wskazana na stronie: CC BY 3.0. Jest to materiał edukacyjny, a nie aktualna wykładnia prawa ani opis pracy każdego parlamentarzysty. | [Otwórz audiobook i wersję tekstową](https://zpe.gov.pl/a/po-co-nam-poslowie/DgDpRsqna) |
+
+### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **Jak naprawdę wygląda codzienne życie posła? – Q&A z Ewą Leniart, odcinek 4** | YouTube; oficjalna strona biura poselskiego Ewy Leniart odsyła do nagrania; Polska; język polski | Praktyczny opis codziennych obowiązków posła, organizacji pracy, posiedzeń i kontaktu z wyborcami. | **Wysoka przydatność jako relacja osoby wykonującej mandat.** Źródło pierwszoosobowe i samoopisowe; nie jest niezależnym audytem pracy parlamentarzystów ani źródłem prawa. Data publikacji i napisy nie zostały potwierdzone w dostępnych metadanych. | [Otwórz nagranie](https://www.youtube.com/watch?v=ZszPWUDHXiQ) |
+| **Czym zajmuje się Witold Zembaczyński?** | YouTube; Salon24; Polska; język polski; publikacja 2024-12-05 | Wywiad z posłem o jego pracy w Sejmie; może służyć do zestawienia deklarowanych zadań parlamentarzysty z katalogiem ustawowym. | **Średnia przydatność uzupełniająca.** Rozmowa medialna z konkretnym parlamentarzystą, nie materiał urzędowy. Wypowiedzi należy konfrontować z Konstytucją, ustawą i dokumentami Sejmu. Napisy niepotwierdzone. | [Otwórz nagranie](https://www.youtube.com/watch?v=j5Zb7bLIYOk) |
+| **Kaszubski Zespół Parlamentarny w Senacie RP** | YouTube; Senat Rzeczypospolitej Polskiej; Polska; język polski; publikacja 2025-02-27 | Przykład rzeczywistej pracy senatorów w zespole parlamentarnym i współpracy dotyczącej określonego obszaru społeczno-kulturowego. | **Wysoka przydatność jako zapis źródłowy praktyki instytucjonalnej.** Nagranie pochodzi z oficjalnego kanału Senatu, ale pokazuje konkretne posiedzenie, nie pełny katalog kompetencji senatora. Napisy niepotwierdzone. | [Otwórz nagranie Senatu](https://www.youtube.com/watch?v=-hZ3Su3xihE) |
+
+### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **Circo – Après la motion de censure, 3 députés face aux Français** | Dailymotion; LCP – Assemblée nationale; Francja; język francuski | Reportaż pokazuje trzech deputowanych wracających do okręgów, rozmowy z mieszkańcami, wyjaśnianie głosowania i reagowanie na opinie wyborców. | **Wysoka przydatność porównawcza.** Wydawca jest francuską parlamentarną stacją telewizyjną; strona udostępnia transkrypcję francuską. Materiał dokumentuje praktykę francuską, a nie polskie prawo ani polski model mandatu. Polskiego tłumaczenia nie potwierdzono. | [Otwórz reportaż i transkrypcję](https://www.dailymotion.com/video/x9apitk) |
+
+### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **Работают ли вообще депутаты Госдумы?** | RUTUBE; kanał „Алгоритм”; Federacja Rosyjska; język rosyjski; publikacja 2025-11-15 | Długa rozmowa z deputowaną Dumy Państwowej Marią Butiną o pracy deputowanego, tworzeniu ustaw, przyjmowaniu zgłoszeń obywateli i granicach oczekiwań wyborców. | **Średnia przydatność porównawcza.** Wypowiada się osoba sprawująca mandat, ale materiał publikuje niezależny kanał i ma charakter wywiadu z własną ramą redakcyjną. Nie jest źródłem urzędowym ani wykładnią prawa. Napisy i tłumaczenie niepotwierdzone. Rosyjski model ustrojowy należy odróżniać od polskiego. | [Otwórz wywiad](https://rutube.ru/video/12c32b0dbc9e31d881d209abd35390b1/) |
+| **Серов с рабочим визитом посетил депутат ГосДумы Сергей Бидонько** | RUTUBE; „Серовское телевидение”; Federacja Rosyjska; język rosyjski; publikacja 2026-04-02 | Krótki reportaż z wizyty deputowanego w okręgu, oględzin inwestycji lokalnych i przyjęcia mieszkańców. | **Średnia przydatność jako studium przypadku.** Materiał lokalnej telewizji dokumentuje konkretną wizytę i kontakt z obywatelami; nie dowodzi, że wszystkie interwencje deputowanych przebiegają tak samo. Napisy niepotwierdzone. Opisuje praktykę rosyjską, nie polskie kompetencje ani procedury. | [Otwórz reportaż](https://rutube.ru/video/e228af5c051ef734aaf1f040605015b8/) |
+
+### Bilibili
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **5.1 人民代表大会：我国的国家权力机关** | Bilibili; kanał nauczyciela „小赵老师的政治”; Chiny; język chiński mandaryński; publikacja 2025-03-14 | Lekcja szkolna przedstawiająca chiński system organów przedstawicielskich i pozycję Ogólnochińskiego Zgromadzenia Przedstawicieli Ludowych. | **Średnia przydatność porównawcza.** To materiał dydaktyczny nauczyciela, nie oficjalna publikacja organu państwa ani niezależna analiza naukowa. Pozwala porównać odmienny model ustrojowy, ale nie należy utożsamiać go z polskim wolnym mandatem, pluralizmem partyjnym ani zasadami odpowiedzialności parlamentarnej. Napisy i tłumaczenie niepotwierdzone. | [Otwórz lekcję](https://www.bilibili.com/video/BV1KbQ3Y5Ehi/) |
+
+### Źródła urzędowe, prawne i instytucjonalne
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| **Konstytucja RP – rozdział II i rozdział IV** | Oficjalna strona Prezydenta RP; Polska; język polski | Rozdział II zawiera konstytucyjne obowiązki obywatelskie (art. 82–86), a rozdział IV reguluje Sejm i Senat, wybory, mandat i zasady reprezentacji (m.in. art. 95–108). | **Źródło pierwotne o najwyższej randze.** Przy interpretacji art. 104 należy pamiętać, że jego brzmienie wprost odnosi zasadę reprezentacji Narodu i niezwiązania instrukcjami wyborców do posłów; sytuację senatorów trzeba analizować także na podstawie innych przepisów Konstytucji i ustawy o wykonywaniu mandatu. | [Rozdział II – obowiązki obywatelskie](https://www.prezydent.pl/prawo/konstytucja-rp/rozdzial-ii-wolnosci-prawa-i-obowiazki-czlowieka-i-obywatela) · [Rozdział IV – Sejm i Senat](https://k.prezydent.pl/prawo/konstytucja-rp/rozdzial-iv-sejm-i-senat) |
+| **Ustawa o wykonywaniu mandatu posła i senatora – tekst jednolity, Dz.U. 2026 poz. 1282** | Elektroniczny Dziennik Ustaw / ELI; Polska; język polski | Podstawowe źródło dla obowiązku informowania wyborców, czynnego uczestnictwa w pracach izb, praw i obowiązków parlamentarzystów, interwencji oraz biur poselskich i senatorskich. | **Źródło pierwotne i obowiązujące.** ELI wskazuje stan prawny tekstu jednolitego na 14.09.2026 r. i publikację 30.09.2026 r. Przed czynnością prawną trzeba sprawdzić późniejsze nowelizacje i akty wykonawcze. | [Otwórz tekst jednolity w ELI](https://eli.gov.pl/eli/DU/2026/1282/ogl) |
+| **Zasady Etyki Poselskiej** | Sejm RP; Polska; język polski | Uzupełniają ustawowe obowiązki o standardy bezinteresowności, jawności, rzetelności, odpowiedzialności i ochrony dobra wspólnego. | **Oficjalne źródło norm etycznych izby.** Nie zastępuje ustawy ani nie tworzy automatycznie odpowiedzialności karnej; należy odróżniać standard etyczny od normy ustawowej. | [Otwórz Zasady Etyki Poselskiej](https://www.sejm.gov.pl/prawo/zep.htm) |
+| **O pracy senatorów** | Portal Edukacyjny Senatu RP; Kancelaria Senatu; Polska; język polski | Przedstawia prawa i obowiązki senatora, udział w posiedzeniach, pracę nad ustawami i poprawkami, komisje oraz kontakt z obywatelami i instytucjami. | **Wysoka przydatność instytucjonalna.** Materiał edukacyjny Senatu, przydatny do orientacji w praktyce; w razie wątpliwości rozstrzygają Konstytucja, ustawa i Regulamin Senatu. | [Otwórz materiał Senatu](https://senat.edu.pl/senat-rp/o-senacie-rp/o-pracy-senatorow/) |
+| **O pracy Senatu RP** | Portal Edukacyjny Senatu RP; Kancelaria Senatu; Polska; język polski | Wyjaśnia pierwsze posiedzenie, ślubowanie senatorów, wybór organów izby i pracę komisji. | **Wysoka przydatność dydaktyczna.** Oficjalne objaśnienie procedur izby; nie zastępuje tekstu Regulaminu Senatu ani Konstytucji. | [Otwórz materiał Senatu](https://senat.edu.pl/senat-rp/o-senacie-rp/o-pracy-senatu-rp/) |
+| **Biura poselskie – zasady funkcjonowania i rozliczania ryczałtu** | Sejm RP; Kancelaria Sejmu; Polska; język polski | Uzupełnia część o charakterze prawnym biura, celowym przeznaczeniu ryczałtu, wydatkach dopuszczalnych i niedopuszczalnych oraz obowiązkach sprawozdawczych. | **Wysoka przydatność praktyczna, z zastrzeżeniem dostępności.** Oficjalny adres Sejmu jest indeksowany, lecz bezpośredni podgląd strony został odrzucony podczas sprawdzenia. Przed zastosowaniem należy otworzyć stronę i zweryfikować aktualne zasady; podstawą prawną pozostaje ustawa i właściwe zarządzenia. | [Otwórz informację Sejmu](https://www.sejm.gov.pl/sejm10.nsf/komunikat.xsp?documentId=27DD7CDD95F76F51C1258A62004E1706&symbol=FAQ_KOMUNIKAT) |
+
+### Wyniki sprawdzenia platform i dostępności
+
+- **YouTube:** znaleziono trzy bezpośrednie materiały – relację posłanki, wywiad z posłem i nagranie z oficjalnego kanału Senatu.
+- **Dailymotion:** znaleziono jeden reportaż LCP; strona udostępnia transkrypcję francuską.
+- **RUTUBE:** znaleziono dwa materiały z Federacji Rosyjskiej; napisy nie zostały potwierdzone.
+- **Bilibili:** znaleziono jedną lekcję o chińskim systemie przedstawicielskim; napisy nie zostały potwierdzone.
+- **Vimeo, Instagram, Pinterest i VKontakte:** sprawdzono osobno z polskimi i obcojęzycznymi hasłami dotyczącymi mandatu, deputowanych, pracy w okręgu i kontaktów z wyborcami; nie znaleziono bezpośrednich materiałów o wystarczająco potwierdzonej wartości dydaktycznej.
+- **Napisy i tłumaczenia:** ZPE udostępnia wersję tekstową audiobooka; Dailymotion udostępnia transkrypcję francuską. Dla wskazanych nagrań YouTube, RUTUBE i Bilibili nie potwierdzono napisów ani polskiego tłumaczenia. Brak potwierdzenia nie oznacza, że platforma nie może udostępnić napisów automatycznych w odtwarzaczu.
+- **Jurysdykcje:** prawo polskie przedstawiono w źródłach pierwotnych i urzędowych. Materiały z Francji, Federacji Rosyjskiej i Chin służą wyłącznie porównaniu praktyki parlamentarnej i systemów ustrojowych; nie są źródłem prawa obowiązującego w Polsce.
+- **Prawa autorskie:** zamieszczenie odnośników służy identyfikacji publicznych materiałów i nie oznacza zgody na ich pobieranie, kopiowanie ani ponowne publikowanie. Należy przestrzegać licencji, praw autorskich i regulaminów platform.
