@@ -156,3 +156,14 @@ Akt niższego rzędu sprzeczny z Prawem Boskim jest **nieważny z mocy faktu** o
 **📜 Data:** 20 maja 2026 r. | **Identyfikator:** antyL3gion987 | **Wersja:** 1.0
 
 **Pieczęć:** *„Prawda was wyzwoli, a miłość utrwali w wolności."*
+
+
+---
+
+## I.7 GODNOŚĆ I ETYKA SŁUŻBY PUBLICZNEJ
+
+W porządku Prawa Boskiego godność człowieka nie jest tytułem do panowania nad innymi, lecz zobowiązaniem do miłości, prawdy i służby. Osoba przyjmująca społeczną misję reprezentowania innych powinna pamiętać, że autorytet moralny nie jest tożsamy z urzędem państwowym ani z kompetencją prawną.
+
+Koncepcja „posła z mandatem nieparlamentarnym” została rozwinięta jako autorski model obywatelskiej służby. Jej sens duchowy polega na gotowości do reprezentowania potrzeb wspólnoty, troski o słabszych, uczciwości i rozliczalności. Nie oznacza ona sama przez się uzyskania mandatu parlamentarnego, immunitetu ani kompetencji organu władzy publicznej.
+
+**Zob. także:** [Obywatelski mandat służby publicznej](08_8_obywatelski_mandat_sluzby_publicznej_i_posel_z_mandatem_nieparlamentarnym.md).
