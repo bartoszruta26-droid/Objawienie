@@ -430,3 +430,14 @@ Głowa Rodu 1                  Głowa Rodu 2
 
 **Pieczęć:** *„Suwerenność – Równość – Współpraca – Pokój"*
 
+
+
+---
+
+## VIII. MANDAT SPOŁECZNY W KONTEKŚCIE MIĘDZYNARODOWYM
+
+Międzynarodowe gwarancje uczestnictwa w życiu publicznym, w szczególności art. 25 Międzynarodowego Paktu Praw Obywatelskich i Politycznych, chronią udział obywateli w sprawach publicznych, bezpośrednio albo przez przedstawicieli swobodnie wybranych w prawidłowych procedurach. Chronią także równy dostęp do służby publicznej.
+
+Gwarancje te wspierają działalność obywatelską, stowarzyszanie się i rzecznictwo. Nie oznaczają jednostronnego prawa do ustanowienia urzędu parlamentarnego, immunitetu albo organu państwa przez prywatne ślubowanie. Konwencja z Montevideo dotyczy kryteriów państwowości, a nie nadawania indywidualnego mandatu parlamentarnego.
+
+**Zob. także:** [Obywatelski mandat służby publicznej](08_8_obywatelski_mandat_sluzby_publicznej_i_posel_z_mandatem_nieparlamentarnym.md).
