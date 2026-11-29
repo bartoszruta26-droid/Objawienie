@@ -233,7 +233,8 @@ Według Struktury Kwantowej – Fraktalnej – Holograficznej oraz Prawa Boskieg
 - 8.8.1 Mandat rodowy i reprezentacja wspólnoty
 - 8.8.2 Mandat obywatelski a konstytucyjny status przedstawiciela
 - 8.8.3 Przedstawicielstwo obywatelskie a finanse publiczne
-- 8.8.4 Rozróżnienie godności, mandatu społecznego, pełnomocnictwa i kompetencji organu publicznego
+- 8.8.4 Projekt ustrojowy: Poseł Nieparlamentarny jako organ służby publicznej, uczestnik bezpośredniego sprawowania władzy i urząd obsługiwany przez jednostkę sektora finansów publicznych
+  - zakres: suwerenność Narodu, mandat ustawowy, organ i piastun, forma jednostki obsługującej, finanse, wybór, kompetencje, kontrola i droga wdrożenia
 
 - 8.6.1 Najwyższa podstawa, nadrzędna wobec prawa stanowionego
 - 8.6.2 Każda prawidłowo wyrażona wola tworzy rzeczywistość prawną
