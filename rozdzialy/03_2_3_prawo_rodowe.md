@@ -262,3 +262,16 @@ Obowiązkowy etap przed skierowaniem sprawy do sądu państwowego:
 **📜 Data:** 20 maja 2026 r. | **Identyfikator:** antyL3gion987 | **Wersja:** 1.0
 
 **Pieczęć:** *„Krew Przelana – Pamięć Wieczna – Ród Niezniszczalny"*
+
+
+---
+
+## III.11 MANDAT RODOWY I ODPOWIEDZIALNOŚĆ REPREZENTANTA
+
+Ród może powierzyć członkowi lub osobie zaufanej określoną funkcję reprezentacyjną. Wewnętrzne umocowanie powinno wskazywać mocodawcę, zakres czynności, czas trwania, możliwość odwołania, obowiązek sprawozdawczy i zasady ochrony interesów członków Rodu.
+
+Reprezentant jest powiernikiem określonego zadania, a nie właścicielem woli wspólnoty. Nie może przypisywać sobie zgody osób, które nie udzieliły mu umocowania, ani naruszać ich praw osobistych. W czynnościach wywołujących skutki wobec osób trzecich należy zachować formę i zakres pełnomocnictwa wymagane przez prawo powszechne.
+
+Nazwa „Poseł Rodowy” lub „przedstawiciel Rodu” może być stosowana jako wewnętrzne określenie funkcji, pod warunkiem jasnego odróżnienia jej od mandatu posła na Sejm.
+
+**Zob. także:** [Mandat rodowy i reprezentacja wspólnoty](08_8_1_mandat_rodowy_i_reprezentacja_wspolnoty.md).
