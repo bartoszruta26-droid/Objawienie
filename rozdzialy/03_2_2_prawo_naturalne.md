@@ -154,3 +154,14 @@ Akt niższego rzędu sprzeczny z Prawem Naturalnym jest **nieważny z mocy faktu
 **📜 Data:** 20 maja 2026 r. | **Identyfikator:** antyL3gion987 | **Wersja:** 1.0
 
 **Pieczęć:** *„Prawda was wyzwoli, a miłość utrwali w wolności."*
+
+
+---
+
+## II.7 ODPOWIEDZIALNOŚĆ ZA SKUTKI DZIAŁANIA WSPÓLNOTOWEGO
+
+Prawo naturalne uczy, że działanie człowieka wywołuje skutki dla innych osób i środowiska. Osoba przyjmująca funkcję przedstawicielską powinna zatem badać następstwa decyzji, ujawniać konflikty interesów, szanować cudzą wolność oraz naprawiać wyrządzone szkody.
+
+W modelu obywatelskiego mandatu nieparlamentarnego odpowiedzialność ma wymiar moralny i społeczny. Skutki prawne reprezentacji zależą jednak od rzeczywistego umocowania, właściwych przepisów i zakresu udzielonego pełnomocnictwa. Deklaracja moralna nie zastępuje kompetencji ustanowionej prawem.
+
+**Zob. także:** [Obywatelski mandat służby publicznej](08_8_obywatelski_mandat_sluzby_publicznej_i_posel_z_mandatem_nieparlamentarnym.md).
