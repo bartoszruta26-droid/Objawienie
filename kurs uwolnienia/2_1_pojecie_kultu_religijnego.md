@@ -1408,3 +1408,78 @@ Poniższy wykaz obejmuje podstawowe źródła normatywne i urzędowe wykorzystan
 ❦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ❦
 
 </div>
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-29**
+
+Poniższe materiały dobrano do zagadnień omawianych w rozdziale: pojęcia religii i kultu, rytuału, modlitwy, praktyk indywidualnych i wspólnotowych, publicznego i prywatnego uzewnętrzniania przekonań oraz prawnych ram organizowania praktyk. Zestaw celowo łączy wykłady akademickie, materiały instytucjonalne, nagrania praktyk religijnych i źródła pierwotne. Materiały wyznaniowe przedstawiają perspektywę konkretnej tradycji, a nie definicję obowiązującą wszystkie religie.
+
+### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| What Does Ritual Have to Do with Religion? – Crash Course Religions #15 | YouTube / CrashCourse, USA; 2024; język angielski | Wyjaśnia rytuał, rytualizację, znaczenie praktyk, wspólnotowość, autorytet i relację rytuału z religią | **Wysoka – materiał wprowadzający.** Dobrze uporządkowany materiał edukacyjny, nie wykład akademicki ani źródło prawa. Dostępna transkrypcja tekstowa w serwisie Nerdfighteria Wiki; dostępność napisów w samym odtwarzaczu YouTube nie została osobno potwierdzona. | [Odtwórz na YouTube](https://www.youtube.com/watch?v=kQ5gjVX4mS0) · [Transkrypcja](https://nerdfighteria.info/v/kQ5gjVX4mS0/) |
+| Geertz: la religión como sistema cultural | YouTube / Educatina; rekord edukacyjny RUA, Universidad Nacional Autónoma de México (UNAM), Meksyk; 2013; język hiszpański | Przedstawia ujęcie religii jako systemu kulturowego w myśli antropologa Clifforda Geertza | **Wysoka – perspektywa antropologiczna.** Film przygotował Educatina, a UNAM udostępnia rekord w swojej repozytorium edukacyjnym; nie należy przypisywać autorstwa uczelni. Brak potwierdzenia polskich lub angielskich napisów. | [Odtwórz na YouTube](https://www.youtube.com/watch?t=22s&v=WUcw-CCJCz0) · [Rekord RUA–UNAM](https://www.rua.unam.mx/portal/recursos/ficha/73473) |
+| Religion: definition and characteristics (Social anthropology and cultural anthropology) | YouTube / Vidya-mitra, kursoznawstwo CEC; Indie; 2016; język angielski | Wprowadza antropologiczne definicje religii i jej cechy w ramach kursu antropologii społecznej i kulturowej | **Wysoka – materiał akademicko-edukacyjny.** Opis wskazuje projekt produkcji materiałów kursowych dla studiów licencjackich i dr. Tilaka R. Kena jako kierownika projektu. Materiał starszy; definicje należy konfrontować z nowszą literaturą. Napisy niepotwierdzone. | [Odtwórz na YouTube](https://www.youtube.com/watch?v=7A1zx3PHRak) |
+| Sacred Music in Sikh Worship – Holy Cribs Gurdwara | YouTube / TrueTube, produkcja CTVC; Wielka Brytania; 2026-10-19; język angielski | Pokazuje śpiew religijny i praktykę kultową w gurdwarze tradycji sikhijskiej | **Wysoka jako demonstracja praktyki, średnia jako objaśnienie doktryny.** Materiał edukacyjny i ilustracyjny, nie źródło norm prawnych ani reprezentatywny opis wszystkich nurtów sikhizmu. Napisy niepotwierdzone. | [Odtwórz na YouTube](https://www.youtube.com/watch?v=jnTQfcft6iM) |
+| Bodhi Poojawa Kavi Gatha – Buddhist Puja Chantings | YouTube / Sri Channel; Sri Lanka; 2017; język syngaleski | Nagranie praktyki Bodhi Puja – modlitwy i recytacji strof przed drzewem Bodhi w tradycji buddyzmu lankijskiego | **Przydatne jako zapis praktyki źródłowej.** To materiał dewocyjny, a nie wykład religioznawczy. Opis kanału zawiera twierdzenia o błogosławieństwie i uzdrawianiu; należy je rozumieć jako przekonania religijne, nie dowody medyczne. Tłumaczenia i napisów nie potwierdzono. | [Odtwórz na YouTube](https://www.youtube.com/watch?v=hLq0YPkI8DI) |
+
+### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Les Aborigènes : une religion sans dieux | Dailymotion / Universcience; Francja; około 2021 r.; język francuski; wypowiedź Alaina Testarta | Antropologiczna rozmowa o mitologiach, rytuałach, kultach pogrzebowych, animizmie i szamanizmie | **Wysoka – kontekst antropologiczny.** Opis przedstawia Alaina Testarta jako antropologa, dyrektora badań CNRS i członka Laboratoire d’anthropologie sociale. Tytuł jest skrótowy i może nadmiernie ujednolicać bardzo różne społeczności rdzennych mieszkańców Australii; materiał należy czytać krytycznie, bez traktowania ich jako jednej religii. Napisy niepotwierdzone. | [Odtwórz na Dailymotion](https://www.dailymotion.com/video/x8350n8) |
+| How do offerings shape religions? – Do You Belief? | Dailymotion / AsiaOne; Singapur; około 2023 r.; język angielski; transkrypcja dostępna | Rozmowa przedstawiciela taoistycznej świątyni i członka społeczności żydowskiej o ofiarach, modlitwie, pamięci przodków i praktykach wspólnotowych | **Wysoka jako porównanie praktyk, umiarkowana jako źródło doktrynalne.** Wypowiedzi są świadectwami uczestników i popularną rozmową edukacyjną, nie stanowiskiem reprezentatywnym dla całego taoizmu ani judaizmu. Transkrypcja ułatwia analizę. | [Odtwórz na Dailymotion](https://www.dailymotion.com/video/x8npfxs) |
+
+### Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Adam Dinham Inaugural Lecture – Religious Literacy: taking religion seriously, whether you believe it or not | Vimeo / Goldsmiths, University of London; Wielka Brytania; język angielski | Wykład inauguracyjny o kompetencji religijnej i rozumieniu religii niezależnie od osobistych przekonań | **Wysoka – perspektywa akademicka i społeczna.** Przydatny do rozróżniania opisu religii, własnej wiary i neutralnej analizy. Strona identyfikuje Goldsmiths jako wydawcę; data, transkrypcja i dostępność napisów nie zostały potwierdzone. | [Odtwórz na Vimeo](https://vimeo.com/201635297) |
+| Elements in Religion and Monotheism: Monotheism in Christian Liturgy | Vimeo / Cambridge University Press; Wielka Brytania; język angielski | Prezentuje akademicką analizę liturgii chrześcijańskiej, modlitwy wspólnoty, rytuałów i obchodów w różnych Kościołach | **Wysoka w zakresie teologii chrześcijańskiej.** Materiał wydawcy akademickiego odsyła do opracowania opartego na oficjalnych źródłach liturgicznych i analizie tekstów. Zakres jest wyraźnie chrześcijański; nie wolno przenosić wniosków na inne tradycje. Napisy niepotwierdzone. | [Otwórz materiał na Vimeo](https://vimeo.com/769386531) |
+
+### Rutube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Литургика / 1. Введение. sophias.ru | Rutube / Szkoła Sophia; Rosja; 2026-10-18; język rosyjski | Wprowadza liturgikę, pojęcie nabożeństwa wspólnego i prywatnego oraz bizantyjski obrządek jako główną tradycję liturgiczną Rosyjskiego Kościoła Prawosławnego | **Wysoka w obrębie prawosławnej tradycji rosyjskiej.** Wydawca wskazuje prowadzącego Ilię Aleksandrowicza Krasowickiego, starszego wykładowcę praktycznej teologii Prawosławnego Uniwersytetu Humanistycznego św. Tichona. To wykład konfesyjny, nie neutralna definicja wszystkich religii. Napisy niepotwierdzone. | [Odtwórz na Rutube](https://rutube.ru/video/046f4320c6513cb9fc65166939bbb8e3/) |
+
+### Repozytorium uniwersyteckie
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Lectures on Religion and Ritual (“Symbolic and Real”) – w szczególności Lecture 2: Ritual | Apollo Repository / University of Cambridge; Wielka Brytania; 2005; język angielski | Osiem wykładów Stephena Hugh-Jonesa dla studentów archeologii, antropologii oraz nauk społecznych; drugi wykład dotyczy rytuału, pozostałe m.in. kultury, czasu, jedzenia i zwierząt | **Bardzo wysoka – źródło akademickie.** Wykładowca jest wskazany jako autor; nagrania mają około 55 minut i duże pliki. Materiał archiwalny, starszy, bez potwierdzonych napisów. Repozytorium oznacza prawa jako „All Rights Reserved”; linkowanie nie daje prawa do kopiowania ani ponownej publikacji. | [Otwórz kolekcję i nagrania w Cambridge Repository](https://www.repository.cam.ac.uk/items/0bf5f288-bdab-48ea-ade2-3f784ba9efef) |
+
+### Źródła pierwotne, prawne i urzędowe
+
+| Tytuł źródła | Jurysdykcja / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Konstytucja Rzeczypospolitej Polskiej, art. 53 | Polska / Elektroniczny Dziennik Ustaw (ELI); język polski | Bezpośrednia podstawa wolności sumienia i religii oraz indywidualnego i wspólnotowego, publicznego i prywatnego uzewnętrzniania religii przez kult, modlitwę, obrzędy, praktykowanie i nauczanie | **Źródło pierwotne, obowiązujące.** Podstawowy punkt odniesienia dla polskiej części rozdziału. | [Tekst i status aktu w ELI](https://eli.gov.pl/eli/DU/1997/483/ogl) |
+| Europejska Konwencja Praw Człowieka, art. 9 | Rada Europy; język angielski | Obejmuje wolność myśli, sumienia i religii oraz możliwość jej uzewnętrzniania indywidualnie lub wspólnie, publicznie lub prywatnie, przez kult, nauczanie, praktykę i zachowanie | **Źródło traktatowe.** Regionalny standard konwencyjny; należy odróżniać go od Konstytucji RP i prawa UE. | [Rada Europy – art. 9](https://www.coe.int/en/web/human-rights-convention/conscience) |
+| Guide on Article 9 of the Convention – Freedom of thought, conscience and religion, aktualizacja 2026-03-05 | Europejski Trybunał Praw Człowieka / Rada Europy; język angielski | Zbiera orzecznictwo dotyczące pojęcia przekonań, uzewnętrzniania religii, wolności kultu i miejsc kultu | **Bardzo wysoka – opracowanie orzecznicze.** Przewodnik przygotowany przez Sekretariat Trybunału; sam dokument wyraźnie zastrzega, że nie wiąże Trybunału. Aktualizacja z 5 marca 2026 r. | [Oficjalny przewodnik ETPC](https://ks.echr.coe.int/documents/d/echr-ks/guide_art_9_eng-pdf) |
+| General Comment No. 22 (1993), CCPR/C/21/Rev.1/Add.4 – art. 18 MPPOiP | Komitet Praw Człowieka ONZ / baza traktatowa OHCHR; dostępne wersje m.in. angielska, francuska, hiszpańska, arabska i rosyjska | Wyjaśnia szerokie rozumienie kultu, rytuałów i ceremonii oraz praktyk związanych m.in. z miejscami kultu, symbolami, świętami, odzieżą, dietą i nauczaniem | **Bardzo wysoka – autorytatywna interpretacja traktatu przez Komitet.** To komentarz ogólny z 1993 r., a nie sam tekst traktatu ani orzeczenie sądu. W bazie ONZ dostępne są wersje językowe; nie potwierdzono polskiego przekładu urzędowego. | [Oficjalna karta dokumentu w bazie ONZ](https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Download.aspx?Lang=en&symbolno=CCPR%2FC%2F21%2FRev.1%2FAdd.4) |
+| Konstytucja Federacji Rosyjskiej, w szczególności art. 14 i 28 | Rosja / Ministerstwo Sprawiedliwości Federacji Rosyjskiej; język rosyjski | Pozwala porównać rosyjskie konstytucyjne ujęcie wolności sumienia i wyznania oraz świeckości państwa | **Źródło pierwotne.** Dotyczy wyłącznie prawa rosyjskiego; nie jest podstawą oceny legalności praktyk w Polsce. | [Oficjalny tekst Ministerstwa Sprawiedliwości](https://www.minjust.gov.ru/ru/documents/8011/) |
+| Federalna ustawa nr 125-FZ z 26.09.1997 r. „О свободе совести и о религиозных объединениях” | Rosja / Ministerstwo Sprawiedliwości Federacji Rosyjskiej; język rosyjski | Reguluje wolność sumienia i wyznania, organizacje religijne, obrzędy i ceremonie | **Źródło pierwotne.** Oficjalna strona Ministerstwa udostępnia tekst i plik DOCX; przed zastosowaniem należy sprawdzić aktualny stan nowelizacji. | [Oficjalna karta aktu w Ministerstwie Sprawiedliwości](https://minjust.gov.ru/ru/documents/7624/) |
+| Federalna ustawa nr 125-FZ – tekst skonsolidowany z wykazem zmian do 20.02.2026 r. | Rosja / Garant; język rosyjski | Ułatwia analizę przepisów o wolności religii, organizacjach religijnych i obrzędach, w tym art. 3 i 16 | **Pomocniczy tekst skonsolidowany, nie oficjalny publikator.** Korzystać łącznie z urzędowym źródłem Ministerstwa i sprawdzić, czy po wskazanej dacie nie ogłoszono kolejnych zmian. | [Tekst skonsolidowany w Garant](https://constitution.garant.ru/act/right/171640/) |
+| Regulations on Religious Affairs – rozporządzenie Rady Państwa ChRL nr 686, rewizja z 2017 r., obowiązuje od 2018-02-01 | Chińska Republika Ludowa / State Administration for Religious Affairs; oficjalny przekład angielski | Pokazuje chińskie ramy administracyjne dotyczące wspólnot, miejsc aktywności religijnej, organizowania praktyk i nadzoru nad sprawami religijnymi | **Źródło urzędowe i porównawcze.** Przekład angielski; nie jest polskim prawem ani neutralnym opracowaniem akademickim. Zakres regulacji i model administracyjny istotnie różnią się od polskiego. | [Oficjalny tekst angielski SARA](https://www.sara.gov.cn/static/content/xxgk/flfg/2018-10-08/1306305917129588736.html) |
+| 宗教事务条例 – chiński tekst Regulations on Religious Affairs | Chińska Republika Ludowa / Rada Państwa, opublikowany w China Government Network; język chiński | Umożliwia porównanie oryginalnego brzmienia chińskich przepisów o wolności przekonań i zarządzaniu działalnością religijną z przekładem angielskim | **Źródło pierwotne w języku oryginału.** Przy analizie prawnej należy uwzględnić oficjalne brzmienie chińskie i właściwe akty wykonawcze. | [Oryginalny tekst chiński](https://app.www.gov.cn/govdata/gov/201709/07/411212/article.html) |
+| Regulations of Shanghai Municipality on Religious Affairs | Szanghaj, ChRL / portal władz miejskich; angielski przekład; rewizja z 2018 r. | Pokazuje lokalne zasady dotyczące miejsc aktywności religijnej, rejestracji, organizacji praktyk i kompetencji organów administracyjnych | **Źródło urzędowe, lecz lokalne.** Dotyczy Szanghaju, a nie całych Chin ani Polski. Nie należy uogólniać przepisów lokalnych na inne prowincje. | [Oficjalny tekst władz Szanghaju](https://english.shanghai.gov.cn/en-LocalRules/20240909/6b1da44149d64c949c3a7041e977f4e4.html) |
+
+### Wyniki sprawdzenia pozostałych platform
+
+- **Instagram:** nie znaleziono publicznego, bezpośredniego materiału o wystarczająco potwierdzonej wartości dydaktycznej i autorstwie.
+- **Pinterest:** nie znaleziono odpowiedniej planszy lub publicznej kolekcji, której autorstwo i rzetelność można byłoby ocenić.
+- **VKontakte:** nie znaleziono bezpośredniego materiału o potwierdzonym pochodzeniu i adekwatności; nie dodano ogólnej strony wyszukiwania.
+- **Dailymotion, Vimeo, Rutube i YouTube:** znaleziono i dodano konkretne strony materiałów wskazane w tabelach. Dostępność odtwarzania może zależeć od regionu, konta lub ustawień platformy.
+
+### Zasady interpretacji i korzystania
+
+1. Nagranie obrzędu lub modlitwy jest przede wszystkim dokumentacją praktyki albo świadectwem uczestników. Nie staje się przez to automatycznie wykładem akademickim ani źródłem prawa.
+2. Wykład konfesyjny, np. o liturgii prawosławnej lub chrześcijańskiej, należy oznaczać nazwą tradycji i wyznania; nie uogólniać jego twierdzeń na wszystkie religie.
+3. Źródła prawne Rosji i Chin służą porównaniu systemów. Nie mogą być przedstawiane jako przepisy obowiązujące w Polsce.
+4. Brak potwierdzenia napisów oznacza, że nie należy zakładać dostępności tłumaczenia. Warto sprawdzić ustawienia napisów bezpośrednio w odtwarzaczu.
+5. Linkowanie nie stanowi zgody na pobieranie, kopiowanie, publiczne odtwarzanie ani ponowną publikację materiału. Należy respektować prawa autorskie, licencje i regulaminy platform.
