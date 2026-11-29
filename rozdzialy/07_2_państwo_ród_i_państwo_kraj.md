@@ -693,3 +693,14 @@ W tym modelu, Państwo-Ród i Państwo-Kraj nie są konkurentami, lecz **partner
 *„Poznacie prawdę, a prawda was wyzwoli." (J 8,32)*
 
 *„Oto ja i dziecię, które dał mi Bóg." (Hbr 2,13)*
+
+
+---
+
+## 11.1 PRZEDSTAWICIEL RODU WOBEC PAŃSTWA-KRAJU
+
+Ród może ustanowić przedstawiciela do rozmów z administracją, organizacjami i innymi wspólnotami. W relacjach z państwem-Krajem zakres jego działania wynika jednak z przepisów prawa, właściwej reprezentacji oraz pełnomocnictwa lub umocowania organizacyjnego.
+
+Wewnętrzna struktura Rodu i nazwy funkcji pozostają częścią modelu rodowego. Nie zastępują konstytucyjnych instytucji państwa, nie tworzą automatycznie osobowości prawnej, statusu organu ani mandatu parlamentarnego. Dokumenty kierowane do urzędów powinny jasno określać, czy osoba działa we własnym imieniu, jako pełnomocnik, członek organu osoby prawnej czy przedstawiciel społeczny.
+
+**Zob. także:** [Mandat rodowy i reprezentacja wspólnoty](08_8_1_mandat_rodowy_i_reprezentacja_wspolnoty.md).
