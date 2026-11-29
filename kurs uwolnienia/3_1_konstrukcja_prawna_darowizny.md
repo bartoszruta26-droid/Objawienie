@@ -1596,3 +1596,59 @@ Uczestnik potrafi rozpoznać umowę darowizny, ustalić jej strony i przedmiot, 
 ---
 
 > **Uwaga metodyczna i prawna:** materiał ma charakter edukacyjny. Nie zastępuje indywidualnej porady prawnej, notarialnej, podatkowej ani księgowej. W szczególności należy każdorazowo zbadać zdolność i umocowanie stron, tytuł prawny do przedmiotu, wymaganą formę, statut obdarowanej organizacji, treść polecenia oraz przepisy szczególne. Kwalifikacja cywilnoprawna darowizny nie przesądza sama przez się o jej skutkach podatkowych.
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia:** 2026-11-29. Poniższe pozycje dobrano do zagadnień omawianych w rozdziale: definicji darowizny, nieodpłatności, stron umowy, przyjęcia, formy, wykonania, polecenia, odwołania oraz odróżniania darowizny od innych czynności. Materiały zagraniczne służą porównaniu konstrukcji prawnych i nie opisują prawa obowiązującego w Polsce.
+
+### A. Polska – prawo i materiały instytucjonalne
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Kodeks cywilny – tekst jednolity, Dz.U. 2026 poz. 795 | ELI / Dziennik Ustaw, Polska | Źródło pierwotne dla art. 888–902 KC: definicji darowizny, formy, wykonania, polecenia, odwołania i odpowiedzialności stron. | **Podstawowe źródło prawne.** Tekst jednolity ogłoszono 17 czerwca 2026 r.; wskazany w ELI stan prawny obejmuje 19 maja 2026 r. Przed konkretną czynnością trzeba sprawdzić późniejsze nowelizacje i przepisy szczególne. | [ELI – Dz.U. 2026 poz. 795](https://eli.gov.pl/eli/DU/2026/795/ogl) |
+| Wykłady notariuszy w szkołach ponadpodstawowych – projekt „Notariusz w szkole” | Krajowa Rada Notarialna, Polska | Materiał edukacyjny wymienia umowę darowizny i jej odwołanie wśród zagadnień omawianych przez notariuszy. | **Źródło instytucjonalne i metodyczne.** Artykuł z 30 maja 2023 r. opisuje projekt edukacyjny, a nie stanowi wykładni prawa ani wzoru umowy. | [Krajowa Rada Notarialna](https://krn.org.pl/aktualnosci/wyklady-notariuszy-w-szkolach-ponadpodstawowych) |
+| Informacje podstawowe o podatku od spadków i darowizn | Ministerstwo Finansów, podatki.gov.pl, Polska | Uzupełnia rozdział o odrębność cywilnoprawnej konstrukcji darowizny i podatkowych skutków nabycia. | **Źródło urzędowe dotyczące podatków.** Nie zastępuje KC i nie rozstrzyga samodzielnie o ważności umowy. Strona zaktualizowana 15 grudnia 2025 r. | [Ministerstwo Finansów – podatek od spadków i darowizn](https://podatki.gov.pl/podatki-osobiste/sd/informacje-podstawowe) |
+
+### B. Porównanie zagranicznych konstrukcji prawnych
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Bürgerliches Gesetzbuch, § 516 – Begriff der Schenkung | Gesetze im Internet / Federalne Ministerstwo Sprawiedliwości, Niemcy | Definicja przysporzenia jako darowizny, jeżeli strony uzgodniły jego nieodpłatność. | **Oficjalny tekst niemieckiego BGB.** Dobry punkt porównania z art. 888 KC; język niemiecki, bez potwierdzonego polskiego tłumaczenia. | [BGB § 516](https://www.gesetze-im-internet.de/bgb/__516.html) |
+| Bürgerliches Gesetzbuch, § 518 – Form des Schenkungsversprechens | Gesetze im Internet / Federalne Ministerstwo Sprawiedliwości, Niemcy | Wymóg notarialnego poświadczenia przyrzeczenia darowizny i uzdrowienie braku formy przez wykonanie świadczenia. | **Oficjalny tekst niemiecki.** Przydatny do porównania z art. 890 KC; nie należy przenosić niemieckich wymogów na czynności podlegające prawu polskiemu. | [BGB § 518](https://www.gesetze-im-internet.de/bgb/__518.html) |
+| Bürgerliches Gesetzbuch, § 530 – Widerruf der Schenkung | Gesetze im Internet / Federalne Ministerstwo Sprawiedliwości, Niemcy | Przesłanka odwołania darowizny z powodu rażącej niewdzięczności. | **Oficjalny tekst niemiecki.** Użyteczny do porównania przesłanek i konstrukcji odwołania; język niemiecki. | [BGB § 530](https://www.gesetze-im-internet.de/bgb/__530.html) |
+| Code civil – Chapitre IV: Des donations entre vifs, art. 931–966 | Légifrance / Republika Francuska, Francja | Forma darowizn między żyjącymi, przyjęcie darowizny i dalsze reguły dotyczące darowizn. | **Oficjalny francuski tekst prawny**, wersja wskazana przez serwis jako obowiązująca 28 listopada 2026 r. Art. 931 przewiduje formę notarialną; art. 932 reguluje wyraźne przyjęcie. Język francuski. | [Légifrance – donations entre vifs](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006136550/) |
+| Civil Code of the People's Republic of China (2020), Chapter XI – Gift Contracts, arts. 657–666 | NPC – tłumaczenie udostępnione przez Trans-Lex, Chiny | Definicja umowy darowizny, akceptacja, odwołanie przed przeniesieniem prawa, wyjątki dla darowizn poświadczonych notarialnie lub służących interesowi publicznemu oraz darowizna z obowiązkiem. | **Wartościowy materiał porównawczy.** Strona wyraźnie wskazuje, że angielskie tłumaczenie pochodzi od NPC i ma charakter referencyjny. Nie jest polskim źródłem prawa; przed analizą konkretnej sprawy należy sprawdzić tekst chiński i aktualne przepisy. | [Trans-Lex – Civil Code of the PRC](https://www.trans-lex.org/601705) |
+| Civil Code of the Russian Federation, Part II, Chapter 32 – Donation, arts. 572–578 | Rospatent / Federacja Rosyjska | Definicja umowy darowizny, przyrzeczenie darowizny, przyjęcie, forma i odwołanie. Art. 574 przewiduje także przypadki darowizny ustnej połączonej z przekazaniem przedmiotu. | **Oficjalnie udostępnione tłumaczenie angielskie rosyjskiego kodeksu**, którego wskazany tekst obejmuje zmiany do 21 kwietnia 2025 r. To materiał porównawczy o ograniczonej aktualności; nie należy z niego wyprowadzać obowiązków w Polsce ani zakładać, że odzwierciedla wszystkie zmiany rosyjskie po tej dacie. | [Rospatent – Civil Code of the Russian Federation (PDF)](https://rospatent.gov.ru/content/uploadfiles/1/Civil%20Code%20of%20the%20RussianFederation_current%20wording%2021-04-2025.pdf) |
+
+### C. Materiały audiowizualne
+
+#### YouTube – materiały polskojęzyczne
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Umowa darowizny, a dożywocie | YouTube / radca prawny Anna Klisz, Polska; publikacja 9 października 2024 r. | Porównuje darowiznę z umową dożywocia, co odpowiada części rozdziału poświęconej odróżnianiu darowizny od innych konstrukcji. | **Materiał ekspercki twórcy wykonującego zawód radcy prawnego.** Przydatny do rozpoznawania różnic, ale nie zastępuje analizy całego reżimu darowizny. Dostępności napisów nie potwierdzono. | [YouTube – Umowa darowizny, a dożywocie](https://www.youtube.com/watch?v=VcLlhbDDFVQ) |
+| #darowizna wg polskiego prawa – kodeks cywilny | YouTube / „Nieruchomości bez ściemy, czyli pogadanki Anki”, Polska; publikacja 8 stycznia 2024 r. | Wprowadzenie do darowizny na gruncie polskiego prawa cywilnego, przydatne jako materiał powtórzeniowy. | **Materiał twórcy, nie źródło urzędowe.** Kwalifikacji autora nie potwierdzono niezależnie; wszystkie twierdzenia prawne należy sprawdzić w aktualnym KC. Napisów nie zweryfikowano. | [YouTube – darowizna według polskiego prawa](https://www.youtube.com/watch?v=qUmBSvZWxWU) |
+
+#### Rutube – praktyka rosyjska
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Как оформить договор дарения? (Jak sporządzić umowę darowizny?) | Rutube / Коллегия адвокатов БОНУС, Federacja Rosyjska; publikacja 31 marca 2025 r. | Omawia przygotowanie dokumentów i rejestrację darowizny, w tym nieruchomości i pojazdów. | **Materiał praktyczny kancelarii prawnej, nie źródło pierwotne.** Dotyczy rosyjskiego prawa i praktyki; nie wolno stosować go jako instrukcji dla czynności podlegających prawu polskiemu. Napisy i tłumaczenie nie zostały potwierdzone; materiał poprzedza wskazaną w rozdziale datę stanu prawnego. | [Rutube – Как оформить договор дарения?](https://rutube.ru/video/0cb02275057a084fddaa7fc073216168/) |
+
+#### Bilibili – analiza orzecznictwa chińskiego
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| 法院年度案例：赠与合同纠纷实务拆解 (Roczne przykłady sądowe – praktyczna analiza sporów o umowę darowizny) | Bilibili / 瀚林课堂, Chiny; publikacja 15 kwietnia 2026 r. | Analiza kategorii sporów o umowy darowizny na tle chińskich spraw sądowych z 2025 r., w tym odwołania darowizny i ustalania przynależności majątku. | **Niezależny materiał edukacyjny, nie nagranie sądu ani źródło prawa.** Użyteczny do poznania praktyki i porównania z chińskim kodeksem cywilnym. Język chiński; polskich napisów ani tłumaczenia nie potwierdzono. | [Bilibili – 赠与合同纠纷实务拆解](https://www.bilibili.com/video/BV1JTDQBTE5g/) |
+
+### D. Wyniki sprawdzenia pozostałych platform
+
+- **Dailymotion:** nie znaleziono bezpośredniej, dostatecznie wiarygodnej i tematycznie precyzyjnej strony materiału o konstrukcji umowy darowizny.
+- **Vimeo:** nie potwierdzono odpowiedniego publicznego materiału.
+- **Instagram:** nie potwierdzono publicznego, bezpośredniego nagrania o wartości dydaktycznej wystarczającej do włączenia.
+- **Pinterest:** nie znaleziono zweryfikowanej planszy lub kolekcji, która wnosiłaby istotną wartość merytoryczną.
+- **VKontakte / VK Video:** nie potwierdzono odpowiedniego publicznego nagrania o możliwym do zweryfikowania autorstwie i treści.
+
+**Ocena dostępności i praw:** strony materiałów były publicznie indeksowane w dniu sprawdzenia. Nie potwierdzono polskich napisów dla nagrań obcojęzycznych; brak potwierdzenia napisów nie oznacza, że platforma nie udostępnia ich w odtwarzaczu. Samo zamieszczenie odnośnika nie daje prawa do pobierania, kopiowania, publicznego odtwarzania poza warunkami platformy ani ponownego publikowania materiału. Należy respektować prawa autorskie i regulaminy serwisów.
