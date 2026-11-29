@@ -503,6 +503,175 @@ miłość Boża jednoczy te wymiary i nie pozwala używać żadnego z nich do ma
 **Kan. 892.** Zasada wspólna obu Ksiąg brzmi: nie nazywać dobra złem z powodu podobieństwa, nie nazywać zła dobrem dla uniknięcia odpowiedzialności, nie utożsamiać człowieka z jego czynem i nie odrywać sprawiedliwości od miłości.
 
 
+# TYTUŁ XVI — SIEDEM CNÓT KARDYNALNYCH I TEOLOGICZNYCH: ICH SPEKTRUM, WZAJEMNE POWIĄZANIA I RELACJE Z WADAMI GŁÓWNYMI
+
+## Rozdział I — Dwie klasy cnót, jeden porządek dobra
+
+**Kan. 893.** Niniejszy Tytuł rozwija naukę o cnotach jako odrębny system pojęciowy. Siedem wad głównych opisanych w poprzednich Tytułach nie jest tym samym co siedem cnót tradycji chrześcijańskiej. Wady wskazują na nieuporządkowane skłonności, które mogą rodzić dalsze zło; cnoty opisują trwałe dyspozycje uzdalniające człowieka do rozpoznawania i wybierania dobra. Nie należy budować jednego katalogu przez proste odwrócenie nazw drugiego.
+
+**Kan. 894.** W klasycznym ujęciu wyróżnia się cztery cnoty kardynalne:
+1° roztropność (*prudentia*);
+2° sprawiedliwość (*iustitia*);
+3° męstwo (*fortitudo*);
+4° umiarkowanie (*temperantia*).
+Nazywa się je kardynalnymi, ponieważ pełnią rolę zasadniczych osi uporządkowanego działania moralnego i pomagają integrować inne cnoty.
+
+**Kan. 895.** Trzy cnoty teologalne, zwane również boskimi, to:
+1° wiara (*fides*);
+2° nadzieja (*spes*);
+3° miłość (*caritas*).
+Nazywa się je teologalnymi, ponieważ odnoszą człowieka bezpośrednio do Boga jako źródła, przedmiotu i celu życia nadprzyrodzonego. W teologii chrześcijańskiej nie sprowadzają się do samej sprawności psychicznej, pozytywnego nastawienia ani ludzkiej samodyscypliny.
+
+**Kan. 896.** Liczba siedem wynika z połączenia dwóch odmiennych, lecz współdziałających klasyfikacji: czterech cnót kardynalnych i trzech cnót teologalnych. Nie oznacza to, że każda cnota ma jedną odpowiadającą jej wadę ani że siedem cnót wyczerpuje całą naukę o cnotach. W tradycji chrześcijańskiej występują również cnoty pokrewne, szczegółowe, nabyte i wlane, a ich nazewnictwo oraz systematyzacja mogą różnić się między szkołami teologicznymi.
+
+**Kan. 897.** Cnota nie jest pojedynczym gestem ani pozorem zewnętrznym. Jest względnie trwałą dyspozycją, która kształtuje sposób poznawania, wybierania i wykonywania dobra. Jej dojrzałość ujawnia się w prawdzie intencji, godziwości środków, odpowiedniej mierze, szacunku dla osoby oraz wytrwałości w działaniu.
+
+## Rozdział II — Cztery cnoty kardynalne
+
+### Roztropność — prawdziwe rozeznanie i mądry wybór
+
+**Kan. 898.** Roztropność jest cnotą rozumu praktycznego, dzięki której człowiek rozpoznaje dobro możliwe do urzeczywistnienia w konkretnej sytuacji, rozważa właściwe środki i wydaje sąd prowadzący do odpowiedzialnego działania. Nie jest lękliwością, przebiegłością ani umiejętnością osiągania własnej korzyści za wszelką cenę.
+
+**Kan. 899.** Spektrum roztropności obejmuje: uważne poznawanie faktów; słuchanie osób zainteresowanych; przewidywanie następstw; odróżnianie pewności od przypuszczenia; konsultowanie się z kompetentnymi osobami; uwzględnianie prawa i okoliczności; wybór czasu i sposobu działania; gotowość korekty decyzji po uzyskaniu nowych danych. Roztropność może wymagać szybkiej decyzji, cierpliwego oczekiwania, stanowczej odmowy albo zasięgnięcia pomocy.
+
+**Kan. 900.** Roztropność nie jest tchórzostwem, oportunizmem, manipulacją, nadmierną ostrożnością ani usprawiedliwianiem bezczynności. Jej pozorem staje się kalkulacja, która zna prawdę, lecz wybiera kłamstwo dla korzyści; przewidywanie, które służy wyłącznie unikaniu odpowiedzialności; lub rozwaga, która bez końca odwleka konieczną ochronę człowieka.
+
+**Kan. 901.** Roztropność współdziała ze wszystkimi pozostałymi cnotami: rozpoznaje, jak sprawiedliwie oddać należne dobro, jak odważnie chronić zagrożonych, jak zachować miarę oraz jak w konkretnym życiu urzeczywistniać wiarę, nadzieję i miłość. Bez niej dobre zamiary mogą prowadzić do nieodpowiedzialnych skutków; bez pozostałych cnót może zostać zredukowana do sprawnego wyrachowania.
+
+### Sprawiedliwość — oddawanie każdemu tego, co należne
+
+**Kan. 902.** Sprawiedliwość jest trwałą wolą oddawania każdej osobie i wspólnocie tego, co im się należy. Obejmuje uznanie godności, praw, zobowiązań, uczciwych umów, odpowiedzialności, proporcjonalności oraz obowiązku naprawienia wyrządzonej szkody.
+
+**Kan. 903.** Spektrum sprawiedliwości obejmuje uczciwość w relacjach rodzinnych i zawodowych; rzetelne wynagradzanie pracy; poszanowanie własności i praw innych osób; sprawiedliwe rozdzielanie obowiązków; prawdziwe przedstawianie faktów; ochronę osób słabszych; bezstronność procedur; dotrzymywanie zobowiązań; naprawianie szkód oraz sprzeciw wobec nadużycia władzy.
+
+**Kan. 904.** Sprawiedliwość nie jest surowością dla samej surowości, odwetem, upokorzeniem, bezwzględnością ani mechanicznym stosowaniem reguły bez zbadania faktów. Nie jest również pobłażaniem, które odbiera pokrzywdzonemu ochronę. Miłosierdzie nie znosi prawdy o krzywdzie, a odpowiedzialność nie odbiera sprawcy godności osoby.
+
+**Kan. 905.** Sprawiedliwość pozostaje w ścisłej relacji z miłością: miłość nie może żądać od pokrzywdzonego rezygnacji z należnych praw, a sprawiedliwość nie powinna przekształcać się w pogardę. Właściwe rozstrzygnięcie dąży do ochrony, przywrócenia należnego dobra, proporcjonalnej odpowiedzialności i — jeśli jest to możliwe oraz bezpieczne — naprawy relacji.
+
+### Męstwo — wytrwałość w dobru wobec trudności
+
+**Kan. 906.** Męstwo jest cnotą, która umacnia człowieka w dążeniu do dobra mimo trudności, zagrożeń, cierpienia, presji lub lęku. Obejmuje odwagę rozpoczęcia działania, wytrwałość w jego prowadzeniu oraz zdolność znoszenia przeciwności w sposób rozumny i proporcjonalny.
+
+**Kan. 907.** Spektrum męstwa obejmuje odwagę cywilną; obronę osoby zagrożonej; świadectwo prawdy; wytrwałość w leczeniu i rehabilitacji; cierpliwe wykonywanie obowiązków; stawianie granic; przyznanie się do błędu; proszenie o pomoc; rezygnację z niebezpiecznego działania, gdy wymaga tego ochrona życia; a także gotowość poniesienia uzasadnionego kosztu za uczciwe postępowanie.
+
+**Kan. 908.** Męstwo nie jest brawurą, agresją, pogardą dla ryzyka, niezdolnością do odczuwania lęku ani przymuszaniem innych do poświęcenia. Nie wymaga narażania życia dla demonstracji odwagi. Rozpoznanie granic własnych sił, przyjęcie pomocy i wycofanie się z sytuacji beznadziejnie niebezpiecznej mogą być aktami roztropnego męstwa.
+
+**Kan. 909.** Męstwo porządkuje energię, stanowczość i sprzeciw. Wobec gniewu pomaga nie przechodzić od słusznego oburzenia do zemsty; wobec acedii pomaga wytrwać w dobru, lecz nie nakazuje ignorować choroby, niepełnosprawności ani potrzeby odpoczynku; wobec pychy chroni odwagę przed przemianą w dominację.
+
+### Umiarkowanie — wolność i właściwa miara
+
+**Kan. 910.** Umiarkowanie jest cnotą porządkującą pragnienia i przyjemności, zwłaszcza związane z dobrami zmysłowymi, tak aby służyły dobru całej osoby. Nie oznacza odrzucenia ciała, radości, smaku, odpoczynku ani przyjemności. Oznacza wolność, dzięki której człowiek nie staje się niewolnikiem impulsu.
+
+**Kan. 911.** Spektrum umiarkowania obejmuje rozsądną miarę w jedzeniu i piciu; odpowiedzialne korzystanie z dóbr; panowanie nad impulsem bez pogardy dla ciała; troskę o zdrowie; szacunek dla seksualności i granic; zdolność odroczenia gratyfikacji; wybór odpoczynku zamiast wyniszczającego nadmiaru pracy; oraz korzystanie z przyjemności bez krzywdzenia siebie i innych.
+
+**Kan. 912.** Umiarkowanie nie jest ascezą narzuconą przemocą, pogardą dla potrzeb biologicznych, restrykcyjną kontrolą ciała ani obowiązkiem jednakowego stylu życia. Nie wolno używać go do zawstydzania osób chorych, osób z zaburzeniami odżywiania, osób z niepełnosprawnościami ani osób, których potrzeby zdrowotne wymagają szczególnego sposobu odżywiania lub odpoczynku.
+
+**Kan. 913.** Umiarkowanie pozostaje w relacji z nieumiarkowaniem, nieczystością i chciwością, lecz nie ogranicza się do ich przeciwieństwa. Wspiera również roztropność, sprawiedliwość, męstwo i cnoty teologalne, ponieważ pomaga używać dóbr w sposób wolny, odpowiedzialny i ukierunkowany na miłość.
+
+## Rozdział III — Trzy cnoty teologalne
+
+### Wiara — zaufanie i wierność prawdzie objawionej
+
+**Kan. 914.** Wiara jest cnotą teologalną, przez którą człowiek przyjmuje prawdę Boga i odpowiada na nią zaufaniem oraz wiernością. W tradycji chrześcijańskiej jej źródłem nie jest sama siła przekonania, lecz łaska; rozum, sumienie, świadectwo i wspólnota pomagają ją rozpoznawać i przeżywać.
+
+**Kan. 915.** Spektrum wiary obejmuje słuchanie, poznawanie i rozważanie treści wiary; zaufanie Bogu; modlitwę; wierność sumieniu uformowanemu w prawdzie; uczciwe stawianie pytań; pokorne uznanie granic własnego poznania; oraz zgodność wyznawanych przekonań z postępowaniem. Pytanie, wątpliwość lub poszukiwanie zrozumienia nie są automatycznie odrzuceniem wiary.
+
+**Kan. 916.** Wiara nie jest łatwowiernością, przesądem, kultem osoby, bezkrytycznym posłuszeństwem człowiekowi ani zgodą na fałsz. Żaden autorytet religijny nie może wymagać kłamstwa, przemocy, ukrywania przestępstwa ani porzucenia należnej ochrony. Wierność Bogu nie usprawiedliwia manipulacji sumieniem.
+
+**Kan. 917.** Wiara współdziała z roztropnością, która bada fakty i rozpoznaje właściwe działanie; ze sprawiedliwością, która chroni prawdę i prawa; oraz z miłością, która sprawdza autentyczność świadectwa przez dobro, szacunek i odpowiedzialność.
+
+### Nadzieja — ufne ukierunkowanie ku dobru
+
+**Kan. 918.** Nadzieja jest cnotą teologalną, przez którą człowiek oczekuje od Boga dobra ostatecznego i ufa Jego pomocy w drodze ku temu dobru. Nie jest gwarancją spełnienia każdego ziemskiego planu ani przekonaniem, że trudności znikną bez działania.
+
+**Kan. 919.** Spektrum nadziei obejmuje wytrwałość w cierpieniu; podejmowanie leczenia i rehabilitacji; szukanie pomocy; zdolność rozpoczynania od nowa; cierpliwość wobec procesu przemiany; dostrzeganie realnych możliwości; wspieranie innych; oraz działanie na rzecz dobra, nawet gdy wynik pozostaje niepewny.
+
+**Kan. 920.** Nadzieja nie jest zaprzeczaniem faktom, wymuszonym optymizmem, obietnicą pewnego sukcesu, biernością ani odkładaniem koniecznej pomocy. Nie wolno nakazywać choremu, pokrzywdzonemu lub osobie w kryzysie, aby zastąpiła profesjonalną pomoc samym pozytywnym nastawieniem. Nadzieja może współistnieć z żalem, lękiem, płaczem i świadomością trudności.
+
+**Kan. 921.** Nadzieja przeciwdziała rozpaczy, ale nie unieważnia ostrożności wobec fałszywych obietnic. Wspiera męstwo, lecz nie nakazuje brawury; wspiera wytrwałość, lecz nie zakazuje odpoczynku; prowadzi ku przyszłości, lecz nie usprawiedliwia zaniedbania teraźniejszych obowiązków.
+
+### Miłość — caritas jako forma i cel życia cnót
+
+**Kan. 922.** Miłość (*caritas*) jest cnotą teologalną, przez którą człowiek miłuje Boga ponad wszystko ze względu na Niego samego, a bliźniego ze względu na Boga. W porządku chrześcijańskim jest ona zasadą jednoczącą życie cnót i nadającą im właściwy kierunek. Nie jest wyłącznie uczuciem, sympatią ani zgodą na każde żądanie drugiej osoby.
+
+**Kan. 923.** Spektrum miłości obejmuje dobroczynność; troskę o życie i zdrowie; prawdomówność; cierpliwość; gościnność; solidarność; przebaczenie wolne od przymusu; szacunek dla granic; uczciwe napomnienie; ochronę słabszych; sprawiedliwe wynagradzanie; opiekę nad rodziną; oraz gotowość do naprawy wyrządzonej szkody.
+
+**Kan. 924.** Miłość nie jest pobłażaniem dla przemocy, współudziałem w oszustwie, rezygnacją z praw pokrzywdzonego, wymuszaniem pojednania ani obowiązkiem utrzymywania niebezpiecznej relacji. Miłość do bliźniego nie wyklucza stanowczej odmowy, zgłoszenia krzywdy, ustanowienia dystansu ani skorzystania z ochrony prawnej.
+
+**Kan. 925.** Miłość porządkuje pozostałe cnoty: sprawiedliwość bez miłości może stwardnieć w odwet; roztropność bez miłości może stać się wyrachowaniem; męstwo bez miłości może przejść w przemoc; umiarkowanie bez miłości może stać się pogardą dla ciała; wiara bez miłości może zostać użyta do dominacji; nadzieja bez miłości może ignorować cierpienie drugiego.
+
+## Rozdział IV — Spektrum cnót: dojrzałość, niedojrzałość i pozór cnoty
+
+**Kan. 926.** Spektrum cnoty należy rozumieć jako drogę wzrostu, a nie skalę wartości człowieka. Można odróżnić: zalążkowe rozpoznanie dobra; świadomy zamiar; ćwiczenie dobrego działania; utrwalanie dyspozycji; dojrzałe działanie w trudnych okolicznościach; oraz mądre przekazywanie dobra innym. Niedoskonałość w praktykowaniu cnoty nie oznacza automatycznie wady ani winy.
+
+**Kan. 927.** Cnota może być obecna w stopniu niedoskonałym, rozwijać się nierównomiernie i wymagać wsparcia. Człowiek może być odważny w jednej dziedzinie, a lękliwy w innej; sprawiedliwy w pracy, a niedostatecznie uważny w relacjach rodzinnych; roztropny w finansach, a impulsywny w sporze. Nie wolno na podstawie pojedynczej słabości przekreślać całej osoby ani całej jej drogi.
+
+**Kan. 928.** Pozór cnoty pojawia się wtedy, gdy zewnętrzna forma dobra zostaje odłączona od prawdy i miłości. Roztropność może być nazywana rozwagą, choć służy unikaniu odpowiedzialności; sprawiedliwość — bezstronnością, choć ignoruje krzywdę; męstwo — siłą, choć służy przemocy; umiarkowanie — czystością, choć staje się pogardą dla ciała; wiara — posłuszeństwem, choć wymusza kłamstwo; nadzieja — optymizmem, choć neguje realne zagrożenie; miłość — zgodą, choć pozwala na nadużycie.
+
+**Kan. 929.** Oceniając cnotę, należy pytać nie tylko o deklarowaną intencję, lecz także o przedmiot czynu, wybrane środki, skutki, poszanowanie wolności, prawdę, proporcjonalność i gotowość do korekty. Dobre nazwanie działania nie czyni go dobrym, jeżeli jego rzeczywista treść jest krzywdząca.
+
+**Kan. 930.** Cnoty nie są narzędziami do klasyfikowania ludzi na lepszych i gorszych. Służą formacji wolności, odpowiedzialności i zdolności do dobra. Ich nauczanie powinno prowadzić do zachęty, praktyki i mądrego wsparcia, a nie do wywyższania siebie, zawstydzania innych lub ustanawiania arbitralnej hierarchii godności.
+
+## Rozdział V — Relacje siedmiu cnót z siedmioma wadami głównymi
+
+**Kan. 931.** Relacja między cnotami a wadami głównymi jest wielokierunkowa, a nie mechanicznie jeden do jednego. Każda cnota może pomagać przeciwdziałać kilku wadom, a każda wada może wymagać współdziałania kilku cnót. Jedna i ta sama cnota może także zostać wypaczona w pozór, który przypomina wadę lub ją podsyca.
+
+**Kan. 932.** Dla celów dydaktycznych przyjmuje się następującą mapę relacji, która wskazuje szczególnie ważne związki, lecz nie wyczerpuje wszystkich możliwych powiązań:
+
+| Wada główna | Cnoty szczególnie pomocne | Inne dobra wymagające ochrony |
+|---|---|---|
+| Pycha | Pokora prawdy; roztropność; sprawiedliwość; miłość | Godność, zdrowa duma, wdzięczność, odpowiedzialne przywództwo |
+| Gniew | Męstwo; umiarkowanie; roztropność; miłość | Stanowczość, obrona granic, oburzenie wobec niesprawiedliwości |
+| Acedia | Nadzieja; męstwo; roztropność; miłość | Odpoczynek, regeneracja, zdrowie, realistyczne granice sił |
+| Chciwość | Sprawiedliwość; umiarkowanie; miłość; roztropność | Gospodarność, własność, uczciwy zysk, zabezpieczenie rodziny |
+| Nieumiarkowanie | Umiarkowanie; roztropność; męstwo | Smak, koneserstwo, gościnność, przyjemność i troska o ciało |
+| Nieczystość | Umiarkowanie; sprawiedliwość; roztropność; miłość | Higiena, fizjologia, godność ciała, intymność, wzajemna zgoda |
+| Zazdrość | Miłość; sprawiedliwość; nadzieja; wiara | Podziw, współradość, inspiracja, zdrowa ambicja i uznanie cudzych zasług |
+
+**Kan. 933.** Pokora jest ważną cnotą pokrewną i tradycyjnie uznawaną za lekarstwo na pychę, lecz nie należy przedstawiać jej jako jednej z czterech cnót kardynalnych ani trzech teologalnych. Podobnie cierpliwość, łagodność, hojność, czystość, pracowitość, wdzięczność i życzliwość są istotnymi cnotami lub dyspozycjami, lecz nie zastępują właściwego rozróżnienia siedmiu cnót wymienionych w kanonach 894–895.
+
+**Kan. 934.** Wobec pychy roztropność pomaga uznać prawdę o sobie, sprawiedliwość — uznać równą godność innych, męstwo — przyjąć korektę bez ucieczki w agresję, a miłość — używać talentu i urzędu dla dobra. Pokora prawdy nie wymaga samoponiżenia ani rezygnacji z uzasadnionych praw.
+
+**Kan. 935.** Wobec gniewu męstwo umożliwia obronę dobra, umiarkowanie porządkuje ekspresję emocji, roztropność wybiera proporcjonalne środki, a sprawiedliwość odróżnia ochronę od odwetu. Celem nie jest uciszenie słusznego sprzeciwu, lecz skierowanie go ku ochronie i naprawie.
+
+**Kan. 936.** Wobec acedii nadzieja otwiera perspektywę dobra, męstwo wspiera wytrwałość, roztropność rozpoznaje realne możliwości, a miłość przypomina o odpowiedzialności za siebie i bliźnich. Nie wolno jednak nazywać acedią ograniczeń wynikających z choroby, niepełnosprawności, przemęczenia, żałoby lub kryzysu.
+
+**Kan. 937.** Wobec chciwości sprawiedliwość chroni należne prawa innych, umiarkowanie porządkuje przywiązanie do dóbr, miłość otwiera na dobro wspólne, a roztropność pozwala odpowiedzialnie zarządzać majątkiem. Nie oznacza to potępienia własności, oszczędzania, przedsiębiorczości ani zabezpieczenia rodziny.
+
+**Kan. 938.** Wobec nieumiarkowania umiarkowanie wspiera wolność wobec przyjemności, roztropność uwzględnia zdrowie i okoliczności, a męstwo pomaga w zmianie nawyków. Celem nie jest wyeliminowanie radości, lecz zachowanie takiej miary, która służy życiu.
+
+**Kan. 939.** Wobec nieczystości umiarkowanie porządkuje pragnienia, sprawiedliwość uznaje prawa i granice drugiej osoby, roztropność uwzględnia konsekwencje, a miłość strzeże osoby przed użyciem. Nie wolno utożsamiać cnoty czystości z brakiem higieny, negowaniem fizjologii, wstydem wobec ciała lub przymusem.
+
+**Kan. 940.** Wobec zazdrości miłość uczy życzyć dobra drugiemu, sprawiedliwość uznaje jego zasługi i prawa, nadzieja pozwala dostrzec własną drogę dobra, a wiara zakorzenia wartość człowieka w relacji z Bogiem, nie w porównywaniu osiągnięć. Podziw, inspiracja i zdrowa ambicja pozostają dobrami.
+
+## Rozdział VI — Zasady formacji i praktyki cnót
+
+**Kan. 941.** Rozwój cnót powinien rozpoczynać się od prawdziwego rozpoznania dobra, a następnie obejmować małe, powtarzalne akty, ocenę skutków, przyjmowanie korekty i utrwalanie dobrych nawyków. Nie wolno wymagać natychmiastowej doskonałości ani mierzyć wartości człowieka tempem jego przemiany.
+
+**Kan. 942.** Praktyka roztropności może obejmować codzienne odróżnianie faktu od interpretacji, zapisanie możliwych skutków decyzji i konsultację z kompetentną osobą. Praktyka sprawiedliwości — dotrzymanie zobowiązania, oddanie należności i naprawienie konkretnej szkody. Praktyka męstwa — wykonanie słusznego działania mimo uzasadnionego lęku, z zachowaniem bezpieczeństwa. Praktyka umiarkowania — świadomy wybór miary, która służy zdrowiu i wolności.
+
+**Kan. 943.** Praktyka wiary może obejmować modlitwę, poznawanie treści wiary i uczciwe badanie pytań. Praktyka nadziei — wyznaczenie realnego kroku ku dobru i przyjęcie pomocy. Praktyka miłości — konkretne działanie na rzecz dobra drugiej osoby, z poszanowaniem jej wolności, granic i praw.
+
+**Kan. 944.** Ćwiczenia cnót powinny być dostosowane do wieku, stanu zdrowia, niepełnosprawności, możliwości poznawczych, sytuacji rodzinnej i zasobów człowieka. Wymaganie moralne nie może zakładać możliwości, których dana osoba obiektywnie nie posiada. Wsparcie medyczne, psychologiczne, pedagogiczne, społeczne i duchowe może być potrzebnym elementem formacji.
+
+**Kan. 945.** Rodzina i wspólnota rozwijają cnoty przede wszystkim przez przykład, sprawiedliwe reguły, bezpieczne relacje, odpowiedzialne powierzanie zadań, uznanie wysiłku i naprawianie błędów. Nie wolno wykorzystywać języka cnót do wymuszania posłuszeństwa, świadczeń, milczenia ani rezygnacji z praw.
+
+**Kan. 946.** Wychowanie do cnót ma prowadzić do wolności zdolnej wybierać dobro, a nie do zewnętrznego podporządkowania. Dojrzałość obejmuje zarówno zdolność powiedzenia „tak” dobru, jak i stanowczego „nie” krzywdzie, kłamstwu, przemocy oraz nadużyciu.
+
+## Rozdział VII — Synteza systemu cnót i wad
+
+**Kan. 947.** System rozeznania niniejszej Księgi składa się z trzech odrębnych, współpracujących porządków:
+1° katalogu siedmiu wad głównych — opisującego typowe źródła nieuporządkowania;
+2° katalogu siedmiu cnót kardynalnych i teologalnych — opisującego zasadnicze dyspozycje ku dobru;
+3° spektrum cnót pokrewnych, naturalnych dóbr i potrzeb — opisującego konkretne formy godziwego życia, które mogą być błędnie uznawane za wady.
+
+**Kan. 948.** Żadna cnota nie jest prostym przeciwieństwem jednej wady. Roztropność, sprawiedliwość, męstwo i umiarkowanie współdziałają w życiu moralnym; wiara, nadzieja i miłość ukierunkowują je ku Bogu. Pokora, cierpliwość, hojność, czystość, pracowitość, wdzięczność i życzliwość rozwijają tę drogę w konkretnych postawach.
+
+**Kan. 949.** W ocenie człowieka należy odróżnić brak doskonałości od świadomego wyboru zła, trudność od odmowy dobra, emocję od czynu, potrzebę od nadużycia, a niedojrzałość od utrwalonej wady. Wątpliwość wymaga poznania faktów i wysłuchania osoby, nie pochopnego oskarżenia.
+
+**Kan. 950.** Ostatecznym sprawdzianem dojrzałości cnót nie jest deklarowana wyższość moralna, lecz wzrost prawdy, wolności, sprawiedliwości, odpowiedzialności, ochrony życia i miłości. Cnota służy dobru osoby i wspólnoty; nigdy nie daje prawa do pogardy, przemocy ani zawłaszczenia sumienia drugiego człowieka.
+
+
 ## ZAKOŃCZENIE — O DOBRU, KTÓRE NIE JEST GRZECHEM
 
 Nie każda siła jest pychą. Nie każda złość jest winą. Nie każda cisza jest obojętnością. Nie każdy odpoczynek jest zaniedbaniem. Nie każda przyjemność jest nadużyciem. Nie każdy majątek jest chciwością. Nie każde piękno jest próżnością. Nie każda troska o ciało jest nieczystością. Nie każdy podziw jest zazdrością.
