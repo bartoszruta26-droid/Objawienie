@@ -376,3 +376,21 @@ Każda władza która zapomina o tej zasadzie, traci legitymację do sprawowania
 **📂 Identyfikator rozdziału:** 06_2_wladza_panstwowa  
 **⚖️ Podstawa prawna:** Prawo Boskie, Naturalne, Rodowe, Osobowe i Międzynarodowe  
 **✍️ Autor:** antyL3gion987 z upoważnienia Boga i Natury
+
+
+---
+
+## 6.2.4 PRZEDSTAWICIELSTWO OBYWATELSKIE A ORGAN WŁADZY PUBLICZNEJ
+
+Władza publiczna działa na podstawie i w granicach prawa. Wspólnotowa misja, obywatelskie ślubowanie lub nazwa funkcji nie tworzą samodzielnie organu państwa ani kompetencji ustawowej.
+
+Dla zachowania przejrzystości należy rozróżnić:
+1. przedstawiciela obywatelskiego lub rzecznika inicjatywy społecznej;
+2. pełnomocnika organizacji działającego na podstawie umocowania;
+3. osobę pełniącą funkcję w jednostce sektora finansów publicznych;
+4. piastuna organu państwowego ustanowionego w trybie ustawowym;
+5. posła lub senatora wykonującego mandat uzyskany w trybie konstytucyjnym.
+
+Przedstawiciel społeczny może przekazywać postulaty, składać petycje, przygotowywać projekty, prowadzić konsultacje i reprezentować organizację w granicach umocowania. Nie może z samego tytułu wydawać wiążących poleceń organom państwa, korzystać z immunitetu ani wykonywać kompetencji zastrzeżonych ustawą.
+
+**Zob. także:** [Mandat obywatelski a konstytucyjny status przedstawiciela](08_8_2_mandat_obywatelski_a_konstytucyjny_status_przedstawiciela.md).
