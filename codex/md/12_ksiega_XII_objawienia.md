@@ -963,6 +963,64 @@ Porządkuj, aby nikt nie został pominięty. Przygotowuj, aby dobro mogło się 
 
 ---
 
+
+# TYTUŁ XX — POWIĄZANIE KSIĘGI XII Z KSIĘGĄ XCIX: SPEKTRUM CNÓT I ROZEZNAWANIA
+
+## Rozdział I — Dwie księgi, jedna droga
+
+**Zasada redakcyjna.** Księga XII przedstawia nadrzędną teologiczną i duchową architekturę spektrum prawdy, piękna i sprawiedliwości spełnianych w miłości Bożej. Księga XCIX rozwija praktyczną naukę rozeznawania, pokazując, jak odróżniać rzeczywiste wady od dóbr, które bywają z nimi mylone. Księgi są komplementarne: XII określa horyzont i cel, XCIX dostarcza szczegółowych rozróżnień i narzędzi oceny czynu.
+
+**Kan. 880.** Księgę XCIX należy czytać jako rozwinięcie praktyczne Tytułów I, III, IV, VIII, IX i X niniejszej Księgi, zwłaszcza nauki o godności człowieka, próbie uczynku, rozeznaniu bez potępienia oraz odpowiedzialności za rzeczywistą krzywdę.
+
+**Kan. 881.** Księga XII pozostaje dla Księgi XCIX ramą interpretacyjną: żadnego rozróżnienia między cnotą a wadą nie wolno odrywać od prawdy o czynie, piękna dobra, sprawiedliwego traktowania osób i miłości, która chroni godność człowieka.
+
+**Kan. 882.** Księga XCIX nie zmienia ani nie zastępuje katalogów cnót, Darów Ducha Świętego, charyzmatów, błogosławieństw, wymiarów uświęcenia i sposobów miłości przedstawionych w Księdze XII. Siedem wad głównych oraz ich pozorne lub rzeczywiste odpowiedniki stanowią odrębny porządek analizy moralnej.
+
+## Rozdział II — Wspólna mapa rozeznania
+
+**Kan. 883.** Każde rozeznanie opisane w Księdze XCIX należy przeprowadzać w trzech nierozdzielnych wymiarach spektrum:
+1° **prawda** — ustalenie, co rzeczywiście się wydarzyło, jaki był czyn, zamiar, kontekst i skutek;
+2° **piękno** — rozpoznanie dobra, harmonii, właściwej miary, troski i godziwego celu, bez utożsamiania piękna z samym wyglądem;
+3° **sprawiedliwość** — oddanie każdemu należnej godności, ochrony, wolności i naprawy szkody;
+a wszystkie trzy wymiary mają być spełniane w miłości, która nie pozwala ani usprawiedliwiać krzywdy, ani wymyślać winy.
+
+**Kan. 884.** W świetle tej mapy:
+1° duma może wyrażać prawdę o godności i dobru, a pycha zniekształca prawdę o sobie i bliźnim;
+2° stanowczość może chronić sprawiedliwość, a gniew wadliwy może przejść w odwet i krzywdę;
+3° odpoczynek może służyć pięknu harmonii życia, a acedia może oznaczać zaniedbanie rozpoznanego dobra;
+4° gospodarność może służyć sprawiedliwemu zarządzaniu dobrami, a chciwość podporządkowuje osoby korzyści;
+5° koneserstwo może rozwijać wdzięczność za dobro stworzone, a nieumiarkowanie może odebrać wolność i właściwą miarę;
+6° higiena może być uczynkiem troski o ciało, a moralnej oceny relacji nie wolno opierać na fizjologii ani samym wyglądzie;
+7° podziw może prowadzić do współradości i uznania dobra, a zazdrość może prowadzić do umniejszania i sabotowania bliźniego.
+
+**Kan. 885.** Powyższe zestawienie jest mapą interpretacyjną, nie mechanicznym testem. Nie rozstrzyga automatycznie o winie, nie zastępuje ustalenia faktów i nie stanowi nowego katalogu dogmatycznego.
+
+## Rozdział III — Siedem stopni jednego aktu jako metoda praktyczna
+
+**Kan. 886.** Siedem stopni opisanych w Tytule III niniejszej Księgi może służyć jako praktyczna sekwencja działania podczas rozeznawania i naprawy:
+1° *ordo* — uporządkować fakty, pojęcia i granice; oddzielić osobę od czynu oraz dobro od jego wypaczenia;
+2° *dispositio* — przygotować bezpieczne warunki rozmowy, wysłuchania i ochrony osób zależnych;
+3° *completio* — dopełnić rozeznanie przez sprawdzenie skutków, obowiązków, praw i dostępnych środków naprawy;
+4° *benedictio* — mówić prawdę bez upokorzenia i uznać niezbywalną godność każdej osoby;
+5° *sanctificatio* — skierować ciało, pracę, relacje i dobra ku życiu, zdrowiu i odpowiedzialności;
+6° *resurrectio* — podjąć realną drogę odbudowy, leczenia, restytucji i powrotu do dobra, o ile jest to bezpieczne;
+7° *caritas* — objąć całe działanie miłością, która szanuje wolność, nie wymusza pojednania i nie porzuca pokrzywdzonego.
+
+**Kan. 887.** Siedem stopni nie jest procedurą wymuszającą kontakt, przebaczenie ani pojednanie. W sytuacji przemocy lub zagrożenia pierwszeństwo ma bezpieczeństwo, pomoc specjalistyczna i właściwe zgłoszenie.
+
+## Rozdział IV — Odesłania szczegółowe
+
+**Kan. 888.** Przy analizie godności, dumy i pychy należy łącznie uwzględniać Tytuł I i Tytuł IX Księgi XCIX oraz Tytuł I i Tytuł IV Księgi XII.
+
+**Kan. 889.** Przy analizie stanowczości, gniewu, odpoczynku, gospodarności, koneserstwa, higieny i podziwu należy korzystać z odpowiednich Tytułów III–VIII Księgi XCIX, a następnie poddać wnioski próbie uczynku z Tytułu VIII oraz rozeznaniu z Tytułu IX Księgi XII.
+
+**Kan. 890.** Przy ocenie szkody, winy, naprawy i ochrony sumienia należy łącznie stosować Tytuły I, VIII, IX i X Księgi XII oraz Tytuły I, X, XI i XIV Księgi XCIX.
+
+**Kan. 891.** Jeżeli powstaje pozorna sprzeczność między językiem objawienia, miłosierdzia i zniesienia potępienia w Księdze XII a językiem wad, odpowiedzialności i naprawy w Księdze XCIX, należy odróżnić godność osoby od moralnej oceny czynu. Pierwszeństwo miłosierdzia oznacza, że osoba nie zostaje utożsamiona z krzywdą ani pozbawiona drogi powrotu; nie oznacza zaś, że krzywda przestaje być krzywdą lub że znika obowiązek jej zatrzymania i naprawienia.
+
+**Kan. 892.** Obie Księgi należy stosować łącznie: Księga XII wskazuje cel i zasadę jedności, Księga XCIX chroni przed błędnym rozpoznaniem dobra jako zła oraz przed usprawiedliwianiem rzeczywistego zła pozorem dobra.
+
+
 ## UWAGI REDAKCYJNE I ZASTRZEŻENIE
 
 1. Niniejsza redakcja porządkuje Księgę XII jako wewnętrzny projekt teologiczno-normatywny Kościoła Domowego. Nie jest oficjalnym dokumentem Kościoła katolickiego ani źródłem powszechnie obowiązującego prawa.
