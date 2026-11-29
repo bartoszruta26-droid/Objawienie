@@ -279,3 +279,14 @@ Dziecko posiada wszystkie prawa osobiste plus dodatkową ochronę:
 **📜 Data:** 20 maja 2026 r. | **Identyfikator:** antyL3gion987 | **Wersja:** 1.0
 
 **Pieczęć:** *„Godność Osobista – Dar Boga – Obowiązek Człowieka"*
+
+
+---
+
+## IV.11 MANDAT SPOŁECZNY A GODNOŚĆ I WOLNOŚĆ OSOBY
+
+Osoba przyjmująca społeczną funkcję przedstawicielską zachowuje własną godność, wolność sumienia i prawo do odmowy. Jednocześnie reprezentant nie może podporządkowywać sobie sumienia, danych, majątku, wypowiedzi ani decyzji osób, które powierzyły mu określone zadanie.
+
+Każda osoba ma prawo wiedzieć, czy jest reprezentowana, przez kogo, na jakiej podstawie i w jakim zakresie. Ma też prawo zakwestionować przekroczenie umocowania oraz korzystać z ochrony prawnej.
+
+**Zob. także:** [Mandat obywatelski a konstytucyjny status przedstawiciela](08_8_2_mandat_obywatelski_a_konstytucyjny_status_przedstawiciela.md).
