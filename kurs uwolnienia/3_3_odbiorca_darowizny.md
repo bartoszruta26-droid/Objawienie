@@ -1426,7 +1426,7 @@ Odpowiedzialne finansowanie działalności religijnej nie ogranicza wolności ws
 
 1. Elektroniczny Dziennik Ustaw i Elektroniczna Baza Aktów Prawnych – ELI: https://eli.gov.pl/
 2. Ministerstwo Spraw Wewnętrznych i Administracji – Rejestr kościołów i innych związków wyznaniowych: https://www.gov.pl/web/mswia/rejestr-kosciolow-i-innych-zwiazkow-wyznaniowych
-3. Ministerstwo Spraw Wewnętrznych i Administracji – Kościoły i inne związki wyznaniowe, których stosunki z państwem są uregulowane ustawami partykularnymi: https://www.gov.pl/web/mswia/koscioly-i-inne-zwiazki-wyznaniowe-ktorych-stosunki-z-panstwem-sa-uregulowane-ustawami-party
+3. Ministerstwo Spraw Wewnętrznych i Administracji – Kościoły i inne związki wyznaniowe, których stosunki z państwem są uregulowane ustawami partykularnymi: https://www.gov.pl/web/mswia/koscioly-i-inne-zwiazki-wyznaniowe-ktorych-stosunki-z-panstwem-sa-uregulowane-ustawami-partykularnymi
 4. Portal Rejestrów Sądowych – wyszukiwarka KRS: https://prs.ms.gov.pl/krs/
 5. Internetowy System Aktów Prawnych i oficjalne teksty Dziennika Ustaw.
 
