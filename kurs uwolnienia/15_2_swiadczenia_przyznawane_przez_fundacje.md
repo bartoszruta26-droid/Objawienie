@@ -2262,3 +2262,80 @@ Fundacja powinna udzielać pomocy w sposób, który łączy współczucie z odpo
 Rozdział opracowano na podstawie spisu treści kursu uwolnienia oraz stanu prawnego weryfikowanego na 26 listopada 2026 r. Szczególnej kontroli przed wdrożeniem wymagają: aktualne brzmienie statutu fundacji, umowy finansowania, kwalifikacja podatkowa świadczeń, podstawa przetwarzania danych o zdrowiu oraz przepisy przejściowe nowelizacji.
 
 **Zakres wykonania:** wszystkie dziesięć punktów konspektu 15.2 zostało rozwiniętych. Szczegółowa systematyka prawna darowizny, zapomogi, stypendium, refundacji, wynagrodzenia, diety, zwrotu utraconego zarobku i świadczeń wolontariackich pozostaje przedmiotem rozdziału 15.3.
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-30.**
+
+Materiały dobrano do zagadnień rozdziału: regulaminu programu pomocy, kryteriów kwalifikacji, oceny sytuacji rodzinnej i materialnej, potrzeb opiekuńczych, dokumentowania wniosków, bezstronnego podejmowania decyzji, wypłat, monitorowania wykorzystania środków oraz ochrony danych beneficjentów. Oceniano zgodność tematyczną, status i kompetencje wydawcy, aktualność, wartość dydaktyczną i dostępność. Liczba wyświetleń nie była kryterium wiarygodności.
+
+Materiały zagraniczne służą porównaniu modeli i praktyk. Nie stanowią źródeł prawa polskiego. W szczególności rosyjskie nagrania dotyczą konkursowego finansowania projektów rosyjskich organizacji pozarządowych, a nie indywidualnych świadczeń polskiej fundacji; materiały francuskie pokazują odrębne systemy pomocy; amerykańskie i chińskie źródła odnoszą się do własnych jurysdykcji.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| RODO i ochrona danych osobowych – jak zacząć? | YouTube; portal ngo.pl; 16.06.2021; Polska | Wprowadzenie do podstaw przetwarzania danych w NGO, analizy ryzyka, rejestru czynności przetwarzania i przesłanek legalizujących. Przydatne przy projektowaniu formularza wniosku, obiegu dokumentów i dostępu do danych beneficjenta. | Materiał edukacyjny portalu branżowego dla organizacji pozarządowych. Dobry punkt startowy, lecz nagranie pochodzi z 2021 r.; należy je zestawiać z aktualnym RODO i stanowiskami UODO. Język polski; dostępności napisów nie potwierdzono. | [Otwórz nagranie](https://www.youtube.com/watch?v=2D_yYxlKtxE) |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Tuto inFO Action sociale | Dailymotion; FEETS FO; Francja; materiał opublikowany około 2023 r. | Przedstawia francuski system pomocy materialnej dla pracowników służb publicznych: rolę pracownika socjalnego, rozpoznanie sytuacji w miejscu zamieszkania, analizę dochodów i stałych kosztów oraz przekazywanie zanonimizowanych spraw do komisji pomocy. | Wysoka przydatność praktyczna dla rozdziałów o proporcjonalnej ocenie potrzeb, poufności i anonimizacji materiału dla komisji. Strona udostępnia francuską transkrypcję. Jest to francuski model pomocy pracowniczej, a nie procedura polskiej fundacji; polskiego tłumaczenia nie potwierdzono. | [Otwórz nagranie i transkrypcję](https://www.dailymotion.com/video/x8rpc9m) |
+| Précarité énergétique : dans la Loire, le Secours populaire face à une demande qui augmente | Dailymotion; TL7 – Télévision Loire 7; Francja; 2026 | Reportaż pokazuje komisję pomocy finansowej Secours populaire, która analizuje szczególnie trudne sytuacje gospodarstw domowych, gdy inne formy wsparcia nie wystarczyły. | Przydatny przykład praktyki organizacji pomocowej i ograniczeń zasobów wobec rosnącej liczby wniosków. Na stronie dostępna jest transkrypcja francuska. Materiał regionalny, nie opisuje kompletnego regulaminu ani polskich zasad prawnych; polskich napisów nie potwierdzono. | [Otwórz nagranie i transkrypcję](https://www.dailymotion.com/video/xb8d632) |
+
+#### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Заполняем разделы «Организация-заявитель», «Руководитель», «Команда» | RUTUBE; Фонд президентских грантов; 26.02.2026; Federacja Rosyjska | Omawia dane o organizacji składającej wniosek, jej dochodach i wydatkach, liczbie beneficjentów, doświadczeniu, osobach odpowiedzialnych i kwalifikacjach zespołu. | Wartościowy, aktualny materiał instytucjonalny o dokumentowaniu zdolności organizacji i weryfikacji informacji. Dotyczy rosyjskiego konkursu grantowego dla NGO, nie przyznawania pomocy osobom fizycznym w Polsce. Język rosyjski; napisów ani polskiego tłumaczenia nie potwierdzono. | [Otwórz nagranie](https://rutube.ru/video/5c3f409f9885bac0c5c4efde966ac520/) |
+| Как переложить социальный проект в заявку. Заполняем разделы «О проекте», «Календарный план» | RUTUBE; Фонд президентских грантов; 19.02.2026; Federacja Rosyjska | Pokazuje określanie grup docelowych, opisywanie problemu, uzasadnianie znaczenia społecznego, formułowanie celów i rezultatów oraz planowanie działań. | Dobra wartość dydaktyczna przy konstruowaniu kryteriów i sprawdzaniu związku między potrzebą, celem i planowanym wsparciem. Jest to procedura rosyjskiego konkursu dla projektów NGO, nie polska podstawa prawna świadczeń. Język rosyjski; napisów nie potwierdzono. | [Otwórz nagranie](https://rutube.ru/video/004a21ab3d24302c720e78cd27a1d75d/) |
+| Как переложить социальный проект в заявку. Заполняем раздел «Бюджет» | RUTUBE; Фонд президентских грантов; 15.09.2026; Federacja Rosyjska | Ponad trzygodzinny webinar omawia kryteria oceny projektu, konstrukcję budżetu, kategorie kosztów, współfinansowanie i uzasadnianie wydatków. | Przydatny do nauki powiązania kosztorysu z celem programu, kontrolą wydatków i dokumentowaniem środków. Przykład dotyczy rosyjskiego finansowania projektowego, a nie wypłat zapomóg polskim beneficjentom. Język rosyjski; napisów ani tłumaczenia nie potwierdzono. | [Otwórz nagranie](https://rutube.ru/video/9c709de8b10e956bf87736b80bfcbdd9/) |
+| Как подготовиться к сдаче аналитического отчета | RUTUBE; Фонд президентских грантов; 31.03.2026; Federacja Rosyjska | Wyjaśnia strukturę raportu, dokumenty potwierdzające, opis rezultatów, liczbę i typy beneficjentów, wkład własny oraz ocenę jakościową i ilościową projektu. | Przydatny do części rozdziału o kontroli wykorzystania pomocy, sprawozdawczości i archiwizacji dowodów. Dotyczy rozliczania rosyjskiego grantu dla NGO; nie należy przenosić rosyjskich formularzy ani terminów do polskiego programu. Język rosyjski; napisów nie potwierdzono. | [Otwórz nagranie](https://rutube.ru/video/9487219af4e9f34e766e66e8c4ab1be7/) |
+
+**Wyniki pozostałych wyszukiwań platformowych:** Vimeo, Instagram, Pinterest i VKontakte sprawdzono oddzielnie z hasłami polskimi, angielskimi i rosyjskimi; nie znaleziono bezpośrednich materiałów o dostatecznej zgodności tematycznej i możliwym do zweryfikowania autorstwie. Dodatkowo sprawdzono Bilibili po chińsku: wyniki obejmowały treści użytkowników lub materiał oznaczony jako wygenerowany przez AI, bez wystarczającej weryfikacji autorstwa i rzetelności; nie włączono ich. Nie znaleziono wiarygodnego chińskojęzycznego filmu instruktażowego, dlatego wykorzystano poniżej źródła pierwotne i urzędowe w języku chińskim.
+
+### Źródła prawne, urzędowe i instytucjonalne
+
+#### Polska i Unia Europejska
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Ustawa o fundacjach – tekst jednolity i nowelizacja z 2026 r. | ELI; Sejm RP; Polska | Podstawa do sprawdzania celu fundacji, granic statutu, organizacji zarządu i legalności programu pomocy. Tekst jednolity z 2023 r. należy czytać łącznie z nowelizacją z 23.01.2026 r., Dz. U. 2026 poz. 316. | Źródło pierwotne i urzędowe. Nowelizacja obowiązuje od 27.03.2026 r.; sama karta nowelizacji nie zastępuje tekstu ustawy. | [Tekst jednolity Dz. U. 2023 poz. 166](https://eli.gov.pl/api/acts/DU/2023/166/text.html) · [Nowelizacja Dz. U. 2026 poz. 316](https://eli.gov.pl/eli/DU/2026/316/ogl) |
+| Problemem nie są przepisy RODO, ale stosowanie ich w praktyce | Urząd Ochrony Danych Osobowych; 20.05.2025; Polska | UODO zwraca uwagę, że także niewielkie NGO mogą przetwarzać dane szczególnych kategorii, w tym dane zdrowotne, i powinny stosować podejście oparte na analizie ryzyka. | Źródło regulatora, bezpośrednio związane z dokumentacją beneficjentów i oceną ryzyka. Jest to komunikat i omówienie praktyki, a nie indywidualna interpretacja dla konkretnego programu. | [Otwórz materiał UODO](https://uodo.gov.pl/pl/138/3694) |
+| Ogólne rozporządzenie o ochronie danych (RODO), 2016/679 | EUR-Lex; Unia Europejska | Źródło pierwotne dla zasad minimalizacji, ograniczenia celu, podstaw przetwarzania, danych szczególnych kategorii, bezpieczeństwa i okresu przechowywania. | Akt prawny bezpośrednio obowiązujący w Polsce i pozostałych państwach UE. W rozdziale należy odróżniać podstawę z art. 6 od dodatkowego warunku z art. 9 przy danych o zdrowiu. | [Tekst polski w EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/pol) |
+
+#### Stany Zjednoczone – porównanie zasad przyznawania grantów osobom fizycznym
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Grants to individuals | Internal Revenue Service (IRS); USA | Omawia warunki podatkowe grantów dla osób fizycznych, w tym wymóg obiektywnego i niedyskryminacyjnego wyboru oraz zatwierdzonej procedury w określonych kategoriach grantów. | Pierwotne źródło federalnego organu podatkowego. Zakres jest węższy niż ogólna pomoc kryzysowa: strona dotyczy m.in. grantów na podróż, naukę i podobne cele w reżimie IRC § 4945. Nie wolno przenosić tych warunków jako polskich zasad podatkowych. | [Otwórz wytyczne IRS](https://www.irs.gov/charities-non-profits/private-foundations/grants-to-individuals) |
+| Selection of grantees on an objective and nondiscriminatory basis | Internal Revenue Service (IRS); USA | Wyjaśnia powiązanie grupy uprawnionych, kryteriów wyboru i konfliktu interesów z celem grantowania. | Przydatne porównawczo przy budowaniu jawnych kryteriów i wyłączaniu osób mających prywatny interes w rozstrzygnięciu. Dotyczy amerykańskich fundacji prywatnych i ich obowiązków podatkowych. | [Otwórz kryteria IRS](https://www.irs.gov/charities-non-profits/private-foundations/private-foundations-selection-of-grantees-on-an-objective-and-nondiscriminatory-basis) |
+| Supervision of grants | Internal Revenue Service (IRS); USA | Omawia raportowanie postępów, reakcję na brak rozliczenia, dokumentowanie danych wykorzystanych do oceny wnioskodawcy, kwoty i celu grantu oraz czynności kontrolnych. | Wysoka przydatność do części o monitorowaniu i dokumentacji. Wymogi strony dotyczą amerykańskiej procedury zatwierdzania grantów dla osób fizycznych; nie są polskimi terminami ani obowiązkami. | [Otwórz wytyczne IRS](https://www.irs.gov/charities-non-profits/private-foundations/advance-approval-of-private-foundation-grants-supervision-of-grants) |
+
+#### Anglia i Walia – porównanie ładu grantowego
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Making grants to charities and other organisations | Charity Commission; 03.06.2026; Anglia i Walia | Aktualne wytyczne dotyczą priorytetów finansowania, adekwatnej ilości danych we wniosku, oceny ryzyka, due diligence, konfliktów interesów, delegowania decyzji i monitorowania grantów. | Wysoka wartość instytucjonalna i aktualność. Ważne ograniczenie: przewodnik dotyczy grantów dla organizacji i innych podmiotów, nie świadczeń przyznawanych osobom fizycznym. Może służyć wyłącznie jako porównawcza lista zasad zarządczych. | [Otwórz wytyczne Charity Commission](https://www.gov.uk/guidance/making-grants-to-charities-and-other-organisations) |
+
+#### Federacja Rosyjska – porównanie konkursowego finansowania NGO
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Положение о первом конкурсе на предоставление грантов Президента Российской Федерации на развитие гражданского общества в 2026 году | Oficjalny portal Фонд президентских грантов; Federacja Rosyjska; zatwierdzone 17.06.2025 | Dokument określa zasady rosyjskiego konkursu grantowego dla niekomercyjnych organizacji pozarządowych, w tym warunki udziału, wniosek i ocenę projektu. | Źródło pierwotne konkursu. Przydatne do porównania jawnych procedur konkursowych i kryteriów oceny projektów, ale nie reguluje przyznawania pomocy indywidualnym beneficjentom przez polską fundację. Język rosyjski; polskiego tłumaczenia nie potwierdzono. | [Otwórz regulamin konkursu 2026](https://xn--80afcdbalict6afooklqi5o.xn--p1ai/public/api/v1/file/get-document?filename=6c767869-1cd4-4a6c-8b69-205a240bb36f.pdf) |
+
+#### Chińska Republika Ludowa – porównanie prawa dobroczynności i ochrony informacji
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| 中华人民共和国慈善法 – ustawa o działalności dobroczynnej | Ministerstwo Spraw Obywatelskich Tybetańskiego Regionu Autonomicznego; tekst znowelizowany 29.12.2023 r.; ChRL | Obejmuje zarządzanie organizacją dobroczynną, zakaz uprzywilejowania osób powiązanych, zasadę publicznego, równego i sprawiedliwego wyboru beneficjentów, możliwość umowy z beneficjentem oraz poszanowanie jego prywatności. | Źródło pierwotne w oficjalnym serwisie administracji ChRL. Język chiński; nie potwierdzono urzędowego tłumaczenia polskiego lub angielskiego. Przepisy obowiązują w ChRL, nie w Polsce. | [Otwórz tekst ustawy](https://mzt.xizang.gov.cn/xxgk/zcfg/202403/t20240321_408478.html) |
+| 慈善组织信息公开办法 – zasady ujawniania informacji przez organizacje dobroczynne, zarządzenie Ministerstwa Spraw Obywatelskich nr 81 | Fujian Provincial Department of Civil Affairs, publikacja tekstu Ministerstwa Spraw Obywatelskich; ChRL; obowiązuje od 01.01.2026 r. | Art. 18 wymaga poinformowania beneficjenta o standardach finansowania, procedurze i zasadach pracy; art. 21 zakazuje ujawniania prywatności beneficjentów oraz danych, których publikacji nie zaakceptowali. Źródło pomaga porównać przejrzystość programu z poufnością danych. | Aktualny akt wykonawczy opublikowany w oficjalnym serwisie administracji. Szczególnie przydatny do rozróżnienia informacji, które powinny być jawne dla beneficjenta, od danych, których nie wolno publikować. Język chiński; brak potwierdzonego polskiego tłumaczenia. | [Otwórz zarządzenie nr 81](https://mzt.fj.gov.cn/mgj/flfg/202511/t20251104_7029987.htm) |
+| 中华人民共和国个人信息保护法 – ustawa o ochronie informacji osobowych | Ministerstwo Przemysłu i Technologii Informacyjnych ChRL; 2021; ChRL | Art. 6 wymaga określonego i uzasadnionego celu oraz ograniczenia zbierania danych do minimum koniecznego; dalsze przepisy regulują m.in. informowanie osób i okres przechowywania. | Źródło pierwotne w oficjalnym serwisie ministerstwa. Przydatne do porównania zasad minimalizacji danych, lecz nie zastępuje RODO ani polskiej ustawy o ochronie danych osobowych. Język chiński; nie potwierdzono polskiego tłumaczenia. | [Otwórz tekst ustawy](https://www.miit.gov.cn/zwgk/zcwj/flfg/art/2022/art_04a0f1fb5df244e39688fd5372623a8d.html) |
+
+**Ograniczenia weryfikacji:** dla nagrania YouTube oraz rosyjskich nagrań RUTUBE nie potwierdzono dostępności napisów ani transkrypcji. Dailymotion udostępnia transkrypcję francuską dla obu wskazanych nagrań. Nie znaleziono materiału wideo z Chin o dostatecznie zweryfikowanym autorstwie i wartości dydaktycznej; zamiast niepewnego nagrania dodano trzy źródła pierwotne w języku chińskim. Linki prowadzą do publicznych stron materiałów i nie oznaczają zgody na ich pobieranie, kopiowanie ani ponowne publikowanie.
