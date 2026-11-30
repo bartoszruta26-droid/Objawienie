@@ -1913,3 +1913,88 @@ Stan odniesienia prawnego i programowego: **26 listopada 2026 r.**
 Przed wykorzystaniem rozdziału w konkretnej sprawie należy sprawdzić aktualne brzmienie ustaw, rozporządzeń, uchwał lokalnych, regulaminów, dokumentacji konkursowej i umów finansujących. Szczególną uwagę należy zwrócić na zmiany dotyczące usług opiekuńczych obowiązujące od sierpnia 2026 r. oraz warunki programów Funduszu Solidarnościowego na 2027 r.
 
 Rozdział ma charakter edukacyjny i organizacyjny. Nie zastępuje indywidualnej porady prawnej, podatkowej, księgowej ani oceny medycznej.
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-11-30.** Materiały dobrano pod kątem zgodności z zagadnieniami rozdziału: finansowaniem opieki, środkami pomocniczymi i wyposażeniem, dostępnością transportu, zastępstwem opiekuna, pomocą interwencyjną oraz wsparciem rodziny. Oceniono pochodzenie, kompetencje lub status wydawcy, aktualność, wartość dydaktyczną i dostępność. Liczba odsłon nie była kryterium wiarygodności.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Respite Care for Family Caregivers | YouTube; Area Agency on Aging of North Central Texas; webinar z 25.05.2025, współfinansowany przez Texas Health and Human Services Commission | Przedstawia organizowanie czasowego zastępstwa opiekuna, koordynację wsparcia i praktyczne rozwiązania dla opiekunów rodzinnych. Wśród prelegentów są dyrektorka regionalnej agencji ds. starzenia się, przedstawicielka Alzheimer's Association i specjalistka ds. świadczeń. | Dobra wartość dydaktyczna i wiarygodny regionalny wydawca publiczny. Język angielski; dostępności napisów nie potwierdzono. Przykład dotyczy Teksasu, a nie polskich uprawnień ani zasad finansowania. | [Otwórz nagranie](https://www.youtube.com/watch?v=luWZBx3V0Tc) |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Rester chez soi : comment adapter mon logement ? | Dailymotion; Planet.fr; 06.02.2025 | Rozmowa z ergoterapeutką Laurène Trouvé i care managerką Virginie Copin o ocenie ryzyka w mieszkaniu, dostosowaniu schodów i łazienki, teleopiece, pomocy zewnętrznej oraz uruchamianiu wsparcia finansowego. | Przydatny materiał praktyczny; strona udostępnia francuską transkrypcję. Język francuski, polskiego tłumaczenia nie potwierdzono. Przedstawione rozwiązania i nazwy instrumentów, w tym MaPrimeAdapt' i MDPH, dotyczą Francji i nie stanowią wskazówek prawnych dla Polski. | [Otwórz nagranie i transkrypcję](https://www.dailymotion.com/video/x9dm1ns) |
+| Aidants de personnes âgées : en quête de solutions – émission 3 (version sous-titrée) | Dailymotion; konto 7minutes.tv; program informacyjny Service public de l’autonomie | Krótki przegląd pomocy w codziennym funkcjonowaniu, wsparcia opiekunów, adaptacji mieszkania, profilaktyki utraty samodzielności, wyboru placówki i pomocy finansowej. | Materiał opublikowany w listopadzie 2026 r.; opis wskazuje udział ekspertów, w tym przedstawicieli Caisse nationale de solidarité pour l’autonomie, oraz świadectw osób korzystających ze wsparcia. Język francuski. Tytuł oznacza wersję z napisami, lecz ich języka nie udało się osobno potwierdzić. System francuski – wyłącznie porównawczo. | [Otwórz nagranie](https://www.dailymotion.com/video/xbxkugy) |
+
+#### Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Travel Training from Myride2 | Vimeo; AgeWays / Area Agency on Aging 1-B | Pokazuje trening korzystania z autobusów i transportu publicznego przez osoby starsze i osoby z niepełnosprawnościami w aglomeracji Detroit i południowo-wschodnim Michigan. | Praktyczny materiał o przygotowaniu pasażera, samodzielności i dostępności przejazdu. Język angielski; napisów nie potwierdzono. Opisuje lokalny model transportowy USA, nie polskie zasady transportu sanitarnego ani finansowania przejazdów. | [Otwórz nagranie](https://vimeo.com/637193307) |
+| TRB Webinar: Transportation in an Aging Society—The Future is Now | Vimeo; The National Academies / Transportation Research Board; webinar z 23.02.2022 | Omawia inicjatywy i rozwiązania zwiększające mobilność oraz bezpieczeństwo transportowe osób starszych; przydatny do projektowania organizacji przejazdów i oceny barier. | Źródło instytucjonalne o wysokiej wartości porównawczej. Język angielski; dostępności napisów nie potwierdzono. Materiał z USA, z 2022 r.; nie zastępuje aktualnych polskich przepisów i lokalnych standardów przewozu. | [Otwórz nagranie](https://vimeo.com/751800532) |
+| Emergency Preparedness for all | Vimeo; ATLA i organizacje pozarządowe współpracujące z Alaska Division of Public Health, Governor’s Council on Disabilities and Special Education oraz Anchorage Municipality | Materiał o dostępności przygotowania na sytuacje nagłe dla osób z niepełnosprawnościami; uzupełnia część o pomocy interwencyjnej, komunikacji i planowaniu bezpieczeństwa. | Wydawca podaje, że nagranie jest udźwiękowione, opatrzone napisami i tłumaczone na amerykański język migowy (ASL). Dobra dostępność dydaktyczna. Jurysdykcja Alaska, USA; rozwiązania organizacyjne mają charakter porównawczy. | [Otwórz nagranie](https://vimeo.com/89664822) |
+
+#### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Социальное обслуживание на дому | RUTUBE; webinar projektu Про Паллиатив, przygotowany przez organizację związaną z Благотворительный фонд помощи хосписам «Вера» | Omawia rodzaje usług społecznych świadczonych w domu, różnice regionalne, indywidualną программу предоставления социальных услуг (ИППСУ), kryteria bezpłatnego wsparcia oraz postępowanie w razie odmowy świadczenia. | Webinar trwa 52 minuty. Prowadząca Anna Povalikhina jest przedstawiona jako starsza radczyni prawna fundacji „Вера”; strona wydawcy podaje zakres i plan nagrania. Język rosyjski; napisów nie potwierdzono. Materiał dotyczy Federacji Rosyjskiej, ustawy 442-ФЗ i regulacji regionalnych – nie jest źródłem prawa polskiego. Odtwarzacz RUTUBE zwrócił błąd podczas sprawdzania; dostępna pozostaje strona wydawcy z osadzonym nagraniem i opisem. | [Strona wydawcy z osadzonym nagraniem](https://pro-palliativ.ru/library/items/vebinar-sotsialnoe-obsluzhivanie-na-domu) · [Odtwarzacz RUTUBE](https://rutube.ru/play/embed/a8fb1eb951c8408a41b9faaaad07c463/) |
+
+### Źródła urzędowe, naukowe i porównawcze
+
+#### Polska
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Aktualna wersja Programu wypożyczania i nieodpłatnego przekazania technologii wspomagających dla osób z niepełnosprawnością, obowiązująca od 15.09.2026 r. | BIP PFRON | Aktualne warunki wypożyczania i nieodpłatnego przekazywania technologii wspomagających; ważne przy doborze sprzętu i sprawdzaniu, czy zakup przez fundację jest rzeczywiście konieczny. | Źródło urzędowe i aktualne na dzień sprawdzenia. Program nie jest zwykłą refundacją zakupu; trzeba odróżnić wypożyczenie, nieodpłatne przekazanie i dofinansowanie z innych zadań PFRON. | [Dokumenty programu PFRON](https://bip.pfron.gov.pl/o-funduszu/programy-i-zadania-pfron/programy-i-zadania-real/program-wypozyczania-i-nieodplatnego-przekazania-technologii-wspomagajacych-dla-osob-z-niepelnosprawnoscia/dokumenty-programowe/aktualna-wersja-programu-wypozyczania-i-nieodplatnego-przekazania-technologii-wspomagajacych-dla-osob-z-niepelnosprawnoscia-obowiazujaca-od-15-wrzesnia-2026-roku/) |
+| Zawnioskuj o nieodpłatne przekazanie technologii, z której już teraz korzystasz | PFRON / gov.pl | Wyjaśnia aktualną możliwość nieodpłatnego przekazania na własność sprzętu używanego na podstawie aktywnej umowy oraz procedurę dla nowych beneficjentów. | Szczególnie istotne przy planowaniu zakupu sprzętu: nowy beneficjent może składać jednym wnioskiem żądanie wypożyczenia i nieodpłatnego przekazania. Należy sprawdzić aktualny wzór wniosku i indywidualne warunki; nie jest to automatyczne prawo do każdego urządzenia. | [Informacja PFRON](https://www.gov.pl/web/pfron/zawnioskuj-o-nieodplatne-przekazanie-technologii-z-ktorej-juz-teraz-korzystasz) |
+| Skorzystaj z dofinansowania do likwidacji barier technicznych | Gov.pl | Przedstawia procedurę dofinansowania urządzeń i rozwiązań usuwających bariery w samodzielnym funkcjonowaniu. | Oficjalny opis procedury. Ważne ograniczenie: PFRON nie zwraca kosztów poniesionych przed zawarciem umowy o dofinansowanie. Zasada dotyczy tego instrumentu; nie należy automatycznie przenosić jej na każdy zakup dokonywany bezpośrednio przez fundację. | [Usługa gov.pl](https://www.gov.pl/web/gov/skorzystaj-z-dofinansowania-do-likwidacji-barier-technicznych) |
+| Zaopatrzenie w wyroby medyczne | Narodowy Fundusz Zdrowia | Wyjaśnia, czym są wyroby medyczne, kto może wystawić zlecenie, jak je potwierdzić i gdzie zrealizować; pomocne przy planowaniu dopłaty fundacji do wyrobu. | Oficjalna informacja NFZ. Strona zawiera także odwołania do starszych publikacji aktów prawnych, dlatego przed zakupem trzeba sprawdzić aktualny wykaz, limity, udział własny i warunki zlecenia. | [Informacja NFZ](https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/zaopatrzenie-w-wyroby-medyczne/) |
+| Opieka wytchnieniowa dla Organizacji Pozarządowych – edycja 2027 | Ministerstwo Rodziny, Pracy i Polityki Społecznej | Bezpośrednio dotyczy finansowania czasowego zastępstwa opiekuna przez organizacje pozarządowe. | Źródło urzędowe. Ogłoszenie z 09.11.2026 r. wskazuje nabór ofert 09–30.11.2026 r. i budżet 85,1 mln zł. Termin końcowy przypada w dniu sprawdzenia; przed podjęciem działania trzeba potwierdzić stan Generatora Funduszu Solidarnościowego i komplet warunków edycji. | [Ogłoszenie MRPiPS – edycja 2027](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027) |
+| Asystent osobisty osoby z niepełnosprawnością dla Organizacji Pozarządowych – edycja 2027 | Ministerstwo Rodziny, Pracy i Polityki Społecznej | Pozwala porównać finansowanie asystencji osobistej z usługami opiekuńczymi i opieką wytchnieniową. | Źródło urzędowe; ogłoszenie wskazuje budżet 320 mln zł i nabór ofert do 12.10.2026 r., który w dniu sprawdzenia był już zakończony. Program rozróżnia asystencję od usług opiekuńczych – nie należy traktować tych usług jako zamiennych. | [Ogłoszenie MRPiPS – edycja 2027](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-asystent-osobisty-osoby-z-niepelnosprawnoscia-dla-organizacji-pozarzadowych--edycja-2027) |
+
+#### Francja
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Aides financières pour les personnes âgées vivant à domicile | Oficjalny portal informacyjny Pour les personnes âgées | Zestawia francuskie formy pomocy finansowej na usługi domowe, sprzęt techniczny, teleopiekę i adaptację mieszkania, w tym APA à domicile oraz pomoc z kas emerytalnych. | Strona zaktualizowana 31.07.2026 r.; dobre źródło do porównania sposobu łączenia usług i finansowania. Język francuski. Opisuje francuskie kryteria wieku, oceny GIR i właściwość instytucji; nie jest podstawą do stosowania tych kryteriów w Polsce. | [Karta informacyjna – Francja](https://www.pour-les-personnes-agees.gouv.fr/annuaires-et-services/fiches-pratiques/fiche-pratique-les-aides-financieres-pour-les-personnes-agees-vivant-a-domicile) |
+
+#### Stany Zjednoczone
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Caregiver Support & Respite Services | North Central Texas Area Agency on Aging / North Central Texas Council of Governments | Pokazuje model, w którym koordynatorzy mogą łączyć opiekunów z usługami zastępczymi, drobnymi dostosowaniami mieszkania, sprzętem i środkami medycznymi oraz urządzeniami alarmowymi; opisuje także vouchery na opiekę wytchnieniową. | Oficjalna strona regionalnej agencji. Wskazuje lokalne kryteria i vouchery do 1 000 USD; świadczenia są ograniczone terytorialnie i zależne od kwalifikacji oraz dostępności środków. Przykład organizacyjny dla Teksasu, nie ogólnokrajowe uprawnienie i nie polski system prawny. | [Program regionalny NCTAAA](https://www.nctcog.org/Aging-Services/Caregivers/Caregiver-Support-and-Respite-Services) |
+
+#### Federacja Rosyjska
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Strona webinaru „Социальное обслуживание на дому” | Про Паллиатив; projekt edukacyjny powiązany z fundacją „Вера” | Zawiera opis i plan webinaru o usługach domowych, indywidualnym programie świadczeń, prawie do bezpłatnej pomocy oraz sposobie reagowania na odmowę. | Strona wydawcy potwierdza prowadzącą – starszą radczynię prawną fundacji „Вера” – oraz wykorzystanie grantu Funduszu Grantów Prezydenckich Federacji Rosyjskiej. Język rosyjski; brak potwierdzonego polskiego tłumaczenia. Podstawa prawna i procedury należą do Federacji Rosyjskiej, nie do Polski. | [Opis i materiały webinaru](https://pro-palliativ.ru/library/items/vebinar-sotsialnoe-obsluzhivanie-na-domu) |
+
+#### Chiny
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| 我市扎实推进特殊困难老年人家庭适老化改造 | Rząd miasta Jincheng, prowincja Shanxi, ChRL | Studium lokalnego programu dostosowywania mieszkań osób starszych w szczególnie trudnej sytuacji; opisuje łóżka pielęgnacyjne, przyciski alarmowe, wózki, balkoniki, ocenę potrzeb i zasadę indywidualnego dokumentowania gospodarstwa domowego. | Oficjalny materiał samorządu o realizacji lokalnego zadania w 2024 r., obejmującego 1007 gospodarstw. Przydatny do analizy doboru pomocy do rzeczywistych potrzeb i finansowania publicznego. To przykład miejski z Jincheng, a nie jednolita reguła krajowa. Język chiński; polskiego tłumaczenia nie potwierdzono. | [Informacja rządu miasta Jincheng](https://www.jcgov.gov.cn/dtxx/jcdt/202501/t20250117_2088695.shtml) |
+
+#### Standardy międzynarodowe
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Assistive technology | Światowa Organizacja Zdrowia (WHO); karta informacyjna z 02.01.2024 r. | Definiuje technologię wspomagającą jako produkty wraz z powiązanymi systemami i usługami; obejmuje mobilność, samoobsługę, komunikację, słuch, wzrok i funkcje poznawcze. Wspiera zasadę, że zakup sprzętu powinien być częścią zintegrowanej usługi, a nie oderwanym wydatkiem. | Wysoka wiarygodność instytucjonalna i globalny zakres. Język angielski. To źródło standardu i kontekstu zdrowia publicznego, a nie katalog refundacyjny ani podstawa prawna do przyznania świadczenia w Polsce. | [WHO – Assistive technology](https://www.who.int/news-room/fact-sheets/detail/assistive-technology) |
+
+### Platformy sprawdzone bez kwalifikujących materiałów
+
+- **Instagram, Pinterest i VKontakte:** nie znaleziono publicznych, indeksowanych, bezpośrednich materiałów o dostatecznie potwierdzonym związku z zakresem rozdziału i wiarygodności wydawcy.
+- **Bilibili:** wyszukiwano chińskie materiały o adaptacji mieszkań, sprzęcie wspomagającym i domowej opiece. Wyniki wideo, których pochodzenia lub treści nie udało się niezależnie potwierdzić, pominięto; zamiast nich dodano zweryfikowany materiał rządu miasta Jincheng.
+- **YouTube – materiały polskie:** znaleziono starsze instrukcje SOW, lecz nie dodano ich jako aktualnej instrukcji programu PFRON, ponieważ od 2026 r. zmieniono program wypożyczania i nieodpłatnego przekazywania technologii wspomagających. Aktualne warunki wskazano w dokumentach PFRON powyżej.
+- **RUTUBE:** strona wydawcy Pro Palliative jest dostępna i potwierdza autora oraz zakres webinaru, ale sam osadzony odtwarzacz zwrócił błąd podczas sprawdzania. Dostępność odtwarzania może zależeć od czasu lub regionu.
+
+**Ograniczenia i zasady wykorzystania:** zagraniczne przykłady z Francji, USA, Federacji Rosyjskiej i ChRL służą porównaniu modeli organizacji wsparcia; nie opisują prawa polskiego. Przy materiałach w językach obcych wskazano język i stan potwierdzenia napisów lub transkrypcji. Odnośniki służą zapoznaniu się z publicznymi materiałami i nie oznaczają zgody na ich pobieranie, kopiowanie ani ponowne publikowanie; należy respektować prawa autorskie i regulaminy platform.
