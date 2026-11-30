@@ -2028,3 +2028,49 @@ Szczególnie uwzględniono:
 Przed zmianą statutu lub rozpoczęciem działalności regulowanej należy ponownie sprawdzić aktualne brzmienie przepisów, przepisy przejściowe i wymagania rejestrowe.
 
 **Zasada końcowa:** statut powinien być wystarczająco precyzyjny, aby chronić cel i majątek fundacji, a zarazem na tyle funkcjonalny, aby umożliwiać rozwój działalności bez niepotrzebnego paraliżu organizacyjnego. Dobrze skonstruowany statut łączy misję z odpowiedzialnością, wolność działania z granicami prawa, a sprawność zarządzania z przejrzystością i poszanowaniem godności osób, którym fundacja służy.
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 30 listopada 2026 r.**
+
+Poniższe materiały uzupełniają rozdział o praktyczne wskazówki redakcji statutu, porównanie sposobów konstruowania dokumentów ustrojowych oraz źródła pierwotne. Materiały zagraniczne służą wyłącznie porównaniu systemów i nie opisują prawa obowiązującego w Polsce.
+
+### Materiały audiowizualne
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Kurs online – Jak napisać dobry statut fundacji i stowarzyszenia (23.06.2025) | YouTube / portalngopl; Polska; język polski | Zapowiedź kursu o obowiązkowych i fakultatywnych postanowieniach statutu, celach, źródłach finansowania i skutkach podatkowych. W opisie wskazano prowadzące Anetę Krawczyk i Monikę Chrzczonowicz, przedstawione jako ekspertki ngo.pl. | **Wysoka zgodność tematyczna.** Kanał należy do rozpoznawalnego portalu organizacji pozarządowych, ale sam film ma charakter promocyjny; pełny kurs jest odpłatny. Nie zastępuje analizy ustawy i indywidualnej redakcji statutu. Dostępności napisów nie potwierdzono. | [YouTube – kurs o dobrym statucie fundacji i stowarzyszenia](https://www.youtube.com/watch?v=KIHKvgAsKNw) |
+| Как открыть некоммерческий фонд? Рассказали эксперты (28.09.2026; ok. 39 min) | RUTUBE / Партнёр НКО; Federacja Rosyjska; język rosyjski | Rozmowa o rosyjskim funduszu jako formie niekomercyjnej organizacji, dokumentach założycielskich i typowych problemach z redakcją statutu, które mogą prowadzić do odmowy rejestracji. | **Przydatny materiał porównawczy.** Opis wskazuje udział prawników zajmujących się rejestracją NKO, ale wydawca prowadzi również działalność komercyjną, a kwalifikacji rozmówców nie potwierdzono niezależnie. Rosyjskie wymagania i procedury nie są prawem polskim. Nie potwierdzono napisów ani transkrypcji. | [RUTUBE – Как открыть некоммерческий фонд?](https://rutube.ru/video/f982d82e35022aa87d109410579d6c24/) |
+
+### Źródła polskie – prawo i praktyka redakcyjna
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Uchwalenie statutu fundacji | Poradnik.ngo.pl / Stowarzyszenie Klon/Jawor; Polska; język polski | Omawia funkcję statutu, elementy wymagane i dodatkowe, relację statutu z aktem fundacyjnym, uchwalenie, zmianę oraz przykłady statutów. | **Bardzo użyteczne dydaktycznie**, zwłaszcza do ćwiczeń redakcyjnych i listy kontrolnej. Materiał jest starszy; w dostępnej wersji nie potwierdzono daty ostatniej aktualizacji. Niektóre szczegóły proceduralne i podatkowe należy sprawdzać z aktualnymi przepisami, w tym z nowelizacją z 2026 r. | [Poradnik.ngo.pl – Uchwalenie statutu fundacji](https://poradnik.ngo.pl/uchwalenie-statutu-fundacji) |
+| Ustawa o fundacjach – tekst jednolity oraz nowelizacja z 2026 r. | Elektroniczny Dziennik Ustaw / ELI; Polska; język polski | Źródło pierwotne dla nazwy, siedziby, majątku, celów, zasad i form działalności, zarządu, innych organów, zmiany statutu i likwidacji. | **Podstawowe źródło prawne.** Tekst jednolity Dz. U. z 2023 r. poz. 166 należy czytać łącznie z ustawą nowelizującą Dz. U. z 2026 r. poz. 316, obowiązującą od 27.03.2026 r.; nie należy traktować samego tekstu jednolitego z 2023 r. jako pełnego obrazu zmian późniejszych. | [ELI – tekst jednolity ustawy o fundacjach](https://eli.gov.pl/eli/DU/2023/166/ogl); [ELI – nowelizacja Dz. U. z 2026 r. poz. 316](https://eli.gov.pl/eli/DU/2026/316/ogl) |
+
+### Źródła porównawcze – inne jurysdykcje
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| How to write your charity's governing document (CC22b) | Charity Commission / GOV.UK; Anglia i Walia; język angielski | Wyjaśnia konstrukcję dokumentu ustrojowego: cele, uprawnienia, powierników, członkostwo, zebrania, powoływanie organów, zmiany i rozwiązanie organizacji. | **Wysoka wartość porównawcza i dydaktyczna**, ponieważ porządkuje logikę dokumentu ustrojowego. Wytyczne opublikowano w 2014 r.; nie są polskim źródłem prawa, a brytyjskie formy charity różnią się od polskiej fundacji. | [GOV.UK – How to write your charity's governing document](https://www.gov.uk/guidance/how-to-write-your-charitys-governing-document-cc22b) |
+| Setting up a charity: model governing documents | Charity Commission / GOV.UK; Anglia i Walia; język angielski | Zawiera urzędowe wzory konstytucji CIO, w tym model „Foundation” dla CIO, którego jedynymi członkami są powiernicy, oraz inne modele dokumentów. | **Wysoka wartość warsztatowa** do analizy układu dokumentu, kompetencji i procedur. Model „Foundation CIO” jest brytyjską formą prawną, a nie odpowiednikiem polskiej fundacji; wzoru nie należy kopiować jako statutu polskiej osoby prawnej. Strona z modelami była aktualizowana 11.10.2022 r. | [GOV.UK – model governing documents](https://www.gov.uk/government/publications/setting-up-a-charity-model-governing-documents) |
+| Charitable Incorporated Organisations (CIO): changing your governing document | Charity Commission / GOV.UK; Anglia i Walia; język angielski | Pokazuje procedurę zmian konstytucji CIO, wymagane uchwały, zasady konsultacji, konflikt interesów oraz zmiany wymagające zgody Komisji. | **Przydatne porównawczo**, zwłaszcza dla rozdziałów o zmianie statutu i ochronie celu. Wytyczne zaktualizowano 25.06.2026 r.; dotyczą CIO w Anglii i Walii, nie polskiej fundacji. | [GOV.UK – changing a CIO governing document](https://www.gov.uk/government/publications/how-to-make-changes-to-your-charitys-governing-document-cc36/charitable-incorporated-organisations-cio-changing-your-governing-document) |
+| Федеральный закон № 7-ФЗ «О некоммерческих организациях», art. 14 i 23 | КонсультантПлюс; Federacja Rosyjska; język rosyjski | Art. 14 opisuje treść statutu rosyjskiej NKO, w tym nazwę, siedzibę, cele, organy, kompetencje i zasady podejmowania decyzji; art. 23 dotyczy rejestracji zmian statutu. | **Przydatne źródło porównawcze** dla wymagań dotyczących dokumentu ustrojowego i skutków rejestracji zmian. Baza prawna wskazuje redakcję ustawy z 09.04.2026 r., ale nie jest urzędowym publikatoriem. Rosyjska forma fundacji i rosyjska procedura rejestracyjna nie są tożsame z polskimi. Nie potwierdzono polskiego tłumaczenia. | [КонсультантПлюс – art. 14 ustawy 7-ФЗ](https://www.consultant.ru/document/cons_doc_LAW_8824/a4f1b4c96314e9213b3d9da8c3e360a6ca64b890/); [art. 23 – zmiana statutu](https://www.consultant.ru/document/cons_doc_LAW_8824/b21117f36a773e37c0247bc75847485050df3d50/) |
+| 基金会管理条例 – rozporządzenie Rady Państwa ChRL nr 848 z 2026 r. | Rada Państwa ChRL / portal rządu miejskiego Pekinu; ChRL; język chiński | Art. 12 wymienia wymagane elementy statutu fundacji, m.in. nazwę i siedzibę, cel i zakres działalności, kapitał, źródła majątku, organy, kompetencje, zasady rachunkowości, zarządzanie majątkiem, jawność projektów, zmianę statutu i likwidację. | **Wartościowe źródło pierwotne do porównania konstrukcji statutu.** Rozporządzenie ogłoszono w 2026 r., lecz wchodzi w życie dopiero 01.01.2027 r.; na dzień sprawdzenia nie było jeszcze stosowane jako obowiązujący reżim. Nie jest prawem polskim. Nie potwierdzono urzędowego tłumaczenia polskiego ani angielskiego. | [Portal rządu Pekinu – 基金会管理条例, nr 848](https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261116_4947019.html) |
+
+### Wyniki sprawdzenia pozostałych platform
+
+- **Dailymotion:** nie znaleziono bezpośredniego, wiarygodnego materiału o redagowaniu statutu fundacji. Wyniki dotyczące francuskich stowarzyszeń, finansowania organizacji lub ogólnej działalności fundacji nie odpowiadały dostatecznie zakresowi rozdziału.
+- **Vimeo:** nie znaleziono publicznego nagrania o potwierdzonym autorstwie i bezpośrednim związku z konstrukcją statutu fundacji.
+- **Instagram i Pinterest:** nie znaleziono kwalifikujących, publicznie indeksowanych materiałów, które wnosiłyby wartość dydaktyczną większą niż wskazane źródła.
+- **VKontakte:** nie znaleziono bezpośredniego materiału o potwierdzonym związku z redagowaniem statutu fundacji; nie dodano ogólnych stron wyszukiwania.
+- **Bilibili:** znalezione materiały dotyczyły m.in. promocji amerykańskiej fundacji społecznościowej lub zarządzania fundacjami, a nie redakcji statutu; część wyników była reuploadem albo miała niepewne autorstwo. Nie włączono ich.
+- **YouTube:** zakwalifikowano jeden materiał z 2025 r. Inny wynik z 2023 r. był wyłącznie promocją publikacji, dlatego nie został dodany jako samodzielny materiał dydaktyczny.
+
+### Dostępność językowa i prawa do materiałów
+
+Napisy lub transkrypcje do nagrań YouTube i RUTUBE nie zostały potwierdzone. Materiał rosyjski oraz chiński akt prawny pozostawiono ze wskazaniem języka oryginału i braku potwierdzonego polskiego tłumaczenia. Źródła angielskie są tekstami, a nie nagraniami. Odnośniki prowadzą do publicznych stron wydawców lub platform; samo ich wskazanie nie stanowi zgody na pobieranie, kopiowanie ani ponowne publikowanie treści. Należy przestrzegać praw autorskich i regulaminów serwisów.
