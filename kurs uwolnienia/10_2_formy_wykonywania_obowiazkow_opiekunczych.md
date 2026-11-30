@@ -1554,3 +1554,88 @@ Odpowiedzialna organizacja wsparcia wymaga rozpoznania rzeczywistej potrzeby, w�
 Najważniejszym miernikiem nie jest liczba wykonanych wizyt ani liczba godzin pomocy, lecz bezpieczeństwo, godność, autonomia i rzeczywista poprawa możliwości funkcjonowania osoby wspieranej. Dobrze zorganizowana opieka nie odbiera człowiekowi życia, lecz pomaga mu uczestniczyć w nim na miarę jego możliwości i decyzji. Nie pozostawia również opiekuna bez odpoczynku, zastępstwa i wsparcia.
 
 Służba drugiemu człowiekowi wymaga serca, ale także wiedzy, granic, odpowiedzialności i porządku. Prawda o potrzebach, sprawiedliwy dostęp do pomocy, piękno relacji, pokój w rodzinie i wspólnocie oraz miłość wyrażona w rzetelnym działaniu powinny wyznaczać kierunek każdego programu opiekuńczego.
+
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia:** 30 listopada 2026 r.
+
+Zestawienie uzupełnia rozdział 10.2, który rozróżnia opiekę rodzinną, społeczną, sąsiedzką, wolontariacką, charytatywną, fundacyjną, zawodową i zdrowotną. Materiały audiowizualne służą do analizy praktyki i modeli organizacyjnych; źródła urzędowe i prawne służą do weryfikacji statusu poszczególnych form. Linkowanie nie oznacza zgody na pobieranie, kopiowanie ani ponowne publikowanie materiałów.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Opieka wytchnieniowa – Fundacja Ktoś | YouTube / Fundacja Ktoś, Polska | Przykład organizowania czasowego zastępstwa w opiece nad osobą z niepełnosprawnością i wsparcia rodziny. | Bezpośredni materiał organizacji realizującej taką pomoc; przydatny jako ilustracja praktyki i perspektywy opiekunów. Ma charakter informacyjno-promocyjny, nie jest wykładnią prawa ani niezależną ewaluacją programu. Język polski; napisy niepotwierdzone w dostępnych metadanych. | https://www.youtube.com/watch?v=UIzefadVqrI |
+| Respite Care (English) | YouTube / Texas Health and Human Services Commission, USA – Teksas | Wyjaśnia, czym jest opieka wytchnieniowa, dlaczego jest potrzebna oraz jak rodziny i opiekunowie mogą szukać takiej usługi. | Źródło instytucjonalne administracji stanowej. Dobry materiał wprowadzający do pojęcia i potrzeb opiekuna, ale opisuje amerykańskie, teksańskie rozwiązania i nie stanowi instrukcji uzyskiwania świadczeń w Polsce. Język angielski; napisy niepotwierdzone. Materiał z 2019 r. | https://www.youtube.com/watch?v=YoZrx1yXwpA |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| L'invité du 13h – Emmanuelle Puissant et Annie Dussuet | Dailymotion / France Inter, Francja | Rozmowa o pracy osób świadczących pomoc domową, zakresie ich zadań, organizacji usług, warunkach zatrudnienia i relacji między rodziną a profesjonalnym wykonawcą. | Wysoka wartość dydaktyczna: rozmówczyniami są badaczki z uniwersytetów w Grenoble i Nantes, a rozmowę uzupełnia świadectwo pracownicy opieki domowej. Pełna transkrypcja francuska jest dostępna na stronie. Dane i rozwiązania odnoszą się do Francji; materiał z 2023 r. nie jest źródłem prawa polskiego. | https://www.dailymotion.com/video/x8m1vz8 |
+| Aide à domicile : une journée avec un auxiliaire de vie | Dailymotion / franceinfo, Francja | Obserwacja dnia pracy opiekuna domowego; pokazuje praktyczne czynności, przemieszczanie się między osobami i organizację wizyt. | Materiał reporterski przydatny do omówienia realnego przebiegu pracy i obciążenia czasowego. Nie zastępuje standardu zawodowego ani instruktażu czynności pielęgnacyjnych. Język francuski; transkrypcja i napisy nie zostały potwierdzone na stronie. Materiał z 2020 r. | https://www.dailymotion.com/video/x7ve9hv |
+| Autisme : Yohann Bruyère, co-directeur d'Eurecah, association autisme | Dailymotion / ICI Saint-Étienne Loire, Francja | Przedstawia przykłady wsparcia rodzin osób autystycznych, w tym czasowego odciążenia, pobytów nocnych, zajęć weekendowych i wakacyjnych. | Wartościowy przykład organizacji pomocy dla konkretnej grupy odbiorców. Wypowiada się współkierujący organizacją rodzinną; pełna transkrypcja francuska jest dostępna. Nie należy uogólniać tego modelu na wszystkie niepełnosprawności ani traktować go jako opisu polskich uprawnień. | https://www.dailymotion.com/video/x8w5rck |
+| Flavi, une plateforme en ligne qui réinvente l'aide à domicile | Dailymotion / ici Hérault, Francja | Przykład kojarzenia rodzin z niezależnymi osobami świadczącymi pomoc domową oraz alternatywnego modelu organizacji usług. | Przydatny do porównania zatrudnienia bezpośredniego, pośrednictwa platformowego i ciągłości opieki. Wypowiada się twórczyni platformy, więc materiał ma również charakter promocyjny; nie jest niezależną oceną jakości ani wykładnią francuskiego prawa pracy. Transkrypcja francuska dostępna. | https://www.dailymotion.com/video/x8l6w1q |
+
+#### Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| International Respite Policy Panel | Vimeo / ARCH National Respite Network, USA | Międzynarodowa dyskusja o polityce opieki wytchnieniowej, krótkich pobytach zastępczych, wsparciu opiekunów rodzinnych i dostępności kadr. | Szczególnie wartościowy materiał porównawczy: panel prowadzi przedstawicielka Marquette University, a wśród uczestników są eksperci i praktycy z USA, Indii, Polski, Anglii, Szkocji i Kanady. Pozwala zestawić odmienne modele, ale nie jest źródłem prawa żadnego z tych państw. Język angielski; napisy niepotwierdzone w metadanych strony. | https://vimeo.com/590798723 |
+| Brukerstyrt personlig assistanse – BPA Uloba | Vimeo / materiał informacyjny o modelu Uloba, Norwegia | Przedstawia norweski model asystencji osobistej kierowanej przez osobę z niepełnosprawnością, z naciskiem na samodzielność, wybór i udział w życiu społecznym. | Dobra ilustracja różnicy między opieką wykonywaną za osobę a asystencją organizowaną zgodnie z jej wolą. Opis wskazuje na ustawowe prawo do BPA w Norwegii; jest to model norweski, nie polska podstawa prawna. Opis strony jest po angielsku, tytuł po norwesku; język nagrania i napisy nie zostały potwierdzone. | https://vimeo.com/519468312 |
+
+#### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Социальное обслуживание на дому | RUTUBE / Про Паллиатив – projekt edukacyjny fundacji charytatywnej «Вера», Federacja Rosyjska | Ponad 52-minutowy webinar omawia zasady usług społecznych, prawa i obowiązki odbiorców oraz dostawców, formy i rodzaje usług, tryb przyznawania pomocy i indywidualny program usług. | Wysoka przydatność do porównania systemu usług domowych i roli dostawcy. Materiał ma rozdziały czasowe, a wydawcę można powiązać z edukacyjnym projektem fundacji «Вера». Dotyczy rosyjskiej ustawy 442-ФЗ i przykładowych regulacji regionalnych; nie wolno stosować go jako opisu prawa polskiego. Język rosyjski; napisy niepotwierdzone. Webinar opublikowano 5 lipca 2023 r. | https://rutube.ru/video/a8fb1eb951c8408a41b9faaaad07c463/ |
+
+### Źródła prawne, urzędowe i instytucjonalne
+
+#### Polska
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Ustawa o pomocy społecznej – tekst jednolity, Dz. U. z 2026 r. poz. 639 | ELI / Kancelaria Sejmu, Polska | Podstawowe źródło do rozróżnienia usług opiekuńczych, specjalistycznych usług opiekuńczych, usług sąsiedzkich i organizacji pomocy społecznej. | Źródło pierwotne i urzędowe. Tekst jednolity odzwierciedla stan prawny na 28 kwietnia 2026 r.; należy czytać go łącznie z późniejszą nowelizacją z 11 czerwca 2026 r. | https://eli.gov.pl/eli/DU/2026/639/ogl |
+| Ustawa z 11 czerwca 2026 r. o zmianie ustawy o pomocy społecznej, Dz. U. z 2026 r. poz. 974 | ELI / Kancelaria Sejmu, Polska | Aktualizuje art. 50, w tym zakres usług opiekuńczych i wymagania wobec osób wykonujących usługi sąsiedzkie. | Źródło pierwotne. Ustawa weszła w życie 5 sierpnia 2026 r.; istotna przy ocenie warunków wykonawcy, szkolenia z pierwszej pomocy i akceptacji osoby wspieranej oraz organizatora. | https://eli.gov.pl/api/acts/DU/2026/974/text/T/D20260974L.pdf |
+| Ustawa o działalności pożytku publicznego i o wolontariacie – tekst jednolity, Dz. U. z 2025 r. poz. 1338 | ELI / Kancelaria Sejmu, Polska | Podstawa do rozróżnienia wolontariatu od zatrudnienia i określenia podmiotów uprawnionych do korzystania ze świadczeń wolontariuszy. | Źródło pierwotne. Przy stosowaniu trzeba uwzględnić późniejszą nowelizację z 19 czerwca 2026 r. | https://eli.gov.pl/api/acts/DU/2025/1338/text/T/D20251338L.pdf |
+| Ustawa z 19 czerwca 2026 r. zmieniająca ustawę o działalności pożytku publicznego i o wolontariacie, Dz. U. z 2026 r. poz. 1040 | ELI / Kancelaria Sejmu, Polska | Uzupełnia aktualny kontekst prawny organizowania wolontariatu. | Źródło pierwotne. Zasadnicza część weszła w życie 1 września 2026 r.; wskazane przepisy wchodzą w życie 1 stycznia 2027 r., dlatego trzeba sprawdzić datę stosowania konkretnego przepisu. | https://eli.gov.pl/eli/DU/2026/1040/ogl |
+| Program „Opieka wytchnieniowa” dla organizacji pozarządowych – edycja 2026 i zmiany programu | Biuro Pełnomocnika Rządu do Spraw Osób Niepełnosprawnych, Polska | Oficjalna dokumentacja programu czasowego zastępstwa w opiece nad osobą z niepełnosprawnością. | Źródło urzędowe, właściwe dla konkretnej edycji. Strona odnotowuje zmianę programu zaakceptowaną 12 listopada 2026 r.; przed rozliczeniem należy pobrać aktualne załączniki i wzory. | https://niepelnosprawni.gov.pl/fundusz-solidarnosciowy/programy-realizowane-w-ramach-funduszu-solidarnosciowego/program-resortowy-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych/ |
+| Opieka wytchnieniowa 2027 – otwarty konkurs ofert dla organizacji pozarządowych | Biuro Pełnomocnika Rządu do Spraw Osób Niepełnosprawnych, Polska | Pozwala porównać kontynuację programu i planowanie usług na kolejną edycję. | Oficjalne ogłoszenie edycji 2027; wskazany w nim termin składania ofert to 9–30 listopada 2026 r. Terminy, budżet i załączniki są edycyjne i wymagają ponownego sprawdzenia przy korzystaniu. | https://niepelnosprawni.gov.pl/opieka-wytchnieniowa-2027-otwarty-konkurs-ofert-dla-organizacji-pozarzadowych/ |
+| Zmiana programu „Asystent osobisty osoby z niepełnosprawnością” – edycja 2026 | Biuro Pełnomocnika Rządu do Spraw Osób Niepełnosprawnych, Polska | Uzupełnia część rozdziału dotyczącą asystencji osobistej jako wsparcia w czynnościach codziennych i uczestnictwie społecznym. | Źródło urzędowe; odnotowuje zmiany zaakceptowane 19 listopada 2026 r. Dotyczy programu dla organizacji pozarządowych, a nie wszystkich możliwych podstaw świadczenia asystencji. | https://niepelnosprawni.gov.pl/program-fs/zmiana-programu-ministra-rodziny-pracy-i-polityki-spolecznej-asystent-osobisty-osoby-z-niepelnosprawnoscia-dla-organizacji-pozarzadowych-edycja-2026/ |
+
+#### Standardy międzynarodowe i porównanie systemów
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, 2nd edition | World Health Organization, organizacja międzynarodowa | Pokazuje, jak łączyć ocenę potrzeb, wsparcie społeczne i zdrowotne oraz indywidualny plan opieki w środowisku lokalnym. | Wysokiej jakości podręcznik WHO z 22 września 2025 r., oparty na zaleceniach i praktycznych ścieżkach postępowania. To standard metodyczny do adaptacji lokalnej, a nie polski akt prawny. Dostępne wersje językowe obejmują m.in. angielski, arabski, francuski, włoski, portugalski, hiszpański, szwedzki i tajski; polskiej wersji nie potwierdzono na stronie. | https://www.who.int/publications/i/item/9789240103726 |
+| In-person training programme for health and care workers on integrated care for older people | World Health Organization, organizacja międzynarodowa | Zawiera modułowy program szkolenia zespołów opieki i ochrony zdrowia, w tym studia przypadków, symulacje i ćwiczenia praktyczne. | Aktualne wytyczne szkoleniowe WHO z 9 sierpnia 2026 r.; użyteczne przy planowaniu kompetencji i współpracy interdyscyplinarnej. Dotyczą opieki zintegrowanej i wymagają adaptacji do polskich przepisów oraz lokalnych zasobów. Język angielski; polskiego tłumaczenia nie potwierdzono. | https://www.who.int/publications/i/item/9789240123939 |
+| Convention on the Rights of Persons with Disabilities – Article 19: Living independently and being included in the community | United Nations, ONZ | Uzasadnia znaczenie wyboru miejsca i sposobu życia, dostępu do usług domowych, środowiskowych oraz asystencji osobistej. | Pierwotne źródło międzynarodowego prawa praw człowieka. Artykuł 19 jest istotny dla autonomii i włączenia społecznego; jego treść nie zastępuje szczegółowych krajowych podstaw organizowania i finansowania usług. Strona w języku angielskim. | https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-19-living-independently-and-being-included-in-the-community.html |
+| Care Act 2014, section 20 – Duty and power to meet a carer's needs for support | legislation.gov.uk / The National Archives, Anglia | Przykład ustawowego ujęcia potrzeb opiekuna i obowiązku władz lokalnych w zakresie wsparcia. | Pierwotne źródło prawa Anglii; przydatne do porównania formalnej oceny potrzeb opiekuna. Nie jest prawem obowiązującym w Polsce. Tekst angielski. | https://www.legislation.gov.uk/ukpga/2014/23/section/20 |
+
+#### Federacja Rosyjska
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Федеральный закон № 442-ФЗ «Об основах социального обслуживания граждан в Российской Федерации» | Министерство труда и социальной защиты Российской Федерации, Federacja Rosyjska | Źródło do porównania form usług społecznych, praw i obowiązków odbiorców oraz dostawców i organizacji usług domowych. | Oficjalna publikacja rosyjskiego Ministerstwa Pracy. Prawo Federacji Rosyjskiej, w wersji wskazanej przez ministerstwo; regulacje regionalne mogą uszczegóławiać sposób realizacji. Tekst rosyjski, bez potwierdzonego polskiego tłumaczenia. Nie stanowi prawa polskiego. | https://mintrud.gov.ru/docs/laws/112 |
+
+#### Chińska Republika Ludowa
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| 中华人民共和国老年人权益保障法 – ustawa o ochronie praw i interesów osób starszych | State Administration for Market Regulation, ChRL | Wskazuje na system usług oparty na rodzinie, społeczności i instytucjach oraz na rozwój usług środowiskowych, wolontariatu i wzajemnej pomocy. | Oficjalny tekst chińskiej ustawy; szczególnie przydatne są przepisy o usługach społecznych dla osób starszych i wsparciu sąsiedzkim. Jurysdykcja ChRL, tekst chiński; polskiego tłumaczenia nie potwierdzono. Wyłącznie kontekst porównawczy. | https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_3c63a2ea4deb48c3810cfe7390a591e8.html |
+| 居家社区养老服务 为老年人打造幸福晚年 – przykład usług domowych i środowiskowych | Rząd Ludowy Okręgu Yizhou, Xinjiang, ChRL | Opisuje lokalny model łączenia wolontariatu sąsiedzkiego, pomocy domowej, dostarczania posiłków, wsparcia zdrowotnego, zajęć społecznych i kontaktu z osobą starszą. | Urzędowy opis konkretnej praktyki lokalnej z 24 stycznia 2025 r.; przydatny jako studium przypadku, nie jako dowód skuteczności całego systemu ani ogólnokrajowy standard. Język chiński, bez potwierdzonego tłumaczenia na polski. | https://www.yizhou.gov.cn/xjhm/xzsyxjd/202501/7d4f2a804cdb46aea613bbe86fd49a6c.shtml |
+
+### Wyniki przeglądu pozostałych platform
+
+- **Instagram:** nie znaleziono publicznego, indeksowanego materiału bezpośredniego o wystarczająco potwierdzonym autorstwie i wartości dydaktycznej dla tego rozdziału.
+- **Pinterest:** wyniki miały przede wszystkim charakter grafik, checklist lub treści wtórnych; nie znaleziono konkretnego materiału audiowizualnego, który wnosiłby więcej niż wskazane źródła.
+- **VKontakte:** nie znaleziono publicznego, indeksowanego nagrania o dostatecznie potwierdzonym związku tematycznym i autorstwie.
+- **Bilibili:** znaleziono wyniki o chińskich usługach środowiskowych i opiece domowej, ale nie włączono nagrania do zestawienia rekomendowanego, ponieważ nie udało się niezależnie potwierdzić pochodzenia lub praw do ponownego udostępnienia części kopii. Zamiast tego dodano oficjalne chińskie źródło prawne i urzędowy opis praktyki lokalnej.
+- **YouTube:** indeksowane metadane pozwoliły ustalić tytuły i wydawców wskazanych nagrań, lecz odczyt stron filmu był ograniczony; dlatego dostępności napisów nie oznaczono jako potwierdzonej.
+- **RUTUBE:** strona nagrania jest publicznie indeksowana; dostępne są tematy i znaczniki czasu, ale napisy nie zostały potwierdzone.
+
+Materiały zagraniczne służą porównaniu modeli i praktyk. Prawo Francji, Norwegii, Anglii, Federacji Rosyjskiej, Stanów Zjednoczonych i ChRL nie jest przedstawiane jako obowiązujące w Polsce. Przy wdrażaniu usług w Polsce należy stosować aktualne polskie przepisy, uchwały i regulaminy lokalne, warunki konkretnego programu oraz wymagania dotyczące kwalifikacji i bezpieczeństwa.
