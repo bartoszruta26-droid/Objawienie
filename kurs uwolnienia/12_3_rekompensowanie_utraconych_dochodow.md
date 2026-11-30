@@ -1682,3 +1682,93 @@ Najważniejsze zasady:
 Rzetelna procedura powinna chronić zarówno osobę sprawującą opiekę, jak i osobę wymagającą wsparcia oraz organizację zarządzającą środkami. Sprawiedliwość nie polega na wypłacaniu każdej żądanej kwoty ani na odmawianiu pomocy z powodu trudności formalnych. Polega na uczciwym ustaleniu faktów, zastosowaniu właściwej podstawy, przejrzystym obliczeniu i równym traktowaniu podobnych przypadków.
 
 **Zasada końcowa:** najpierw ustal tytuł prawny i osobę uprawnioną; następnie udokumentuj zdarzenie, okres i rzeczywistą utratę; później oblicz kwotę według właściwej metody; na końcu sprawdź podatki, inne źródła finansowania, konflikt interesów i prawidłowość rozliczenia.
+
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia:** 30 listopada 2026 r.
+
+**Zakres i sposób oceny:** dobrano materiały dotyczące utraty wynagrodzenia przez osobę sprawującą opiekę, świadczeń zastępujących część zarobku, limitów łączenia pracy z opieką, urlopów opiekuńczych oraz zachowania wynagrodzenia podczas nieobecności. Rozróżniono: świadczenie ubezpieczeniowe, zasiłek lub dodatek opiekuńczy, ustawowe prawo do urlopu, zachowanie wynagrodzenia na podstawie prawa miejscowego oraz odszkodowanie za szkodę. Mechanizmy te nie są równoważne. Źródła zagraniczne służą wyłącznie porównaniu rozwiązań; nie stanowią podstawy do stosowania prawa obcego w Polsce.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Różnice pomiędzy zasiłkiem pielęgnacyjnym, dodatkiem pielęgnacyjnym i świadczeniem pielęgnacyjnym? (12.03.2026) | YouTube / VESTRA; Polska, język polski | Pomaga odróżnić trzy podobnie nazywane, lecz prawnie odmienne świadczenia i ustalić, kto jest ich adresatem. | **Przydatne jako materiał porządkujący terminologię.** Wydawca jest podmiotem prywatnym; opis nie potwierdza kwalifikacji autora ani recenzji prawnej. Nie zastępuje ustawy ani informacji organu. Napisów nie potwierdzono. | [YouTube – VESTRA](https://www.youtube.com/watch?v=GzAuz4lQn-o) |
+| L'allocation journalière du proche aidant AJPA : comment ça marche ? (10.07.2023) | YouTube / Senior Compagnie; Francja, język francuski | Wprowadza do francuskiego świadczenia AJPA wypłacanego podczas urlopu osoby opiekującej się bliskim. | **Przydatne do poznania konstrukcji świadczenia**, lecz nagranie pochodzi z 2023 r. i nie odzwierciedla stawek obowiązujących w 2026 r. Wydawca jest prywatnym podmiotem usług opiekuńczych. Aktualne kwoty i warunki należy sprawdzać w CAF i Service Public. Napisów nie potwierdzono. | [YouTube – Senior Compagnie](https://www.youtube.com/watch?v=Z5cJwxg-5Cs) |
+| Carer's Allowance and the earnings limit (26.06.2024) | YouTube / Carers UK; Wielka Brytania, język angielski | Wyjaśnia związek między limitem zarobków a zachowaniem prawa do Carer's Allowance. | **Wartość dydaktyczna: dobra dla zrozumienia mechanizmu limitu**, ale materiał jest z 2024 r. i nie przedstawia progów obowiązujących od kwietnia 2026 r. Aktualne wartości podano w źródłach GOV.UK poniżej. Napisów nie potwierdzono. | [YouTube – Carers UK](https://www.youtube.com/watch?v=kKa-DRpL120) |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| DébatDoc – Demain, tous aidants ? (2026) | Dailymotion / LCP Assemblée nationale; Francja, język francuski | Debata z udziałem lekarzy i przedstawicielki sektora opieki długoterminowej. Około 57:39 omawia ograniczony czas i wysokość rekompensaty AJPA oraz trudność łączenia pracy z opieką. | **Wysoka wartość do analizy polityki społecznej i krytycznej oceny adekwatności rekompensaty.** Strona udostępnia transkrypcję francuską. W nagraniu pada kwota 65 euro dziennie, która jest nieaktualna dla 2026 r.; aktualna stawka wynosi 66,64 euro i została zweryfikowana w Service Public oraz CAF. Materiał jest debatą, a nie urzędową instrukcją. | [Dailymotion – LCP Assemblée nationale](https://www.dailymotion.com/video/x9rr2hc) |
+| Aider les aidants : le replay de notre conférence | Dailymotion / Le Nouvel Obs; Francja, język francuski | Wykład i dyskusja rozróżniają środki kompensacyjne, w tym pieniężne, od rozwiązań ułatwiających łączenie pracy z opieką i od wsparcia w pełnieniu roli opiekuna. | **Dobra wartość dydaktyczna do klasyfikowania instrumentów.** Dostępna transkrypcja francuska; nagranie jest starsze i ma charakter konferencyjny, nie stanowi aktualnego źródła prawa ani stawek. | [Dailymotion – Le Nouvel Obs](https://www.dailymotion.com/video/x8ojvu1) |
+| INCLUSION4CHANGE – Aidance : tous concernés ? (2026) | Dailymotion / B SMART, z udziałem Chloé Torcol z AFMD; Francja, język francuski | Krótki materiał o osobach pracujących, które jednocześnie sprawują opiekę, oraz o roli pracodawców w ograniczaniu utraty dochodu i pogorszenia sytuacji zawodowej. | **Przydatny do części o godzeniu zatrudnienia z opieką.** Dostępna transkrypcja francuska. Jest to komentarz ekspercki w programie medialnym, nie wykład prawa ani źródło wysokości świadczeń. | [Dailymotion – B SMART / AFMD](https://www.dailymotion.com/video/xaftj3u) |
+
+#### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|:--|
+| Как совмещать зарплату и пособие по уходу за ребенком-инвалидом (15.07.2026) | RUTUBE / Юлия Шогжал. Пенсионные истории; Federacja Rosyjska, język rosyjski | Krótki materiał o łączeniu wynagrodzenia z wypłatą z tytułu opieki nad dzieckiem z niepełnosprawnością przy zatrudnieniu w niepełnym wymiarze czasu pracy. | **Przydatny jako przykład praktyczny, ale nie jako samodzielne źródło prawa.** Kanał jest niezależny i ma niewielką skalę; nie potwierdzono napisów. Kluczowy warunek został skonfrontowany z wyjaśnieniem rosyjskiego Социальный фонд России: rozwiązanie dotyczy rodzica, opiekuna lub przysposabiającego i zatrudnienia na podstawie umowy o pracę w niepełnym wymiarze, a nie dowolnej formy pracy. | [RUTUBE – Юлия Шогжал](https://rutube.ru/video/f98dccf932e75e9bafc8d7a7d67be9b4/) |
+
+### Źródła urzędowe, prawne i porównawcze
+
+#### Polska
+
+| Tytuł / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|
+| Nagła potrzeba wyjścia z pracy – Państwowa Inspekcja Pracy (08.10.2025) | Porównuje zwolnienie z powodu siły wyższej, zwolnienie na opiekę nad dzieckiem i pięciodniowy urlop opiekuńczy; wskazuje m.in. 50% wynagrodzenia za czas zwolnienia z powodu siły wyższej. | **Wysoka wartość urzędowa i praktyczna.** Pomaga nie utożsamiać urlopu opiekuńczego z zasiłkiem opiekuńczym ani z odszkodowaniem. Materiał dotyczy polskiego Kodeksu pracy. | [PIP – Nagła potrzeba wyjścia z pracy](https://www.pip.gov.pl/aktualnosci/nagla-potrzeba-wyjscia-z-pracy) |
+
+Aktualne polskie podstawy ustawowe, stronę ZUS z formularzem Z-15 obowiązującym od 24 października 2026 r. oraz informacje o świadczeniu pielęgnacyjnym i zasiłku opiekuńczym wskazano już w treści i wykazie źródeł tego rozdziału. Nie powielono ich tutaj.
+
+#### Wielka Brytania
+
+| Tytuł / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|
+| Carer's Allowance – How it works / GOV.UK | Aktualne warunki brytyjskiego świadczenia, w tym wymóg co najmniej 35 godzin opieki tygodniowo i stawka tygodniowa. | **Źródło urzędowe.** Carer's Allowance jest świadczeniem o własnych przesłankach, a nie pełnym wyrównaniem utraconego wynagrodzenia. Zasady terytorialne różnią się; w Szkocji funkcjonuje Carer Support Payment. Język angielski, polskiego tłumaczenia nie potwierdzono. | [GOV.UK – Carer's Allowance](https://www.gov.uk/carers-allowance) |
+| Carer's Allowance: report changes / GOV.UK | Oficjalna instrukcja zgłaszania zmiany zatrudnienia i przekroczenia limitu zarobków; strona wskazuje próg 204 GBP tygodniowo od kwietnia 2026 r. | **Wysoka aktualność dla kontroli limitu.** Próg dotyczy konkretnego brytyjskiego świadczenia i sposobu obliczania dochodu określonego przez DWP; nie można przenosić go do polskich świadczeń. Język angielski. | [GOV.UK – Report changes](https://www.gov.uk/carers-allowance-report-change) |
+
+#### Francja
+
+| Tytuł / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|
+| Congé de proche aidant – Service Public | Urzędowy opis urlopu opiekuna bliskiego i AJPA, która rekompensuje część utraconego wynagrodzenia. Wskazuje stawkę 66,64 euro za dzień i 33,32 euro za pół dnia, limit 22 dni w miesiącu oraz 66 dni na jedną osobę wymagającą opieki, maksymalnie dla czterech osób w karierze. | **Bardzo wysoka przydatność.** Aktualna strona administracji francuskiej. AJPA nie zastępuje całego wynagrodzenia; stawki dla Majotty są inne. Język francuski, polskiego tłumaczenia nie potwierdzono. | [Service Public – Congé de proche aidant](https://www.service-public.gouv.fr/particuliers/vosdroits/F16920) |
+| Webinaire – Les proches aidants (10.03.2026) – CAF de la Savoie, Carsat Rhône-Alpes i Assurance Maladie | Materiał szkoleniowy instytucji francuskich o prawach opiekunów, sposobie wypłaty i kwotach AJPA; potwierdza stawki obowiązujące od 1 stycznia 2026 r. | **Wysoka wartość dydaktyczna i instytucjonalna.** Prezentacja webinarowa z udziałem ekspertów CAF, CPAM i Carsat. Język francuski; nie potwierdzono polskiego tłumaczenia. | [CAF – webinar dla opiekunów (PDF)](https://www.caf.fr/sites/default/files/medias/731/2_partenaires_pages_locales/lettre_partenaires/2026/juillet26/Webinaire%20-%20Les%20proches%20aidants%20V2%20032026.pdf) |
+| Code de la sécurité sociale, articles L.168-8 à L.168-16 – Légifrance | Pierwotna podstawa prawna francuskiej AJPA, w tym warunki przyznania, ograniczenia i zasady kumulacji. | **Źródło pierwotne o wysokiej wiarygodności.** Wersja kodeksu sprawdzona na 2 sierpnia 2026 r. Dotyczy wyłącznie prawa francuskiego. Język francuski. | [Légifrance – AJPA, Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000039787612/2026-08-02) |
+
+#### Irlandia
+
+| Tytuł / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|
+| Carer's Benefit – Department of Social Protection | Świadczenie ubezpieczeniowe dla osoby, która musi opuścić zatrudnienie albo ograniczyć czas pracy, aby sprawować pełnoetatową opiekę. Strona opisuje warunki PRSI, limit pracy do 18,5 godziny tygodniowo, okres do 104 tygodni na osobę wymagającą opieki oraz stawki świadczenia; limit dochodu został podniesiony do 1000 euro tygodniowo od lipca 2026 r. | **Bardzo przydatny przykład świadczenia powiązanego z utratą lub ograniczeniem zatrudnienia.** Wymaga spełnienia warunków ubezpieczeniowych i opiekuńczych; nie jest odpowiednikiem polskiego zasiłku opiekuńczego. Język angielski, polskiego tłumaczenia nie potwierdzono. | [Gov.ie – Carer's Benefit](https://www.gov.ie/en/department-of-social-protection/services/carers-benefit/) |
+
+#### Federacja Rosyjska
+
+| Tytuł / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|
+| Wypłata opiekunom dzieci z niepełnosprawnością – Отделение СФР по Челябинской области (20.06.2025, aktualizacja 14.07.2025) | Wyjaśnia wypłatę dla rodzica, opiekuna, opiekuna prawnego lub przysposabiającego oraz możliwość jej łączenia z zatrudnieniem w niepełnym wymiarze czasu pracy na podstawie umowy o pracę. | **Wysoka wartość urzędowa dla konkretnego przykładu.** To regionalne wyjaśnienie federalnych zasad; nie obejmuje wszystkich kategorii opiekunów. Wyraźnie odróżnia umowę o pracę od umowy cywilnoprawnej. Język rosyjski, tłumaczenia nie potwierdzono. | [Социальный фонд России – obwód czelabiński](https://sfr.gov.ru/branches/chelyabinsk/news~2025/06/20/273732) |
+| Uwzględnianie okresów opieki w stażu ubezpieczeniowym – Отделение СФР по Чувашской Республике (05.11.2025) | Wyjaśnia zmianę od 1 stycznia 2025 r.: wypłata za opiekę nad osobą z niepełnosprawnością I grupy lub osobą powyżej 80 lat została przekształcona w dodatek do emerytury wypłacany osobie wymagającej opieki; okres opieki może być uwzględniony w stażu opiekuna. | **Ważne źródło korygujące możliwe nieporozumienie co do adresata świadczenia.** Nie należy utożsamiać dodatku do emerytury osoby wymagającej opieki z wynagrodzeniem opiekuna. Język rosyjski. | [Социальный фонд России – Republika Czuwaska](https://sfr.gov.ru/branches/chuvashia/news~2025/11/05/276788) |
+| Wypłaty związane z opieką – informator SFR na 2026 r. | Podaje wysokość dodatku do emerytury z tytułu opieki w 2026 r. oraz wyjaśnia, że jest on wypłacany razem z emeryturą osoby z niepełnosprawnością I grupy lub osoby po 80. roku życia. | **Wartość urzędowa i aktualna dla 2026 r.** Świadczenie jest dodatkiem do emerytury osoby wymagającej opieki, a nie bezpośrednią rekompensatą zarobku opiekuna. Język rosyjski. | [Социальный фонд России – informator 2026 (PDF)](https://sfr.gov.ru/files/id/press_center/pr/liflet/2026/3_3_Vyiplatyi_po_uhodu_2026.pdf) |
+
+#### Chiny – prowincja Jilin
+
+| Tytuł / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|:--|:--|:--|:--|
+| Odpowiedź Departamentu Spraw Obywatelskich prowincji Jilin na propozycję dotyczącą urlopu opiekuńczego (10.07.2026) | Przytacza art. 61 Jilin Elderly Care Services Regulation: przy hospitalizacji rodzica lub starszego członka rodziny, po spełnieniu warunków i przedstawieniu dokumentacji medycznej, przewidziano do 15 dni urlopu rocznie dla jedynaka i 7 dni dla pozostałych dzieci; podczas urlopu wynagrodzenie i świadczenia pracownicze pozostają bez zmian. | **Wartościowy przykład ochrony dochodu przez zachowanie wynagrodzenia, a nie przez wypłatę odszkodowania.** Jest to rozwiązanie prowincjonalne, nie ogólnokrajowa reguła Chin. Oficjalna odpowiedź administracji cytuje lokalny przepis; tekst chiński, tłumaczenia polskiego nie potwierdzono. | [吉林省民政厅 – odpowiedź z 10.07.2026](https://xxgk.jl.gov.cn/zcbm/fgw_97981/xxgkmlqy/202607/t20260710_9663149.html) |
+| Ogłoszenie o przyjęciu Jilin Elderly Care Services Regulation – Stały Komitet Zgromadzenia Przedstawicieli Ludowych prowincji Jilin (30.07.2025) | Potwierdza uchwalenie lokalnego aktu 30 lipca 2025 r. i jego wejście w życie 1 października 2025 r.; stanowi kontekst legislacyjny dla art. 61. | **Źródło pierwotne dotyczące promulgacji aktu.** Szczegóły urlopu i jego wymiaru należy czytać łącznie z oficjalną odpowiedzią Departamentu Spraw Obywatelskich powyżej. Język chiński; polskiego tłumaczenia nie potwierdzono. | [吉林省人大 – ogłoszenie aktu](https://www.jlrd.gov.cn/xwzx/cwhgg/202508/t20250801_9292966.html) |
+
+### Wyniki sprawdzenia pozostałych platform i ograniczenia
+
+- **Vimeo:** nie znaleziono publicznego, indeksowanego nagrania o potwierdzonym autorstwie i bezpośredniej zgodności z utratą zarobku opiekuna.
+- **Instagram:** nie potwierdzono publicznej strony konkretnego nagrania eksperckiego, które można byłoby rzetelnie ocenić.
+- **Pinterest:** wyniki dotyczyły głównie ogólnych plansz i treści poradnikowych; nie znaleziono kolekcji instytucjonalnej lub eksperckiej o odpowiedniej wartości dydaktycznej.
+- **VKontakte:** nie znaleziono publicznego materiału o możliwym do zweryfikowania autorstwie i bezpośredniej zgodności tematycznej.
+- **Bilibili:** znaleziono komentarz twórcy o sporze pracowniczym związanym z opieką nad ojcem, lecz nie udało się potwierdzić oryginalnego orzeczenia ani pełnej dokumentacji sprawy. Nie włączono go jako źródła prawnego.
+- **Napisy i tłumaczenia:** strony Dailymotion udostępniają transkrypcje francuskie. Dla nagrań YouTube i RUTUBE nie potwierdzono dostępności napisów. Dla źródeł rosyjskich i chińskich nie potwierdzono polskiego tłumaczenia; wartość porównawcza pozostaje mimo bariery językowej.
+
+**Wniosek porównawczy:** Francja i Irlandia pokazują świadczenia pieniężne powiązane z urlopem lub ograniczeniem zatrudnienia; Wielka Brytania – zasiłek z limitem zarobków; Federacja Rosyjska – różne konstrukcje zależne od kategorii osoby wymagającej opieki, w tym świadczenie wypłacane bezpośrednio do emerytury tej osoby; prowincja Jilin w Chinach – urlop z zachowaniem wynagrodzenia. Nie są to zamienne podstawy prawne i nie należy przenosić ich warunków, stawek ani skutków do polskiego porządku prawnego.
+
+Linkowanie wskazuje publiczne strony wydawców i platform. Nie oznacza zgody na pobieranie, kopiowanie, utrwalanie ani ponowne publikowanie materiałów; należy przestrzegać praw autorskich i regulaminów platform.
