@@ -1519,3 +1519,52 @@ Rzetelność podatkowa jest elementem odpowiedzialności wobec osób otrzymując
 - [x] Dodano orzecznictwo, interpretacje i bibliografię.
 - [x] Uwzględniono nowelizacje ogłoszone do 26 listopada 2026 r.
 - [x] Zachowano rozdziałowy charakter opracowania bez powielania całego rozdziału 13.1.
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 30 listopada 2026 r.**  
+**Zakres:** zwolnienie z art. 21 ust. 1 pkt 17 ustawy o PIT, kwalifikacja przychodu według art. 13 pkt 5 i 7, limit 3000 zł miesięcznie, kumulacja wypłat oraz dokumentowanie informacji PIT-R(22).
+
+### Materiały audiowizualne – wyniki wyszukiwania platform
+
+Nie znaleziono publicznego, bezpośredniego nagrania, które jednocześnie omawiałoby dokładnie polskie zwolnienie z art. 21 ust. 1 pkt 17, było możliwe do przypisania wiarygodnemu autorowi lub wydawcy i pozwalało zweryfikować aktualność wywodu. Nie dodano materiałów ogólnych tylko dlatego, że dotyczyły podatków.
+
+- **YouTube** – wyszukano m.in. „art. 21 ust. 1 pkt 17”, „dieta radnego 3000 zł”, „PIT-R” i „obowiązki społeczne i obywatelskie”. Pojawiły się ogólne strony kanałów Krajowej Administracji Skarbowej i Ministerstwa Finansów, lecz nie potwierdzono konkretnego filmu poświęconego temu przepisowi; stron kanałów nie potraktowano jako materiałów.
+- **Dailymotion i Vimeo** – brak zweryfikowanych, bezpośrednich nagrań o odpowiednim zakresie.
+- **Instagram i Pinterest** – brak materiału eksperckiego lub instytucjonalnego, którego autorstwo, treść i aktualność można było potwierdzić.
+- **VKontakte i Rutube** – sprawdzono także rosyjskie hasła dotyczące zwolnień podatkowych i rekompensat za obowiązki społeczne. Wyniki ogólne nie wyjaśniały polskiego zwolnienia ani nie dawały wystarczająco porównywalnego przykładu; nie dodano ich.
+- **Bilibili** – sprawdzono chińskie hasła dotyczące zwolnień w podatku dochodowym i dodatków związanych z obowiązkami publicznymi; nie znaleziono bezpośredniego, wiarygodnego materiału przydatnego do tego rozdziału.
+
+Wobec braku kwalifikujących nagrań nie ma podstaw do podawania języka napisów ani tłumaczeń. Wyszukiwanie nie wykazało materiału wideo, którego dostępność napisów można byłoby rzetelnie opisać.
+
+### Źródła pierwotne i urzędowe – Polska
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Ustawa z 26 lipca 1991 r. o podatku dochodowym od osób fizycznych – tekst ujednolicony | Sejm RP / oficjalny serwis aktów prawnych; Polska; język polski | Źródło pierwotne do art. 13 pkt 5 i 7, art. 21 ust. 1 pkt 17 oraz przepisów o poborze zaliczek i informacjach płatnika. Potwierdza limit 3000 zł miesięcznie. | **Najwyższa przydatność prawna.** Plik PDF oznaczono datą opracowania 16.09.2026 r.; przed zastosowaniem należy sprawdzić późniejsze nowelizacje, ich daty wejścia w życie i tekst ogłoszony w Dzienniku Ustaw. | [Tekst ustawy – PDF Sejmu](https://api.sejm.gov.pl/eli/acts/DU/1991/350/text/U/D19910350Lj.pdf) |
+| Interpretacja indywidualna KIS z 31 sierpnia 2026 r., sygn. 0113-KDIPT2-3.4011.484.2026.2.PR, ID EUREKA 707831 | Dyrektor Krajowej Informacji Skarbowej / EUREKA; Polska; język polski | Dotyczy skumulowania w jednym miesiącu dwóch diet radnego należnych za różne miesiące. KIS odniósł limit do miesiąca faktycznego otrzymania wypłat i wskazał obowiązek poboru zaliczki od nadwyżki ponad 3000 zł. | **Bardzo wysoka przydatność do części o miesiącu uzyskania przychodu i kumulacji wypłat.** Interpretacja indywidualna chroni wnioskodawcę w opisanym stanie faktycznym; nie jest przepisem powszechnie obowiązującym ani interpretacją ogólną. | [Rekord interpretacji w EUREKA](https://eureka.mf.gov.pl/informacje/podglad/707831) |
+| Interpretacja indywidualna KIS z 23 maja 2025 r., sygn. 0113-KDIPT2-3.4011.272.2025.1.SJ, ID EUREKA 641411 | Dyrektor Krajowej Informacji Skarbowej / EUREKA; Polska; język polski | Pokazuje rozgraniczenie przychodów z art. 13 pkt 5 i art. 13 pkt 7 na przykładzie diet wypłacanych wybieralnym członkom organu stowarzyszenia. | **Wysoka przydatność do oceny świadczeń w NGO.** Pomaga wykazać, że społeczny charakter organizacji ani nazwanie wypłaty dietą nie przesądzają o zastosowaniu zwolnienia. Rozstrzygnięcie pozostaje związane z opisanym stanem faktycznym. | [Rekord interpretacji w EUREKA](https://eureka.mf.gov.pl/informacje/podglad/641411) |
+| PIT-R(22) – Informacja o przychodach z tytułu pełnienia obowiązków społecznych i obywatelskich | Ministerstwo Finansów; Polska; język polski | Bezpośredni wzór formularza służącego wykazaniu wypłat związanych z pełnieniem obowiązków społecznych i obywatelskich. Wersja 22 ma zastosowanie do przychodów uzyskanych od 1 stycznia 2024 r. | **Wysoka przydatność praktyczna.** To formularz, a nie objaśnienie prawne; należy sprawdzać, czy w danym roku nadal obowiązuje właściwa wersja i stosować go zgodnie z instrukcjami płatnika. | [PIT-R(22) – PDF Ministerstwa Finansów](https://podatki.gov.pl/media/govjpd20/pit-r_-22-13.pdf) |
+| Płatnik PIT – formularze, terminy i sposób przekazywania informacji | Ministerstwo Finansów / podatki.gov.pl; Polska; język polski | Wyjaśnia obowiązki płatnika, wymienia wersję PIT-R(22), opisuje elektroniczne przekazywanie formularzy oraz terminy przekazania informacji urzędowi i podatnikowi. | **Wysoka przydatność operacyjna.** Strona została zaktualizowana 20.01.2026 r. i opisuje cykl rozliczenia za 2025 r.; terminy oraz wersję formularza należy ponownie sprawdzać dla kolejnego roku podatkowego. | [Poradnik Ministerstwa Finansów – Płatnik PIT](https://podatki.gov.pl/podatki-osobiste/pit/platnik) |
+
+### Materiały porównawcze – inne jurysdykcje
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| EIM65920 – Tax treatment of Local Government Councillors and civic dignitaries: allowances councillors may receive | HM Revenue & Customs; Anglia, Zjednoczone Królestwo; język angielski | Zestawia rodzaje świadczeń dla radnych i dostojników lokalnych oraz ich traktowanie podatkowe: podstawowe i specjalne dodatki są zasadniczo opodatkowane jako dochód z funkcji, a określone zwroty podróżne i kosztowe mogą korzystać z odrębnego traktowania. | **Wartościowe źródło porównawcze, aktualizowane 24.11.2026 r.** Pokazuje odmienny model klasyfikacji świadczeń. Dotyczy brytyjskiego systemu podatkowego i nie stanowi wykładni polskiej ustawy; brak potwierdzonego polskiego tłumaczenia. | [HMRC – EIM65920](https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim65920) |
+| EIM65970 – Local Government Councillors and civic dignitaries in England: taxation of members’ allowances and expenses | HM Revenue & Customs; wyłącznie Anglia, Zjednoczone Królestwo; język angielski | Omawia podatkowe traktowanie dodatków radnych, zwrotów wydatków oraz warunki odliczania kosztów rzeczywiście poniesionych przy wykonywaniu funkcji. | **Wysoka wartość dydaktyczna dla porównania.** HMRC wyraźnie wskazuje, że jest to wytyczna administracyjna, a nie pełne ani wiążące przedstawienie prawa. Nie stosować do rad lokalnych w Szkocji, Walii i Irlandii Północnej ani do polskich wypłat; brak potwierdzonego polskiego tłumaczenia. | [HMRC – EIM65970](https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim65970) |
+
+### Opracowania eksperckie i komentarze
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| PIT-R – omówienie formularza i obowiązków płatnika | PIT.pl; Polska; język polski; aktualizacja 23.09.2026 r. | Przystępnie objaśnia przeznaczenie PIT-R, zakres wykazywanych należności i praktyczne rozliczanie informacji. | **Przydatne opracowanie wtórne.** Nie zastępuje wzoru MF ani ustawy; szczegóły dotyczące sposobu rozliczenia należy weryfikować z aktualnym formularzem i przepisami. | [PIT.pl – PIT-R](https://www.pit.pl/pitr/) |
+| Dieta radnego zwolniona z podatku do 3 tys. zł miesięcznie | Rzeczpospolita; Polska; język polski; aktualizacja 25.10.2026 r. | Przedstawia limit zwolnienia na przykładzie diet radnych oraz wskazuje znaczenie kwalifikacji obowiązków społecznych. | **Dobre wprowadzenie dla przykładu radnego, lecz zakres jest węższy niż rozdział.** Artykuł ma charakter prasowego komentarza; nie należy przenosić wniosków automatycznie na członków zarządów NGO ani pomijać późniejszej interpretacji KIS o skumulowanych wypłatach. | [Rzeczpospolita – dieta radnego a PIT](https://www.rp.pl/samorzad/art40128341-dieta-radnego-zwolniona-z-podatku-do-3-tys-zl-miesiecznie) |
+
+### Uwagi dotyczące jurysdykcji i aktualności
+
+- Materiały polskie dotyczą wyłącznie prawa Rzeczypospolitej Polskiej. Tekst ustawy, interpretacje KIS i formularz PIT-R(22) należy czytać łącznie, ponieważ sama nazwa świadczenia nie przesądza o źródle przychodu ani o prawie do zwolnienia.
+- Materiały HMRC dotyczą **Anglii**, a nie całego Zjednoczonego Królestwa. Pokazują odmienną konstrukcję podatkową dodatków radnych i zwrotów wydatków; służą wyłącznie porównaniu.
+- Wyników rosyjskich i chińskich nie pominięto ze względu na język lub kraj. W sprawdzonych wynikach nie znaleziono jednak materiału, który byłby dostatecznie porównywalny z polskim art. 21 ust. 1 pkt 17 i wnosił wartość do analizy tego konkretnego zwolnienia.
+- Interpretacje indywidualne KIS odnoszą się do przedstawionych wnioskodawcy stanów faktycznych. Nie zastępują ustawy, orzecznictwa ani oceny konkretnej wypłaty.
+- Linkowanie identyfikuje publicznie dostępne materiały i nie oznacza zgody na ich pobieranie, kopiowanie, dalsze rozpowszechnianie ani ponowną publikację. Należy przestrzegać praw autorskich i regulaminów wydawców.
