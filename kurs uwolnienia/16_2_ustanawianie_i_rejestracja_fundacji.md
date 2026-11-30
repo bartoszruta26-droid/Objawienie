@@ -1692,3 +1692,62 @@ Stan prawny opracowania przyjęto na 26 listopada 2026 r. Szczególną uwagę zw
 W przypadku rozpoczęcia rejestracji po 1 kwietnia 2027 r. należy ponownie sprawdzić sposób składania wniosków do KRS. W przypadku zmiany przepisów dotyczących NIP, REGON, CRBR lub e-Doręczeń należy zaktualizować harmonogram obowiązków.
 
 **Zasada końcowa:** fundacja powinna rozpocząć działalność dopiero wtedy, gdy istnieje jako osoba prawna, ma prawidłowo powołane organy, dysponuje majątkiem przeznaczonym na cele statutowe i posiada dokumentację umożliwiającą przejrzyste, odpowiedzialne i zgodne z prawem działanie.
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia dostępności i metadanych: 30 listopada 2026 r.**
+
+Poniższe pozycje uzupełniają bibliografię rozdziału. Materiały dotyczące innych porządków prawnych służą wyłącznie porównaniu konstrukcji i procedur. Nie stanowią źródła prawa polskiego ani instrukcji rejestracji fundacji w KRS.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Jak zarejestrować nową organizację pozarządową przez PRS krok po kroku? | YouTube / ngo.pl; Natalia Klorek; 18.08.2025; Polska; język polski | Pokazuje kolejne etapy pracy w Portalu Rejestrów Sądowych: konto, przygotowanie dokumentów, wypełnienie wniosku, podpisanie, wysłanie i oczekiwanie na decyzję. Obejmuje fundacje i stowarzyszenia. | **Wysoka przydatność praktyczna.** Materiał ma wyraźne rozdziały czasowe i jest przygotowany przez wyspecjalizowany portal NGO. Interfejs PRS mógł się zmienić od publikacji, dlatego ekranów i kolejności czynności należy używać orientacyjnie, a aktualne wymagania potwierdzać w samym PRS. Napisów nie udało się potwierdzić. | [Otwórz film](https://www.youtube.com/watch?v=dZxIyj_efxc) |
+| 5 ważnych rzeczy, które musisz wiedzieć przed założeniem fundacji | YouTube / ngo.pl; Aneta Krawczyk i Natalia Klorek; 06.12.2023; Polska; język polski | Omawia rolę fundatora, fundusz założycielski, statut i podstawowe konsekwencje prawne ustanowienia fundacji. | **Wysoka przydatność wprowadzająca.** Krótki materiał porządkuje decyzje poprzedzające rejestrację, ale nie zastępuje instrukcji wypełniania wniosku ani analizy aktu fundacyjnego. Napisów nie udało się potwierdzić. | [Otwórz film](https://www.youtube.com/watch?v=vYnVVJZCupo) |
+| Making an application | YouTube / The Charity Commission; 27.09.2016; Anglia i Walia; język angielski | Oficjalny instruktaż składania wniosku o rejestrację organizacji charytatywnej w systemie Charity Commission. Przydatny do porównania przygotowania dokumentów, danych organizacji i informacji o osobach zarządzających. | **Przydatność porównawcza, ograniczona aktualnością.** Materiał pochodzi z 2016 r.; ekran aplikacji i szczegóły procedury mogą być nieaktualne. Angielska charity oraz polska fundacja nie są tożsamymi formami prawnymi, a procedura brytyjska nie obowiązuje w Polsce. Napisów nie udało się potwierdzić. | [Otwórz film](https://www.youtube.com/watch?v=iYi_hachIgo) |
+
+#### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Как открыть некоммерческий фонд? Рассказали эксперты | RUTUBE / Партнёр НКО; 28.09.2026; Federacja Rosyjska; język rosyjski; ok. 39 min | Rozmowa o utworzeniu rosyjskiego funduszu niekomercyjnego, wyborze formy, dokumentach założycielskich i typowych problemach przy rejestracji. | **Wartościowe porównanie praktyki eksperckiej.** W opisie wskazano prawników zajmujących się rejestracją NKO; ich szczegółowych kwalifikacji nie udało się niezależnie potwierdzić. Rosyjski фонд i polska fundacja podlegają odmiennym przepisom i właściwości innych organów. Nie wolno przenosić tej procedury na KRS. Napisy lub transkrypcja nie zostały potwierdzone. | [Otwórz film](https://rutube.ru/video/f982d82e35022aa87d109410579d6c24/) |
+
+### Źródła urzędowe, prawne i praktyczne
+
+#### Polska
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Krajowy Rejestr Sądowy – e-formularze KRS | Portal Rejestrów Sądowych / Ministerstwo Sprawiedliwości; Polska; język polski | Oficjalny system składania elektronicznych wniosków o wpis, zmianę danych i innych pism do sądu rejestrowego. | **Źródło podstawowe i aktualne dla obsługi systemu.** Wymaga konta; zakres formularzy i wymagane załączniki trzeba sprawdzać w chwili składania konkretnego wniosku. | [Portal Rejestrów Sądowych – KRS](https://prs.ms.gov.pl/krs/) |
+| Formularze wniosków o wpis do Krajowego Rejestru Sądowego | Ministerstwo Sprawiedliwości / gov.pl; Polska; język polski | Oficjalne wzory formularzy, w tym KRS-W20 dotyczący rejestracji fundacji i innych organizacji. | **Wysoka wiarygodność urzędowa.** Strona jest przydatna przy identyfikacji formularzy i załączników; wniosek elektroniczny należy przygotowywać w aktualnym module PRS, a nie traktować plików do pobrania jako zamiennika e-formularza. | [Formularze KRS – Ministerstwo Sprawiedliwości](https://www.gov.pl/web/sprawiedliwosc/formularze-wnioskow-o-wpis-do-krajowego-rejestru-sadowego) |
+| Ustawa z dnia 6 kwietnia 1984 r. o fundacjach | Elektroniczny Dziennik Ustaw / ELI; Polska; język polski | Źródło pierwotne dla ustanowienia fundacji, fundatora, aktu fundacyjnego, statutu, majątku, wpisu i nadzoru. | **Źródło prawa o najwyższej wartości dla polskiej procedury.** Należy czytać łącznie z późniejszymi nowelizacjami i przepisami przejściowymi; sam tekst pierwotny nie zastępuje kontroli aktualnego stanu prawnego. | [ELI – ustawa o fundacjach](https://eli.gov.pl/eli/DU/1984/97/ogl) |
+| Zakładamy fundację | Poradnik.ngo.pl / Stowarzyszenie Klon/Jawor; Polska; język polski | Przewodnik obejmuje fundatora, cel, fundusz założycielski, akt fundacyjny, statut, zarząd i rejestrację w KRS. | **Wysoka wartość dydaktyczna i praktyczna.** Materiał jest uporządkowany tematycznie i stanowi dobre uzupełnienie rozdziału. W widoku strony nie potwierdzono daty ostatniej aktualizacji; kwoty, opłaty i szczegóły proceduralne należy sprawdzać w aktualnych źródłach urzędowych. | [Zakładamy fundację – poradnik](https://poradnik.ngo.pl/zakladamy-fundacje) |
+| Rejestracja fundacji w KRS | Poradnik.ngo.pl / Stowarzyszenie Klon/Jawor; Polska; język polski | Omawia dokumenty rejestracyjne, formularze, podpisy, elektroniczne składanie wniosku przez PRS i czynności po wpisie. | **Wysoka wartość praktyczna.** Szczególnie przydatny do sporządzenia listy kontrolnej załączników. Część opisów formularzy i opłat może wymagać aktualizacji; pierwszeństwo mają bieżące komunikaty sądu i aktualny PRS. | [Rejestracja fundacji w KRS – poradnik](https://poradnik.ngo.pl/rejestracja-fundacji-formularze-dokumenty) |
+
+#### Federacja Rosyjska – porównanie, nie prawo polskie
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Государственная регистрация некоммерческих организаций | Ministerstwo Sprawiedliwości Federacji Rosyjskiej; aktualizacja 19.08.2026; Federacja Rosyjska; język rosyjski | Oficjalny opis usługi rejestracji NKO przy tworzeniu, reorganizacji, likwidacji i zmianie dokumentów założycielskich; wskazuje m.in. podmioty uprawnione do złożenia wniosku. | **Wysoka wiarygodność urzędowa w granicach prawa rosyjskiego.** Przydatne do porównania roli organu rejestracyjnego i dokumentacji. Nie opisuje polskiego KRS ani polskiej fundacji; przekładu polskiego nie potwierdzono. | [Ministerstwo Sprawiedliwości FR – rejestracja NKO](https://www.minjust.gov.ru/ru/activity/govservices/5/) |
+
+#### Chińska Republika Ludowa – porównanie i zmiana przyszła
+
+| Tytuł źródła | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| 基金会管理条例 – rozporządzenie o zarządzaniu fundacjami, zarządzenie Rady Państwa nr 848 | Rada Państwa ChRL / portal władz miejskich Pekinu; opublikowane 10.11.2026; Chiny; język chiński | Nowelizacja opisuje ustanawianie fundacji, właściwość organu rejestracyjnego, wymagany cel publiczny, kapitał, statut, siedzibę i dokumenty wniosku. | **Wartościowe źródło pierwotne do porównania systemów.** Rozporządzenie wchodzi w życie **1.01.2027 r.**; na dzień sprawdzenia, 30.11.2026 r., nie było jeszcze stosowane jako obowiązujący reżim. Nie jest prawem polskim. Nie potwierdzono urzędowego przekładu polskiego ani angielskiego. | [Rada Państwa ChRL – 基金会管理条例, nr 848](https://www.beijing.gov.cn/zhengce/gwywj/202611/t20261116_4947019.html) |
+
+### Wyniki sprawdzenia pozostałych platform
+
+- **Dailymotion:** znaleziono m.in. materiał o elektronicznym tworzeniu francuskiego stowarzyszenia na podstawie ustawy z 1901 r.; pominięto go, ponieważ dotyczy innej formy prawnej niż fundacja. Nie znaleziono bezpośredniego nagrania o porównywalnej wartości dla procedury ustanawiania fundacji.
+- **Vimeo:** nie znaleziono konkretnego, wiarygodnego materiału o ustanawianiu lub rejestracji fundacji, który wnosiłby istotną wartość ponad materiały wskazane wyżej.
+- **Instagram, Pinterest i VKontakte:** w publicznych, indeksowanych wynikach nie znaleziono bezpośrednich materiałów o dostatecznie potwierdzonym związku, autorstwie i wartości dydaktycznej.
+- **Bilibili:** wyniki dotyczące zarządzania już istniejącymi fundacjami albo materiały oznaczone jako generowane przez AI nie spełniały kryterium bezpośredniej przydatności do procedury ustanowienia i rejestracji; nie dodano ich.
+- **YouTube i RUTUBE:** dla wskazanych nagrań nie udało się potwierdzić napisów ani transkrypcji. Materiały obcojęzyczne pozostawiono z oznaczeniem języka i ograniczeń.
+
+**Zasady korzystania:** odnośniki prowadzą do publicznych stron wydawców lub platform. Samo wskazanie materiału nie oznacza zgody na jego pobieranie, kopiowanie, utrwalanie ani ponowne publikowanie. Należy przestrzegać praw autorskich i regulaminów poszczególnych serwisów.
