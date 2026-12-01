@@ -1915,3 +1915,83 @@ W szczególności uwzględniono:
 Przed rozpoczęciem nowego programu, przyjęciem darowizny celowej, zawarciem umowy dotacji lub wyborem uproszczonej ewidencji należy ponownie sprawdzić aktualny tekst przepisów, regulamin finansowania, statut oraz warunki konkretnej umowy.
 
 **Zasada końcowa:** nieodpłatność jest cechą relacji organizacji z odbiorcą świadczenia, a nie usprawiedliwieniem braku planowania, dokumentacji lub odpowiedzialności. Organizacja służy człowiekowi najlepiej wtedy, gdy łączy dostępność pomocy z uczciwym finansowaniem, sprawiedliwymi kryteriami, rzetelnym rozliczeniem i szacunkiem dla godności każdej osoby.
+
+
+---
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-12-01.** Zestawienie dobrano do zagadnień rozdziału: kwalifikowania działalności jako nieodpłatnej, organizowania świadczeń i dostępu beneficjentów, finansowania z darowizn i grantów, wkładu rzeczowego i osobowego, wolontariatu, budżetowania kosztów, ewidencji oraz dokumentowania produktów, rezultatów i oddziaływania.
+
+Materiały zagraniczne służą porównaniu metod organizacyjnych, projektowych i grantowych. Nie są przedstawiane jako źródła prawa polskiego. W szczególności nagrania z Federacji Rosyjskiej dotyczą rosyjskiego systemu grantów, nagranie francuskie – regionalnego konkursu we Francji, a materiały z Singapuru – singapurskich narzędzi zarządzania wolontariatem i pomiaru wpływu. Żaden z tych materiałów nie zastępuje polskiej ustawy, polskich warunków konkursowych ani polskich zasad rachunkowości. Linkowanie nie oznacza zgody na pobieranie, kopiowanie ani ponowne publikowanie cudzych treści.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Sustainable Volunteerism: Create, Enhance, and Measure Volunteer Impact | YouTube – National Council of Social Service (NCSS), Singapur; angielski; 9 lutego 2025 r.; napisy niepotwierdzone | Webinar o strategicznym zarządzaniu wolontariatem, trwałości programów i narzędziach oceny wartości pracy wolontariuszy; omawia przykłady organizacji społecznych i partnerstw | Wysoka przydatność dla rozdziałów o wolontariacie, ewidencji świadczeń i dokumentowaniu rezultatów. Wydawca jest singapurską instytucją publiczną; przedstawione rozwiązania organizacyjne wymagają adaptacji do polskiego prawa i realiów | [Otwórz nagranie](https://www.youtube.com/watch?v=jbjjV0kQSeA) |
+| Guide to Impact Measurement: From Intent to Impact | YouTube – National Volunteer and Philanthropy Centre (NVPC), Singapur; angielski; 19 sierpnia 2025 r.; napisy niepotwierdzone | Prezentacja przewodnika pomiaru wpływu społecznego opracowanego z udziałem organizacji non-profit, grantodawców i administratorów; materiał wprowadza do teorii zmiany, angażowania interesariuszy, analizy danych i raportowania rezultatów | Bardzo wysoka przydatność do rozróżnienia produktu, rezultatu i oddziaływania oraz do tworzenia systemu wskaźników. To metoda rozwijana w singapurskim sektorze filantropijnym, nie polski standard ustawowy | [Otwórz nagranie](https://www.youtube.com/watch?v=U959IvSjgE4) |
+| Creating meaningful volunteer opportunities | YouTube – National Council of Social Service (NCSS), Singapur; angielski; luty 2026 r.; napisy niepotwierdzone | Nagranie z Volunteer Management Network o tworzeniu sensownych ról wolontariackich i współpracy wolontariuszy z personelem zawodowym przy świadczeniu usług społecznych | Wysoka przydatność przy opisie zakresu świadczeń wolontariusza, podziale zadań, nadzorze i bezpieczeństwie beneficjentów. Opis sesji potwierdza oficjalna strona NCSS; szczegóły prawne dotyczą Singapuru | [Otwórz nagranie](https://www.youtube.com/watch?v=eaazwP_cDYk) |
+| Data-driven volunteer partnership sustainability | YouTube – National Council of Social Service (NCSS), Singapur; angielski; luty 2026 r.; napisy niepotwierdzone | Sesja o wykorzystaniu platform cyfrowych, analizy danych i mierników do zarządzania wolontariatem, utrzymywania partnerstw i oceny wpływu programów | Wysoka przydatność dla ewidencji wolontariuszy, kontroli jakości i dokumentowania rezultatów. Bezpośredni odczyt filmu był ograniczony, lecz link i opis sesji znajdują się na oficjalnej stronie NCSS; napisy niepotwierdzone | [Otwórz nagranie](https://youtu.be/2nSVb_WAuGo) |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Replay du webinaire du 26 février 2026 – DREAL Nouvelle-Aquitaine | Dailymotion – Ministères Écologie Territoires / DREAL Nouvelle-Aquitaine; Francja; francuski; transkrypcja francuska dostępna na stronie | Urzędowy webinar przedstawia regionalny konkurs na projekty edukacji środowiskowej: zakres finansowanych działań, uprawnionych wnioskodawców, kryteria oceny, budżet, wkład własny, płatność dotacji i harmonogram | Wysoka przydatność jako studium praktycznego finansowania zadania społecznego i rozliczania projektu. Dotyczy francuskiego stowarzyszenia loi 1901 i konkursu regionalnego; kryteria, wyłączenia kosztów i procedura nie obowiązują w Polsce | [Otwórz nagranie i transkrypcję](https://www.dailymotion.com/video/xa11sak) |
+
+#### Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Ask an Expert: DIY Logic Model + Theory of Change | Vimeo – Community Foundation for Southern Arizona; USA; angielski; napisy niepotwierdzone | Warsztat pokazuje budowanie teorii zmiany i modelu logicznego, który łączy zasoby, działania, produkty oraz krótkoterminowe i długoterminowe zmiany u odbiorców | Bardzo wysoka przydatność dla sekcji o wskaźnikach, karcie rezultatu i raporcie końcowym. Materiał metodyczny amerykańskiej fundacji; nie jest polskim standardem sprawozdawczym ani źródłem prawa | [Otwórz warsztat](https://vimeo.com/507219858) |
+| Webinar: Effective Volunteer Management for Cultural Impact | Vimeo – National CAPACD; USA; angielski; napisy niepotwierdzone; slajdy udostępnione przez organizatora | Webinar przedstawia zarządzanie wolontariuszami w działaniach kulturalnych i budowaniu społeczności; omawia m.in. wolontariackie przekształcenie przestrzeni miejskiej w miejsce wspólnotowe oraz organizację wydarzeń kulturalnych | Wysoka przydatność do planowania ról, współpracy z lokalną społecznością i oceny społecznego znaczenia wolontariatu. Przykłady odnoszą się do amerykańskich społeczności i organizacji; nie opisują polskich zasad prawnych | [Otwórz webinar](https://vimeo.com/1025116700) |
+
+#### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Как переложить социальный проект в заявку. Заполняем раздел «Бюджет» | RUTUBE – Фонд президентских грантов (Fundusz Grantów Prezydenckich); Federacja Rosyjska; rosyjski; 15 września 2026 r.; napisy niepotwierdzone | Ponad trzygodzinny webinar omawia ocenę projektów, algorytm budżetowania, wynagrodzenia, podróże, koszty biurowe, sprzęt, usługi, wydatki bezpośrednie i współfinansowanie | Bardzo wysoka przydatność metodyczna dla budżetu, kosztów bezpośrednich i pośrednich oraz wkładu własnego. To procedura i praktyka rosyjskiego Funduszu Grantów Prezydenckich; nie należy przenosić rosyjskich kategorii ani warunków konkursowych na polskie dotacje | [Otwórz webinar](https://rutube.ru/video/9c709de8b10e956bf87736b80bfcbdd9/) |
+| Как переложить социальный проект в заявку. Заполняем разделы «О проекте», «Календарный план» | RUTUBE – Фонд президентских грантов (Fundusz Grantów Prezydenckich); Federacja Rosyjska; rosyjski; 19 lutego 2026 r.; napisy niepotwierdzone | Webinar omawia opis problemu i grup docelowych, cel projektu, oczekiwane rezultaty, zadania, partnerów, harmonogram, trwałość oraz przyszłe źródła zasobów | Bardzo wysoka przydatność dla przygotowania karty projektu, mierzalnych rezultatów i raportowania. Materiał dotyczy rosyjskiego systemu grantowego i służy wyłącznie porównaniu metodyki | [Otwórz webinar](https://rutube.ru/video/004a21ab3d24302c720e78cd27a1d75d/) |
+
+#### Bilibili
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| 志愿服务大讲堂第136讲：科技志愿服务项目设计与开发实施 | Bilibili – seria „志愿服务大讲堂”; Chińska Republika Ludowa; język chiński mandaryński; 10 maja 2024 r.; 1 godz. 24 min 57 s; napisy niepotwierdzone | Wykład o projektowaniu i wdrażaniu projektów wolontariatu naukowego; opis wskazuje na współpracę Chińskiego Stowarzyszenia Młodych Wolontariuszy i departamentu propagandy Chińskiego Stowarzyszenia Nauki i Technologii oraz wystąpienie profesora i promotora doktorskiego z Shanghai Ocean University | Wartościowy materiał dydaktyczny o projektowaniu usług wolontariackich, współpracy uczelni z instytucjami i jakości realizacji projektu. Dotyczy chińskiego systemu wolontariatu i edukacji; bezpośredni odczyt strony ograniczył mechanizm platformy, więc napisy i pełne metadane nie zostały niezależnie potwierdzone | [Otwórz nagranie](https://www.bilibili.com/video/BV1hM4m1d7jj/) |
+
+### Źródła prawne, urzędowe i metodyczne
+
+#### Polska – prawo i sprawozdawczość
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Ustawa o działalności pożytku publicznego i o wolontariacie – tekst jednolity, Dz. U. z 2025 r. poz. 1338 | ELI – Dziennik Ustaw; Rzeczpospolita Polska; tekst polski | Podstawowe źródło pierwotne dla art. 3–10, w tym definicji działalności nieodpłatnej z art. 7, sfery zadań publicznych, rozdzielenia działalności odpłatnej i nieodpłatnej oraz zasad wyodrębnienia rachunkowego | Źródło nadrzędne dla kwalifikacji prawnej w Polsce. Tekst jednolity trzeba czytać łącznie z późniejszymi nowelizacjami i przepisami przejściowymi | [Otwórz tekst jednolity](https://eli.gov.pl/eli/DU/2025/1338/ogl) |
+| Ustawa z 19 czerwca 2026 r. zmieniająca ustawę o działalności pożytku publicznego i o wolontariacie oraz ustawę o grach hazardowych, Dz. U. z 2026 r. poz. 1040 | ELI – Dziennik Ustaw; Rzeczpospolita Polska; tekst polski | Pozwala zweryfikować zmiany dotyczące zlecania zadań, wkładów i zasad działalności pożytku publicznego oraz terminy wejścia w życie poszczególnych przepisów | Źródło pierwotne i obowiązujące. Zasadnicza część weszła w życie 1 września 2026 r.; art. 1 pkt 9 i 11–15 oraz art. 2 wchodzą w życie 1 stycznia 2027 r. Przy konkretnym projekcie trzeba sprawdzić właściwą datę obowiązywania danego przepisu | [Otwórz nowelizację](https://eli.gov.pl/eli/DU/2026/1040/ogl) |
+| Rozporządzenie w sprawie uproszczonej ewidencji przychodów i kosztów przez niektóre organizacje pozarządowe, Dz. U. z 2025 r. poz. 1880 | ELI – Dziennik Ustaw; Rzeczpospolita Polska; tekst polski | Określa ramy uproszczonej ewidencji, do której odwołuje się rozdział w części o rachunkowości i dokumentowaniu kosztów | Źródło pierwotne; obowiązuje od 1 stycznia 2026 r. Nie każda fundacja może wybrać tę ewidencję – należy zweryfikować warunki ustawowe i rozporządzenie dla konkretnego podmiotu | [Otwórz rozporządzenie](https://eli.gov.pl/eli/DU/2025/1880/ogl) |
+| Instrukcja wypełniania sprawozdania merytorycznego z działalności OPP, marzec 2026 r. | Narodowy Instytut Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego; Rzeczpospolita Polska; polski | Praktycznie objaśnia strukturę sprawozdania OPP, ujmowanie działalności, przychodów i kosztów, personelu, wynagrodzeń oraz danych o realizacji zadań | Bardzo wysoka przydatność do dokumentowania działalności i przygotowania sprawozdania. Instrukcja dotyczy OPP i właściwego formularza; nie zastępuje ustawy o rachunkowości ani obowiązków wszystkich fundacji | [Otwórz instrukcję NIW](https://niw.gov.pl/wp-content/uploads/2026/03/instrukcja-wypelniania-sprawozdania-merytorycznego-OPP_03_2026.pdf) |
+| Baza sprawozdań organizacji pożytku publicznego | Narodowy Instytut Wolności – CRSO; Rzeczpospolita Polska; polski | Umożliwia sprawdzenie sprawozdań merytorycznych i finansowych OPP oraz zapoznanie się z instrukcjami i praktyką ujawniania informacji o działalności | Wysoka przydatność kontrolna i dydaktyczna. NIW przypomina o obowiązku sprawozdawczym wszystkich OPP; termin za 2025 r. dla roku kalendarzowego upłynął 15 lipca 2026 r., a dla innego roku obrotowego 30 listopada 2026 r. Przed kolejnym rozliczeniem należy sprawdzić aktualny termin i formularz | [Otwórz bazę sprawozdań OPP](https://niw.gov.pl/opp/sprawozdania-opp/) |
+
+#### Porównawcze standardy organizacyjne – Singapur
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Volunteer Management Learning Lab | National Council of Social Service (NCSS), agencja rządowa Singapuru; angielski | Zbiór sesji i zasobów o projektowaniu ról wolontariackich, analizie danych, trwałości partnerstw i poprawie wyników usług społecznych | Wysoka przydatność dla procedur wolontariatu i mierzenia efektów. Strona wskazuje konkretne sesje i nagrania; opisuje praktykę singapurskich agencji usług społecznych, a nie polskie przepisy | [Otwórz zasoby NCSS](https://www.ncss.gov.sg/programmes/people/volunteer-management/volunteer-management-learning-lab/) |
+| Guide to Impact Measurement – From Intent to Impact for Non-Profits | National Volunteer and Philanthropy Centre (NVPC), Singapur; angielski | Przewodnik prowadzi przez etapy przygotowania, planowania, wdrażania i uczenia się na danych; obejmuje teorię zmiany, interesariuszy, analizę danych i raportowanie wyników | Bardzo wysoka przydatność metodyczna do karty rezultatu i raportu końcowego. Opracowanie powstało w konsultacji z organizacjami dobroczynnymi, administratorami sektora i grantodawcami; jest narzędziem dobrowolnym, nie polskim standardem prawnym | [Otwórz program i przewodnik NVPC](https://nvpc.org.sg/programmes/impact-measurement/) |
+| Impact Measurement Framework | Tote Board, agencja rządowa Singapuru; angielski; aktualizacja 24 lutego 2026 r. | Przedstawia teorię zmiany, wskaźniki wyników programu i plan zbierania danych; rozróżnia zmianę postaw, zdolności, dostępu do zasobów i działań beneficjentów | Wysoka przydatność do konstruowania wskaźników i oceny rezultatów. Ramy opracowano dla grantów i priorytetów publicznych Singapuru; nie są automatycznie właściwym modelem dla każdego polskiego programu | [Otwórz ramy pomiaru wpływu](https://www.toteboard.gov.sg/impact/impact-measurement/) |
+
+### Ograniczenia wyszukiwania i zasady wykorzystania
+
+- Sprawdzone platformy: YouTube, Dailymotion, Vimeo, Instagram, Pinterest, VKontakte, RUTUBE i Bilibili.
+- YouTube: znaleziono cztery bezpośrednie nagrania. Dla filmów NCSS i NVPC napisy nie zostały potwierdzone w dostępnych metadanych; należy sprawdzić opcje napisów w odtwarzaczu.
+- Dailymotion: znaleziono jedno bezpośrednie nagranie instytucjonalne; na stronie dostępna jest transkrypcja w języku francuskim.
+- Vimeo: znaleziono dwa bezpośrednie nagrania; napisy nie zostały potwierdzone.
+- RUTUBE: znaleziono dwa nagrania oficjalnego rosyjskiego Funduszu Grantów Prezydenckich; język rosyjski, napisy niepotwierdzone.
+- Bilibili: znaleziono jedno nagranie z serii wykładów o wolontariacie; metadane indeksu zawierają tytuł, datę, opis i informacje o wykładowcy, ale bezpośredni odczyt strony został ograniczony przez platformę. Napisy i polskie tłumaczenie niepotwierdzone.
+- Instagram, Pinterest i VKontakte: nie znaleziono publicznych, indeksowanych materiałów o dostatecznie potwierdzonym autorstwie i bezpośrednim związku z zakresem rozdziału. Nie dodano ogólnych stron wyszukiwania ani przypadkowych odnośników.
+- Materiały rosyjskie, chińskie, francuskie, amerykańskie i singapurskie przedstawiają własne systemy, programy lub praktyki. Służą porównaniu i nauce metodyki; nie są źródłami prawa polskiego ani instrukcjami stosowania polskich dotacji.
+- W sprawach polskich pierwszeństwo mają teksty ELI, aktualne warunki konkursu, umowy finansowania, statut i polityka rachunkowości organizacji. Przy OPP należy odrębnie sprawdzać obowiązek sprawozdawczy i aktualne wzory formularzy. Materiały o pomiarze wpływu nie zastępują ustawowych dowodów księgowych ani sprawozdań wymaganych prawem.
+
+---
