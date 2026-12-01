@@ -1846,3 +1846,69 @@ Fundacja może pobierać opłaty, zatrudniać specjalistów i organizować profe
 Odpłatność nie jest przeciwieństwem misji społecznej. Może być narzędziem trwałego finansowania misji, o ile służy odbiorcom, nie narusza ich praw i pozostaje w granicach prawa.
 
 **Zasada końcowa:** najpierw prawidłowo rozpoznaj świadczenie, następnie jego podstawę prawną, potem model odpłatności, a dopiero na końcu ustal cenę i rozpocznij sprzedaż. Nie odwrotnie.
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia: 2026-12-01.**
+
+Zestaw obejmuje materiały objaśniające polską działalność odpłatną pożytku publicznego oraz źródła porównawcze dotyczące odpłatnych usług, handlu i działalności przynoszącej dochód przez organizacje non-profit. Nagrania z lat 2022–2023 mają wartość dydaktyczną, lecz poprzedzają nowelizację ustawy z 2026 r.; nie należy na ich podstawie ustalać aktualnego brzmienia prawa. W Polsce punktem odniesienia pozostają art. 6–10 ustawy o działalności pożytku publicznego i o wolontariacie, tekst jednolity z 2025 r. wraz z późniejszymi zmianami.
+
+Materiały zagraniczne służą wyłącznie porównaniu modeli prawnych, rachunkowych i organizacyjnych. Nie stanowią źródła prawa polskiego ani podstawy do przenoszenia obcych definicji na grunt polski.
+
+### Materiały audiowizualne
+
+#### YouTube
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| ODPŁATNA działalność POŻYTKU PUBLICZNEGO: co warto o niej wiedzieć? | YouTube – 4NGOPLUS, 21.06.2023, Polska | Wprowadzenie do pojęcia działalności odpłatnej, warunków jej prowadzenia, obowiązków organizacji i podstaw ewidencji księgowej. Opis zawiera podział na krótkie części tematyczne. | Wysoka zgodność z rozdziałem i użyteczna struktura dydaktyczna. Materiał twórcy edukacyjnego, nie źródło urzędowe; opublikowany przed zmianami z 2026 r. Kwalifikacje autora oraz dostępność napisów nie zostały potwierdzone w metadanych. | [Otwórz nagranie](https://www.youtube.com/watch?v=uAD4Xb_Q9Oc) |
+| #silny3sektor – Działalność odpłatna pożytku publicznego i działalność gospodarcza w NGO | YouTube – Fundacja RC, 15.06.2022, Polska; materiał współfinansowany przez NIW-CRSO w ramach NOWEFIO | Omawia definicję działalności odpłatnej, formalne warunki jej prowadzenia oraz odróżnienie jej od działalności gospodarczej. | Dobra zgodność tematyczna i rozpoznawalny wydawca wspierający sektor NGO. Nagranie jest starsze i powinno służyć do nauki pojęć, a nie do ustalania aktualnych limitów i obowiązków. Dostępności napisów nie potwierdzono. | [Otwórz nagranie](https://www.youtube.com/watch?v=fqLpyLYnYT0) |
+| Правовой марафон для НКО 27 февраля 2025 г. – część „Приносящая доход деятельность” (od 46:40) | YouTube – Правовая команда oraz Ассоциация «Юристы за гражданское общество», 04.03.2025, Federacja Rosyjska | Odrębny segment dotyczy działalności przynoszącej dochód przez rosyjskie organizacje non-profit; występuje prawniczka Sofья Прохорова. | Przydatne porównanie rosyjskiej konstrukcji prawnej i praktyki doradczej. To wielotematyczny maraton, więc dla tego rozdziału istotny jest przede wszystkim segment od 46:40. Materiał dotyczy prawa Federacji Rosyjskiej, nie polskiej działalności odpłatnej; napisy nie zostały potwierdzone. | [Otwórz nagranie od 46:40](https://www.youtube.com/watch?v=pLvUOO4gmN4&t=2800s) |
+
+#### Dailymotion
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Économie sociale et solidaire : un modèle qui s’ancre en Moselle | Dailymotion – Moselle TV, Francja | Reportaż pokazuje stowarzyszenia, spółdzielnie i inicjatywy ekonomii społecznej, które uzyskują przychody ze sprzedaży produktów lub usług; omawia także przykład stowarzyszenia rozliczającego VAT. | Wartościowe studium przypadku i ilustracja, że organizacja o misji społecznej może mieć przychody z działalności. To reportaż, a nie wykład prawny; nie wyjaśnia polskiej kwalifikacji z art. 8–9. Dostępna jest transkrypcja francuska, lecz nie potwierdzono polskiego tłumaczenia. | [Otwórz reportaż](https://www.dailymotion.com/video/xa27wc0) |
+
+#### Vimeo
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Cultural charities and trading: how does this work? | Vimeo – Bates Wells we współpracy z Association for Cultural Enterprises; prawniczki Erica Crump i Livia Velicu | Omawia sprzedaż towarów i usług przez organizacje charytatywne, handel związany z celami organizacji, konsekwencje podatkowe oraz spółkę zależną do prowadzenia działalności handlowej. | Wysoka wartość porównawcza ze względu na udział kancelarii i organizacji branżowej. Materiał dotyczy brytyjskiego kontekstu prawnego; strona nie precyzuje wprost terytorialnego zakresu każdej omawianej reguły, dlatego przed praktycznym użyciem należy ustalić właściwą jurysdykcję. Vimeo wskazuje napisy automatyczne; ich poprawność językowa nie została niezależnie oceniona. | [Otwórz nagranie](https://vimeo.com/1045401918) |
+
+#### RUTUBE
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Приносящая доход деятельность в НКО: что должен знать бухгалтер? | RUTUBE – kanał „Советы для Творцов”, 13.09.2023, Federacja Rosyjska | Długi webinar poświęcony ewidencji i rozliczaniu działalności przynoszącej dochód w rosyjskiej organizacji non-profit. Opis wskazuje jako prelegentkę Elenę Chuprik, księgową i zastępczynię dyrektora generalnego „Аудит Финанс”. | Przydatny jako uzupełniający materiał rachunkowy i porównawczy. Kanał ma charakter twórcy/użytkownika, a kwalifikacje prelegentki i pierwotne pochodzenie nagrania nie zostały niezależnie zweryfikowane. Nie zastępuje rosyjskiego tekstu ustawy ani polskich zasad rachunkowości. Informacji o napisach nie znaleziono. | [Otwórz nagranie](https://rutube.ru/video/ecd2a29a01c9ca1be7e1ef53f94ace3f/) |
+
+### Źródła internetowe i prawne
+
+#### Polska – prawo i objaśnienia
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Ustawa o działalności pożytku publicznego i o wolontariacie – tekst jednolity, Dz. U. z 2025 r. poz. 1338 | ELI – Elektroniczny Dziennik Ustaw, Polska | Źródło pierwotne dla art. 6–10: podział na działalność nieodpłatną i odpłatną, zakres działalności odpłatnej, przesłanki przekwalifikowania jej w działalność gospodarczą i obowiązek wyodrębnienia rachunkowego. | Najważniejsze źródło do weryfikacji polskich definicji. Tekst jednolity należy czytać łącznie z późniejszymi nowelizacjami i przepisami przejściowymi. | [Otwórz tekst ustawy](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf) |
+| Ustawa z 19 czerwca 2026 r. zmieniająca ustawę o działalności pożytku publicznego i o wolontariacie, Dz. U. z 2026 r. poz. 1040 | Dziennik Ustaw, Polska | Akt nowelizujący ustawę; istotny dla aktualizacji sfery zadań publicznych i regulacji zlecania zadań publicznych. | Źródło pierwotne. Sam akt nowelizujący trzeba zestawić z tekstem jednolitym; nie należy zakładać, że streszczenie zmian zastępuje lekturę przepisów. | [Otwórz akt w Dzienniku Ustaw](https://www.dziennikustaw.gov.pl/DU/2026/1040) |
+| Komunikat o wejściu w życie nowelizacji od 1 września 2026 r. | Gov.pl – Komitet do Spraw Pożytku Publicznego, Polska, 02.09.2026 | Objaśnia datę wejścia w życie nowelizacji oraz zasady przejściowe dotyczące ofert złożonych przed 1.09.2026 r. | Oficjalne objaśnienie administracji rządowej. Jest streszczeniem, nie tekstem normatywnym; przy rozstrzyganiu konkretnej sprawy należy sprawdzić ustawę i przepisy przejściowe. | [Otwórz komunikat](https://www.gov.pl/web/pozytek/komunikat-w-zwiazku-z-wejsciem-w-zycie-1-wrzesnia-2026-r-nowelizacji-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie) |
+| Jakie są różnice pomiędzy działalnością odpłatną a działalnością gospodarczą w organizacji pozarządowej? | Fundacja RC – baza wiedzy dla NGO, Polska | Przystępne zestawienie różnic dotyczących zakresu działania, przeznaczenia przychodów, ewidencji, wynagrodzeń i łączenia rodzajów działalności. | Dobre źródło dydaktyczne do uporządkowania pojęć, ale nie jest źródłem prawa. Część informacji może wymagać aktualizacji; każdą przesłankę i limit należy sprawdzić w obowiązującym tekście ustawy. | [Otwórz opracowanie](https://fundacjarc.org.pl/baza-wiedzy/jakie-sa-roznice-pomiedzy-dzialalnoscia-odplatna-a-dzialalnoscia-gospodarcza-w-organizacji-pozarzadowej/) |
+
+#### Porównanie zagraniczne – wyraźnie odrębne jurysdykcje
+
+| Tytuł materiału | Platforma / wydawca | Związek z rozdziałem | Ocena przydatności i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Charity trading: selling goods and services | GOV.UK – Charity Commission, Anglia i Walia | Rozróżnia handel bezpośrednio realizujący cele organizacji (primary purpose), handel pomocniczy i handel służący wyłącznie pozyskiwaniu środków; omawia ryzyko i spółki zależne. | Oficjalne wytyczne regulatora. Strona wskazuje Anglię i Walię; opublikowano ją w 2013 r., dlatego trzeba sprawdzić aktualne przepisy podatkowe i limity HMRC. Nie jest odpowiednikiem polskiej działalności odpłatnej pożytku publicznego. | [Otwórz wytyczne](https://www.gov.uk/guidance/charity-trading-selling-goods-and-services) |
+| Unrelated business income | Internal Revenue Service, Stany Zjednoczone | Wyjaśnia, kiedy dochód organizacji zwolnionej z podatku pochodzi z działalności powiązanej z jej celem, a kiedy może podlegać federalnemu podatkowi od unrelated business income. | Oficjalne źródło amerykańskiego organu podatkowego. Przydatne do porównania podatkowego, ale amerykańskie pojęcia i testy nie są tożsame z art. 8–9 polskiej ustawy. | [Otwórz wyjaśnienie IRS](https://www.irs.gov/government-entities/federal-state-local-governments/unrelated-business-income) |
+| Федеральный закон № 7-ФЗ «О некоммерческих организациях», статья 24 | КонсультантПлюс – baza informacji prawnej, Federacja Rosyjska; wersja wskazana jako zmieniona 09.04.2026 | Przedstawia rosyjskie zasady prowadzenia przez NKO działalności przynoszącej dochód: związek z celami organizacji, ujęcie w statucie i odrębna ewidencja przychodów oraz kosztów. | Użyteczne porównanie aktualnego rosyjskiego modelu. Jest to komercyjna baza prawna, a nie urzędowy publikator; przed zastosowaniem w Rosji należy potwierdzić tekst w oficjalnym źródle. Prawo rosyjskie nie obowiązuje w Polsce. | [Otwórz art. 24](https://www.consultant.ru/document/cons_doc_LAW_8824/926fefa2445e3286e1bc7a7aaad250daea8d589e/) |
+| 上海市社会服务机构财务内控管理工作指引 – wytyczne kontroli wewnętrznej i finansów instytucji usług społecznych | 上海市民政局 – Urząd Spraw Obywatelskich miasta Szanghaj, ChRL; wydane 12.08.2025, obowiązują od 01.01.2026 | Wskazują przychody z usług prowadzonych w zakresie działalności jako jedno ze źródeł finansowania oraz regulują przeznaczanie przychodów na cele publiczne lub niezarobkowe, ewidencję, fakturowanie i kontrolę finansową. | Oficjalne wytyczne lokalne, aktualne dla Szanghaju. Tekst chiński; nie potwierdzono oficjalnego polskiego ani angielskiego tłumaczenia. Dotyczy lokalnej kategorii instytucji usług społecznych, a nie polskich fundacji wprost. | [Otwórz wytyczne](https://www.shanghai.gov.cn/gwk/search/content/c332a015de5b40be93867cfc7b4c7541) |
+| 云南省社会组织规范化建设实务问答（二）内部治理篇 – pytania i odpowiedzi o zarządzaniu organizacjami społecznymi | 双柏县民政局 / materiały administracji prowincji Junnan, ChRL; publikacja 25.08.2025 | Pytania 22–23 omawiają prowadzenie odpłatnych szkoleń i usług przez organizacje społeczne w granicach celów i zakresu określonego w statucie, zasady ustalania opłat oraz ewidencję przychodów. | Oficjalne objaśnienie lokalnej administracji, przydatne do poznania praktyki w prowincji Junnan. Nie jest ogólnokrajową regułą dla wszystkich typów organizacji w ChRL; język chiński, bez potwierdzonego tłumaczenia. | [Otwórz pytania i odpowiedzi](https://cxshb.gov.cn/info/27277/467182.htm) |
+
+### Wyniki wyszukiwania bez materiałów zakwalifikowanych
+
+Oddzielnie sprawdzono YouTube, Dailymotion, Vimeo, Instagram, Pinterest, VKontakte i RUTUBE, używając polskich, angielskich, rosyjskich i chińskich haseł dotyczących odpłatnych usług NGO, działalności przynoszącej dochód, charity trading i fee-for-service. Pomocniczo sprawdzono Bilibili. Nie znaleziono dostatecznie zweryfikowanych, bezpośrednich materiałów na Instagramie, Pintereście i VKontakte; na Bilibili znalezione materiały miały zbyt słaby związek z tematem albo nie pozwalały potwierdzić autorstwa i jakości. Na RUTUBE znaleziono dodatkowy webinar o komercyjnym podejściu do działalności społecznej, lecz jego publikacja na kanale podmiotu trzeciego nie pozwalała potwierdzić pierwotnego pochodzenia i uprawnienia do udostępnienia, dlatego go pominięto.
+
+**Dostępność językowa:** potwierdzono transkrypcję francuską materiału Dailymotion i napisy automatyczne Vimeo. Dla nagrań YouTube i RUTUBE nie potwierdzono dostępności ani języka napisów. Materiały chińskie i rosyjskie pozostają w językach oryginalnych; nie potwierdzono polskich tłumaczeń.
+
+**Prawa do materiałów:** zamieszczenie odnośnika służy wyłącznie wskazaniu publicznie dostępnego źródła dydaktycznego. Nie oznacza zgody na pobieranie, kopiowanie ani ponowne publikowanie nagrań lub ich fragmentów. Należy przestrzegać praw autorskich i regulaminów platform.
+
