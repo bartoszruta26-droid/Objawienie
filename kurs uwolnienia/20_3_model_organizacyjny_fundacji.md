@@ -1974,3 +1974,37 @@ Dobra organizacja nie polega na mnożeniu stanowisk. Polega na tym, że każda o
 ### Zasada końcowa
 
 **Jasna struktura nie odbiera ludziom inicjatywy. Wyznacza bezpieczne granice, w których mogą działać odpowiedzialnie, skutecznie i z poszanowaniem godności drugiego człowieka.**
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Data sprawdzenia: 2 grudnia 2026 r. Ocena na podstawie publicznie indeksowanych opisów; pełny odsłuch oraz napisy do filmów niepotwierdzone.
+
+![Przykładowa architektura organizacyjna fundacji](grafiki/20_3_architektura_fundacji.svg)
+
+Grafika autorska; model przykładowy, kompetencje organów i zakresy upoważnień należy dostosować do statutu i przepisów.
+
+```mermaid
+flowchart TD
+ Z["Zarząd: decyzje i reprezentacja"] --> D["Działy: realizacja zadań"]
+ Z --> F["Finanse i administracja"]
+ D --> R["Raporty i dokumentacja"]
+ F --> R
+ R --> Z
+ N["Organ kontroli lub nadzoru, jeśli wymagany lub ustanowiony"] -.-> Z
+ N -.-> R
+```
+
+| Tytuł | Wydawca / kraj / język | Zastosowanie | Ocena i ograniczenia | Link |
+|---|---|---|---|---|
+| Jak zarządzać odpowiedzialnością – dobre praktyki dla zarządów NGO | FAOO, YouTube, PL | Kompetencje zarządu, finanse i kontrola | Wysoka wartość praktyczna; webinar z 2025 r., sprawdzić aktualność prawa | [Nagranie](https://www.youtube.com/watch?v=3rkLDB6-eqI) |
+| Władze fundacji | ngo.pl, PL | Statut, skład organów i reprezentacja | Poradnik ekspercki; przykłady nie są obowiązkowym wzorem statutu | [Poradnik](https://poradnik.ngo.pl/wladze-fundacji) |
+| Kto w organizacji podejmuje decyzje? | ngo.pl, PL | Rozdzielenie kompetencji i podpisywanie umów | Wysoka przydatność; sprawdzić indywidualny statut oraz KRS | [Poradnik](https://poradnik.ngo.pl/kto-w-organizacji-podejmuje-decyzje) |
+| Jak przeprowadzić formalne zmiany w organizacji | ngo.pl, PL | Dokumentacja zmian organów i zgłoszenia rejestrowe | Praktyczne uzupełnienie procesu; aktualne formularze sprawdzić przed złożeniem | [Poradnik](https://poradnik.ngo.pl/jak-przeprowadzic-formalne-zmiany-w-organizacji-np-statutu-wladz-siedziby) |
+| The essential trustee (CC3) | Charity Commission, Anglia i Walia, EN | Porównanie odpowiedzialności zarządczej i nadzoru | Oficjalne wytyczne obcej jurysdykcji; nie są prawem polskim | [Wytyczne](https://www.gov.uk/government/publications/the-essential-trustee-what-you-need-to-know-what-you-need-to-do-cc3/the-essential-trustee-what-you-need-to-know-what-you-need-to-do) |
+| Decision-making for charity trustees (CC27) | Charity Commission, Anglia i Walia, EN | Delegowanie decyzji, dokumentowanie odpowiedzialności | Oficjalny materiał porównawczy; tłumaczenie PL niepotwierdzone | [Wytyczne](https://www.gov.uk/government/publications/decision-making-for-charity-trustees-cc27/decision-making-for-charity-trustees) |
+| Managing faith charities as trustees | Charity Commission, Anglia i Walia, EN | Zarządzanie organizacjami religijnymi | Materiał porównawczy, nie zastępuje polskiego prawa i norm wyznaniowych | [Wytyczne](https://www.gov.uk/government/publications/faith-based-charities/managing-faith-charities-as-trustees) |
+
+Vimeo, Dailymotion, Instagram, Pinterest, VKontakte i RUTUBE: w wynikach wyszukiwania nie uzyskano dostatecznie potwierdzonych bezpośrednich materiałów. Linkowanie nie oznacza licencji na kopiowanie.
+
+**Ćwiczenie:** przygotuj macierz odpowiedzialności dla przyjęcia darowizny, zawarcia umowy i zatwierdzenia płatności. Dla każdej czynności wskaż wykonawcę, zatwierdzającego, konsultowanego i informowanego; porównaj z zasadami reprezentacji w statucie i KRS.
