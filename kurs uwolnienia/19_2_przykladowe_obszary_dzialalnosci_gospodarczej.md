@@ -2324,3 +2324,21 @@ Najważniejsze zasady:
 Przedsiębiorczość fundacji jest odpowiedzialna wtedy, gdy łączy rzetelność gospodarczą z troską o człowieka. Dobra usługa jest zgodna z prawem, bezpieczna, uczciwie opisana i rzeczywiście wykonana. Dobrze prowadzona sprzedaż nie wykorzystuje niewiedzy nabywcy. Dobrze zorganizowana produkcja nie wykorzystuje zależności podopiecznego. Dobre szkolenie nie obiecuje uprawnień, których nie nadaje. Przejrzystość, sprawiedliwość i poszanowanie godności są warunkiem trwałego zaufania do fundacji.
 
 **Zasada końcowa:** zanim fundacja zacznie sprzedawać, powinna wiedzieć, co sprzedaje, na jakiej podstawie prawnej, komu, przez kogo, w jakich warunkach i z jaką odpowiedzialnością. Dopiero wtedy działalność gospodarcza staje się bezpiecznym narzędziem służby dobru wspólnemu.
+
+
+## Materiały audiowizualne i źródła internetowe
+
+**Data sprawdzenia stron i opisów:** 2 grudnia 2026 r. Nie przeprowadzono pełnego odsłuchu nagrań. Materiały zagraniczne służą porównaniu modeli organizacyjnych, nie wykładni prawa polskiego.
+
+| Tytuł | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Link |
+|---|---|---|---|---|
+| Ekonomia społeczna ... czyli co? | YouTube / Fundacja Fundusz Współpracy, 2023 | Status przedsiębiorstwa społecznego i różnice względem zwykłej firmy | Polska, język polski; materiał edukacyjny OWES; aktualność wymagań prawnych należy sprawdzić, napisy niepotwierdzone | [Nagranie](https://www.youtube.com/watch?v=aC5u-VzmEys) |
+| Les Tables Rondes by TL7 Business : l'économie sociale et solidaire | Dailymotion / TL7 | Przykłady działalności fundacji, spółdzielni i innych podmiotów ekonomii społecznej | Francja, język francuski, dostępna transkrypcja; debata ekspercka, kontekst porównawczy | [Nagranie](https://www.dailymotion.com/video/x9vkq3o) |
+| SMART IMPACT – Faire de l’impact un objectif commun | Dailymotion / wywiad z Jean-Marc Borello | Skalowanie usług społecznych i zdrowotnych w grupie SOS | Francja, język francuski, widoczna transkrypcja; perspektywa zarządzającego, nie niezależny audyt | [Nagranie](https://www.dailymotion.com/video/x9i3n3k) |
+| Entreprise sociale : l’impact avant le profit | Dailymotion / France 24 | Relacja rentowności i misji społecznej | Francja, język francuski; materiał dziennikarski, napisy niepotwierdzone | [Nagranie](https://www.dailymotion.com/video/x8fz662) |
+| Prawo do informacji | UOKiK | Obowiązki informacyjne przy sprzedaży na odległość | Polska, język polski; oficjalne objaśnienia, pomoc w projektowaniu procesu sprzedaży | [Źródło](https://prawakonsumenta.uokik.gov.pl/pytania-i-odpowiedzi/prawo-do-informacji/) |
+| Omnibus i obowiązki informacyjne w e-commerce | UOKiK | Podział odpowiedzialności sprzedawcy i platformy handlowej | Polska, język polski; przykład praktyki nadzorczej, nie zastępuje aktualnych przepisów | [Źródło](https://www.uokik.gov.pl/public/omnibus-i-obowiazki-informacyjne-w-e-commerce-kolejne-dzialania-i-zarzuty-prezesa-uokik) |
+
+**Ograniczenia wyszukiwania:** Vimeo, Instagram, Pinterest i VKontakte — nie uzyskano kwalifikujących bezpośrednich wyników. RUTUBE — znaleziono tematyczne nagrania, lecz pominięto kopie na kanałach o niejasnym związku z autorami. Nie potwierdzono polskich tłumaczeń nagrań francuskich.
+
+**Ćwiczenie:** porównaj model sprzedaży publikacji, odpłatnego szkolenia i przedsiębiorstwa społecznego. Dla każdego określ odbiorcę, płatnika, wymagania prawne, sposób pomiaru rezultatu społecznego i dokumentację. Na podstawie materiału UOKiK sporządź listę informacji przed zawarciem umowy online. Nie przenoś automatycznie rozwiązań francuskich do polskiego porządku prawnego.
