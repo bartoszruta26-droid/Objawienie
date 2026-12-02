@@ -1949,3 +1949,35 @@ Najważniejsze wnioski:
 
 **Każdy przychód powinien mieć prawdziwe źródło, legalny tytuł, jasne przeznaczenie, właściwy zapis w dokumentacji i odpowiedzialną osobę, która potrafi wyjaśnić jego przyjęcie oraz wykorzystanie.**
 
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Sprawdzono publicznie indeksowane opisy i adresy 2 grudnia 2026 r. Pełnego odsłuchu nagrania nie wykonano.
+
+![Mapa źródeł finansowania fundacji](grafiki/21_1_mapa_przychodow.svg)
+
+Grafika autorska: klasyfikacja organizacyjna, nie klasyfikacja księgowa.
+
+```mermaid
+flowchart TD
+ A["Propozycja finansowania"] --> B{"Świadczenie wzajemne?"}
+ B -->|Tak| C["Analiza umowy, sprzedaży lub sponsoringu"]
+ B -->|Nie| D["Analiza darowizny, dotacji lub grantu"]
+ C --> E["Sprawdź tytuł prawny i warunki"]
+ D --> E
+ E --> F{"Środki zwrotne lub ograniczone celem?"}
+ F --> G["Ustal ewidencję, dokumentację i rozliczenia"]
+```
+
+| Tytuł | Wydawca / kraj / język | Zastosowanie | Ocena i ograniczenia | Link |
+|---|---|---|---|---|
+| Jak finansować działania organizacji? Wybrane źródła | portalngopl, YouTube, PL | Darowizny, zbiórki i płatności online | Webinar 2024; ekspertka Monika Chrzczonowicz; napisy automatyczne według opisu; aktualność prawa wymaga kontroli | [Nagranie](https://www.youtube.com/watch?v=36iAO-amY9Y) |
+| Z czego finansować działania, projekty? | ngo.pl, PL | Porównanie źródeł finansowania | Poradnik praktyczny; zwolnienia podatkowe zależą od warunków ustawowych | [Poradnik](https://poradnik.ngo.pl/z-czego-finansowac-dzialania-projekty) |
+| Sponsoring | ngo.pl, PL | Odróżnienie świadczenia wzajemnego od darowizny | Przydatny do analizy umów; nie zastępuje indywidualnej oceny VAT i CIT | [Poradnik](https://poradnik.ngo.pl/sponsoring) |
+| Dotacje na realizację zadań publicznych | ngo.pl, PL | Konkursy i odrębna ewidencja dotacji | Praktyka polska; sprawdzić aktualną umowę i regulamin | [Poradnik](https://poradnik.ngo.pl/dotacje-na-realizacje-zadan-publicznych) |
+| Środki z praw autorskich dostępne dla organizacji | ngo.pl, PL | Przychody z praw majątkowych | Materiał uzupełniający; sprawdzić statut, tytuł prawny i aktualne przepisy | [Poradnik](https://poradnik.ngo.pl/c-srodki-z-praw-autorskich-dostepne-dla-organizacji) |
+
+Zakres sprawdzenia platform nie jest kompletny: pozostałe platformy wymagają osobnej weryfikacji. Linkowanie nie oznacza prawa do kopiowania materiału.
+
+**Ćwiczenie:** fundacja otrzymuje 30 000 zł darowizny celowej, 50 000 zł dotacji, 12 000 zł za usługę reklamową i 20 000 zł pożyczki. Uczestnik przypisuje każdej operacji tytuł prawny, ograniczenia wykorzystania, dokumentację oraz osobno ocenia skutki rachunkowe i podatkowe. Pożyczki nie należy traktować jako przychodu tylko dlatego, że zwiększyła saldo rachunku.
