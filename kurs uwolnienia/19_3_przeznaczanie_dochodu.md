@@ -1564,3 +1564,19 @@ Fundacja zachowuje wiarygodność wtedy, gdy każdy istotny wydatek można wyja�
 
 **Koniec rozdziału 19.3.**  
 **Następna pozycja konspektu: moduł 20.1. Model mieszany.**
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Sprawdzono publiczne opisy i dostępne transkrypcje: 2 grudnia 2026 r. Nie wykonano pełnego odsłuchu. Materiały zagraniczne służą porównaniu, nie wykładni prawa polskiego.
+
+| Tytuł | Platforma / wydawca | Związek z rozdziałem | Ocena i ograniczenia | Link |
+|---|---|---|---|---|
+| NGO ACCOUNTING | YouTube / 4NGOPLUS, Polska, 2025 | Ewidencja, CIT, dokumentacja dotacji | Praktyczne wprowadzenie; sprawdzić aktualne przepisy; napisy niepotwierdzone | [Nagranie](https://www.youtube.com/watch?v=wrVvZeJNCFc) |
+| Présentation des subventions | Dailymotion / Jean-Pierre Villatte, Francja | Rozliczenie zaliczek, niewykorzystanych dotacji i inwestycji | Materiał szkoleniowy, transkrypcja francuska; zasady francuskie | [Nagranie](https://www.dailymotion.com/video/x8w6b2w) |
+| SMART IMPACT – Économies budgétaires | Dailymotion, Francja | Płynność i finansowanie misji przy spadku wpływów | Wywiad branżowy, transkrypcja francuska; nie jest poradą podatkową | [Nagranie](https://www.dailymotion.com/video/x9ruiac) |
+| Charity reserves: building resilience (CC19) | Charity Commission, Anglia i Walia, aktualizacja 16.09.2026 | Polityka rezerw i nadzór zarządczy | Źródło urzędowe, angielski; porównawcze | [Wytyczne](https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19) |
+
+Vimeo, Instagram, Pinterest i VKontakte: w przeprowadzonym wyszukiwaniu nie uzyskano odpowiednich wyników. RUTUBE: wyniki o niepewnym autorstwie lub ogólnym fundraisingu pominięto.
+
+**Ćwiczenie:** rozdziel 60 000 zł salda bankowego na 25 000 zł środków celowych, 15 000 zł zobowiązań i 20 000 zł potencjalnie wolnych środków. Uzasadnij politykę rezerw na podstawie CC19, a warunki zwolnienia CIT sprawdź niezależnie według polskiej ustawy. Samo odłożenie środków nie dowodzi ich wydatkowania na cel statutowy.
