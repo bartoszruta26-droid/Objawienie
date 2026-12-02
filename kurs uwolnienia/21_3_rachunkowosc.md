@@ -1822,3 +1822,37 @@ Dobrze zaprojektowany system powinien łączyć:
 Wartość rachunkowości ujawnia się wtedy, gdy fundacja potrafi bez domysłów odpowiedzieć na pytania: skąd pochodzą środki, komu i na jakiej podstawie przysługują, na co zostały przeznaczone, jakie zobowiązania pozostają do wykonania i jaki jest rzeczywisty stan organizacji.
 
 Rzetelna ewidencja jest wyrazem szacunku dla darczyńców, pracowników, wolontariuszy, beneficjentów i całej wspólnoty. Prawda w dokumentacji, sprawiedliwość w rozliczaniu i przejrzystość w zarządzaniu wzmacniają zaufanie do fundacji oraz umożliwiają jej trwałe realizowanie celów statutowych.
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Data sprawdzenia opisów i adresów: 2 grudnia 2026 r. Pełny odsłuch filmów i dostępność napisów niepotwierdzone.
+
+![Ścieżka dowodu księgowego](grafiki/21_3_sciezka_dowodu.svg)
+
+Autorski schemat dydaktyczny dla organizacji prowadzącej księgi rachunkowe; nie zastępuje indywidualnej polityki rachunkowości.
+
+```mermaid
+flowchart TD
+ A["Dokument źródłowy"] --> B["Kontrola merytoryczna i formalna"]
+ B --> C{"Dokument kompletny?"}
+ C -->|Nie| D["Wyjaśnienie i korekta"]
+ D --> B
+ C -->|Tak| E["Dekretacja i przypisanie projektu"]
+ E --> F["Zapis w księgach"]
+ F --> G["Uzgodnienie sald i zamknięcie"]
+ G --> H["Sprawozdanie i archiwizacja"]
+```
+
+| Tytuł | Wydawca, kraj, język | Zastosowanie | Ocena i ograniczenia | Link |
+|---|---|---|---|---|
+| Sprawozdania finansowe w organizacjach pozarządowych | Cykl FinanSOWA, SKwP i FRSO, YouTube, PL | Sprawozdawczość i praktyka księgowa | Wykład biegłego rewidenta; aktualność przepisów sprawdzić osobno | [Film](https://www.youtube.com/watch?v=spEDvCN1mgM) |
+| Jak powinna wyglądać polityka rachunkowości | ngo.pl, PL | Wycena, plan kont, ciągłość zasad | Poradnik ekspercki; dopasować do jednostki | [Artykuł](https://poradnik.ngo.pl/jak-powinna-wygladac-polityka-rachunkowosci) |
+| Obowiązkowe dokumenty | ngo.pl, PL | Dokumentacja zasad rachunkowości i obieg dowodów | Praktyczna lista, sprawdzić zakres obowiązków jednostki | [Artykuł](https://poradnik.ngo.pl/obowiazkowe-dokumenty) |
+| Elementy sprawozdania finansowego NGO | Ministerstwo Finansów, PL | Zakres informacji finansowej | Źródło urzędowe, zweryfikować właściwy załącznik i aktualne przepisy | [Informacja](https://www.gov.pl/web/finanse/z-jakich-elementow-sklada-sie-sprawozdanie-finansowe-organizacji-pozarzadowej) |
+| E-sprawozdania finansowe | Ministerstwo Finansów, PL | Elektroniczne sporządzanie i składanie sprawozdań | Oficjalny portal; ścieżka złożenia zależy od statusu podmiotu | [Informacja](https://podatki.gov.pl/e-sprawozdania-finansowe) |
+| Obowiązki sprawozdawcze OPP | Komitet ds. Pożytku Publicznego, PL | Odrębność sprawozdawczości OPP | Dotyczy podmiotów o odpowiednim statusie, nie każdej fundacji | [Informacja](https://www.gov.pl/web/pozytek/6-obowiazki-sprawozdawcze-organizacji-pozytku-publicznego) |
+
+Pozostałe platformy wyszukiwano, lecz w uzyskanych wynikach nie zakwalifikowano bezpośrednich nagrań o potwierdzonym autorstwie i tematyce. Zakres można rozszerzyć. Linkowanie nie oznacza prawa do kopiowania.
+
+**Ćwiczenie:** faktura za usługę administracyjną wynosi 1200 zł. Zgodnie z uprzednio ustalonym, udokumentowanym kluczem 75% kosztu dotyczy projektu A, a 25% projektu B. Oblicz kwoty (900 i 300 zł), określ dokumenty uzasadniające klucz i sprawdź kwalifikowalność wydatku w obu umowach. Założenie: kwota stanowi koszt podlegający podziałowi; VAT i sposób ujęcia księgowego wymagają osobnej oceny.
