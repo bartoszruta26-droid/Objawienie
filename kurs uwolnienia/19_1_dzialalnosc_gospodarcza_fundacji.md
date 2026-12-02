@@ -2253,3 +2253,24 @@ Prawidłowe uruchomienie działalności wymaga łącznego spełnienia warunków:
 Szczególnie ważne w końcu 2026 r. jest dostosowanie istniejących wpisów do PKD 2025 przed upływem okresu przejściowego 31 grudnia 2026 r. Automatyczne przeklasyfikowanie nie musi odpowiadać rzeczywistemu profilowi organizacji.
 
 **Zasada końcowa:** fundacja może prowadzić działalność gospodarczą profesjonalnie, konkurencyjnie i z należytą starannością, nie tracąc społecznego sensu swojego istnienia. Przedsiębiorczość ma służyć trwałości misji, a nie zastępować ją prywatnym interesem. Prawidłowa dokumentacja, uczciwe rozliczenia, ochrona beneficjentów, odpowiedzialne zarządzanie i zgodność z prawem tworzą podstawę zaufania, na którym fundacja może budować długofalowy rozwój.
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Data sprawdzenia: 2 grudnia 2026 r. Weryfikacja obejmuje publiczne opisy i dostępne teksty stron, nie pełne odsłuchanie nagrań.
+
+### Materiały audiowizualne – porównawcze
+
+| Tytuł | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Link |
+|---|---|---|---|---|
+| LEX INSIDE – Fiscalité des grandes associations : enjeux ? | Dailymotion, LEX INSIDE | Opodatkowanie działalności zarobkowej organizacji | Francja, język francuski, dostępna transkrypcja; rozmowa z adwokat Aurélie Carlier z 24.02.2026. Przydatna do porównania kwalifikacji podatkowej, nie stanowi wykładni prawa polskiego; dotyczy stowarzyszeń. | [Nagranie](https://www.dailymotion.com/video/xa0livy) |
+
+### Źródła instytucjonalne i eksperckie – Polska
+
+| Tytuł | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Link |
+|---|---|---|---|---|
+| Polska Klasyfikacja Działalności 2025 – zmiany ważne dla organizacji pozarządowych | ngo.pl, Monika Chrzczonowicz | Dobór kodów PKD i aktualizacja wpisów KRS | Poradnik ekspercki w języku polskim; szczególnie przydatny przed końcem okresu przejściowego 2026. Weryfikować z obowiązującymi przepisami. | [Artykuł](https://publicystyka.ngo.pl/polska-klasyfikacja-dzialalnosci-2025-zmiany-wazne-dla-organizacji-pozarzadowych-tau) |
+| Fundacje | Ministerstwo Rozwoju i Technologii | Nadzór i sprawozdawczość fundacji prowadzących działalność gospodarczą | Źródło urzędowe, polskie; zakres nadzoru właściwego ministra, nie kompletny poradnik podatkowy. | [Informacja](https://www.gov.pl/web/rozwoj-technologia/fundacje) |
+| Nadzór nad fundacjami | Ministerstwo Infrastruktury | Obowiązki sprawozdawcze niezależne od aktywności gospodarczej | Źródło urzędowe, polskie; dotyczy właściwości tego ministra i wskazuje wyjątek dotyczący OPP. | [Informacja](https://www.gov.pl/web/infrastruktura/nadzor-nad-fundacjami) |
+
+Sprawdzono również YouTube, Vimeo, Instagram, Pinterest, VKontakte i RUTUBE. Nie zakwalifikowano dodatkowych bezpośrednich nagrań: wyniki były zbyt ogólne, promocyjne lub o niepotwierdzonym pochodzeniu (w tym rosyjski webinar o przedsiębiorczości społecznej). Linkowanie nie oznacza zgody na kopiowanie lub ponowną publikację.
