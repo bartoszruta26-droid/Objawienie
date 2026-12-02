@@ -1998,3 +1998,40 @@ Najważniejsze zasady:
 Fundacja zarządzana odpowiedzialnie nie obiecuje wydatków bez pokrycia, nie ukrywa ryzyka i nie traktuje środków powierzonych jako pieniędzy dowolnych. Plan finansowy ma chronić ciągłość służby, godność osób korzystających ze wsparcia, bezpieczeństwo pracowników, zaufanie darczyńców i zgodność działania z prawem.
 
 > **Zasada końcowa:** dobry budżet nie jest celem samym w sobie. Jest narzędziem odpowiedzialnego gospodarowania powierzonym majątkiem, aby zamierzone dobro mogło być realizowane w sposób prawdziwy, sprawiedliwy, trwały i możliwy do rozliczenia.
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Data sprawdzenia opisów i adresów: 2 grudnia 2026 r. Nie wykonano pełnego odsłuchu; napisy niepotwierdzone.
+
+![Przykładowa prognoza płynności fundacji](grafiki/21_2_prognoza_plynnosci.svg)
+
+Autorska ilustracja liczb hipotetycznych, nie prognoza konkretnej organizacji.
+
+```mermaid
+flowchart TD
+ A["Plan działań"] --> B["Budżet kosztów i przychodów"]
+ B --> C["Harmonogram wpływów i płatności"]
+ C --> D["Prognoza salda gotówki"]
+ D --> E{"Ryzyko niedoboru?"}
+ E -->|Tak| F["Korekta terminów, kosztów i finansowania"]
+ E -->|Nie| G["Zatwierdzenie i monitoring"]
+ F --> C
+ G --> H["Porównanie planu z wykonaniem"]
+ H --> C
+```
+
+| Tytuł | Wydawca, kraj, język | Zastosowanie | Ocena i ograniczenia | Link |
+|---|---|---|---|---|
+| Budżet, który wygra | Małopolska Lokalnie, YouTube, PL | Kosztorys projektu grantowego | Szkolenie specjalistyczne 2026, przydatne do planowania; warunki konkretnego konkursu sprawdzić osobno | [Film](https://www.youtube.com/watch?v=uvDofSWyXN8) |
+| Budżetowanie projektu | Our Future Foundation, YouTube, PL | Plan i zarządzanie kosztami | Materiał edukacyjny, nie aktualne źródło prawa | [Film](https://www.youtube.com/watch?v=afGGFzAOAPw) |
+| Финансы НКО: от учёта к управлению | ФинОфис, RUTUBE, RU, Rosja | Scenariusze finansowe i organizacja procesów | Wywiad z ekspertem, 24.09.2026; porównawczo, nie polskie przepisy | [Film](https://rutube.ru/video/634e02858f8483e81f3e53ea829af13e/) |
+| Jak zaplanować budżet całej organizacji? | ngo.pl, PL | Koszty wspólne i budżet roczny | Poradnik ekspercki | [Poradnik](https://poradnik.ngo.pl/jak-zaplanowac-budzet-calej-organizacji) |
+| Jak stworzyć budżet? | ngo.pl, PL | Kalkulacja projektu i wkład własny | Praktyczny, uwzględnić warunki grantodawcy | [Poradnik](https://poradnik.ngo.pl/jak-stworzyc-budzet) |
+| Charity reserves: building resilience | Charity Commission, Anglia i Walia, EN | Polityka rezerw i prognozy gotówki | Urzędowy materiał porównawczy; nie prawo polskie | [CC19](https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19/charities-and-reserves) |
+| Good financial health starts with good financial habits | Charity Commission, Anglia i Walia, EN | Monitoring zdolności regulowania zobowiązań | Publikacja z 1.04.2026, porównawcza | [Artykuł](https://charitycommission.blog.gov.uk/2026/04/01/good-financial-health-starts-with-good-financial-habits/) |
+| Internal financial controls for charities | Charity Commission, Anglia i Walia, EN | Kontrola budżetu, salda i informacji finansowej | Oficjalne wytyczne obcej jurysdykcji | [CC8](https://www.gov.uk/government/publications/internal-financial-controls-for-charities-cc8/internal-financial-controls-for-charities) |
+
+W wynikach wyszukiwania Vimeo, Dailymotion, Instagram, Pinterest i VK nie uzyskano kwalifikujących pozycji; dalsze poszukiwania mogą rozszerzyć zestaw. Linkowanie nie oznacza licencji na reprodukcję.
+
+**Ćwiczenie:** saldo początkowe wynosi 30 tys. zł. Miesięczne przepływy netto: −5, −20 i −15 tys. zł. Oblicz salda (25, 5, −10 tys. zł), wskaż miesiąc niedoboru, a następnie zaproponuj działania przed jego wystąpieniem. Oddziel środki celowe od swobodnie dostępnych; nie zakładaj, że cała gotówka może finansować dowolne zobowiązania.
