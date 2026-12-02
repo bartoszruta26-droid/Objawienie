@@ -2022,3 +2022,23 @@ Prawidłowy model mieszany służy odpowiedzialnemu wykorzystaniu majątku, prze
 ## Nota o charakterze opracowania
 
 Materiał ma charakter edukacyjny i organizacyjny. Nie zastępuje indywidualnej opinii prawnej, podatkowej ani rachunkowej. Kwalifikacja konkretnej działalności zależy od rzeczywistego stanu faktycznego, treści statutu, umów, źródeł finansowania oraz aktualnego brzmienia przepisów. W przypadkach granicznych fundacja powinna uzyskać odpowiednią opinię specjalisty lub interpretację właściwego organu.
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Data sprawdzenia opisów i indeksowanych stron: 2 grudnia 2026 r.
+
+| Tytuł | Platforma / wydawca | Związek z rozdziałem | Przydatność i ograniczenia | Bezpośredni link |
+|---|---|---|---|---|
+| Jak samodzielnie prowadzić księgowość fundacji, stowarzyszenia, NGO? | YouTube, Szkoła Księgowości, Anna Leńczowska, 31.01.2025, Polska | Plan kont, wybór ewidencji, VAT | Materiał szkoleniowy; sprawdzić aktualność podatkową, napisy i pełna treść nagrania niezweryfikowane | [Nagranie](https://www.youtube.com/watch?v=qH07ai-ttWI) |
+| NGO Accounting: Duties, taxes, and common mistakes | YouTube, 4NGOPLUS, 05.11.2025, Polska | Dokumentacja, rozliczanie dotacji i darowizn | Wprowadzenie praktyczne, nie źródło prawa; język nagrania i napisy niepotwierdzone | [Nagranie](https://www.youtube.com/watch?v=wrVvZeJNCFc) |
+| Art. 10 ustawy o działalności pożytku publicznego i o wolontariacie | OpenLEX, Polska | Wyodrębnienie rachunkowe trzech form | Bezpośredni przepis, wersja wskazana na okres 01.09–31.12.2026; sprawdzić tekst urzędowy | [Przepis](https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/dzialalnosc-pozytku-publicznego-i-wolontariat-17030487/art-10) |
+| Pobieranie przez NGO opłat od uczestników wydarzeń | ngo.pl, Polska | Odróżnienie opłaty od darowizny oraz kwalifikacja świadczeń | Poradnik branżowy, użyteczny do analizy przypadków; nie zastępuje ustawy | [Artykuł](https://publicystyka.ngo.pl/pobieranie-przez-ngo-oplat-od-uczestnikow-wydarzen) |
+| Odpłatna działalność pożytku publicznego | ngo.pl, Polska | Rozdzielenie ewidencji, zakresu i VAT | Materiał ekspercki, wymaga odniesienia do aktualnych przepisów | [Poradnik](https://poradnik.ngo.pl/odplatna-dzialalnosc-pozytku-publicznego) |
+| Informacja nr 708456 | Eureka, Ministerstwo Finansów, Polska | Rozróżnienie działalności odpłatnej i nieodpłatnej | Źródło urzędowe; wnioski interpretacyjne należy odnosić do opisanego stanu faktycznego | [Dokument](https://eureka.mf.gov.pl/informacje/podglad/708456) |
+
+W zapytaniach dotyczących Dailymotion, Vimeo, Instagramu, Pinterest i VKontakte nie uzyskano kwalifikujących wyników. Na RUTUBE znaleziono fragment rosyjskiego szkolenia o sprawozdawczości za 2017 r.; pominięto ze względu na niepewne pochodzenie kopii i nieaktualny kontekst prawny. Nie przeprowadzono pełnego odsłuchu nagrań.
+
+**Ćwiczenie:** przygotuj trzy centra kosztów dla bezpłatnych warsztatów, odpłatnego poradnictwa i komercyjnej sprzedaży publikacji. Przypisz przychody, koszty bezpośrednie i uzasadniony klucz kosztów wspólnych. Sprawdź odrębność przedmiotową działalności odpłatnej i gospodarczej oraz ograniczenia każdej dotacji. Sam podział kont nie legalizuje nakładania się przedmiotów działalności.
+
+Linki służą do korzystania z materiałów u wydawców, nie stanowią zgody na ich kopiowanie.
