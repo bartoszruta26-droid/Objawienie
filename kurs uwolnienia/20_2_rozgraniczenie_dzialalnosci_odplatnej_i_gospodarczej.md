@@ -1755,3 +1755,38 @@ Nie należy wykorzystywać luk w opisie, nazwach lub dokumentach, aby ukryć rze
 
 **Koniec rozdziału 20.2.**  
 **Następny rozdział zgodnie ze spisem treści: 20.3. Model organizacyjny fundacji.**
+
+
+## Materiały audiowizualne i źródła internetowe
+
+Data sprawdzenia: 2 grudnia 2026 r. Ocena na podstawie publicznie indeksowanych opisów; pełnego odsłuchu i napisów nie potwierdzono.
+
+![Trzy kontrole kwalifikacji świadczenia](grafiki/20_2_test_kwalifikacji.svg)
+
+Grafika autorska; model dydaktyczny, nie zastępuje indywidualnej oceny prawnej.
+
+```mermaid
+flowchart TD
+ A["Opis rzeczywistego świadczenia"] --> B{"Zakres art. 8?"}
+ B -->|Nie| C["Odrębna analiza prawna"]
+ B -->|Tak| D{"Przesłanka art. 9 ust. 1?"}
+ D -->|Tak| E["Kwalifikacja gospodarcza i obowiązki rejestrowe"]
+ D -->|Nie| F{"Ten sam przedmiot już prowadzony gospodarczo?"}
+ F -->|Tak| G["Zakaz łączenia form: zmiana modelu"]
+ F -->|Nie| H["Możliwa działalność odpłatna"]
+ E --> I["Osobna analiza podatków i ewidencji"]
+ H --> I
+```
+
+| Tytuł | Wydawca / język / kraj | Zastosowanie | Ocena i ograniczenia | Link |
+|---|---|---|---|---|
+| Jak prowadzić działalność odpłatną w NGO? | ngo.pl, YouTube; PL | Porównanie działalności odpłatnej i gospodarczej, pytania praktyczne | Wysoka wartość wprowadzająca; nagranie starsze, przepisy sprawdzić w ELI | [Film](https://www.youtube.com/watch?v=ikdZuw74_Qo) |
+| LEX INSIDE – fiscalité des grandes associations | Dailymotion; FR, Francja | Porównanie kryteriów komercyjności organizacji | Materiał porównawczy, nie stosować francuskich reguł jako prawa polskiego; indeksowana transkrypcja francuska | [Film](https://www.dailymotion.com/video/xa0liwg) |
+| Pobieranie opłat od uczestników projektu | ngo.pl; PL | Konflikt zakresu działalności gospodarczej i odpłatnej | Praktyczny przypadek; sprawdzić warunki konkretnej dotacji | [Poradnik](https://poradnik.ngo.pl/c-pobieranie-oplat-od-uczestnikow-projektu-dzialalnosc-gospodarcza-czy-odplatna) |
+| Odpłatna działalność pożytku publicznego | ngo.pl; PL | Test kosztów i wynagrodzeń | Pomoc dydaktyczna; weryfikować daty zmian przepisów | [Poradnik](https://poradnik.ngo.pl/odplatna-dzialalnosc-pozytku-publicznego) |
+| Ustawa o działalności pożytku publicznego – tekst jednolity | ELI; PL | Podstawa analizy art. 8–10 | Źródło urzędowe, czytać wraz z nowelizacjami | [Dz.U. 2025 poz. 1338](https://eli.gov.pl/eli/DU/2025/1338/ogl) |
+| Nowelizacja z 19 czerwca 2026 | ELI; PL | Kontrola aktualności podstaw prawnych | Źródło urzędowe; uwzględnić terminy wejścia w życie | [Dz.U. 2026 poz. 1040](https://eli.gov.pl/eli/DU/2026/1040/ogl) |
+
+Vimeo, Instagram, Pinterest, VKontakte i RUTUBE: wyszukiwanie nie dostarczyło materiałów o dostatecznie potwierdzonej zgodności tematycznej. Linkowanie nie oznacza licencji na kopiowanie.
+
+**Ćwiczenie:** porównaj dwa kursy o identycznym programie, lecz różnych cenach i odbiorcach. Sporządź kartę kwalifikacji obejmującą zakres art. 8, testy art. 9, opis przedmiotu, źródła finansowania i odrębną analizę VAT. Sama różnica ceny nie przesądza o odrębności przedmiotów.
