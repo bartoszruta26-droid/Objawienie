@@ -1,0 +1,49 @@
+// Kurs Uwolnienia | 22.2 i 22.3 | UTF-8 | wariant ćwiczeniowy
+
+::UWOL_22_01 KSeF dwa kierunki::Księgowa uznała, że okres przejściowy dla wystawiania automatycznie odracza odbieranie faktur. Co sprawdzić? {
+=Odrębnie zasady i wyjątki dla odbierania oraz wystawiania w opisanej dacie.#To różne ścieżki. Zob. podręcznik MF, część II, § 6.2.
+~Wyłącznie roczną wartość darowizn.
+~Wyłącznie datę, na którą przypada końcowy etap wdrożenia.
+}
+
+::UWOL_22_02 Wplata i faktura::Przy wpłacie opisanej jako darowizna brakuje informacji o świadczeniu wzajemnym. Co zrobić przed decyzją o fakturowaniu? {
+~Uznać każdy przelew za sprzedaż podlegającą fakturze.
+~Rozstrzygnąć wyłącznie na podstawie tytułu przelewu.
+=Ustalić rzeczywiste świadczenia, strony i treść umowy.#Najpierw kwalifikacja zdarzenia, potem właściwa dokumentacja.
+}
+
+::UWOL_22_03 Dwa progi::Dlaczego nie używa się jednej sumy do zwolnienia podmiotowego z VAT i warunku przejściowego dotyczącego KSeF? {
+~Liczbę faktur zastępuje się saldem rachunku bankowego.
+=Każdy próg ma własną podstawę, okres i rodzaj sprzedaży branej pod uwagę.#W pierwszym przypadku bada się zasady art. 113, a w drugim warunki określające tryb fakturowania dla danego okresu.
+~Oba progi zawsze odnoszą się do wszystkich wpłat bez wyjątku.
+}
+
+::UWOL_22_04 Komunikat i przepis::W komunikacie MF informacja o uldze dotyczy ustawy jeszcze procedowanej. Co potwierdza, że zmiana obowiązuje? {
+=Sprawdzenie ogłoszonej wersji i właściwej daty wejścia w życie.#Zapowiedź nie zastępuje ogłoszonego i obowiązującego prawa.
+~Sam nagłówek komunikatu.
+~Powtórzenie niezmienionej wiadomości w innym serwisie.
+}
+
+::UWOL_22_05 Termin RUD::W scenariuszu potwierdzono obowiązek RUD. Którą czynność co do zasady wykorzystuje się do wyznaczenia początku terminu? {
+~Zapłatę ostatniej części wynagrodzenia.
+~Wysłanie informacji o przychodzie do podatnika.
+=Zawarcie umowy.#Termin dotyczący zgłoszenia trzeba odróżnić od czasu wykonania i wypłaty.
+}
+
+::UWOL_22_06 Status RUD::W teczce jest umowa zatytułowana «o dzieło», ale nie ustalono statusu fundacji w ZUS. Jaki wpis jest poprawny? {
+~Zawsze uznać RUD za zbędny, jeśli podmiot jest fundacją.
+=Wymaga ustalenia rzeczywistego przedmiotu współpracy i przesłanek obowiązku u tego podmiotu.#Brak danych nie jest podstawą do rozstrzygnięcia.
+~Każdą umowę natychmiast uznać za skutecznie zgłoszoną.
+}
+
+::UWOL_22_07 PIT i dowód::Fundacja ma UPO do PIT-11 w urzędzie, ale nie ma dowodu przekazania informacji podatnikowi. Co stwierdzić? {
+=Udokumentowano złożenie urzędowi. Przekazanie podatnikowi wymaga odrębnej kontroli.#Każda ścieżka ma własnego adresata i dowód.
+~Obie czynności potwierdzono tym samym UPO.
+~Urząd nie otrzymał dokumentu, skoro podatnik nie dostał swojej kopii.
+}
+
+::UWOL_22_08 Status przesyłki::Nadano e-Deklaracji numer referencyjny. Co potwierdza prawidłowe przyjęcie przez system? {
+~Sam numer referencyjny niezależnie od stanu przetwarzania.
+~Wysłanie tego samego dokumentu po raz drugi.
+=Status 200 i dostępne UPO przypisane do właściwego dokumentu.#Przed ponowieniem sprawdź stan i nie dubluj dokumentu.
+}

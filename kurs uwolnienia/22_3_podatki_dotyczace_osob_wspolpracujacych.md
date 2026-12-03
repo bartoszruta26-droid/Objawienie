@@ -1142,6 +1142,8 @@ flowchart TD
 
 **Sprawdzenie instrukcji bez logowania.** [Kreator zgłoszenia umowy o dzieło](https://www.zus.pl/portal/pomoc/obw0102.html), Zakład Ubezpieczeń Społecznych, PL, tekst i ilustracje; sprawdzenie strony 03.12.2026. Uczestnik ogląda instrukcję, nie otwiera rzeczywistych danych konta. Wypisz etapy, przy których potrzebne są: potwierdzenie roli osoby uprawnionej, weryfikacja poprawności i dowód przyjęcia. Jeśli ilustracje są niedostępne, użyj wypunktowania na stronie i powyższej tabeli. Nie przepisuj do karty kursu identyfikatorów, certyfikatów ani danych osób.
 
+[Osiem pytań GIFT do działów 22.2 i 22.3](materialy/22_2_22_3_ksef_rud_pit.gift) stanowi krótkie powtórzenie. Wynik nie zastępuje uzasadnionej decyzji w opisanej karcie.
+
 **Klucz zajęć:** za każdą kartę wskaż fakt przyjęty z opisu, nieustalony warunek, podstawę w źródle i dowód albo kolejny krok. Nie przyznawaj punktu za samą nazwę formularza. Przewidziane wyniki: potwierdzone, nie dotyczy po weryfikacji, lub wymaga decyzji osoby uprawnionej. Materiał nie zastępuje konsultacji przy spornej kwalifikacji lub zmianie przepisów.
 
 ## 16. Studia przypadków
