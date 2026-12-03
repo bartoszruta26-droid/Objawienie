@@ -1773,6 +1773,37 @@ Osoba zatwierdzająca zamknięcie:
 
 ---
 
+## 17.7. Próba krzyżowa: najpierw ustal, co rzeczywiście się powtarza
+
+**Cel:** sprawdzić, czy kontroler umie odtworzyć pozycję usługi i jej przypisania do źródeł finansowania, zamiast rozpoznawać duplikaty wyłącznie po numerze faktury, kwocie lub nazwie kontrahenta. [Arkusz szkoleniowy CSV](materialy/23_1_kontrola_powtorzenia_kosztu.csv) zawiera osiem fikcyjnych wierszy. Używa średnika i kropki dziesiętnej; podczas importu ustaw odpowiednie separatory. Nie jest szablonem ewidencji księgowej ani obowiązkowym wzorem dokumentu. Nie zawiera danych beneficjentów.
+
+### 17.7.1. Trzy ślady muszą zgadzać się co do tej samej operacji
+
+| Ślad | Pytanie kontrolne | Co nadal pozostaje nieudowodnione |
+|---|---|---|
+| Dowód księgowy i ujęcie operacji | Która pozycja dokumentu i który zapis odpowiadają konkretnej usłudze lub wydatkowi? | Wykonanie usługi i dopuszczenie kosztu przez warunki projektu |
+| Ślad realizacji | Czy wykazano, że przewidziane działanie faktycznie miało miejsce w określonym zakresie? | Ostateczne przypisanie kwoty do źródła i rozliczenie płatności |
+| Płatność i alokacja | Gdzie widnieje rozrachunek, jaka kwota przypada na każdą pozycję i z czego ją finansowano? | Sama płatność nie poświadcza wykonania ani kwalifikowalności |
+
+Czytaj oryginalny dowód wraz z właściwym zapisem i dokumentami powiązanymi. Gdy do jednej operacji istnieje kilka dokumentów, mają swoje różne funkcje; nie zapisuj ich jako kilku nowych wydatków tylko dlatego, że mają osobne identyfikatory. Przykład ustawowej podstawy pracy z dowodem: art. 20–22 [ustawy o rachunkowości](https://eli.gov.pl/eli/DU/2026/522/ogl), w zakresie, w jakim jednostka ją stosuje. Pełny tryb sprostowania zależy od rodzaju dowodu i przepisów szczególnych; kurs nie poleca dopisywania danych wstecz ani nie zastępuje konsultacji księgowej.
+
+### 17.7.2. Klucz dla wszystkich pięciu operacji
+
+- **FIK-01:** ta sama pozycja usługi i ten sam dowód wykonania przypisane po 600 zł do dwóch programów, łącznie 1200 zł przy pozycji 600 zł. To konkretna niezgodność, nie wyłącznie podobieństwo numeru. Nie zatwierdzaj drugiego przypisania do czasu wyjaśnienia. Jeżeli pozycje są już w złożonym sprawozdaniu, ustal zakres korekty i kontaktu z instytucją zgodnie z jej trybem; nie usuwaj pierwotnego śladu.
+- **FIK-02:** wspólny dokument i płatność, lecz dwie odrębne pozycje usług z odrębnymi dowodami. Nie ma podstawy do automatycznego zakwestionowania obu wpisów. Sprawdź spójność 1000 zł, daty, okresy obu programów i oryginalne dokumenty.
+- **FIK-03:** płatność oznaczono, ale brak dowodu wykonania w zestawie ćwiczenia. „Brak dowodu w zestawie” nie oznacza jeszcze „usługa nie wykonana”. Ustal, kto ma potwierdzić stan, odnotuj źródło i dopóki brak nie został wyjaśniony nie uznawaj wiersza za kompletny.
+- **FIK-04:** pojedyncze przypisanie i odsyłacze do dwóch śladów. Oznaczenie „do sprawdzenia” przypomina, że CSV pokazuje identyfikatory, a nie treść dokumentów. Wymaga kontroli próbki zgodnie z warunkami umowy.
+- **FIK-05:** 250 zł z programu i 250 zł ze środków własnych równa się limitowi 500 zł. To wynik arytmetyczny, nie rozstrzygnięcie o dopuszczalności podziału. Sprawdź podstawę wkładu własnego, dopuszczalność przypisania, dowód kwoty i zgodę wynikającą z dokumentów konkretnego projektu.
+
+**Kontrola po korekcie:** ponownie oblicz sumę po pozycji usługi, sprawdź uzgodnienie z płatnością oraz sprawdź pierwotny i skorygowany zapis. Do rejestru wpisz identyfikator pozycji, zakres brakującego dowodu, właściciela działania i termin ponownej kontroli. Jeśli potwierdziłeś usunięcie konkretnego problemu, nie przypisuj temu automatycznie zgodności wszystkich kosztów. Dla działań realizowanych na rzecz osób z niepełnosprawnościami używaj w ćwiczeniach wyłącznie danych fikcyjnych; w realnym procesie zakres udostępnianych informacji musi wynikać z celu i podstawy, zgodnie m.in. z [art. 5 i 32 RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/pol), z uwzględnieniem procedury administratora. Kod w pliku roboczym nie gwarantuje anonimowości danych rzeczywistych.
+
+### 17.7.3. Materiały urzędowe i pytanie do dyskusji
+
+- [Informacja NIK o systemie wsparcia osób z niepełnosprawnością i ich opiekunów](https://www.nik.gov.pl/aktualnosci/sprawy-spoleczne/nieprawidlowosci-w-funkcjonowaniu-systemu-wsparcia-osob-z-niepelnosprawnoscia-i-ich-opiekunow.html), NIK, 6 marca 2026 r., tekst po polsku. Sprawdzono stronę wydawcy i opis ustaleń (4 grudnia 2026 r. czasu polskiego). Ustalenie o podwójnym finansowaniu i brakach dokumentacji dotyczy kontroli analizowanych programów, nie dowodzi, że te same błędy są w każdej fundacji. **Zadanie:** wskaż dwa ryzyka wymienione w podsumowaniu i dwa różne działania, które w ćwiczeniu ujawnią je przed zatwierdzeniem sprawozdania.
+- [Wyciąg z regulaminu PROO 2027, priorytet 1a, część B, rozdział VIII](https://niw.gov.pl/wp-content/uploads/2026/11/Wyciagu-z-Regulaminu-PROO-2027-1a.pdf#page=46), NIW-CRSO, PDF po polsku, odczytano fragment dotyczący rozliczenia i przechowywania dokumentacji (4 grudnia 2026 r.). To **przykład dla oznaczonego programu, edycji i priorytetu**, nie reguła dla wszelkich dotacji. W przykładzie rozliczenie przez rezultaty nie znosi obowiązku posiadania dowodów wydatków. **Zadanie:** zaznacz, gdzie w zestawie ćwiczenia szukać śladu rezultatu, a gdzie dowodu wydatku.
+
+Materiały są odnośnikami do tekstów urzędowych, nie nagraniami. Nie skopiowano dokumentów ani nie potwierdzano uprawnień do ich ponownej publikacji. Karta i przykładowe identyfikatory są autorskim materiałem szkoleniowym.
+
 # 18. Przykłady praktyczne i studia przypadków
 
 ## Przypadek 1. Zakup sprzętu bez potwierdzenia budżetu

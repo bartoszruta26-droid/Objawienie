@@ -1,0 +1,9 @@
+wiersz;operacja;pozycja_uslugi;zrodlo;kwota_przypisana_pln;kwota_pozycji_pln;dowod_wykonania;platnosc_ref;plan_kontroli
+1;FIK-01;FIK-J1;Program_A;600.00;600.00;FIK-D1;FIK-P1;sprawdz_dowody
+2;FIK-01;FIK-J1;Program_B;600.00;600.00;FIK-D1;FIK-P1;wstrzymaj_do_wyjasnienia
+3;FIK-02;FIK-J2a;Program_A;400.00;400.00;FIK-D2a;FIK-P2;sprawdz_dowody
+4;FIK-02;FIK-J2b;Program_B;600.00;600.00;FIK-D2b;FIK-P2;sprawdz_dowody
+5;FIK-03;FIK-J3;Program_A;300.00;300.00;brak;FIK-P3;uzupelnij_podstawe
+6;FIK-04;FIK-J4;Program_B;500.00;500.00;FIK-D4;FIK-P4;sprawdz_dowody
+7;FIK-05;FIK-J5;Program_A;250.00;500.00;FIK-D5;FIK-P5;sprawdz_metode_i_umowe
+8;FIK-05;FIK-J5;Srodki_wlasne;250.00;500.00;FIK-D5;FIK-P5;sprawdz_metode_i_umowe
