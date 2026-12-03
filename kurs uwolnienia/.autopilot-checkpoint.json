@@ -3,14 +3,16 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "f7de5ce0d23078c283b561dc910a2dd1a39bb414",
+  "verifiedContentHead": "37e681751c51c715007ca8c3cf2b1f08faac538e",
   "cycleUtc": "2026-12-03T23:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.5-6",
   "verifiedCommits": [
     "461e1c484b2ccff33c8ae1ed4e781d4dc119f507",
     "132301c77a5f87098d7f7b5b4cb563e12a4249bf",
-    "f7de5ce0d23078c283b561dc910a2dd1a39bb414"
+    "f7de5ce0d23078c283b561dc910a2dd1a39bb414",
+    "b4c928b7ec6f37e8670e617ad6f0c8e61c164424",
+    "37e681751c51c715007ca8c3cf2b1f08faac538e"
   ],
   "resume": [
     {
@@ -30,10 +32,11 @@
     }
   ],
   "blobs": {
-    "kurs uwolnienia/23_1_kontrola_wewnetrzna.md": "8c46807afb984f921587f4d7d258db35b92288a4",
+    "kurs uwolnienia/23_1_kontrola_wewnetrzna.md": "89bf24dd458f6a329f0442b1ad0808bb6f3b9005",
     "kurs uwolnienia/23_2_nadzor_zewnetrzny.md": "66e0f7d61cf29fe6228ca12d52af256fd2f2164d",
     "kurs uwolnienia/materialy/23_1_23_2_kontrola_i_nadzor.gift": "03286ad2fbc02e148c3bda82a2809b5468c8589e",
-    "kurs uwolnienia/materialy/23_1_trzy_slady_kosztu.svg": "cf79c2b46ad8f5e80b664877cb4becc9c1d3a682"
+    "kurs uwolnienia/materialy/23_1_trzy_slady_kosztu.svg": "cf79c2b46ad8f5e80b664877cb4becc9c1d3a682",
+    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "3710bea9fd32e2c6c93030a81413757726cb97bb"
   },
   "validation": {
     "csvRows": 8,
@@ -41,6 +44,11 @@
     "gift": "structural",
     "svg": "Inkscape rendered and inspected",
     "mermaid": "structural",
-    "moodle": "not run"
+    "moodle": "not run",
+    "media": {
+      "mfVideo": "provider metadata HTTP 200; playback and captions not checked",
+      "nikAudioCandidate": "publisher link HTTP 500 on two requests; not included; official text used",
+      "prooFaq": "read question 34 of PROO 1a 2027 PDF"
+    }
   }
 }
