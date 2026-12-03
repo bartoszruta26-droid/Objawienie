@@ -1805,3 +1805,35 @@ Najważniejsze reguły są następujące:
 Dobrze zorganizowane rozliczenie CIT nie służy wyłącznie unikaniu sankcji. Chroni majątek fundacji, wiarygodność jej organów, zaufanie darczyńców i bezpieczeństwo beneficjentów. Przejrzystość podatkowa pozwala realizować cele społeczne, edukacyjne, zdrowotne, dobroczynne i religijne bez mieszania środków prywatnych z majątkiem osoby prawnej.
 
 Rozliczenie podatkowe powinno być rzetelne, sprawdzalne i zgodne z prawem. Właściwie prowadzona fundacja nie ukrywa źródeł finansowania ani sposobu wykorzystania środków, lecz potrafi wykazać każdy istotny etap: od otrzymania przysporzenia, przez jego kwalifikację i przeznaczenie, po rzeczywiste wydatkowanie oraz rozliczenie przed właściwymi organami.
+
+
+# 26. Materiały audiowizualne i źródła internetowe
+
+**Data weryfikacji odnośników i dostępnych metadanych: 3 grudnia 2026 r.** Materiały mają charakter dydaktyczny. Nagrania z marca 2026 dotyczą przede wszystkim rozliczeń za 2025 r.; dla kolejnych okresów należy sprawdzić aktualną wersję przepisów, formularzy i terminy. Nie potwierdzono pełnego odsłuchu ani dostępności napisów. Odnośniki prowadzą do publikacji wydawców; nie skopiowano ich treści, filmów ani grafik, a licencji na ponowne wykorzystanie nagrań nie potwierdzono.
+
+| Materiał | Wydawca, język i kontekst | Zastosowanie i ocena |
+|:--|:--|:--|
+| [Jak przygotować fundację i stowarzyszenie do złożenia CIT-8?](https://www.youtube.com/watch?v=UtxCMg1L5og) | portalngopl, 6.03.2026; Polska | Nagranie poradnicze; opis wskazuje omówienie zeznania, załączników i zwolnień. Dobre wprowadzenie praktyczne; aktualność formularza wymaga sprawdzenia. |
+| [Co trzeba wiedzieć o deklaracji CIT-8?](https://www.youtube.com/watch?v=mpU31wi5UWA) | portalngopl, 10.03.2026; polski, Polska | Krótkie przypomnienie dla NGO. Materiał wprowadzający, nie samodzielna podstawa prawna. |
+| [Jak składasz CIT-8 organizacji pozarządowej w 2026 roku](https://publicystyka.ngo.pl/jak-skladasz-cit-8-organizacji-pozarzadowej-w-2026-roku-tau) | ngo.pl; polski, Polska | Praktyczna instrukcja dotycząca rozliczenia za 2025 r.; zestawić z aktualnymi formularzami MF. |
+| [Fundacja – poradnik podatkowy](https://podatki.gov.pl/poradniki-i-informatory/fundacja) | Ministerstwo Finansów; polski, Polska; aktualizacja 13.07.2026 | Urzędowe objaśnienie statusu podatnika i warunków zwolnień; pomoc w kontroli podstaw prawnych. |
+| [Formularze CIT](https://podatki.gov.pl/podatki-firmowe/cit/formularze-cit) | Ministerstwo Finansów; polski, Polska | Punkt kontroli właściwej wersji deklaracji i załączników; stosować wersję odpowiednią dla rozliczanego okresu. |
+
+### 26.1. Autorska mapa kontroli
+
+![Ścieżka kontroli CIT fundacji](grafiki/22_1_kontrola_cit.svg)
+
+```mermaid
+flowchart TD
+    A["Zbierz dokumenty i uzgodnij ewidencję"] --> B["Ustal przychody, koszty i wynik podatkowy"]
+    B --> C["Sprawdź podstawę i warunki każdego zwolnienia"]
+    C --> D{"Czy kwalifikacja jest udokumentowana?"}
+    D -->|Nie| E["Uzupełnij dowody, zweryfikuj ustawę lub skonsultuj"]
+    E --> C
+    D -->|Tak| F["Dobierz aktualne zeznanie i załączniki"]
+    F --> G["Sprawdź podpis, złożenie i archiwizację"]
+```
+
+**Ćwiczenie:** wybierz przykładową darowiznę lub dotację z rozdziału. Wskaż dokument źródłowy, kwalifikację przychodu, podstawę ewentualnego zwolnienia, dokumentację przeznaczenia i wydatkowania oraz sposób wykazania w rozliczeniu. Oddziel ustalenia pewne od wymagających dodatkowej weryfikacji.
+
+**Stan uzupełnienia:** etap częściowy. Dwie pozycje wideo, trzy źródła tekstowe, jedna autorska grafika i jeden dodatkowy Mermaid. Nie przeprowadzono w tym etapie pełnej kwerendy Vimeo, Dailymotion, Instagram, Pinterest, VKontakte i RUTUBE; dalsze uzupełnienie pozostaje otwarte.

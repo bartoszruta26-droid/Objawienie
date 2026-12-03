@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Kontrola rozliczenia CIT fundacji</title><desc id="desc">Cztery etapy: dokumenty, kwalifikacja podatkowa, weryfikacja zwolnień i zeznanie z dowodami. W razie wątpliwości wróć do analizy przepisów.</desc>
+<rect width="1000" height="620" rx="24" fill="#f3f6f9"/>
+<g font-family="sans-serif"><text x="50" y="58" font-size="29" font-weight="bold" fill="#17344d">Fundacja: ścieżka kontroli CIT</text><text x="50" y="90" font-size="17" fill="#39556c">Schemat dydaktyczny — nie zastępuje indywidualnej kwalifikacji podatkowej</text>
+<g fill="#fff" stroke="#90a6b8" stroke-width="2"><rect x="50" y="123" width="900" height="90" rx="14"/><rect x="50" y="239" width="900" height="90" rx="14"/><rect x="50" y="355" width="900" height="90" rx="14"/><rect x="50" y="471" width="900" height="90" rx="14"/></g>
+<g fill="#17344d" font-size="22" font-weight="bold"><text x="78" y="155">01. Zbierz dowody księgowe</text><text x="78" y="271">02. Ustal wynik podatkowy</text><text x="78" y="387">03. Sprawdź przesłanki zwolnienia</text><text x="78" y="503">04. Rozlicz i zarchiwizuj</text></g>
+<g fill="#39556c" font-size="17"><text x="78" y="188">Przychody, koszty, umowy, darowizny i dotacje</text><text x="78" y="304">Źródła przychodów, kwalifikacja kosztów, korekty i dochód</text><text x="78" y="420">Podstawa prawna, cel, przeznaczenie, wydatkowanie i dokumentacja</text><text x="78" y="536">Aktualny formularz, właściwe załączniki, podpis, potwierdzenie złożenia</text></g>
+<g fill="#1b736f"><path d="M491 215h18v10h12l-21 13-21-13h12z"/><path d="M491 331h18v10h12l-21 13-21-13h12z"/><path d="M491 447h18v10h12l-21 13-21-13h12z"/></g>
+<text x="50" y="595" fill="#39556c" font-size="15">Opracowanie własne • 3 grudnia 2026 r. • Wątpliwości: wróć do źródeł i skonsultuj kwalifikację.</text></g></svg>
