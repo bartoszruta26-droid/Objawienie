@@ -1893,6 +1893,8 @@ Uczestnik tworzy roczny kalendarz sprawozdawczości fundacji, OPP, KRS i projekt
 
 ---
 
+**Bank szkoleniowy:** [8 pytań GIFT z przypadków kontroli i nadzoru](materialy/23_1_23_2_kontrola_i_nadzor.gift). Praca wyłącznie na danych fikcyjnych. To bank ćwiczeń, nie wykładnia prawna ani potwierdzenie importu do konkretnej instancji Moodle.
+
 # 17. Słownik pojęć
 
 **Audyt grantodawcy** – badanie prawidłowości wykorzystania finansowania przez beneficjenta na podstawie umowy, regulaminu i właściwych przepisów.

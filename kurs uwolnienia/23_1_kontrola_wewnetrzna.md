@@ -1787,6 +1787,10 @@ Osoba zatwierdzająca zamknięcie:
 
 Czytaj oryginalny dowód wraz z właściwym zapisem i dokumentami powiązanymi. Gdy do jednej operacji istnieje kilka dokumentów, mają swoje różne funkcje; nie zapisuj ich jako kilku nowych wydatków tylko dlatego, że mają osobne identyfikatory. Przykład ustawowej podstawy pracy z dowodem: art. 20–22 [ustawy o rachunkowości](https://eli.gov.pl/eli/DU/2026/522/ogl), w zakresie, w jakim jednostka ją stosuje. Pełny tryb sprostowania zależy od rodzaju dowodu i przepisów szczególnych; kurs nie poleca dopisywania danych wstecz ani nie zastępuje konsultacji księgowej.
 
+![Trzy ślady dla jednej pozycji: księgowanie, wykonanie, płatność i przypisanie źródła](materialy/23_1_trzy_slady_kosztu.svg)
+
+**Wersja tekstowa schematu:** dla jednej pozycji dopasuj dowód księgowy i właściwy zapis, potwierdzenie wykonania oraz płatność z jej przypisaniem. Żaden z trzech śladów osobno nie uzasadnia zatwierdzenia całego kosztu; ich zakres wynika z konkretnego procesu i umowy.
+
 ### 17.7.2. Klucz dla wszystkich pięciu operacji
 
 - **FIK-01:** ta sama pozycja usługi i ten sam dowód wykonania przypisane po 600 zł do dwóch programów, łącznie 1200 zł przy pozycji 600 zł. To konkretna niezgodność, nie wyłącznie podobieństwo numeru. Nie zatwierdzaj drugiego przypisania do czasu wyjaśnienia. Jeżeli pozycje są już w złożonym sprawozdaniu, ustal zakres korekty i kontaktu z instytucją zgodnie z jej trybem; nie usuwaj pierwotnego śladu.
