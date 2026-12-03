@@ -3,30 +3,44 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "740a66691f875112619c2851d351cd5fc7cbeea0",
-  "cycleUtc": "2026-12-03T22:24:00Z",
+  "verifiedContentHead": "f7de5ce0d23078c283b561dc910a2dd1a39bb414",
+  "cycleUtc": "2026-12-03T23:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.39.5-5",
+  "autopilot": "0.39.5-6",
   "verifiedCommits": [
-    "ea1d9f7956bc7600964ccb766db6af58f6abe2a5",
-    "a7472b496388bad9a58a53549a57e628472723d6",
-    "740a66691f875112619c2851d351cd5fc7cbeea0"
+    "461e1c484b2ccff33c8ae1ed4e781d4dc119f507",
+    "132301c77a5f87098d7f7b5b4cb563e12a4249bf",
+    "f7de5ce0d23078c283b561dc910a2dd1a39bb414"
   ],
   "resume": [
     {
-      "id": "UW-23-1-MEDIA",
+      "id": "UW-23-MEDIA",
       "state": "READY",
-      "action": "Sprawdzić 23.1: istniejące rozdziały, pierwsze realne braki, urzędowe materiały z kontrolą procesów i fikcyjną ścieżką dowodową."
+      "action": "Sprawdzić bezpośrednio u wydawców polski materiał audiowizualny do kontroli, budżetu lub rozliczenia projektu i dodać wariant tekstowy bez kopiowania."
     },
     {
       "id": "UW-22-VIDEO-VERIFY",
       "state": "READY",
-      "action": "Sprawdzić, jeśli dostępne, odtwarzanie, język i napisy filmu MF; nie kopiować nagrania."
+      "action": "Jeśli dostępne, potwierdzić odtwarzanie i napisy filmu MF lub zweryfikować status zamiennika od wydawcy."
     },
     {
-      "id": "UW-22-QUIZ-IMPORT",
+      "id": "UW-23-QUIZ-IMPORT",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "action": "Próba importu GIFT do autoryzowanej instancji szkoleniowej, bez danych prawdziwych."
+      "action": "Próba importu 8 pytań modułu 23 i 8 z modułu 22 w autoryzowanej instancji szkoleniowej."
     }
-  ]
+  ],
+  "blobs": {
+    "kurs uwolnienia/23_1_kontrola_wewnetrzna.md": "8c46807afb984f921587f4d7d258db35b92288a4",
+    "kurs uwolnienia/23_2_nadzor_zewnetrzny.md": "66e0f7d61cf29fe6228ca12d52af256fd2f2164d",
+    "kurs uwolnienia/materialy/23_1_23_2_kontrola_i_nadzor.gift": "03286ad2fbc02e148c3bda82a2809b5468c8589e",
+    "kurs uwolnienia/materialy/23_1_trzy_slady_kosztu.svg": "cf79c2b46ad8f5e80b664877cb4becc9c1d3a682"
+  },
+  "validation": {
+    "csvRows": 8,
+    "giftQuestions": 8,
+    "gift": "structural",
+    "svg": "Inkscape rendered and inspected",
+    "mermaid": "structural",
+    "moodle": "not run"
+  }
 }

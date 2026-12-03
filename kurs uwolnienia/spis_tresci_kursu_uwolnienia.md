@@ -1109,6 +1109,8 @@
 
 ### 23.1. Kontrola wewnętrzna
 
+- [Rozdział i ćwiczenie 17.7](23_1_kontrola_wewnetrzna.md) · [Fikcyjna karta CSV](materialy/23_1_kontrola_powtorzenia_kosztu.csv) · [Schemat trzech śladów](materialy/23_1_trzy_slady_kosztu.svg)
+
 1. Kontrola finansowa.
 2. Kontrola dokumentacji.
 3. Kontrola projektów.
@@ -1121,6 +1123,8 @@
 10. System raportowania.
 
 ### 23.2. Nadzór zewnętrzny
+
+- [Rozdział i ćwiczenie 13.9](23_2_nadzor_zewnetrzny.md) · [Bank 8 pytań GIFT modułu 23](materialy/23_1_23_2_kontrola_i_nadzor.gift)
 
 1. Nadzór właściwego ministra.
 2. Nadzór sądowy.
