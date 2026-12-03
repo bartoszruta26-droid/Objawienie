@@ -1808,6 +1808,14 @@ Czytaj oryginalny dowód wraz z właściwym zapisem i dokumentami powiązanymi. 
 
 Materiały są odnośnikami do tekstów urzędowych, nie nagraniami. Nie skopiowano dokumentów ani nie potwierdzano uprawnień do ich ponownej publikacji. Karta i przykładowe identyfikatory są autorskim materiałem szkoleniowym.
 
+### 17.7.4. Faktura elektroniczna w którym miejscu łączy się z wynikiem projektu?
+
+[FAQ PROO 1a 2027, pytanie 34](https://niw.gov.pl/wp-content/uploads/2026/11/FAQ-PROO-1a-2027.pdf#page=11) omawia weryfikację dokumentów mimo rozliczania przez rezultaty. Dla tej właśnie edycji NIW-CRSO wyjaśnia, że w przypadku faktury elektronicznej, m.in. z KSeF, papierowy wydruk z opisem nie jest konieczny, jeżeli ewidencja zapewnia trwałe, jednoznaczne i sprawdzalne powiązanie faktury z realizowanym zadaniem. Sam format elektroniczny ani numer faktury nie spełniają za tę fundację warunku powiązania. Nie wynika z odpowiedzi, że wydruk nigdy nie będzie potrzebny w innych programach lub postępowaniach ani że dowód płatności i wykonania są zbędne. Źródło instytucji odpowiada za wskazaną edycję i priorytet; w rzeczywistej sprawie sprawdza się właściwą umowę i regulamin.
+
+**Próba odtworzenia:** Daj innej osobie jedynie fikcyjny identyfikator FIK-J2a i bezpieczny dostęp do fikcyjnego rejestru. Poproś, aby odtworzyła pozycję wydatku, dokumentację wykonania i przypisaną część płatności bez zgadywania. Jeśli narzędzie pokazuje wyłącznie ogólny wpis „zadanie A”, ale nie pozwala ustalić pozycji, to kontrola nie przeszła, choć istnieje faktura w systemie. Jeżeli używasz poglądowego nagrania [„Środy z KSeF”, moduł VI](https://www.youtube.com/watch?v=HZRusOLUXq0), pamiętaj, że wydawca omawia aplikację mobilną, nie rozliczanie dotacji PROO. Wariant tekstowy to [warsztat KSeF w 22.2](22_2_podatek_vat.md) oraz PDF NIW powyżej, a nie wspólna instrukcja urzędowa dwóch instytucji.
+
+**Kontrola wydawcy:** 4 grudnia 2026 r. czasu polskiego odczytano pytanie 34 w aktualnym PDF wskazanej edycji. Tytuł nagrania i kanał Ministerstwa Finansów potwierdził interfejs metadanych YouTube (HTTP 200). Link do filmu jest tu odsyłaczem do materiału już użytego w 22.2, nie nowym nagraniem. Nie potwierdzono odtwarzania, napisów ani licencji; materiałów nie kopiowano.
+
 # 18. Przykłady praktyczne i studia przypadków
 
 ## Przypadek 1. Zakup sprzętu bez potwierdzenia budżetu
