@@ -1114,6 +1114,36 @@ Karta powinna być aktualizowana przy zmianie wynagrodzenia, rozpoczęciu lub za
 
 Rejestr nie powinien zawierać nadmiarowych danych wrażliwych. Dostęp do dokumentacji płacowej należy ograniczyć do osób, które potrzebują jej do wykonywania obowiązków.
 
+### 15.7. Laboratorium dokumentacyjne: jedna umowa, decyzje w dwóch systemach
+
+**Ćwiczenie na danych fikcyjnych, stan kwerendy 3 grudnia 2026 r.** Nie wysyłaj dokumentów szkoleniowych do eZUS ani do e-Deklaracji. Celem jest odtworzenie i udokumentowanie drogi od zdarzenia do decyzji, a nie indywidualna kwalifikacja prawna. Trzy informacje muszą pozostać odrębne: rzeczywisty przedmiot współpracy, obowiązek zgłoszenia umowy i skutki podatkowo-składkowe. Wysłanie formularza RUD nie jest potwierdzeniem, że ZUS rozstrzygnął kwalifikację umowy, ani dowodem wypełnienia obowiązków wobec urzędu skarbowego.
+
+~~~mermaid
+flowchart TD
+    A["Ustal fakty i dokumenty o współpracy"] --> B["Osobno: czy i komu podlega zgłoszenie RUD"]
+    A --> C["Osobno: tytuł do ubezpieczeń i rozliczenia ZUS"]
+    A --> D["Osobno: wypłata, PIT oraz adresaci informacji rocznej"]
+    B --> E["Zapisz podstawę, odpowiedzialnego i dowód"]
+    C --> E
+    D --> E
+~~~
+
+**Karta RUD.** W źródle obowiązku najpierw ustal, kto i w jakiej roli zawarł umowę oraz czy fundacja jest płatnikiem składek. Ustawa systemowa w art. 36 ust. 17 oraz [wyjaśnienie ZUS](https://www.zus.pl/-/od-1-stycznia-2021-r-trzeba-informowac-zus-o-zawarciu-umowy-o-dzielo) odróżniają m.in. płatnika składek od osoby fizycznej zamawiającej dzieło i przewidują przypadki, w których zgłoszenia się nie składa. Jeśli obowiązek występuje, termin co do zasady liczy się od zawarcia umowy, a nie od odbioru dzieła lub wypłaty. W ćwiczeniu sprawdź brzmienie przepisu, zastosowanie wyjątku i charakter relacji, zanim wpiszesz datę. Jeżeli wymagane jest pogłębienie, odnotuj je bez rozstrzygania na podstawie tytułu dokumentu. Formularz porównaj z [wzorem RUD, Dz. U. 2026 poz. 518, załącznik nr 23](https://eli.gov.pl/api/acts/DU/2026/518/text/O/D20260518.pdf#page=46) oraz z aktualną dokumentacją ZUS.
+
+**Karta PIT.** Zacznij od podstawy rozliczenia, adresata, roku i rodzaju formularza. Zestaw [instrukcję dla płatnika](https://podatki.gov.pl/podatki-osobiste/pit/platnik) z [informacją MF o PIT-11](https://podatki.gov.pl/poradniki-i-informatory/brak-pit-11-od-pracodawcy). Przekazanie PIT-11 do urzędu i przekazanie egzemplarza podatnikowi to dwa zadania o różnych terminach i dowodach. Przed wpisaniem daty sprawdź rok, dzień wolny i możliwość wystąpienia wyjątku, np. przy zakończeniu działalności. UPO dla e-Deklaracji potwierdza elektroniczne złożenie urzędowi, nie doręczenie dokumentu uczestnikowi współpracy. Numer referencyjny umożliwia kontrolę statusu, ale nie jest UPO. Zob. [MF: Jak pobrać UPO](https://podatki.gov.pl/narzedzia/jak-pobrac-urzedowe-poswiadczenie-odbioru-upo).
+
+| Karta | Dane do zadania | Poprawny wniosek warsztatowy | Czego nie robić |
+|---|---|---|---|
+| A: brak statusu | Fundacja ma podpisaną umowę nazwaną umową o dzieło, nie ustalono jej statusu płatnika ani faktycznego przedmiotu | Zapisać dwa braki; sprawdzić, czy i kto podlega obowiązkowi RUD, zanim wpisze się termin wykonania | Nie wyprowadzać wszystkich obowiązków z nazwy umowy |
+| B: trzy daty | Umowę zawarto wcześniej niż przekazano rezultat i wypłacono pieniądze | Jeżeli zachodzi obowiązek RUD, oddzielić zdarzenie wyznaczające jego termin od dat odbioru i wypłaty | Nie liczyć automatycznie terminu RUD od daty przelewu |
+| C: dwa adresy | Wewnętrzny rejestr ma UPO dla PIT-11 wysłanego do urzędu, ale nie ma dowodu doręczenia informacji podatnikowi | Zachować UPO jako dowód w pierwszej ścieżce i oddzielnie zweryfikować drugą | Nie odhaczać obu czynności na podstawie jednego dowodu |
+| D: wysłano, brak dowodu | W e-Deklaracjach nadano numer referencyjny; nie ma statusu 200 | Sprawdzić stan zgodnie z instrukcją MF; nie oznaczać jako złożone, dopóki nie ma właściwego potwierdzenia | Nie wysyłać bez ustalenia stanu kolejnych kopii |
+| E: starszy zapis | W teczce jest numer załącznika z poprzedniego rozporządzenia | Zestawić aktualny tekst i wzór publikowany przez ZUS z dokumentem z teczki; odnotować podstawę wymiany wzoru | Nie przyjmować, że dawny zrzut lub szablon przesądza obecne wymagania |
+
+**Sprawdzenie instrukcji bez logowania.** [Kreator zgłoszenia umowy o dzieło](https://www.zus.pl/portal/pomoc/obw0102.html), Zakład Ubezpieczeń Społecznych, PL, tekst i ilustracje; sprawdzenie strony 03.12.2026. Uczestnik ogląda instrukcję, nie otwiera rzeczywistych danych konta. Wypisz etapy, przy których potrzebne są: potwierdzenie roli osoby uprawnionej, weryfikacja poprawności i dowód przyjęcia. Jeśli ilustracje są niedostępne, użyj wypunktowania na stronie i powyższej tabeli. Nie przepisuj do karty kursu identyfikatorów, certyfikatów ani danych osób.
+
+**Klucz zajęć:** za każdą kartę wskaż fakt przyjęty z opisu, nieustalony warunek, podstawę w źródle i dowód albo kolejny krok. Nie przyznawaj punktu za samą nazwę formularza. Przewidziane wyniki: potwierdzone, nie dotyczy po weryfikacji, lub wymaga decyzji osoby uprawnionej. Materiał nie zastępuje konsultacji przy spornej kwalifikacji lub zmianie przepisów.
+
 ## 16. Studia przypadków
 
 ### Studium 1. Koordynator pracuje w stałym grafiku
@@ -1387,7 +1417,7 @@ Dokumentacja powinna być wystarczająca do wykazania prawidłowości wypłaty, 
 1. [Zgłoszenie ubezpieczonego – terminy i formularze](https://www.zus.pl/firmy/zgloszenie-platnika/firmy/zgloszenie-ubezpieczonego/czlonka-rodziny-ubezpieczonego).
 2. [Zbieg tytułów do ubezpieczeń społecznych](https://psz.zus.pl/pl/web/guest/pracujacy/system-ubezpieczen-spolecznych-w-polsce/zbieg-tytulow-do-ubezpieczen-spolecznych).
 3. [FAQ ZUS – osoby powołane do pełnienia funkcji i ubezpieczenie zdrowotne](https://psz.zus.pl/en/web/guest/o-zus/o-nas/programy-transformacji-cyfrowej-zus/zmiany-od-2022-r./faq).
-4. [ZUS – aktualny formularz RUD, zgłoszenie umowy o dzieło (aktualizacja 30 czerwca 2026 r.)](https://www.zus.pl/wzory-formularzy/firmy/inne/-/asset_publisher/odPdnjlEHeEH/).
+4. [ZUS – kreator RUD i instrukcja korekty](https://www.zus.pl/portal/pomoc/obw0102.html); [wzór RUD, Dz. U. 2026 poz. 518, załącznik nr 23](https://eli.gov.pl/api/acts/DU/2026/518/text/O/D20260518.pdf#page=46).
 5. [ZUS – terminy dokumentów rozliczeniowych i opłacania składek](https://www.zus.pl/firmy/rozliczenia-z-zus/dokumenty-rozliczeniowe/termin-skladania-dokumentow-i-oplacania-skladek).
 6. [ZUS – zasady pracy studentów i umów cywilnoprawnych](https://www.zus.pl/-/studencki-portfel-w-wakacje.-kiedy-praca-sezonowa-zasili-twoje-konto-w-zus-a-kiedy-do-twojego-portfela-trafi-%E2%80%9Eca%C5%82a%E2%80%9D-pensja-).
 
