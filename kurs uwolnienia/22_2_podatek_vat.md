@@ -1370,6 +1370,31 @@ Darowiznę należy dokumentować umową, potwierdzeniem przelewu, protokołem pr
 
 Jeżeli jednak relacja nazwana darowizną lub dotacją jest w rzeczywistości odpłatną dostawą lub usługą, należy zastosować właściwe zasady fakturowania.
 
+## 14.9. Warsztat: odróżnij wystawianie, odbieranie i odroczenie w KSeF
+
+**Ćwiczenie na fikcyjnych danych; stan kwerendy: 3 grudnia 2026 r.** Uczestnik odróżnia status czynności na gruncie VAT od obowiązku fakturowania oraz obowiązek wystawiania od obowiązku odbioru. Nie ćwiczy na koncie produkcyjnym i nie podaje danych podatników. Gdy stan faktyczny nie wystarcza do rozstrzygnięcia, poprawną odpowiedzią jest wskazanie brakującej informacji i osoby odpowiedzialnej za weryfikację, a nie automatyczne zastosowanie wyjątku.
+
+Ministerstwo Finansów rozpisuje objęcie obowiązkiem wystawiania na etapy: od 1 lutego 2026 r. dla określonej grupy według sprzedaży brutto w 2024 r., od 1 kwietnia 2026 r. zasadniczo dla pozostałych, z przewidzianymi ułatwieniami przejściowymi, a od 1 stycznia 2027 r. dla grup, które mogły korzystać z kończących się rozwiązań przejściowych. Szczegóły i wyłączenia należy sprawdzić w obowiązujących przepisach i [zakresie obowiązkowego KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). [Podręcznik KSeF 2.0, część II, § 6.2](https://ksef.podatki.gov.pl/media/cark5buy/podrecznik-ksef-20-czesc-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-19022026.pdf#page=96) wyjaśnia, że przejściowe odroczenie wystawiania nie jest tym samym co odroczenie odbioru faktur; obieg odbioru uwzględnia KSeF od 1 lutego 2026 r., z ustawowymi wyjątkami. Odrębnie weryfikuj, czy transakcja i jej strony w ogóle podpadają pod dany tryb.
+
+**Dwa progi, dwa pytania.** Sprawdzenie rocznej wartości sprzedaży na potrzeby zwolnienia podmiotowego z VAT (por. art. 113 ustawy o VAT i [objaśnienie MF](https://podatki.gov.pl/poradniki-i-informatory/zwolnienie-podmiotowe-od-podatku-vat)) nie jest sprawdzeniem miesięcznego warunku przejściowego dotyczącego wystawiania określonych faktur poza KSeF do końca 2026 r. Ten drugi warunek odnosi się do wartości sprzedaży dokumentowanej właściwymi fakturami, w kwocie brutto. Nie podstawiaj do niego rocznej sumy wpłat, dowolnego przychodu księgowego albo wszystkich darowizn. Nie zakładaj też na tej podstawie, że dany podmiot nie musi odbierać faktur w systemie.
+
+![Trzy odrębne kontrole: czy czynność wymaga udokumentowania fakturą, jaki jest tryb wystawienia dla tej daty oraz jaka jest ścieżka odbioru i potwierdzenia. Schemat nie rozstrzyga obowiązku dla konkretnego podatnika.](grafiki/22_2_ksef_trzy_kontrole.svg)
+
+| Karta | Dane testowe | Zadanie | Klucz do omówienia |
+|---|---|---|---|
+| A: zakup w listopadzie 2026 r. | Księgowość twierdzi, że odbiór faktur w KSeF może poczekać z powodu odroczenia wystawiania | Wskaż dwie różne ścieżki i dowody dostępu | Ustal sposób odbioru niezależnie od terminu wystawiania; sprawdź ustawowy zakres i wyjątki dla danych stron |
+| B: wpłata bez uzgodnionego ekwiwalentu | Wpłata opisana jako darowizna, nie udostępniono umowy | Jakiego dowodu brakuje, zanim opiszesz obieg dokumentu? | Najpierw zbadaj treść i faktyczne świadczenia; nie wystawiaj faktury wyłącznie dlatego, że pojawiła się wpłata |
+| C: wpływ w grudniu i styczniu | Jedna tabela zawiera wydatki, przychód roczny i kwoty faktur z obu miesięcy | Rozdziel porównywane wartości i okresy | Oznacz datę relewantną dla fakturowania, policz tylko właściwą podstawę i odnotuj aktualność przepisów |
+| D: informacja prasowa | Komunikat z 16 listopada mówi o obowiązku oraz o procedowanym odroczeniu kar | Które zdanie jest opisem etapu wdrożenia, a które wymaga sprawdzenia dalszych losów projektu? | Projekt nie stanowi dowodu obowiązywania zmiany. Sprawdź ogłoszenie i datę wejścia w życie, zamiast wyciągać wnioski o braku obowiązku |
+
+[Arkusz ćwiczeniowy CSV: trzy ścieżki kontroli](materialy/22_2_ksef_karta_kontroli.csv) zawiera fikcyjne przypadki. Uzupełnij brakujące pole, podając identyfikator źródła, moment kontroli i decyzję typu „potwierdzone”, „wymaga danych” albo „przekazano do weryfikacji”. Nie wprowadzaj prawdziwych NIP, numerów faktur, certyfikatów ani uprawnień użytkowników. Zalicz ćwiczenie, jeśli poprawnie rozdzielisz co najmniej trzy ścieżki i uzasadnisz jedną decyzję danymi z przypadku, nie samym tytułem umowy.
+
+### Materiał do tego warsztatu i alternatywa tekstowa
+
+- [Środy z KSeF, moduł VI: aplikacja mobilna KSeF](https://www.youtube.com/watch?v=HZRusOLUXq0), Ministerstwo Finansów, YouTube, 19.02.2026. Metadane i opis PL potwierdzone 03.12.2026; język ścieżki, odtwarzanie, napisy i licencja ponownego użycia niepotwierdzone. Użyj demonstracji narzędzia, nie traktuj jej jako podstawy do określenia ustawowego obowiązku ani jako potwierdzenia aktualnego wyglądu produktu. **Zadanie:** opisz jeden krok wystawiania i jeden dowód, który powinien pozostać w procesie odbioru. Bez nagrania wykorzystaj opis wydawcy i § 6.2 podręcznika.
+- [Podręcznik KSeF 2.0, część II, § 6.2](https://ksef.podatki.gov.pl/media/cark5buy/podrecznik-ksef-20-czesc-ii-wystawianie-i-otrzymywanie-faktur-w-ksef-19022026.pdf#page=96), Ministerstwo Finansów, oficjalny PDF, PL. Zweryfikowany fragment rozdziela wystawianie i odbieranie; zadanie wykorzystuje akapit, nie wymaga logowania i nie przenosi czynności do systemu produkcyjnego.
+- [Ostatni etap wdrożenia KSeF](https://www.gov.pl/web/finanse/ostatni-etap-wdrozenia-ksef-zmiany-od-1-stycznia-2027-r), Ministerstwo Finansów, gov.pl, 16.11.2026, PL. Komunikat wykorzystaj do rozróżnienia faktów o wdrażaniu od zapowiedzi dotyczącej kar. O aktualnym obowiązywaniu decyduje przepis ogłoszony i obowiązujący, nie wiadomość prasowa; tekst był już w bibliografii rozdziału.
+
 ---
 
 # 15. Schemat decyzyjny kwalifikacji VAT
@@ -1984,7 +2009,7 @@ Fundacja wystawia faktury B2B i otrzymuje faktury zakupowe. Część dokumentów
 4. Ministerstwo Finansów, Krajowy System e-Faktur: https://ksef.podatki.gov.pl/
 5. Ministerstwo Finansów, ostatni etap wdrożenia KSeF – zmiany od 1 stycznia 2027 r., komunikat z 16 listopada 2026 r.: https://www.gov.pl/web/finanse/ostatni-etap-wdrozenia-ksef-zmiany-od-1-stycznia-2027-r
 6. Ministerstwo Finansów, wiążąca informacja stawkowa (WIS), aktualizacja 23 listopada 2026 r.: https://podatki.gov.pl/wiazace-informacje-podatkowe-i-celne/wiazaca-informacja-stawkowa-wis
-7. Krajowa Administracja Skarbowa, informacje o obowiązkowym KSeF: https://ksef.podatki.gov.pl/informacje-ogolne-ksef/zakres-obowiazkowego-ksef/
+7. Krajowa Administracja Skarbowa, informacje o obowiązkowym KSeF: https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/
 8. EUR-Lex – dyrektywa VAT i akty wykonawcze: https://eur-lex.europa.eu/
 9. CURIA – orzecznictwo Trybunału Sprawiedliwości UE: https://curia.europa.eu/
 
@@ -2105,7 +2130,7 @@ Najważniejsze zasady:
 10. Prawo do odliczenia zależy od związku zakupów z czynnościami dającymi prawo do odliczenia.
 11. Działalność mieszana może wymagać prewspółczynnika i proporcji z art. 90.
 12. Ewidencja VAT, JPK_V7, fakturowanie, kasa rejestrująca i KSeF są odrębnymi obowiązkami.
-13. KSeF wymaga przygotowania organizacyjnego i technicznego przed 1 stycznia 2027 r.
+13. KSeF jest wdrażany etapami od 2026 r. Przygotowanie odbioru faktur i wystawiania nie ma jednej wspólnej daty; przed 1 stycznia 2027 r. sprawdź przede wszystkim, czy Twojej sytuacji dotyczy koniec rozwiązania przejściowego, a nie czy w ogóle wolno zacząć przygotowania.
 14. Nazwa umowy nie przesądza o kwalifikacji podatkowej.
 15. Każda nowa kategoria działalności powinna otrzymać udokumentowaną kwalifikację VAT przed rozpoczęciem realizacji.
 
