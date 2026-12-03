@@ -1077,6 +1077,8 @@
 
 ### 22.2. Podatek VAT
 
+[Otwórz rozdział 22.2](22_2_podatek_vat.md) · [Karta ćwiczeń KSeF (CSV)](materialy/22_2_ksef_karta_kontroli.csv)
+
 1. Fundacja jako podatnik VAT.
 2. Działalność gospodarcza w rozumieniu VAT.
 3. Odpłatne świadczenie usług.
@@ -1089,6 +1091,8 @@
 10. Faktury i dokumenty sprzedaży.
 
 ### 22.3. Podatki dotyczące osób współpracujących
+
+[Otwórz rozdział 22.3](22_3_podatki_dotyczace_osob_wspolpracujacych.md) · [Sprawdzenie wiedzy z 22.2 i 22.3 (GIFT)](materialy/22_2_22_3_ksef_rud_pit.gift)
 
 1. Umowa o pracę.
 2. Umowa zlecenia.

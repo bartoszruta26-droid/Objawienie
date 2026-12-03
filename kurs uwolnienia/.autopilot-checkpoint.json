@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "course": "kurs uwolnienia",
+  "branch": "autopilot/kurs-uwolnienia-rozwoj",
+  "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
+  "verifiedContentHead": "740a66691f875112619c2851d351cd5fc7cbeea0",
+  "cycleUtc": "2026-12-03T22:24:00Z",
+  "mode": "NATIVE",
+  "autopilot": "0.39.5-5",
+  "verifiedCommits": [
+    "ea1d9f7956bc7600964ccb766db6af58f6abe2a5",
+    "a7472b496388bad9a58a53549a57e628472723d6",
+    "740a66691f875112619c2851d351cd5fc7cbeea0"
+  ],
+  "resume": [
+    {
+      "id": "UW-23-1-MEDIA",
+      "state": "READY",
+      "action": "Sprawdzić 23.1: istniejące rozdziały, pierwsze realne braki, urzędowe materiały z kontrolą procesów i fikcyjną ścieżką dowodową."
+    },
+    {
+      "id": "UW-22-VIDEO-VERIFY",
+      "state": "READY",
+      "action": "Sprawdzić, jeśli dostępne, odtwarzanie, język i napisy filmu MF; nie kopiować nagrania."
+    },
+    {
+      "id": "UW-22-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Próba importu GIFT do autoryzowanej instancji szkoleniowej, bez danych prawdziwych."
+    }
+  ]
+}
