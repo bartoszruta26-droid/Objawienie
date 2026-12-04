@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "5cc1e2847ffe9fe39d4bf7056e16c2b967d967e6",
-  "cycleUtc": "2026-12-04T09:24:00Z",
+  "verifiedContentHead": "aef56bd5bf11d0066085dab4ae2773362ad44c67",
+  "cycleUtc": "2026-12-04T10:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.9-6",
   "verifiedCommits": [
-    "15e0e60ed9d5669669482592a6eacb648d249fc4",
-    "5cc1e2847ffe9fe39d4bf7056e16c2b967d967e6"
+    "7d9793fb6a851f3de37e5d9f3e9f5baa107ac8bb",
+    "aef56bd5bf11d0066085dab4ae2773362ad44c67"
   ],
   "resume": [
     {
@@ -115,7 +115,7 @@
     {
       "id": "UW-27-1-BANK-REVIEW",
       "state": "PARTIAL_REVIEW",
-      "action": "Sprawdzono pytania 3, 8, 17, 18, 31, 38–40, 45, 48 i 49 w źródłach urzędowych; 39 pozostałych nie poddano tej kontroli. Struktura 50 pytań × 4 odpowiedzi, 50 kluczy; A2 B33 C14 D1 bez zmian. Kolejno zweryfikować np. pytania o prawa wolontariuszy i granice delegowania oraz przygotować próbę procedury mieszania wyłącznie w edycji roboczej. Nie publikować klucza ani nie nadpisywać edycji ogłoszonej."
+      "action": "18 pytań z udokumentowanym audytem źródeł: 3, 8, 17, 18, 29–36, 38–40, 45, 48, 49. Zostały 32 nieprzejrzane w tych przebiegach. Wszystkie 50 pytań ma po 4 odpowiedzi i komplet kluczy; A2 B33 C14 D1 bez zmian. Następne: rejestracja i działalność gospodarcza fundacji 41–44 albo ochrona danych 37. Nie zmieniaj ogłoszonej wersji i nie udostępniaj klucza uczestnikom."
     }
   ],
   "blobs": {
