@@ -1406,6 +1406,27 @@ flowchart LR
     F --> A
 ~~~
 
+
+### 17.5. Czy poprawka zmienia warunki egzaminu?
+
+Po edycji prowadzący może zobaczyć podobny sygnał w trzech różnych sytuacjach: materiał nie wyświetlił się poprawnie, polecenie miało więcej niż jedną rozsądną interpretację albo proponowana poprawka faktycznie zmienia kryterium. Nie wystarczy etykieta „redakcja”. Klasyfikację wyznacza skutek dla osoby, która otrzymała pierwotne polecenie i wykonała zadanie zgodnie z nim.
+
+1. Zapisz identyfikatory wersji: instrukcję uczestnika, instrukcję prowadzącego, rubrykę, arkusz i format, który rzeczywiście sprawdzono. Jeżeli nie da się ustalić wersji, zanotuj „brak dowodu”, nie „bez wpływu”.
+2. Porównaj oba brzmienia na fikcyjnej, niezmienionej odpowiedzi. Zapytaj: czy uczestnik miał wykonać inną czynność, dostarczyć inny dowód albo czy ten sam dowód dostałby inną ocenę? Jeżeli tak, nie traktuj zmiany jako zwykłej korekty tekstu.
+3. Oddziel decyzję dla minionej edycji (ocena sytuacji według jej procedury i zachowanych dowodów) od decyzji dla kolejnej (projekt, kontrola i zatwierdzenie wersji przed ogłoszeniem). Zmiana pliku roboczego nie jest zmianą ogłoszonych wyników.
+4. Zapisz efekt ponownej próby w tym samym zakresie; jeżeli sprawdzono tylko dokument lokalny, nie wpisuj „sprawdzono Moodle”. Jeśli poprawka może zmienić warunki, pozostaw decyzję otwartą do właściwego przeglądu.
+
+| Karta | Sygnał w fikcyjnej edycji | Rozróżnienie | Dowód potrzebny do decyzji |
+|---|---|---|---|
+| JQ01 | W pliku poprawiono literówkę w nazwie tabeli; wszystkie role i wymagania pozostały te same. | Zmiana redakcyjna dopiero po porównaniu obu dokumentów i odpowiedzi. | Dwa utrwalone brzmienia oraz ta sama odpowiedź oceniona na tych samych warunkach. |
+| JQ02 | W widoku HTML „warunek lub dowód” jest czytelny, ale w PDF wypadła druga część wiersza. | Usterka formatu może wpływać na to, co można było wykonać; nie jest automatycznie kosmetyczna. | Porównanie kopii udostępnionych uczestnikom oraz zapis, w którym formacie zauważono problem. |
+| JQ03 | W nowej instrukcji „wystarczy jedno uzasadnienie” zastąpiono przez „podaj dwa niezależne uzasadnienia”. | Zmienia się oczekiwany dowód; to projekt kryterium dla kolejnej edycji, nie korekta starego klucza. | Porównanie przykładowej odpowiedzi zawierającej jedno poprawne uzasadnienie. |
+| JQ04 | Zgłoszenie mówi o błędzie ekranu, ale nie wiadomo, w której wersji ani gdzie wystąpił. | Nieustalony wpływ. Nie zamykaj zgłoszenia i nie rozstrzygaj punktów na podstawie domysłu. | Wersja, krok, format lub rola oraz niezależne potwierdzenie zachowania na danych treningowych. |
+
+**Ćwiczenie:** uzupełnij [pustą kartę przeglądu zmian](materialy/27_3_karta_zmiany_po_edycji.csv) dla JQ01–JQ04. Druga osoba niezależnie proponuje kategorię. Przy różnicy zdań zapisz, jakiego dowodu brakuje; nie łącz tego z próbą czytelności komunikatu wyniku z §14.5. Ten arkusz służy wyłącznie do pracy na przykładach fikcyjnych. Nie zawiera danych uczestników ani miejsca na ich wyniki.
+
+Na potrzeby przeglądu dostępności przydatne jest rozdzielenie badanego zakresu, próbek i wyników, opisane przez [W3C WCAG-EM 2.0, krok 5.1](https://www.w3.org/TR/WCAG-EM/#step5a) (nota grupy roboczej z 23 lipca 2026 r., tekst angielski, sprawdzony 4 grudnia 2026 r.). To źródło organizacji dokumentacji dostępności, nie reguła punktacji, audyt zgodności z WCAG ani procedura odwoławcza kursu.
+
 ---
 
 ## 18. Standard etyczny egzaminatora i organizatora
