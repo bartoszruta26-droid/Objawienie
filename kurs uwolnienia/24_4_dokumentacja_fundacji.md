@@ -1532,6 +1532,22 @@ Przy planowaniu wniosku sprawdź art. 22 ust. 1 ustawy o KRS. Termin ogólny to 
 
 **Kontrola wdrożenia:** po odczycie wpisu zespół określa, które upoważnienia, dokumenty wewnętrzne, wzory pism i dane kontrahenta wymagają aktualizacji. Nie zastępuj rzeczywistej daty odczytu domniemaną datą decyzji; jeśli zmiana budzi wątpliwość, sprawdź zakres postanowienia i sposób postępowania zamiast dopisywać brakujące zdarzenie w rejestrze.
 
+### 18.6. Materiał wizualny i karta ćwiczeń: dowód nie zmienia rodzaju czynności
+
+![Cztery odrębne ślady: roczne sprawozdanie fundacji do ministra, publikacja obu sprawozdań OPP w NIW, rozliczenie konkretnej umowy i wpis zmiany statutu do KRS](materialy/24_4_cztery_slady.svg)
+
+**Wersja tekstowa:** Zestaw 1 to formularz fundacji, podpis, przekazanie i udostępnienie, gdy dotyczy. Zestaw 2 to potwierdzenie, że oba wymagane sprawozdania OPP są opublikowane dla odpowiedniego roku. Zestaw 3 dotyczy wyłącznie warunków konkretnej umowy. Zestaw 4 rozdziela decyzję wewnętrzną, treść załączników, złożenie wniosku i sam wpis. Podobny wygląd plików lub jednoczesne zatwierdzenie nie przenosi dowodu z jednego zestawu do drugiego.
+
+**Ćwiczenie bez przekazywania realnych danych.** Otwórz [kartę CSV z sześcioma fikcyjnymi rekordami](materialy/24_4_cztery_slady.csv). Najpierw zasłoń dwie ostatnie kolumny. Dla każdej sytuacji samodzielnie wpisz stan i następny krok. Oceń, czy widać zaledwie projekt, dokument przekazany, zgodny komplet, wpis albo tylko brak dowodu. Porównaj z kluczem CSV. W wierszu B2 dwa widoczne dokumenty z różnych lat nie tworzą wymaganej pary; zamiast szukać „kolejnego podobnego pliku”, zaproponuj sprawdzenie właściwego okresu i tożsamości organizacji. W C2 dokumentacja grantodawcy prowadzi do potwierdzenia konkretnego rozliczenia, nie do rozpoznania statusu OPP.
+
+#### Materiały wizualne i źródła internetowe
+
+- [Techniczna instrukcja NIW-CRSO, s. 23](https://niw.gov.pl/wp-content/uploads/2026/03/instrukcja-zamieszczania-sprawozdan-w-bazie-sprawozdan-organizacji-pozytku-publicznego_03_2026.pdf#page=23), urzędowy PDF ze zrzutami ekranu, PL. Przejrzyj etap przygotowania przed wysłaniem. Wskaż, dlaczego poprawna walidacja formularzy nie oznacza jeszcze zamieszczenia w bazie.
+- [Instrukcja NIW-CRSO dot. sprawozdania merytorycznego, s. 34](https://niw.gov.pl/wp-content/uploads/2026/03/instrukcja-wypelniania-sprawozdania-merytorycznego-OPP_03_2026.pdf#page=34), urzędowy PDF, PL. Porównaj wydruk roboczy z informacją o dacie zamieszczenia. Do ćwiczenia wystarcza lektura opisu bez logowania i bez wprowadzania danych.
+- [Portal Rejestrów Sądowych: usługi KRS](https://prs.ms.gov.pl/krs/), oficjalna informacja Ministerstwa Sprawiedliwości, PL. Wybierz na papierze kategorię sprawy „zmiana danych”, nie składając rzeczywistego wniosku. Aktualność kanału należy ocenić razem z datą i rodzajem wpisu z § 18.5.
+
+Sprawdzono wskazane sekcje 4 grudnia 2026 r. To publiczne materiały tekstowe i ilustracyjne do ćwiczenia, nie nagrania. Pliki wydawców podlinkowano bez kopiowania. Instrukcje dotyczą przedstawionej wersji systemu i nie zastępują aktualnych przepisów. Nie potwierdzono trafnego nagrania wydawcy dotyczącego tego samego kroku; do zaliczenia ćwiczenia nie jest potrzebny film.
+
 ## 19. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Hierarchia dokumentów
