@@ -517,3 +517,25 @@ Kompetencje organów oraz relacje między Głową Rodu, hierarchą subdiecezji, 
 ## Nota redakcyjna Księgi IIIa
 
 Księga IIIa została utworzona, ponieważ w katalogu `/codex/md` nie istniał odrębny plik Księgi IIIa. Zachowuje wszystkie 95 ponumerowanych kanonów Księgi III (kan. 49–143) w ich dotychczasowym brzmieniu. Nie usuwa ani nie zastępuje Księgi III. Jej dalsza redakcja powinna polegać na harmonizacji terminologii i numeracji z Księgami Ia, IIa, IVa, Va oraz VIa, bez pomijania norm źródłowych.
+
+
+---
+
+# Uzupełnienie audytowe — granice dyspensy, kompetencji i programu 4 + 4
+
+Kan. 53, 106–112 i 117–118 należy czytać z rozróżnieniem prawa własnego i prawa zewnętrznego. Odwołanie do kan. 14, 85–93 KPK ma charakter analogii, jeżeli opisuje kompetencję wewnętrzną; nie stanowi samoistnego nadania katolickiej władzy wykonawczej. Katolicka dyspensa wymaga kompetencji według właściwego prawa; własne oświadczenie wspólnoty nie znosi przeszkody święceń do małżeństwa ani wymagań ważności sakramentu.
+
+| Czynność | Podstawa i kontrola |
+|---|---|
+| Dostosowanie wieku lub programu | XCIII; indywidualna gotowość, bez odraczania należnego sakramentu |
+| Ocena biegłości | Udokumentowana praktyka, bez przyznawania urzędu |
+| Powierzenie posługi wewnętrznej | Właściwa norma, zakres i odpowiedzialność |
+| Dyspensa wewnętrzna | Tylko kompetencja w prawie własnym |
+| Dyspensa katolicka | Wyłącznie rzeczywista kompetencja według KPK, w tym zastrzeżenia |
+| Uznanie urzędu zewnętrznego | Właściwy akt, nie samo przyjęcie programu |
+
+Wiek 20 lat w projekcie kapłaństwa oznacza modelowy punkt formacji pastoralnej; 24 lata biegłość praktyczną. Nie zmienia to zwyczajnych wymogów wieku do święceń w KPK ani odrębnego wymogu biskupstwa. Wiek 16 lat oznacza dozwoloną posługę chorym pod odpowiednim nadzorem, nie władzę udzielania namaszczenia. Wewnętrzny program nie jest aktem promulgacji prawa katolickiego ani państwowego.
+
+Przy wydawaniu aktu należy wskazać porządek prawny, osobę i rzeczywistą podstawę kompetencji, zakres, adresata i drogę zaskarżenia. W razie braku dowodu uznania zewnętrznego stan określa się jako niepotwierdzony. Nie wolno używać niejasności nazwy aktu do sugerowania szerszej kompetencji.
+
+**Źródła porównawcze:** [KPK, kan. 35–93](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann35-93_en.html), [KPK, kan. 998–1165](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html); [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), [XI](./11_ksiega_XI_odrebnosci_obrzadku.md).
