@@ -21,7 +21,11 @@
 
 **Czytaj wynik lokalny osobno.** Parser sprawdza składnię. Nie testuje ról, ustawień informacji zwrotnej ani naliczenia oceny przez Moodle. Gdy pewnej fazy nie da się bezpiecznie odtworzyć, oznacz ją jako niewykonaną. Gdy faza zawiedzie, zapisz, które ustawienie oraz które konto faktycznie sprawdzono. Nie poprawiaj progów egzaminu i nie publikuj prawdziwego banku w ramach tego pilotażu.
 
-## 3. Dokumentacja producenta
+## 3. Karta odbioru
+
+[Osobna karta widoczności](27_1_karta_widocznosci_quizu.md) uszczegóławia próby M27-2 do M27-4, w tym kontrolę dziennika ocen niezależnie od quizu.
+
+## 4. Dokumentacja producenta
 
 - [Import pytań, MoodleDocs 4.1](https://docs.moodle.org/401/en/Import_questions): wybór kategorii i formatu.
 - [Ustawienia quizu, MoodleDocs 4.1](https://docs.moodle.org/401/en/Quiz_settings): opcje przeglądu, moment udostępniania i różnice uprawnień. Odczyt: 4 grudnia 2026. Dopasuj nazwy i zachowanie do używanej wersji.

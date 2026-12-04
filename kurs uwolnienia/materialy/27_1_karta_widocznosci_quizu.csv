@@ -1,0 +1,9 @@
+id,wariant,rola,faza,oczekiwany_podglad,oczekiwana_ocena,oczekiwany_feedback,oczekiwana_poprawna_odpowiedz,kontrola,status,obserwacja
+R01,Punktowany,UCZEN,W_TRAKCIE,widoczny,niewidoczna,niewidoczny,niewidoczna,brak oznaczenia poprawności w interfejsie,NIE_WYKONANO,
+R02,Punktowany,UCZEN,ZARAZ_PO_ODDANIU,niewidoczny,niewidoczna,niewidoczny,niewidoczna,ręczne sprawdzenie z konta uczestnika,NIE_WYKONANO,
+R03,Punktowany,UCZEN,PO_2_MIN_PRZED_ZAMKNIECIEM,niewidoczny,niewidoczna,niewidoczny,niewidoczna,sprawdź ponownie w nowej sesji uczestnika,NIE_WYKONANO,
+R04,Punktowany,UCZEN,PO_ZAMKNIECIU,niewidoczny,niewidoczna,niewidoczny,niewidoczna,sprawdź faktyczną datę zamknięcia,NIE_WYKONANO,
+R05,Punktowany,PROWADZACY,PO_ODDANIU,widoczny,3/4,nie dotyczy,nie dotyczy,potwierdzenie wyniku nie zastępuje testu ucznia,NIE_WYKONANO,
+R06,Samoocena,UCZEN,W_TRAKCIE,widoczny,niewidoczna,niewidoczny,niewidoczna,informacja nie pojawia się przed oddaniem,NIE_WYKONANO,
+R07,Samoocena,UCZEN,ZARAZ_PO_ODDANIU,widoczny,3/4,widoczny,widoczna,odrębny quiz z jawnym materiałem,NIE_WYKONANO,
+R08,Punktowany,UCZEN,DZIENNIK_OCEN_PRZED_PUBLIKACJA,nie dotyczy,niewidoczna,nie dotyczy,nie dotyczy,sprawdź dziennik osobno od przeglądu próby,NIE_WYKONANO,
