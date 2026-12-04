@@ -517,6 +517,37 @@ Nie należy przekazywać pełnej dokumentacji medycznej, jeśli do wykonania uzg
 
 W przykładzie wolontariat nie zastępuje usługi opiekuńczej w zakresie czynności wymagających kwalifikacji. Godziny należy planować tak, aby nie rozliczać tego samego zadania jednocześnie jako usługi odpłatnej i wolontariatu.
 
+### 9.5. Warsztat: brak zmiennika to nie potwierdzenie przekazania
+
+**Uzupełnienie dydaktyczne, źródła sprawdzone 4 grudnia 2026 r.** Wszystkie zapisy są fikcyjne. W rzeczywistej usłudze decyzje zależą od potrzeb, możliwości i woli osoby korzystającej ze wsparcia, kwalifikacji wykonawcy, warunków programu oraz procedur organizatora. To ćwiczenie nie jest instrukcją wykonywania świadczeń zdrowotnych i nie rozstrzyga prawa konkretnej osoby do świadczenia.
+
+W grafiku Pani Anny widnieje osoba zastępująca na piątek od 15:00. O 14:40 wykonawczyni informuje, że nie może przyjść. W grupie wiadomości ktoś pisze, że „może wpaść” wolontariusz, a ktoś inny odznacza w arkuszu „obsada”. Na tym etapie organizator ma **informację o braku**, nie o przejęciu opieki. Wolontariusz do towarzyszenia nie przejmuje czynności, które wykraczają poza jego kompetencje lub ustalony zakres. Osoby potrzebującej wsparcia nie wolno zostawić bez koniecznej opieki na podstawie wpisu w grafiku lub wysłanej wiadomości. Organizator uruchamia wcześniej ustalony i bezpieczny sposób działania na wypadek luki; gdy nie ma obsady, zapisuje ten fakt, nie tworzy fikcyjnego odbioru.
+
+| Stan | Dowód, który wystarcza do tego stanu | Czego nie wolno z niego wnioskować |
+|---|---|---|
+| Zaplanowane | Grafik zawiera osobę, przedział i uzgodniony zakres | Że osoba dotarła lub podjęła czynności |
+| Wolne miejsce lub odwołanie | Wykonawca zgłosił brak albo nie odnotowano dotarcia | Że każda inna obecna osoba jest uprawnionym zastępcą |
+| Zastępstwo uzgodnione | Koordynator potwierdził adekwatną osobę, zakres, dostępność oraz uzgodnienie z osobą wspieraną | Że wizyta się rozpoczęła, jeśli brak potwierdzenia na miejscu |
+| Przekazanie potwierdzone | Odbiorca potwierdził przejęcie uzgodnionego, możliwego do wykonania zakresu | Że usługa przebiegła w pełnym pierwotnym wymiarze |
+| Czynność wykonana lub niewykonana | Odbiór dotyczy rzeczywistej pracy, czasu i ewentualnego odchylenia | Że wszelkie koszty, status lub rozliczenie są już zatwierdzone |
+
+**Rola osoby wspieranej:** pytaj, co jest dla niej przewidywalne i bezpieczne oraz jak woli przekazywać informacje i odmawiać. Wykorzystaj uzgodnione sposoby komunikacji, np. prosty opis czynności albo uzgodnioną pomoc w komunikacji; nie uznawaj, że brak płynnej wypowiedzi jest zgodą na zastępstwo. Jeżeli kwestia reprezentacji jest niejasna, organizator ją ustala zgodnie z prawem i procedurą, a nie na podstawie domysłu o uprawnieniach rodziny. [Konwencja o prawach osób niepełnosprawnych, art. 19 i 21](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=wdu20120001169), stanowi punkt odniesienia dla samodzielności i dostępnej komunikacji, nie jest samodzielną instrukcją rozstrzygania sytuacji prawnej konkretnej osoby.
+
+**Dwa osobne tory reagowania:** pozostała nieobsadzona wizyta bez nagłego zagrożenia wymaga działań organizatora i realnego zapewnienia ciągłości. Natomiast gdy pojawia się nagłe zagrożenie zdrowia lub życia, sprawy nie odkłada się do otwarcia biura fundacji, skompletowania dokumentacji ani odpowiedzi na grupie. W Polsce stosuje się właściwą ścieżkę pomocy, w razie nagłego zagrożenia 112 lub 999; postępuje się zgodnie ze wskazaniami dyspozytora. Zwykła luka w grafiku nie jest automatycznie stanem nagłego zagrożenia. Źródła: [Pacjent.gov.pl: kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) i [Rzecznik Praw Pacjenta: rozmowa z dyspozytorem](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne).
+
+~~~mermaid
+flowchart TD
+    A["Wykryto brak lub zmianę planowanej obsady"] --> B{"Nagłe zagrożenie zdrowia lub życia?"}
+    B -->|Tak| C["Uruchom właściwą pomoc; nie czekaj na formalności"]
+    B -->|Nie| D["Koordynator potwierdza bezpieczny dostępny wariant"]
+    D --> E{"Właściwa osoba, uzgodniony zakres i potwierdzony odbiór?"}
+    E -->|Nie| F["Wdroż plan ciągłości; nie zapisuj nieodbytej usługi"]
+    E -->|Tak| G["Zapisz zakres, czas i faktyczne przekazanie"]
+    G --> H["Po wizycie osobno potwierdź rzeczywiste wykonanie"]
+~~~
+
+**Opis schematu:** jeżeli nie ma potwierdzonego bezpiecznego przejęcia, zapis nie zmienia się na „wykonano”. Ścieżka ratunkowa ma pierwszeństwo, ale nie jest zastępczym mechanizmem organizacji każdej nieobecności.
+
 ## 10. Wolontariat – podstawa, zakres i bezpieczeństwo
 
 ### 10.1. Podstawa prawna
