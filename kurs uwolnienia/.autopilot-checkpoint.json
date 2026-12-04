@@ -3,13 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "f186699f1779d86be3b82cf08c0dfdbf26903fbb",
-  "cycleUtc": "2026-12-04T13:24:00Z",
+  "verifiedContentHead": "7049083684b74aab07d59222991e51bdd20847ea",
+  "cycleUtc": "2026-12-04T14:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.9-8",
   "verifiedCommits": [
-    "b61a9d9bf5a1d530f3359a78abe1ce7ec04d4fe6",
-    "f186699f1779d86be3b82cf08c0dfdbf26903fbb"
+    "7049083684b74aab07d59222991e51bdd20847ea"
   ],
   "resume": [
     {
@@ -114,8 +113,8 @@
     },
     {
       "id": "UW-27-1-BANK-REVIEW",
-      "state": "PARTIAL_REVIEW",
-      "action": "40 pytań z udokumentowanym audytem źródeł: 1–18 i 29–50. Pozostało 10 pytań: 19–28. Nadal 50 pytań po 4 odpowiedzi, klucze A2 B33 C14 D1 bez zmian. Następne: 19–28, sprawdzić status OPP, konflikt interesów, środki i zwroty, bez rozszerzania przepisów na niewłaściwe role. Nie zmieniaj ogłoszonej wersji i nie udostępniaj klucza uczestnikom."
+      "state": "READY_FOR_REVIEW",
+      "action": "Udokumentowano kontrolę źródeł dla pytań 1–50. Zachowano wszystkie trzonki, opcje i klucze A2 B33 C14 D1 bez zmian. Następne: niezależna recenzja prawna i dydaktyczna, test rozdzielenia arkusza uczestnika od klucza i uzgodnienie wersji przed autoryzowanym Moodle. Nie zmieniaj ogłoszonej wersji i nie udostępniaj klucza uczestnikom."
     }
   ],
   "blobs": {
@@ -123,7 +122,7 @@
     "kurs uwolnienia/27_3_ocena_kompetencji.md": "f7f5831de826941a686417a86d84ad566673cf36",
     "kurs uwolnienia/materialy/27_3_bramki_oceny.svg": "c94bde8071650dc92b7854f84b5ae90a871a964f",
     "kurs uwolnienia/materialy/27_3_probki_progow.csv": "c618e3d95eb2cd313c4ae56cb0c00ccd24519823",
-    "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "f61be96197e42741a4179dcda16ef7da600a6f60",
+    "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "7f371d5845680716d887b90331b3a7ac39d8d82d",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
     "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "a9d8825e766c3920e938ce1ad9ffca4d56cae760"
@@ -150,6 +149,16 @@
       16,
       17,
       18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
       29,
       30,
       31,
