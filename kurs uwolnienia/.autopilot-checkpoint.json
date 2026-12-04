@@ -3,17 +3,17 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "5c6962492cd3ba606b38f2eadd5cfa10df73327f",
-  "cycleUtc": "2026-12-04T02:24:00Z",
+  "verifiedContentHead": "9406488ec845aa25b1510f76549e98291f2011cc",
+  "cycleUtc": "2026-12-04T03:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.5-7",
   "verifiedCommits": [
-    "7555579e2fa25bb1bb01662da29fba0f23a23f8a",
-    "a98eda212ce0b67bc9242ae8299895c584aaddf2",
-    "541420e9edc1156a8e6a55345be29e5486b799ee",
-    "c81b6e6b86d8df5b1b5140db860b5b2521684f28",
-    "59b83cff068471942503feb2a51ebc8d3a341c25",
-    "5c6962492cd3ba606b38f2eadd5cfa10df73327f"
+    "89be8c3c40fdffec816eb39bfb12d5555be476de",
+    "3caff7a8dd1786a0d3c6a97943f3cb9ad671ef81",
+    "b60802b20b83ff5c9f151e2855ce98b207484f03",
+    "373d9dcd2d1df496a3e371f316154e91da8384d8",
+    "1aac0bae948dd1ff9822210ebd9e1fedb846c0b3",
+    "9406488ec845aa25b1510f76549e98291f2011cc"
   ],
   "resume": [
     {
@@ -47,30 +47,45 @@
       "action": "Webinar NIW z PROO 2027 1a: metadane odczytane, slajd 15 sprawdzony. Odtwarzanie i napisy niepotwierdzone. Nie powtarzać dodania tego samego linku."
     },
     {
-      "id": "UW-25-2",
+      "id": "UW-25-2-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Osiem GIFT zweryfikowano parserem; import dopiero w autoryzowanym Moodle."
+    },
+    {
+      "id": "UW-25-2-VIDEO",
       "state": "READY",
-      "action": "Odczytać istniejące 25.2 i wybrać brakujące uzupełnienie; sprawdzić aktualne źródła i zachować rozdzielenie celów i dowodów."
+      "action": "Webinar KE 11.02.2026 XtmFlPBLV54: strona DG RTD, tytuł i kanał potwierdzone. Odtwarzanie i napisy niepotwierdzone; tekst KE 1.5 rozdz. 6, 7 i 9 sprawdzony."
+    },
+    {
+      "id": "UW-25-3",
+      "state": "READY",
+      "action": "Odczytać istniejące 25.3 i wskazać rzeczywistą lukę bez powtarzania rozdziałów o dokumentacji opieki. Weryfikować obowiązujące źródła."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/25_1_studium_przypadku_finansowanie_kultu_religijnego.md": "723af901ecbfb2b32a2390e754b9841dc85a3a07",
-    "kurs uwolnienia/materialy/25_1_trzy_dowody_wydatku.svg": "744766a1ceccf23a0fec5a041053dd8e1c405e96",
-    "kurs uwolnienia/materialy/25_1_koszt_i_zrodlo.csv": "061f86e7239fd7e035a832829fba841348ff438f",
-    "kurs uwolnienia/materialy/25_1_koszt_i_zrodlo.gift": "2448e228144112006e3e8552184ea218a229aaa8",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "610cd636ea1ee07d933b3cf5cc09277c2867429b",
-    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "8082b968ca8df8a4d5fdcfb41cf8a06b7f41f4d5"
+    "kurs uwolnienia/25_2_studium_przypadku_grant_miedzynarodowy.md": "edb39e984c761ea42bf40dbc70efcae36b883cd3",
+    "kurs uwolnienia/materialy/25_2_dwa_tory_dowodowe.svg": "41268d62f4d37ffe782ca0a632242cda83004ceb",
+    "kurs uwolnienia/materialy/25_2_dowod_i_stan.csv": "a63370fc9f83cf5e23b89a1ded63da83d69e8c52",
+    "kurs uwolnienia/materialy/25_2_dowod_i_stan.gift": "77ccc4621e4687743cdcafbe6aebf93b15a4e8e2",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "7a10491df47feaae2257174d90cd478feccb88a5",
+    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "28735572821bdc8a1f02066f72e1d142bea3586b"
   },
   "validation": {
-    "lessonCharacters": 87374,
+    "lessonCharacters": 105117,
     "csvRows": 6,
-    "csv": "synthetic records, sums agree",
-    "giftQuestions": 6,
+    "csv": "synthetic records, distinct evidence IDs and donor acceptance not inferred",
+    "giftQuestions": 8,
     "gift": "parser passed",
-    "svg": "XML, rendered Inkscape and alt in Pandoc HTML",
-    "html": "Pandoc for 25.1; new links verified",
+    "svg": "XML and Inkscape render",
+    "mermaid": "structural check, 7 edges",
+    "html": "Pandoc for 25.2 and new relative links verified",
     "moodle": "not run",
     "media": {
-      "niw": "webinar listed by NIW, title/channel from oEmbed, PDF slide 15 read; no playback or captions check"
+      "ec": "DG RTD event and YouTube oEmbed; text of 1.5 sections 6, 7, 9; no playback, captions or licence confirmed"
+    },
+    "sources": {
+      "aga": "3.0, 1 November 2026; art. 20 found in actual PDF",
+      "guide": "1.5, 1 June 2026, actual PDF verified"
     }
   }
 }
