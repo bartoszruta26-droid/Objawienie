@@ -1,0 +1,7 @@
+id,chwila,stan,odbiorca,czas_uslugi_min,uwaga
+A1,14:00,zaplanowano,koordynator,,wizyta od 15 do 18 nie jest wykonaniem
+A2,14:40,odwolano,koordynator,,zgloszono nieobecnosc
+A3,14:45,brak_potwierdzenia,koordynator,,deklaracja wolontariusza nie pokrywa calego zakresu
+A4,15:35,uzgodniono,koordynator,,potwierdzono kwalifikacje i zakres uzgodnienia
+A5,16:00,przejeto,wykonawca,,potwierdzono przejecie zgodnie z procedura
+A6,18:00,wykonano,rozliczenie,120,rzeczywisty czas a nie pierwotne 180 minut

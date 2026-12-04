@@ -548,6 +548,12 @@ flowchart TD
 
 **Opis schematu:** jeżeli nie ma potwierdzonego bezpiecznego przejęcia, zapis nie zmienia się na „wykonano”. Ścieżka ratunkowa ma pierwszeństwo, ale nie jest zastępczym mechanizmem organizacji każdej nieobecności.
 
+![Cztery stany: plan, uzgodnienie, potwierdzone przejęcie i wykonanie; brak przejęcia uruchamia plan ciągłości.](materialy/25_3_cztery_stany_zastepstwa.svg)
+
+**Opis planszy:** uzgodniony wykonawca może jeszcze nie dotrzeć, a rozpoczęcie wizyty nie dowodzi czasu jej zakończenia. Kolejne potwierdzenia mają odrębne znaczenie. Gdy występuje luka, zapisuje się uruchomienie właściwego rozwiązania, nie „wykonano”.
+
+**Ćwiczenie na danych:** [karta sześciu fikcyjnych rekordów CSV](materialy/25_3_przekazanie_i_odbior.csv). Przyjmij, że wcześniej ustalony i zaakceptowany wariant ciągłości zabezpiecza przedział przed dotarciem zastępstwa; nie zakładaj go w praktyce bez potwierdzenia. W arkuszu wypełnij trzy zdania: „zaplanowano…”, „przejęcie potwierdzono…”, „rzeczywiście wykonano…”. **Klucz:** plan 15:00–18:00, przejęcie o 16:00, rzeczywiste wykonanie 16:00–18:00, czyli 120 minut. Nie przypisuj okresu 15:00–16:00 wykonawcy. Jeśli odrębnie powstał wydatek związany z organizacją ciągłości, nie jest automatycznie rozliczeniem tej wizyty. Puste pole czasu usługi oznacza brak podstaw do wpisania minut dla danego zdarzenia.
+
 ## 10. Wolontariat – podstawa, zakres i bezpieczeństwo
 
 ### 10.1. Podstawa prawna
