@@ -957,14 +957,14 @@ D. Rekompensata zawsze jest darowizną.
 **29. Które określenie najlepiej opisuje wolontariat ustawowy?**
 
 A. Każda nieodpłatna praca dla dowolnej osoby.  
-B. Ochotnicze i nieodpłatne świadczenie osoby fizycznej na rzecz uprawnionego korzystającego na zasadach ustawy.  
+B. Dobrowolne świadczenie osoby fizycznej bez wynagrodzenia, na rzecz korzystającego i w zakresie dopuszczonym przez ustawę.  
 C. Zatrudnienie bez umowy.  
 D. Umowa o dzieło bez wynagrodzenia.
 
 **30. Czy wolontariusz może otrzymać zwrot uzasadnionych kosztów?**
 
 A. Nie, ponieważ wolontariat oznacza, że ponosi wszystkie koszty sam.  
-B. Tak, na zasadach wynikających z ustawy i porozumienia.  
+B. Tak. Ustawa odróżnia obowiązek pokrycia kosztów podróży służbowej i diet, z możliwością określonej prawem rezygnacji, od możliwości pokrycia innych niezbędnych kosztów.  
 C. Tak, ale wyłącznie jako wynagrodzenie.  
 D. Nie, chyba że ma status OPP.
 
@@ -982,12 +982,12 @@ B. Tak, jeśli beneficjent wyrazi zgodę.
 C. Nie, wolontariat nie zastępuje wymaganych kwalifikacji i uprawnień.  
 D. Tak, jeśli nie otrzymuje wynagrodzenia.
 
-**33. Które stwierdzenie o wolontariacie jest prawidłowe?**
+**33. Co należy do obowiązków polskiej fundacji korzystającej ze świadczeń wolontariusza w zakresie bezpieczeństwa?**
 
-A. Może być wykorzystywany do obejścia prawa pracy.  
-B. Nie wymaga żadnych zasad bezpieczeństwa.  
-C. Wymaga respektowania ustawy, porozumienia, bezpieczeństwa i praw beneficjenta.  
-D. Zawsze wyłącza odpowiedzialność korzystającego.
+A. Zastąpić uzgodnienia z wolontariuszem jednostronnym poleceniem.  
+B. Pominąć zasady bezpieczeństwa, jeśli świadczenie jest nieodpłatne.  
+C. Poinformować o zagrożeniach i zasadach ochrony oraz zapewnić bezpieczne i higieniczne warunki odpowiednie do rodzaju świadczeń.  
+D. Założyć, że korzystający nie ma obowiązków, jeśli wolontariusz podpisał porozumienie.
 
 ### Blok VIII. Działalność statutowa fundacji
 
@@ -1152,11 +1152,11 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 | 26 | B | Refundacja dotyczy rzeczywistego, uzasadnionego wydatku. |
 | 27 | B | Zwolnienie podatkowe wymaga konkretnej podstawy i spełnienia warunków. |
 | 28 | A | Refundacja wyrównuje koszt, a rekompensata dotyczy utraty dochodu. |
-| 29 | B | Wolontariat jest ochotniczy i nieodpłatny, a korzystający musi być uprawniony. |
-| 30 | B | Ustawa dopuszcza pokrywanie kosztów wolontariusza na określonych zasadach. |
+| 29 | B | Brak wynagrodzenia nie wystarcza: trzeba sprawdzić, kto korzysta i czy dany obszar świadczeń mieści się w ustawowym zakresie. |
+| 30 | B | Art. 45 rozróżnia podróże służbowe i diety od fakultatywnego pokrycia innych niezbędnych kosztów. Zwolnienie korzystającego z pierwszego obowiązku wymaga formy pisemnej pod rygorem nieważności. Pokrycie kosztów nie jest wynagrodzeniem. |
 | 31 | B | Przy świadczeniach dłuższych niż 30 dni ustawa wymaga formy pisemnej. |
-| 32 | C | Wolontariat nie zastępuje wymaganych kwalifikacji i uprawnień. |
-| 33 | C | Korzystający ma obowiązki prawne, organizacyjne i bezpieczeństwa. |
+| 32 | C | Jeżeli kwalifikacje lub uprawnienia wynikają z odrębnych przepisów, art. 43 wymaga ich także od wolontariusza; ani nieodpłatność, ani zgoda beneficjenta ich nie zastępują. |
+| 33 | C | Poinformowanie o ryzyku i zapewnienie bezpiecznych warunków to odrębne obowiązki. Samo podpisanie porozumienia ich nie realizuje. |
 | 34 | B | Statut jest podstawowym dokumentem ustrojowym fundacji. |
 | 35 | B | Działalność pożytku publicznego ma odrębne przesłanki ustawowe. |
 | 36 | B | Brak opłaty nie oznacza braku kosztów ani finansowania. |
@@ -1198,7 +1198,10 @@ Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzam
 | 8 | [Ministerstwo Finansów: PIT/O, s. 5, broszura dla rozliczeń za 2025 r.](https://www.podatki.gov.pl/media/z5abnlba/pit-o-broszura-za-2025-r.pdf#page=5) i [publiczny opis odliczenia na cele kultu religijnego](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit). | 6% dotyczy wskazanych kategorii i ustawowego wspólnego limitu; nie przenoś tej liczby na każdy tytuł ani każdą organizację. |
 | 17 | [Działalność pożytku publicznego i wolontariat, art. 20 i 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=17). | Wpis fundacji jako podmiotu nie jest wpisem informacji o spełnieniu wymagań OPP. |
 | 18 | [Art. 23 ust. 1–2c](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=18), [instrukcja NIW z marca 2026 r.](https://niw.gov.pl/wp-content/uploads/2026/03/instrukcja-zamieszczania-sprawozdan-w-bazie-sprawozdan-organizacji-pozytku-publicznego_03_2026.pdf#page=4), [Dz.U. 2026 poz. 1040, art. 1 pkt 10](https://eli.gov.pl/eli/DU/2026/1040/ogl). | Ustawowy obowiązek i prawo do otrzymania środków z 1,5% to odrębne kwestie. Zmiana progu z ust. 6c dotyczy formy sprawozdania merytorycznego, a nie zniesienia obowiązku. |
+| 29 | [Ustawa o działalności pożytku publicznego i o wolontariacie, art. 2 pkt 3 i art. 42](https://eli.gov.pl/eli/DU/2025/1338/ogl). | Nie każda praca za darmo odpowiada modelowi ustawowemu; należy sprawdzić uprawnionego korzystającego i zakres, zwłaszcza w organizacji prowadzącej też działalność gospodarczą. |
+| 30 | [Art. 45 ust. 1 pkt 3 oraz ust. 2 i 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=34). | Rozróżnij obowiązek, możliwość oraz pisemne zwolnienie z opisanego obowiązku. Nie pytaj o konkretną stawkę bez odrębnego sprawdzenia. |
 | 31 | [Tekst jednolity ustawy o działalności pożytku publicznego i o wolontariacie, art. 44 ust. 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | „Dłuższy niż 30 dni”, a nie „od 30 dni włącznie”. Pytanie dotyczy wyłącznie warunku czasu, nie wszystkich możliwych wymagań dokumentacyjnych. |
+| 32–33 | [Art. 43 i 45 ust. 1 pkt 1–2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | Odrębnie weryfikuj kwalifikacje dla danego świadczenia i obowiązki bezpieczeństwa. Porozumienie nie zastępuje ani kompetencji, ani wdrożenia środków ochrony. |
 | 38–40 | [Działalność pożytku publicznego, art. 8–10](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=7). | Sama opłata nie przesądza o działalności gospodarczej, ale art. 9 ust. 1 wskazuje warunki zmiany kwalifikacji. Wyodrębnienie rachunkowe nie uchyla zakazu z art. 9 ust. 3 dotyczącego tego samego przedmiotu działalności. |
 | 45 | [Ustawa o rachunkowości, art. 10](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=18), [ustawa o działalności pożytku publicznego, art. 10a](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=8) oraz [rozporządzenie dotyczące UEPiK](https://eli.gov.pl/eli/DU/2025/1880/ogl). | Pytanie dotyczy podmiotu prowadzącego księgi. Uproszczona ewidencja ma odrębną podstawę i warunki; z odpowiedzi nie wynika obowiązek prowadzenia pełnych ksiąg przez każdą organizację. |
 | 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
