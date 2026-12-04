@@ -1,0 +1,49 @@
+// Lekcja 25.3. Dane fikcyjne. Wybór pojedynczy z informacją zwrotną. UTF-8.
+
+::UW_25_03_01 Luka w grafiku::Wykonawca odwołał wizytę, a ktoś zaznaczył obsadę na podstawie wiadomości. Co wiadomo? {
+~Opieka została faktycznie przejęta.
+=Brak potwierdzonego zastępstwa, trzeba uruchomić plan ciągłości.#Wiadomość i grafik nie zastępują odpowiedzialnego przekazania.
+~Można wykazać wizytę jako wykonaną.
+}
+
+::UW_25_03_02 Zakres roli::Wolontariusz zgłasza gotowość do rozmowy i zakupów. Czy automatycznie przejmuje czynności specjalistyczne? {
+~Tak, jeśli termin nie może czekać.
+~Tak, jeśli dyspozycja padła na grupie.
+=Nie, zakres i kompetencje sprawdza się wobec rzeczywistej potrzeby.#Zadanie towarzyszenia nie uprawnia do czynności spoza roli.
+}
+
+::UW_25_03_03 Organizacja i alarm::Co różni brak grafiku od nagłego zagrożenia zdrowia lub życia? {
+=Lukę obsadza organizator, natomiast zagrożenie wymaga niezwłocznej właściwej pomocy.#Nie opóźniaj właściwej pomocy, ale nie myl jej z planowaniem dyżuru.
+~Każdą lukę uzupełnia pogotowie.
+~Nagłe zagrożenie czeka na zgodę biura.
+}
+
+::UW_25_03_04 Wola osoby::Osoba wspierana korzysta z uzgodnionego sposobu komunikowania preferencji. Co zrobić przed planowym zastępstwem? {
+~Uznać milczenie za zgodę na dowolną osobę.
+=Sprawdzić jej preferencje i uzgodnić plan dostępnie, zgodnie z jej sytuacją.#Sposób wypowiedzi nie jest sam przez się zgodą ani jej brakiem.
+~Przyjąć, że dowolny członek rodziny może zawsze zdecydować za nią.
+}
+
+::UW_25_03_05 Plan i karta::Co odróżnia załącznik 3 od 4 edycji OW NGO 2027? {
+~W obu należy wpisać wszystkie planowane godziny jako wykonane.
+~Załącznik 4 jest informacją o przystąpieniu do programu.
+=Załącznik 3 opisuje plan, a załącznik 4 rzeczywiście realizowane usługi w tej edycji.#Właściwy rok i typ programu są częścią prawidłowej dokumentacji.
+}
+
+::UW_25_03_06 Dane zdrowotne::Czy uzgodnienie wejścia wykonawcy oznacza automatycznie zgodę na przesłanie całej karty zdrowia? {
+=Nie, cel, podstawę i niezbędny zakres danych ustala się odrębnie.#Zgoda dotycząca obecności i podstawa przetwarzania danych nie są tym samym.
+~Tak, jeśli osoba jest wpisana do grafiku.
+~Tak, jeżeli przesłanie dokumentu jest dla biura wygodne.
+}
+
+::UW_25_03_07 Rzeczywisty czas::Wizyta planowana od 15 do 18 faktycznie rozpoczęła się o 16 i zakończyła o 18. Co opisuje czas wykonania tej wizyty? {
+~180 minut.
+=120 minut, z odrębnym zapisem przyczyny rozbieżności i bez wnioskowania o kwalifikowalności.#Zapis faktu wykonania nie rozstrzyga pozostałych kosztów ani ich kwalifikowalności.
+~60 minut, bo tyle wynosiła luka.
+}
+
+::UW_25_03_08 Potwierdzenie odbioru::Potwierdzono, że wykonawca przejął zadania o 16, ale jeszcze nie ma informacji o zakończeniu. Jaki stan zapisać? {
+~Pełna usługa zrealizowana i zatwierdzona do wypłaty.
+~Cała wizyta na pewno nie odbędzie się.
+=Przejęto zakres; rzeczywiste wykonanie nadal wymaga potwierdzenia.#Rejestruj fakty i aktualizuj stan dopiero po uzyskaniu podstawy.
+}

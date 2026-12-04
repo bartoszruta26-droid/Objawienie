@@ -1252,6 +1252,8 @@ Rodzina otrzymuje wsparcie w czterech odrębnych kanałach. Fundacja nie zastęp
 
 ## 22. Pytania kontrolne
 
+**Warsztat zastępstwa:** [osiem pytań GIFT z informacją zwrotną](materialy/25_3_przekazanie_i_odbior.gift). Rozwiąż je po pracy na fikcyjnym rejestrze z § 9.5. Pytania sprawdzają decyzje organizacyjne i umiejętność dokumentowania, nie uprawnienia do świadczeń zdrowotnych.
+
 1. Czy opiekun nieformalny jest automatycznie wolontariuszem fundacji?
 2. Jaki jest cel urlopu opiekuńczego z art. 173¹ Kodeksu pracy?
 3. Czy urlop opiekuńczy jest płatny?
