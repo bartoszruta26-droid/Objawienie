@@ -3,17 +3,17 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "9406488ec845aa25b1510f76549e98291f2011cc",
-  "cycleUtc": "2026-12-04T03:24:00Z",
+  "verifiedContentHead": "8ee7b1057baa0dd47904e7ad667a55bb59a49992",
+  "cycleUtc": "2026-12-04T04:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.5-7",
   "verifiedCommits": [
-    "89be8c3c40fdffec816eb39bfb12d5555be476de",
-    "3caff7a8dd1786a0d3c6a97943f3cb9ad671ef81",
-    "b60802b20b83ff5c9f151e2855ce98b207484f03",
-    "373d9dcd2d1df496a3e371f316154e91da8384d8",
-    "1aac0bae948dd1ff9822210ebd9e1fedb846c0b3",
-    "9406488ec845aa25b1510f76549e98291f2011cc"
+    "0ee6bc8eb3ff7fc855b1f062d472efaf689a14be",
+    "d6117de2e57a6fe079cac8d8f0cab454ff7686ae",
+    "d614d88148bac8c9b0279fd06d3e3fcf2b35095d",
+    "ca541748a47c916d8674c933b3c6d539325a4e2e",
+    "23c5e949f17ad0e74b84ac97261f61023beccfd4",
+    "8ee7b1057baa0dd47904e7ad667a55bb59a49992"
   ],
   "resume": [
     {
@@ -57,35 +57,45 @@
       "action": "Webinar KE 11.02.2026 XtmFlPBLV54: strona DG RTD, tytuł i kanał potwierdzone. Odtwarzanie i napisy niepotwierdzone; tekst KE 1.5 rozdz. 6, 7 i 9 sprawdzony."
     },
     {
-      "id": "UW-25-3",
+      "id": "UW-25-3-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Osiem GIFT zweryfikowano parserem; import dopiero w autoryzowanym Moodle."
+    },
+    {
+      "id": "UW-25-3-VIDEO",
       "state": "READY",
-      "action": "Odczytać istniejące 25.3 i wskazać rzeczywistą lukę bez powtarzania rozdziałów o dokumentacji opieki. Weryfikować obowiązujące źródła."
+      "action": "Film kampanii ZPP 0Vq0iqYXp3Q: metadane potwierdzone. Odtwarzanie i napisy niepotwierdzone; tekst RPP i Pacjent.gov.pl wystarczy do zadania."
+    },
+    {
+      "id": "UW-25-4",
+      "state": "READY",
+      "action": "Odczytać istniejące 25.4 i wybrać nierozwiązane rozróżnienie w wieloobszarowej działalności fundacji na podstawie aktualnych źródeł; nie powtarzać materiału 25.1–25.3."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/25_2_studium_przypadku_grant_miedzynarodowy.md": "edb39e984c761ea42bf40dbc70efcae36b883cd3",
-    "kurs uwolnienia/materialy/25_2_dwa_tory_dowodowe.svg": "41268d62f4d37ffe782ca0a632242cda83004ceb",
-    "kurs uwolnienia/materialy/25_2_dowod_i_stan.csv": "a63370fc9f83cf5e23b89a1ded63da83d69e8c52",
-    "kurs uwolnienia/materialy/25_2_dowod_i_stan.gift": "77ccc4621e4687743cdcafbe6aebf93b15a4e8e2",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "7a10491df47feaae2257174d90cd478feccb88a5",
-    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "28735572821bdc8a1f02066f72e1d142bea3586b"
+    "kurs uwolnienia/25_3_studium_przypadku_wsparcie_opiekuna.md": "548119fc7e42a4a8d3ec1dddff490239681752e8",
+    "kurs uwolnienia/materialy/25_3_cztery_stany_zastepstwa.svg": "f3d291e4f009fd25bec62671abb963ed1ea987f0",
+    "kurs uwolnienia/materialy/25_3_przekazanie_i_odbior.csv": "22186b1b7d98afb0db0b2b2424b98ed3d4699834",
+    "kurs uwolnienia/materialy/25_3_przekazanie_i_odbior.gift": "938aa5a03005768c61a6b4c25cc55d21a06cbb6d",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "2a9f4c7d1b33b943ca14ab9de48afc9d6f366790",
+    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "392290765e1ebb7e9557afefaf19ad26c8ade14e"
   },
   "validation": {
-    "lessonCharacters": 105117,
+    "lessonCharacters": 93767,
     "csvRows": 6,
-    "csv": "synthetic records, distinct evidence IDs and donor acceptance not inferred",
+    "csv": "fictional sequence, 120 minutes supported",
     "giftQuestions": 8,
     "gift": "parser passed",
     "svg": "XML and Inkscape render",
     "mermaid": "structural check, 7 edges",
-    "html": "Pandoc for 25.2 and new relative links verified",
+    "html": "Pandoc for 25.3 and new relative links verified",
     "moodle": "not run",
     "media": {
-      "ec": "DG RTD event and YouTube oEmbed; text of 1.5 sections 6, 7, 9; no playback, captions or licence confirmed"
+      "zpp": "YouTube oEmbed title and channel only; text RPP and Pacjent.gov.pl checked"
     },
     "sources": {
-      "aga": "3.0, 1 November 2026; art. 20 found in actual PDF",
-      "guide": "1.5, 1 June 2026, actual PDF verified"
+      "OW NGO 2027": "Official ministerial list, annexes 3 and 4 downloaded and read; absence of case-specific decision",
+      "rodo": "arts. 5, 6, 9; Polish official text"
     }
   }
 }
