@@ -1798,6 +1798,12 @@ Osoba publiczna może wspierać inicjatywy społeczne w granicach prawa, ale urz
 
 ---
 
+### Materiał audiowizualny do warsztatu 15.4–15.5
+
+**[Lump Sum Funding in Horizon Europe: How does it work? How to write a proposal?](https://www.youtube.com/watch?v=XtmFlPBLV54)**, nagranie Komisji Europejskiej (DG RTD) z 11 lutego 2026 r., kanał **EU Science & Innovation** (YouTube). [Strona wydarzenia u wydawcy](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/other/events/20260211/event260211.htm) potwierdza materiał i zapowiada wprowadzenie do kwot ryczałtowych oraz rozmowę o doświadczeniach. 4 grudnia 2026 r. sprawdzono wskazanie nagrania na stronie KE i metadane tytułu oraz kanału w YouTube oEmbed. Tytuł i program są po angielsku; odtwarzania, ścieżki audio, napisów ani licencji nie potwierdzono. Nagranie podano jako odnośnik, nie kopię ani podstawę decyzji o przyznaniu wsparcia.
+
+**Równoważne zadanie bez odtwarzacza:** [przewodnik KE, wydanie 1.5, rozdziały 6, 7 i 9](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/how-to-manage-your-lump-sum-grants_en.pdf). Wypisz zweryfikowany zakres pakietu, stan zgłoszenia i obowiązki archiwizacji poza umową. Następnie uzasadnij, dlaczego potwierdzenie złożenia raportu i potwierdzenie wykonania pakietu nie są akceptacją płatności. Przewodnik i webinar objaśniają model, ale przed zastosowaniem zasad w rzeczywistej fundacji przeczytaj własną umowę oraz warunki programu.
+
 ## 25. Bibliografia i źródła
 
 ### 25.1. Akty prawne Rzeczypospolitej Polskiej
@@ -1818,9 +1824,11 @@ Osoba publiczna może wspierać inicjatywy społeczne w granicach prawa, ale urz
 
 11. Rozporządzenie Parlamentu Europejskiego i Rady (UE, Euratom) 2024/2509 z dnia 23 września 2024 r. w sprawie zasad finansowych mających zastosowanie do budżetu ogólnego Unii – [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2509).
 12. Rozporządzenie (WE) nr 593/2008 w sprawie prawa właściwego dla zobowiązań umownych (Rzym I) – [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2008/593/oj/eng).
-13. European Commission, EU Grants: AGA – Annotated Grant Agreement, Version 2.0, 1 April 2025 – [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf).
+13. European Commission, EU Grants: AGA – Annotated Grant Agreement, Version 3.0, 1 November 2026 (art. 20, s. 205–209 w aktualnym PDF) – [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf).
 14. European Commission, EU Funding & Tenders Portal Online Manual, Version 1.2, 1 November 2025 – [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/om_en.pdf).
 15. European Commission, EU Financial Sanctions – consolidated resources – [Komisja Europejska](https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/overview-sanctions-and-related-resources_en).
+
+**Źródło do warsztatu 15.4–15.5:** European Commission. EU Grants: How to manage your lump sum grants. Version 1.5, 1 June 2026. [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/how-to-manage-your-lump-sum-grants_en.pdf) [dostęp 4 grudnia 2026].
 
 ### 25.3. Źródła urzędowe i interpretacje
 
