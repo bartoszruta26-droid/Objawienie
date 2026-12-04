@@ -1425,7 +1425,9 @@ Po edycji prowadzący może zobaczyć podobny sygnał w trzech różnych sytuacj
 
 **Ćwiczenie:** uzupełnij [pustą kartę przeglądu zmian](materialy/27_3_karta_zmiany_po_edycji.csv) dla JQ01–JQ04. Druga osoba niezależnie proponuje kategorię. Przy różnicy zdań zapisz, jakiego dowodu brakuje; nie łącz tego z próbą czytelności komunikatu wyniku z §14.5. Ten arkusz służy wyłącznie do pracy na przykładach fikcyjnych. Nie zawiera danych uczestników ani miejsca na ich wyniki.
 
-Na potrzeby przeglądu dostępności przydatne jest rozdzielenie badanego zakresu, próbek i wyników, opisane przez [W3C WCAG-EM 2.0, krok 5.1](https://www.w3.org/TR/WCAG-EM/#step5a) (nota grupy roboczej z 23 lipca 2026 r., tekst angielski, sprawdzony 4 grudnia 2026 r.). To źródło organizacji dokumentacji dostępności, nie reguła punktacji, audyt zgodności z WCAG ani procedura odwoławcza kursu.
+**Wariant bez arkusza:** zapisz w zwykłym tekście: „Karta __; obserwowana różnica __; wersja i format __; dowód lub jego brak __; wpływ na wymagania __; decyzja dla minionej i kolejnej edycji __; ponowna próba: nie wykonano / wynik z dowodem __”. W JQ02 ponownie porównaj ten sam wiersz w obu formatach, a nie tylko obecność całej tabeli. W JQ04, jeśli nie odtworzono warunku, zachowaj status „nie ustalono”; brak odtworzenia nie oznacza, że zgłoszenie było błędne.
+
+Na potrzeby przeglądu dostępności przydatne jest rozdzielenie badanego zakresu, próbek i wyników, opisane przez [W3C WCAG-EM 2.0, krok 5.1](https://www.w3.org/TR/WCAG-EM/) (nota grupy roboczej z 23 lipca 2026 r., tekst angielski, sprawdzony 4 grudnia 2026 r.). To źródło organizacji dokumentacji dostępności, nie reguła punktacji, audyt zgodności z WCAG ani procedura odwoławcza kursu.
 
 ---
 
