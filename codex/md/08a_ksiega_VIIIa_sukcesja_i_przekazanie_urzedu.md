@@ -544,3 +544,24 @@ Wszystkie postanowienia należy stosować w miłości, prawdzie, pięknie i spra
 ### Zasada redakcyjna
 
 Księga VIIIa zachowuje wszystkie zasadnicze dziedziny regulacji dawnej Księgi VIII, w tym szczegółowy tryb wyboru, wymagania wobec kandydatów, udział synodu, potwierdzenie, instalację, obrzęd przekazania, inwentarz, ochronę rodziny poprzednika, autonomię subdiecezjatów i przypadki szczególne. Porządkuje sformułowania, które mieszały kompetencje wewnętrzne i zewnętrzne, albo pozostawiały niejasność co do skutków wyboru, wakansu, potwierdzenia i objęcia urzędu. Nie ustanawia fikcji zewnętrznego uznania kanonicznego ani nie przenosi praw majątkowych bez podstawy prawnej. Dawna Księga VIII pozostaje tekstem źródłowym; Księga VIIIa jest uporządkowaną redakcją prawa własnego.
+
+
+---
+
+# Uzupełnienie audytowe — biegłość, kandydatura i przekazanie urzędu
+
+Kan. 380–382 oraz 395–402 zachowują własne warunki sukcesji. Model 4 + 4 z [Księgi XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) może wspomagać przygotowanie i ocenę kandydatów, ale nie jest trybem nabycia urzędu. Wiek 24 lat stanowi cel biegłości pastoralnej, 28 lat orientacyjny próg formacji międzypokoleniowej, natomiast kan. 395 § 1 pkt 4 zachowuje odrębny wymóg ukończenia 35 lat i możliwość właściwej dyspensy. Tak samo stosuje się XI kan. 502.
+
+| Etap sukcesji | Dowód i kontrola |
+|---|---|
+| Rozpoznanie wakansu | Dokument lub sprawdzalna okoliczność |
+| Zgłoszenie kandydatury | Dobrowolna zgoda osoby |
+| Kontrola kwalifikacji | Właściwe warunki urzędu, wiek i ewentualna kompetentna dyspensa |
+| Ocena formacji | Przykłady służby, umiejętności, granice i korekta |
+| Wybór | Właściwa procedura, wolność głosowania i rozliczalność |
+| Przyjęcie i objęcie | Rzeczywisty akt i zakres powierzenia |
+| Przekazanie | Inwentarz dokumentów i dóbr, bez automatycznego dziedziczenia |
+
+Nie wyprowadza się prawa do sukcesji z pokrewieństwa, zawarcia małżeństwa, świadectwa biegłości ani deklaracji powołania. Dorośli członkowie rodziny mogą doradzać w granicach właściwego prawa; małoletni nie są elektorami na podstawie samego ukończenia etapu chrzcielnego czy bierzmowania. Ocena kandydata uwzględnia ochronę osób słabszych i rzeczywistą zdolność pełnienia zadań, bez wymuszania zwierzeń sumienia.
+
+W porządku katolickim kan. 378 KPK wymienia własne warunki zdatności kandydata na biskupa, w tym wiek i okres prezbiteratu; ostateczna ocena należy do właściwej władzy katolickiej. Warunki wewnętrzne nie zastępują tej oceny. [Źródło porównawcze: KPK, kan. 368–430](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html). Zob. [VIa](./06a_ksiega_VIa_subdiecezja_i_patriarchat.md), [VIIa](./07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md), [XIII](./13_ksiega_XIII_sakramenty.md).
