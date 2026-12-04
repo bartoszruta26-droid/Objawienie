@@ -60,6 +60,20 @@ Szczególny charakter ma chrzest: niemowlę przyjmuje dar, lecz nie może świad
 
 W katolickim zastosowaniu porównawczym nie odracza się należnego sakramentu z powodu wieku modelowego; przyjęcie Eucharystii może nastąpić wcześniej zgodnie z kan. 913–914 KPK. Kan. 1031 KPK przewiduje co do zasady ukończone 25 lat do prezbiteratu oraz 23 lata do diakonatu przejściowego. Kan. 1087 KPK ustanawia przeszkodę święceń do ważnego zawarcia małżeństwa. Wewnętrzny projekt dopuszczający małżeństwo po kapłaństwie nie jest zmianą tej normy. Wewnętrzne stanowisko dotyczące Bożego nadania kapłaństwa nie stanowi dowodu zewnętrznego uznania urzędu lub święceń. Wolność sumienia, ochrona małoletnich, zgoda, bezpieczeństwo oraz niezbywalna godność człowieka mają pierwszeństwo przed mechanicznym stosowaniem harmonogramu.
 
+### Rozróżnienie przyjmowania, praktykowania i udzielania
+
+| Sakrament | Co otrzymuje wierny | Co praktykuje od przyjęcia | Co może przekazywać po osiągnięciu biegłości | Czego biegłość sama nie ustanawia |
+|---|---|---|---|---|
+| Chrzest | Początek życia chrześcijańskiego i włączenie do wspólnoty | Życie chrzcielne, naśladowanie dobra stosownie do rozwoju | Podstawy wiary, świadectwo i w późniejszym wieku wiedzę o chrzcie | Regularnego szafarstwa czterolatka |
+| Bierzmowanie | Umocnienie darem Ducha Świętego | Ćwiczenie darów w codziennym życiu | Katechezę, świadectwo i wsparcie młodszych | Władzy udzielania bierzmowania |
+| Eucharystia | Komunię z Chrystusem | Życie eucharystyczne, dziękczynienie i dozwoloną służbę | Wiedzę o Eucharystii, posługę liturgiczną i — po odrębnym upoważnieniu — rozdzielanie Komunii | Władzy konsekracji ani mandatu nadzwyczajnego szafarza |
+| Namaszczenie | Łaskę umocnienia w chorobie, gdy zachodzą przesłanki | Przyjęcie pomocy i odpowiedź wiary; w ścieżce posługi od 16 lat: dozwoloną opiekę | Wiedzę o bezpiecznej opiece, modlitwę na życzenie, organizację wsparcia | Kapłańskiego szafarstwa namaszczenia ani zawodu medycznego |
+| Kapłaństwo | W prawie własnym: rozeznawane powołanie do szczególnej służby | Posługę w zakresie posiadanych kompetencji i uznanych uprawnień | Formację kandydatów, wiedzę teologiczną, doświadczenie pastoralne | Święceń katolickich, sakry biskupiej ani jurysdykcji |
+| Małżeństwo | Wzajemne przymierze i dar współmałżonka | Miłość, wierność, dialog, wspólne zobowiązania | Doświadczenie małżeńskie i dobrowolne wspieranie rodzin | Prawa do udzielania małżeństwa innym parom |
+| Pokuta | Pojednanie i przebaczenie w sakramencie | Nawrócenie, naprawę krzywdy i pojednanie | Wspieranie pojednania, odpowiedzialności i przebaczenia | Władzy sakramentalnego rozgrzeszania |
+
+**Zasada wspólna:** umiejętność nauczania o sakramencie jest wartością samą w sobie, także gdy osoba nie może go udzielać. Osobną kompetencją jest zdolność do przygotowania innej osoby do przyjęcia daru. Udzielanie sakramentu nie jest ćwiczeniem pedagogicznym i nie wolno go podejmować wyłącznie w celu szkoleniowym. Praktyka od dnia przyjęcia oznacza działanie adekwatne do wieku, sytuacji, dobrowolności i zakresu odpowiedzialności.
+
 Zob. [Księga XIII — Sakramenty Święte](./13_ksiega_XIII_sakramenty.md), w szczególności uzupełnienia formacyjne przy tytułach I–XI.
 
 ---
@@ -147,11 +161,13 @@ flowchart TD
 
 **Kan. 93.11.** W przypadku osoby dorosłej wchodzącej później w życie wspólnoty należy uznać uprzednio nabytą wiedzę i doświadczenie, dostosować plan oraz nie odkładać sakramentów wbrew właściwym normom. Model nie jest algorytmem nakazującym czekać cztery lata każdemu kandydatowi.
 
-**Kan. 93.12.** Ukończenie 24 lat zamyka sekwencję nowych głównych punktów w projekcie; 28 lat jest orientacyjnym domknięciem podstawowego cyklu praktykowania małżeństwa. Formacja trwa nadal. Życie w stanie wolnym, samotne rodzicielstwo i inne drogi powołania nie oznaczają duchowej niższości.
+**Kan. 93.12.** Ukończenie 24. roku życia zamyka sekwencję nowych głównych punktów w projekcie; 28 lat jest orientacyjnym domknięciem podstawowego cyklu praktykowania małżeństwa. Formacja trwa nadal. Życie w stanie wolnym, samotne rodzicielstwo i inne drogi powołania nie oznaczają duchowej niższości.
 
 ---
 
 # TYTUŁ III — CHRZEST ŚWIĘTY: NARODZENIE I PRZEKAZYWANIE ŻYCIA DUCHOWEGO
+
+**Podstawa teologiczna i sakramentalna:** [Księga XIII](./13_ksiega_XIII_sakramenty.md), kan. 651–663. Niniejszy tytuł rozwija jej założenia w zakresie formacji i biegłości.
 
 ## Rozdział I — Przygotowanie
 
@@ -183,6 +199,8 @@ flowchart TD
 ---
 
 # TYTUŁ IV — BIERZMOWANIE: UMOCNIENIE I UMACNIANIE
+
+**Podstawa teologiczna i sakramentalna:** [Księga XIII](./13_ksiega_XIII_sakramenty.md), kan. 664–672. Niniejszy tytuł rozwija jej założenia w zakresie formacji i biegłości.
 
 ## Rozdział I — Przygotowanie 4–8 lat
 
@@ -218,6 +236,8 @@ flowchart TD
 
 # TYTUŁ V — NAJŚWIĘTSZY SAKRAMENT: POKARM I POSŁUGA EUCHARYSTYCZNA
 
+**Podstawa teologiczna i sakramentalna:** [Księga XIII](./13_ksiega_XIII_sakramenty.md), kan. 673–687. Niniejszy tytuł rozwija jej założenia w zakresie formacji i biegłości.
+
 ## Rozdział I — Przygotowanie 8–12 lat
 
 **Kan. 93.25.** Przygotowanie obejmuje Pismo Święte, tajemnicę paschalną, dziękczynienie, ofiarę, komunię, jedność wspólnoty, liturgię słowa i liturgię eucharystyczną. Wierny poznaje znaczenie pojednania, miłosierdzia, odpowiedzialności społecznej i czci wobec Eucharystii.
@@ -249,6 +269,8 @@ U szesnastolatka oznacza to przede wszystkim kompetencje odpowiednie do wieku: p
 ---
 
 # TYTUŁ VI — NAMASZCZENIE CHORYCH I POSŁUGA CZŁOWIEKOWI CIERPIĄCEMU
+
+**Podstawa teologiczna i sakramentalna:** [Księga XIII](./13_ksiega_XIII_sakramenty.md), kan. 700–711 i uzupełnienia. Niniejszy tytuł rozwija jej założenia w zakresie formacji i biegłości.
 
 ## Rozdział I — Przygotowanie 12–16 lat
 
@@ -289,6 +311,8 @@ Przed ukończeniem 18 lat dopuszcza się wyłącznie zadania odpowiednie do wiek
 ---
 
 # TYTUŁ VII — KAPŁAŃSTWO: POWOŁANIE, PRAKTYKA I FORMACJA INNYCH
+
+**Podstawa teologiczna i sakramentalna:** [Księga XIII](./13_ksiega_XIII_sakramenty.md), kan. 712–726. Niniejszy tytuł rozwija jej założenia w zakresie formacji i biegłości.
 
 ## Rozdział I — Przygotowanie 16–20 lat
 
@@ -331,6 +355,8 @@ Wiek 20 lat jest punktem wewnętrznego modelu pastoralnego, nie zwyczajnym wieki
 
 # TYTUŁ VIII — MAŁŻEŃSTWO: WZAJEMNE UDZIELANIE I WSPÓLNOTA ŻYCIA
 
+**Podstawa teologiczna i sakramentalna:** [Księga XIII](./13_ksiega_XIII_sakramenty.md), kan. 727–740. Niniejszy tytuł rozwija jej założenia w zakresie formacji i biegłości.
+
 ## Rozdział I — Przygotowanie 20–24 lata
 
 **Kan. 93.43.** Ostatni czteroletni okres przygotowania ukierunkowany jest na zdolność do dobrowolnego, odpowiedzialnego i trwałego przymierza. Przygotowanie relacyjne rozpoczyna się znacznie wcześniej, odpowiednio do wieku. Obejmuje komunikację, zgodę, granice, szacunek, rozpoznawanie przemocy, rozwiązywanie sporów, odpowiedzialność materialną, rodzicielstwo i duchowość.
@@ -361,6 +387,8 @@ Wiek 20 lat jest punktem wewnętrznego modelu pastoralnego, nie zwyczajnym wieki
 ---
 
 # TYTUŁ IX — POKUTA I POJEDNANIE JAKO RÓWNOLEGŁA DROGA
+
+**Podstawa teologiczna i sakramentalna:** [Księga XIII](./13_ksiega_XIII_sakramenty.md), kan. 688–699. Niniejszy tytuł rozwija jej założenia w zakresie formacji i biegłości.
 
 **Kan. 93.49.** Siódmy sakrament, pokuta i pojednanie, nie zostaje usunięty z systemu. Jego dynamika nie wymaga wyznaczenia jednego kolejnego czteroletniego punktu. Wychowanie do odpowiedzialności, rachunku sumienia, przebaczenia i naprawy trwa przez całe życie.
 
@@ -607,7 +635,7 @@ Mt 28,19–20 (chrzest i nauczanie); Dz 2,42 (wspólnota i łamanie chleba); Dz 
 
 Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. Przy dzieciach ocenia się przede wszystkim jakość środowiska, a nie stopień religijności. Przy dorosłych ocenie podlegają rzeczywiste zadania, nie deklaracje o stanie łaski. W programie można uwzględnić przerwy i alternatywne ścieżki powołania.
 
-## F.1. Wiek 0–1 lat
+## F.1. Wiek 0–1 rok
 
 **Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Wychowanie ogólne.
 
@@ -615,7 +643,7 @@ Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. P
 
 **Dowód i przegląd:** Obserwacja jakości środowiska, nie egzamin dziecka. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
 
-## F.2. Wiek 1–2 lat
+## F.2. Wiek 1–2 lata
 
 **Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Wychowanie ogólne.
 
@@ -623,7 +651,7 @@ Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. P
 
 **Dowód i przegląd:** Dobrowolny gest, bez wymogu reakcji. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
 
-## F.3. Wiek 2–3 lat
+## F.3. Wiek 2–3 lata
 
 **Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Wychowanie ogólne.
 
@@ -631,7 +659,7 @@ Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. P
 
 **Dowód i przegląd:** Prośba o pomoc lub naśladowanie dobra. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
 
-## F.4. Wiek 3–4 lat
+## F.4. Wiek 3–4 lata
 
 **Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Gotowość do przygotowania.
 
@@ -775,7 +803,7 @@ Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. P
 
 **Dowód i przegląd:** Odróżnia charyzmat, tytuł i urząd. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
 
-## F.22. Wiek 21–22 lat
+## F.22. Wiek 21–22 lata
 
 **Praktykowany obszar:** Posługa pastoralna. **Przygotowanie:** Małżeństwo.
 
@@ -783,7 +811,7 @@ Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. P
 
 **Dowód i przegląd:** Odpowiedzialne zadanie i szacunek zgody. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
 
-## F.23. Wiek 22–23 lat
+## F.23. Wiek 22–23 lata
 
 **Praktykowany obszar:** Posługa pastoralna. **Przygotowanie:** Małżeństwo.
 
@@ -791,7 +819,7 @@ Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. P
 
 **Dowód i przegląd:** Rozpoznaje konflikt interesów i potrzebę pomocy. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
 
-## F.24. Wiek 23–24 lat
+## F.24. Wiek 23–24 lata
 
 **Praktykowany obszar:** Posługa pastoralna. **Przygotowanie:** Małżeństwo.
 

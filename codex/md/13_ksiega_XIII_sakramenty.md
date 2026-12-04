@@ -37,6 +37,20 @@ Szczególny charakter ma chrzest: niemowlę przyjmuje dar, lecz nie może świad
 
 W katolickim zastosowaniu porównawczym nie odracza się należnego sakramentu z powodu wieku modelowego; przyjęcie Eucharystii może nastąpić wcześniej zgodnie z kan. 913–914 KPK. Kan. 1031 KPK przewiduje co do zasady ukończone 25 lat do prezbiteratu oraz 23 lata do diakonatu przejściowego. Kan. 1087 KPK ustanawia przeszkodę święceń do ważnego zawarcia małżeństwa. Wewnętrzny projekt dopuszczający małżeństwo po kapłaństwie nie jest zmianą tej normy. Wewnętrzne stanowisko dotyczące Bożego nadania kapłaństwa nie stanowi dowodu zewnętrznego uznania urzędu lub święceń. Wolność sumienia, ochrona małoletnich, zgoda, bezpieczeństwo oraz niezbywalna godność człowieka mają pierwszeństwo przed mechanicznym stosowaniem harmonogramu.
 
+### Rozróżnienie przyjmowania, praktykowania i udzielania
+
+| Sakrament | Co otrzymuje wierny | Co praktykuje od przyjęcia | Co może przekazywać po osiągnięciu biegłości | Czego biegłość sama nie ustanawia |
+|---|---|---|---|---|
+| Chrzest | Początek życia chrześcijańskiego i włączenie do wspólnoty | Życie chrzcielne, naśladowanie dobra stosownie do rozwoju | Podstawy wiary, świadectwo i w późniejszym wieku wiedzę o chrzcie | Regularnego szafarstwa czterolatka |
+| Bierzmowanie | Umocnienie darem Ducha Świętego | Ćwiczenie darów w codziennym życiu | Katechezę, świadectwo i wsparcie młodszych | Władzy udzielania bierzmowania |
+| Eucharystia | Komunię z Chrystusem | Życie eucharystyczne, dziękczynienie i dozwoloną służbę | Wiedzę o Eucharystii, posługę liturgiczną i — po odrębnym upoważnieniu — rozdzielanie Komunii | Władzy konsekracji ani mandatu nadzwyczajnego szafarza |
+| Namaszczenie | Łaskę umocnienia w chorobie, gdy zachodzą przesłanki | Przyjęcie pomocy i odpowiedź wiary; w ścieżce posługi od 16 lat: dozwoloną opiekę | Wiedzę o bezpiecznej opiece, modlitwę na życzenie, organizację wsparcia | Kapłańskiego szafarstwa namaszczenia ani zawodu medycznego |
+| Kapłaństwo | W prawie własnym: rozeznawane powołanie do szczególnej służby | Posługę w zakresie posiadanych kompetencji i uznanych uprawnień | Formację kandydatów, wiedzę teologiczną, doświadczenie pastoralne | Święceń katolickich, sakry biskupiej ani jurysdykcji |
+| Małżeństwo | Wzajemne przymierze i dar współmałżonka | Miłość, wierność, dialog, wspólne zobowiązania | Doświadczenie małżeńskie i dobrowolne wspieranie rodzin | Prawa do udzielania małżeństwa innym parom |
+| Pokuta | Pojednanie i przebaczenie w sakramencie | Nawrócenie, naprawę krzywdy i pojednanie | Wspieranie pojednania, odpowiedzialności i przebaczenia | Władzy sakramentalnego rozgrzeszania |
+
+**Zasada wspólna:** umiejętność nauczania o sakramencie jest wartością samą w sobie, także gdy osoba nie może go udzielać. Osobną kompetencją jest zdolność do przygotowania innej osoby do przyjęcia daru. Udzielanie sakramentu nie jest ćwiczeniem pedagogicznym i nie wolno go podejmować wyłącznie w celu szkoleniowym. Praktyka od dnia przyjęcia oznacza działanie adekwatne do wieku, sytuacji, dobrowolności i zakresu odpowiedzialności.
+
 Szczegółowe programy roczne, macierze kompetencji i wzory oceny znajdują się w [Księdze XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md).
 
 ---

@@ -21,11 +21,11 @@
 | [`10_ksiega_X_nieruchomosci.md`](./10_ksiega_X_nieruchomosci.md) | Księga X — Nieruchomości Kościoła Domowego i subdiecezji | kan. 463–491 |
 | [`10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md`](./10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md) | Księga Xa — Nieruchomości Kościoła Domowego i subdiecezji (uporządkowana redakcja Księgi X) | kan. 463–491 |
 | [`11_ksiega_XI_odrebnosci_obrzadku.md`](./11_ksiega_XI_odrebnosci_obrzadku.md) | Księga XI — Odrębności obrządku domowego od obrządku łacińskiego | kan. 492–517 oraz kan. 513¹ |
-| [`13_ksiega_XIII_sakramenty.md`](./13_ksiega_XIII_sakramenty.md) | Księga XIII — Sakramenty Święte: natura, siedem sakramentów, celebracja, szafarze, przygotowanie i życie sakramentalne | kan. 640–773 |
+| [`13_ksiega_XIII_sakramenty.md`](./13_ksiega_XIII_sakramenty.md) | Księga XIII — Sakramenty Święte: natura, siedem sakramentów, celebracja, szafarze, przygotowanie i życie sakramentalne; wspólna wykładnia 4 + 4 z Księgą XCIII | kan. 640–773 |
 | [`12_ksiega_XII_objawienia.md`](./12_ksiega_XII_objawienia.md) | Księga XII — Księga Objawień, nadrzędna synteza spektrum prawdy, piękna, sprawiedliwości i miłości; zawiera wzajemne odesłanie do Księgi XCIX: Tytuły I–XIX; zniesienie grzechu, spektrum prawdy, piękna i sprawiedliwości w miłości Bożej, siedem stopni jednego aktu oraz odrębne serie duchowe | kan. 518–549²⁴ oraz kanony uzupełniające wskazane w strukturze szczegółowej |
 | [`audyt_zgodnosci_ksiegi_IV_i_XII.md`](./audyt_zgodnosci_ksiegi_IV_i_XII.md) | Audyt zgodności Księgi IV i XII — cnoty, Dary, charyzmaty i przedmioty błogosławione | dokument kontrolny i zalecenia redakcyjne; bez odrębnej numeracji kanonów |
 | [`ksiega-XII.md`](./ksiega-XII.md) | Aneks pomocniczy do Księgi XII — uporządkowane Septenarium | indeks dydaktyczny siedmiu stopni i odrębnych serii duchowych; bez odrębnej numeracji kanonów |
-| [`93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md`](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) | Księga XCIII (93) — Przyjmowanie, praktykowanie i rozdysponowywanie sakramentów świętych; model 4 + 4 | kan. 93.1–93.72 (projekt) |
+| [`93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md`](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) | Księga XCIII (93) — Przyjmowanie, praktykowanie i rozdysponowywanie sakramentów świętych; model 4 + 4, 28 programów rocznych, konkordancja z XIII | kan. 93.1–93.72 (projekt) |
 | [`94_ksiega_XCIV_ochrona_zycia_prenatalnego.md`](./94_ksiega_XCIV_ochrona_zycia_prenatalnego.md) | Księga 94 — Ochrona życia prenatalnego, przedwczesne zakończenie ciąży i miłosierdzie wobec matki oraz dziecka | kan. 1–34 |
 | [`95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md`](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md) | Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia | kan. 549²⁵–549⁷⁹ |\n| [`96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md`](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md) | Księga 96 — Zniesienie grzechu, sprawiedliwość naprawcza i ratunkowe użycie cudzego dobra | kan. 550–599; kan. 599¹–599⁷ |
 | [`97_ksiega_97x_samotna_matka_przekazanie_rodu.md`](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md) | Księga 97* — Księga o samotnej matce, która przekazuje swój ród; obejmuje także późniejsze Tytuły XIII A, XIII B i XIII C | kan. 600–639 oraz kan. 639¹–639²¹ |
@@ -460,3 +460,6 @@
 - Tytuł IX: pokuta i pojednanie (93.49–93.52).
 - Tytuł X–XII: metodyka, ochrona osoby, zgodność porządków (93.53–93.72).
 - Aneksy A–E: macierze, przypadki, dokumentacja, pytania i źródła.
+- Aneks F: 28 rocznych programów formacji od narodzin do 28 lat.
+- Aneks G: wspólna wykładnia XIII i XCIII, macierz zgodności, pięć wymiarów jakości i procedura posługi.
+- [Księga XIII — Sakramenty Święte](./13_ksiega_XIII_sakramenty.md): dziewięć uzupełnień formacyjnych i wspólna macierz 4 + 4.
