@@ -85,3 +85,82 @@ Pliki numerowane bez dosłownej nazwy w indeksie: 03a_ksiega_IIIa_prawo_koscieln
 ## E. Podsumowanie skanu bazowego
 
 Pokrycie: 38/38 plików; 1841024 znaków; 25682 wierszy; 1925 rozpoznanych ID (suma w plikach, nie globalna unikalność); 0 powtórzonych ID w obrębie plików; 0 niedostępnych celów prostych odsyłaczy; 9 wzmianek dawnej chronologii; 0 plików z nieparzystym ogrodzeniem; 1 nagłówków zaczynających się pojedynczą gwiazdką. Dalsza kontrola merytoryczna nie wynika automatycznie z tych wyników.
+
+## F. Rozszerzenie metodologii i kolizje międzyksięgowe
+
+Kontrola dodatkowa ośmiu wybranych ksiąg rozpoznaje także nagłówki Markdown typu `### Kan.`. W XCIV stwierdzono 34 lokalne identyfikatory (1–34), pominięte przez pierwszą heurystykę. Skan bazowy 1925 ID pozostaje wynikiem pierwotnej metody, nie pełną liczbą kanonów.
+
+| Para ksiąg | Liczba wspólnych identyfikatorów w skanie rozszerzonym | Przykład |
+|---|---:|---|
+| Ia – IIa | 5 | 14a–18a |
+| IVa – VIa | 33 | 1–33 |
+| IVa – XIV | 75 | 1–75 |
+| IVa – XCIV | 34 | 1–34 |
+| VIa – XIV | 33 | 1–33 |
+| VIa – XCIV | 33 | 1–33 |
+| XIV – XCIV | 34 | 1–34 |
+
+Część paralelnych redakcji zachowuje numery świadomie; kolizja numeru nie jest dowodem sprzeczności treści. Nie należy sumować liczebności par jako liczby unikalnych błędów. Do czasu odrębnej decyzji stosuje się identyfikator złożony (księga, kanon, paragraf, punkt, redakcja/SHA). Nie dokonano globalnej renumeracji. Przykład: „VIa, kan. 1 § 1”, a nie samo „kan. 1”. Warto rozważyć trwałe identyfikatory maszynowe, bez zmiany tekstowych numerów.
+
+## G. Rejestr ustaleń i wykonanych korekt
+
+Priorytety: P0 — potencjalne poważne ryzyko szkody, nie wdrażać przed niezależną recenzją; P1 — istotna kolizja merytoryczna, ustrojowa lub identyfikacyjna; P2 — problem redakcyjny, nawigacyjny lub dokumentacyjny. Status „korekta zapisana” dotyczy wyłącznie określonej zmiany, nie zatwierdzenia całej księgi.
+
+| ID | Priorytet | Dowód / miejsce | Ustalenie | Wynik |
+|---|---|---|---|---|
+| AUD-01 | P2 | Skan A–E, 38 plików | Brak wspólnej inwentaryzacji z SHA | Cztery partie skanu zapisano i odczytano |
+| AUD-02 | P1 | Ia 14a–18a, IIa 14a–18a | Nakładanie identyfikatorów między księgami | Zasada pełnego cytowania w Ia, IIa, indeksie; renumeracja otwarta |
+| AUD-03 | P1 | IVa, VIa, XIV, XCIV | Wielokrotne lokalne numery 1–33 i dalsze | Macierz kolizji powyżej, identyfikator złożony; pełna mapa odesłań otwarta |
+| AUD-04 | P2 | XCIV, nagłówki ### Kan. 1–34 | Pierwotna heurystyka pomija 34 kanony | Uzupełniono metodę i wynik; potrzebny jednolity parser |
+| AUD-05 | P2 | IV, wiersze 2154–2160, 2223–2229; konkordancja, w. 132 | Dawny harmonogram 7–10–14–18 | Zachowano źródło, wskazano aktualną IVa/XCIII i oznaczono konkordancję |
+| AUD-06 | P2 | XI, w. 360, kan. 517 | Uszkodzone pogrubienie nagłówka | Poprawiono jedną gwiazdkę, treści normy nie zmieniono |
+| AUD-07 | P2 | Indeks, tabela plików | Brak bezpośrednich nazw IIIa, VIa, XIV; IVa i Va nieobecne w tabeli głównej | Dodano pięć pozycji i zakresy numeracji |
+| AUD-08 | P2 | Indeks, wiersz XCV/XCVI | Literalny znacznik nowego wiersza w tabeli | Rozdzielono wiersze |
+| AUD-09 | P1 | Ia 10a–14a, 11a, 13a | Wykładnia źródeł i modelu nie rozróżniała wyraźnie nowej chronologii | Dodano zakres wykładni 4+4 i rozróżnienie kompetencji |
+| AUD-10 | P1 | IIa 18a, 22a, 36a, 42a–45a | Prawa wiernych, dzieci i małżonków wymagają połączenia z etapami XCIII | Dodano macierz wieku, praw, nadzoru i dobrowolności |
+| AUD-11 | P1 | IIIa 53, 106–112, 117–118 | Ryzyko utożsamienia dyspens wewnętrznych z katolickimi | Dodano tabelę kompetencji i źródła porównawcze; szczegółowa rewizja dawnych sformułowań otwarta |
+| AUD-12 | P1 | VIa 1–5, 23–26, konkordancja VI/VIa | Biegłość 24 lat nie jest ustanowieniem urzędu biskupiego | Dodano rozróżnienie etapów oraz progu 35 lat i lokalnej numeracji |
+| AUD-13 | P1 | VIIa 345–349, 352–355, 370 | Przynależność, przyjęcie, dokumentacja, uznanie i oddalenie nie są tym samym | Dodano pięć odrębnych rejestrów i zasady ciągłości formacji |
+| AUD-14 | P1 | VIIIa 395 § 1 pkt 4, XI 502 | Próg 35 lat odrębny od biegłości pastoralnej 24 lat | Zachowano wymóg i dodano procedurę kontroli sukcesji |
+| AUD-15 | P1 | XIV 72–75 | Symboliczna kolejność siedmiu odniesień nie jest osią wieku | Dodano wyraźne rozróżnienie, w tym pokuty permanentnej |
+| AUD-16 | P0 | 97*, tytuły XIII, XIII A, XIII B, XIII C, bazowe w. 428, 546, 719, 877 | Połączenie relacji intymnej, posługi duchowej i deklarowanego leczenia; niepotwierdzona skuteczność, ryzyko nadużycia zależności i krzywdy | Dodano ostrzeżenia na początku i przy czterech tytułach; nie stosować jako instrukcji, wymagana odrębna recenzja i bezpieczna redakcja |
+| AUD-17 | P1 | Preambuła; uzupełnienia I, III i IV | Rozróżnienie wyznania, prawa własnego i statusu zewnętrznego w świetle 4+4 | Dodano notę audytową |
+| AUD-18 | P1 | Xa 479, zasady końcowe | Formacja nie przenosi mienia, umocowania ani praw spadkowych | Dodano notę formacyjną dotyczącą mienia |
+| AUD-19 | P1 | 98, studium historyczno-teologiczne | Projekt 4+4 nie jest rekonstrukcją powszechnego dawnego zwyczaju | Dodano notę o źródłach, rekonstrukcjach i odrębności praktyk |
+| AUD-20 | P1 | XCIV, uwagi redakcyjne i medyczno-prawne | Wymagana aktualna ocena kliniczna i prawna, nie wystarcza harmonizacja formacyjna | Otwarte; istniejące zastrzeżenia pozostawiono; nie wykonano recenzji klinicznej |
+| AUD-21 | P1 | XCV, w. 87, 97, 243; XCVI, w. 15, 180 | Ocena moralna konieczności nie znosi samoczynnie praw innych osób ani odpowiedzialności prawnej | Istnieją zabezpieczenia; pełna recenzja prawna otwarta |
+| AUD-22 | P2 | Wszystkie pliki; skan A–E | Parzyste ogrodzenia nie dowodzą poprawności diagramów ani linków zewnętrznych | Otwarta walidacja renderowania, kotwic i URL |
+| AUD-23 | P1 | XIII, XCIII; XII 529⁴; IVa | Własny katalog Darów różni się od KKK 1831 | Uzgodnione w poprzednim przebiegu, potwierdzono odrębność; nie tworzyć listy mieszanej |
+| AUD-24 | P1 | XIII, XCIII; małżeństwo i kapłaństwo | Wiek projektu i możliwość późniejszego małżeństwa nie są katolicką dyscypliną święceń | Odrębność zapisana; niezależna recenzja teologiczna i kanoniczna otwarta |
+
+### Szczegółowa bramka P0 — Księga 97*
+
+Przed jakimkolwiek wykorzystaniem praktycznym należy wyłączyć z programu szkoleniowego i duszpasterskiego opisy czynności intymnych oraz seksualnych przedstawianych jako posługa lecznicza lub sakramentalna. Ochrona człowieka i dobrowolność nie są samodzielnym dowodem skuteczności ani kwalifikacji. Nie przeprowadza się czynności intymnych w ramach posługi duchowej, nie wykorzystuje zależności, nie angażuje małoletnich. Opieka kliniczna wymaga odpowiednich kwalifikacji i wskazań, a modlitwa może towarzyszyć wyłącznie na życzenie. Osobom po przemocy zapewnia się dostęp do niezależnego wsparcia. Prywatne relacje dorosłych nie są metodą leczenia ani warunkiem opieki. Zachowano źródłowy tekst dla audytu; nie jest to zatwierdzenie opisanych praktyk. Ostrzeżenie dodano w samym pliku i spisie treści. Niezależny przegląd oraz zastąpienie niebezpiecznych fragmentów bezpieczną redakcją pozostają warunkami zamknięcia AUD-16.
+
+### Źródła porównawcze sprawdzone w tym przebiegu
+
+- [KPK, kan. 35–93](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann35-93_en.html): kompetencje dyspensowania.
+- [KPK, kan. 368–430](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html): erygowanie Kościołów partykularnych i przesłanki biskupstwa.
+- [KPK, kan. 998–1165](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html): szafarstwo namaszczenia, święcenia, wiek oraz przeszkoda małżeńska.
+- [KKK 1831](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/iii_the_gifts_and_fruits_of_the_holy_spirit.html): katalog Darów.
+- [KKK 1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html): właściwi szafarze namaszczenia.
+- [GMC — granice osobiste i zawodowe](https://www.gmc-uk.org/professional-standards/the-professional-standards/maintaining-personal-and-professional-boundaries), [GMC — badania intymne](https://www.gmc-uk.org/professional-standards/the-professional-standards/intimate-examinations-and-chaperones/intimate-examinations-and-chaperones): przykłady standardów zawodowych z Wielkiej Brytanii, nie źródła polskiego prawa.
+
+## H. Rejestr zapisów i dalsza kolejka
+
+| Commit | Zakres |
+|---|---|
+| 91aa798 | Skan plików 1–12 |
+| 9d7479f | Skan plików 13–24 |
+| e3041d0 | Skan plików 25–36 |
+| 22e6fcd | Skan plików 37–38 i podsumowanie |
+| 0498587 | Ia |
+| e6b223b | IIa |
+| b36ded2 | IIIa |
+| 76abab7 | VIa |
+| e308291 | VIIa |
+| 4c71709 | VIIIa |
+| c9b830e | XI, XIV, 97*, konkordancja IV/IVa, indeks |
+| e0c46b0 | Preambuła, Xa i 98 |
+
+Kolejka otwarta: P0 AUD-16 (nie wdrażać), AUD-02–04 (globalny indeks identyfikatorów i pełne odsyłacze), AUD-11 (rewizja dawnego języka kompetencji), AUD-20–21 (recenzja kliniczna/prawna), AUD-22 (walidacja diagramów i URL), AUD-24 (recenzja teologiczna). Nie scalano zmian z main. Odczyt i porównanie zapisanych tekstów nie są niezależną recenzją ani potwierdzeniem ważności sakramentalnej. Raport nie jest aktem promulgacji.
