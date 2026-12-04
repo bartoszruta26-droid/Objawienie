@@ -1634,6 +1634,22 @@ Za rozwiązanie równoważne uznaj osobny aneks dla każdej pozycji lub jeden an
 
 ---
 
+
+### 44.5. Próba odbioru: czy drugi prowadzący otwiera tę samą wersję?
+
+To ćwiczenie zaczyna się po przygotowaniu pakietu, a przed jego uznaniem za kompletny. Uczestnik nie poprawia fikcyjnego budżetu i nie zatwierdza zmiany z §44.4. Sprawdza czy inna osoba może odtworzyć ciąg „pozycja spisu → rzeczywisty plik → wersja → status”. Samo otwarcie pliku nie dowodzi, że jest to wersja do oceny. Z kolei brak dostępu w jednym kanale nie dowodzi, że dokument w ogóle nie istnieje.
+
+| Karta | Co widzi odbiorca | Co wynika z dowodu | Co pozostawić otwarte |
+| --- | --- | --- | --- |
+| O1 | Spis podaje „Plan działań, wersja 03”; odnośnik otwiera plik z nagłówkiem „Plan działań, wersja 02”. | Odnośnik działa, ale identyfikator wersji nie zgadza się z deklaracją. | Która wersja podlega odbiorowi i kto potwierdzi właściwy plik. |
+| O2 | Spis mówi „Załącznik B: potwierdzenie odbioru”, ale w udostępnionej kopii nie ma wskazanego pliku. | Odbiorca nie uzyskał dowodu w przekazanym pakiecie. | Czy istnieje uprawniona, kompletna kopia i gdzie jest właściwy odnośnik. |
+| O3 | Dokument zapisano w dwóch formatach, a tylko jedna wersja ma identyfikator. | Nie można ustalić równoważności na podstawie podobnej nazwy albo liczby stron. | Który plik jest wersją odniesienia i czy drugi odpowiada tej samej wersji. |
+| O4 | Obie kopie mają poprawny, ten sam identyfikator. Na liście są jednak dwa odnośniki oznaczone tylko „tutaj”. | Nie ma podstaw do twierdzenia, że zawartość jest błędna. Opis odnośnika nie pozwala wybrać właściwego pliku bez otwierania. | Czy po doprecyzowaniu nazwy i formatu odbiorca samodzielnie wybierze właściwy odnośnik. |
+
+Uzupełnij [kartę odbioru załączników O1–O4 (CSV)](materialy/27_2_karta_odbioru_zalacznikow.csv). Zapisz: co deklaruje spis, co faktycznie zobaczył odbiorca, na czym polega rozbieżność i jaki dowód pozwoli zakończyć kontrolę. Wariant tekstowy ma dokładnie te same pola. Druga osoba próbuje odnaleźć plik według odczytanej etykiety, bez podpowiedzi osoby, która sporządziła paczkę. Do ćwiczenia wystarczą fikcyjne nazwy i papierowe etykiety; nie potrzeba prawdziwych dokumentów ani kont.
+
+Przykład poprawionej etykiety: „Plan działań, wersja 03 (PDF, do odbioru)”. Etykieta nie zastępuje odczytu pliku. [Omówienie celu odnośnika w kontekście przez W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html) wyjaśnia, po co opisywać przeznaczenie odsyłaczy (tekst angielski, sprawdzony 4 grudnia 2026 r.). Jest to źródło pomocnicze oceny zrozumiałości, nie potwierdzenie zgodności platformy z WCAG. Ćwiczenie nie zmienia kryteriów, progów, decyzji poprzedniej edycji ani dostępu do plików.
+
 ## 45. Arkusz oceny egzaminatora
 
 **Uczestnik:** ........................................................................  

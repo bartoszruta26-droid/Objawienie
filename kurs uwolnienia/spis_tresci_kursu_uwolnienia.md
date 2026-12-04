@@ -1308,7 +1308,7 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.2. Część praktyczna
 
-[Rozdział 27.2. Arkusz praktyczny](27_2_czesc_praktyczna_egzaminu_koncowego.md) · [Próba zmiany planu](27_2_czesc_praktyczna_egzaminu_koncowego.md#444-próba-praktyczna-zmiana-zatwierdzonego-planu-bez-utraty-kontroli-nad-wersjami) · [Próba zgodności oceny dla prowadzących](materialy/27_2_proba_zgodnosci_oceny.md)
+[Rozdział 27.2. Arkusz praktyczny](27_2_czesc_praktyczna_egzaminu_koncowego.md) · [Próba zmiany planu](27_2_czesc_praktyczna_egzaminu_koncowego.md#444-próba-praktyczna-zmiana-zatwierdzonego-planu-bez-utraty-kontroli-nad-wersjami) · [Próba zgodności oceny dla prowadzących](materialy/27_2_proba_zgodnosci_oceny.md) · [Karta odbioru załączników](materialy/27_2_karta_odbioru_zalacznikow.csv)
 
 1. Przygotowanie umowy darowizny.
 2. Przygotowanie projektu umowy grantowej.
