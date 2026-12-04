@@ -1977,6 +1977,24 @@ Nie należy umieszczać w identyfikatorze diagnozy, nazwiska ani innych danych s
 
 ---
 
+### 23.5. Zmiana wzoru między edycjami: opieka wytchnieniowa dla NGO
+
+**Własny wzór z lekcji i wzór wydawcy mają inne funkcje.** Karta z tego kursu uczy śladu dowodowego i nie zastępuje formularza wskazanego w programie, umowie lub właściwej zmianie programu. Poniższe porównanie dotyczy wyłącznie edycji **dla organizacji pozarządowych**, nie edycji dla jednostek samorządu terytorialnego. Nie jest komunikatem o otwartym naborze ani instrukcją wnioskowania.
+
+| Przykład | Co można potwierdzić u wydawcy | Który błąd kontrolować |
+|---|---|---|
+| Edycja NGO 2026 | [Komunikat MRPiPS z 17 listopada 2026 r.](https://www.gov.pl/web/rodzina/zmiana-programu-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2026) informuje o zmianie wzoru sprawozdania w załączniku nr 8, dodaniu zestawienia kosztów nr 12 oraz zmianach części X i XI programu. Sprawdzono stronę komunikatu. | Nie przygotowuj rozliczenia wyłącznie na podstawie pakietu z dnia ogłoszenia naboru. |
+| Edycja NGO 2027 | [Pakiet MRPiPS dla NGO 2027](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027) wskazuje [kartę realizacji usług nr 4](https://www.gov.pl/attachment/8963aba5-0e3f-47d0-bcaf-855c1f86bb1f), [sprawozdanie nr 12](https://www.gov.pl/attachment/083df6a1-49f2-49bc-8fd3-5e8d2f5a0384) i [zestawienie kosztów nr 13](https://www.gov.pl/attachment/540d6ef9-53dc-4d7e-8319-67de4177c5d5). Sprawdzono nagłówek karty, jej fragment o rozliczeniu miesięcznym i strukturę skoroszytu sprawozdania; kosztów nie liczono według arkusza nr 13. | Nie wybieraj po samym numerze: nr 12 oznacza inną funkcję dokumentu w dwóch edycjach. |
+| Przykład fikcyjny z kursu | [Karta ćwiczeń CSV](materialy/24_3_karta_weryfikacji_edycji.csv) zawiera sześć scenariuszy i żadnych danych uczestników. | Pomyśl o niej jak o ćwiczeniu w doborze źródła, nie jak o arkuszu gotowym do złożenia. |
+
+**Próba w parze, bez danych rzeczywistych.** Osoba A dostaje identyfikator FIK-E26 i zadanie „potrzebuję zestawienia kosztów zamykanego projektu”. Osoba B dostaje FIK-E27 z takim samym słownym zadaniem. Każda zapisuje rok, grupę adresatów, przedmiot dokumentu, numer oraz odnośnik do źródła. Potem zamieniają się kartami i sprawdzają, czy sam numer pozwoliłby im odnaleźć właściwy plik. **Klucz:** dla E26 zacznij od zmiany programu z listopada 2026 r. i pozycji 12 dotyczącej kosztów, a dla E27 od pakietu NGO 2027 i pozycji 13. Dopasowanie numeru bez rozpoznania edycji i rodzaju dokumentu nie zalicza ćwiczenia.
+
+**Próba kompletności i poufności.** W fikcyjnej karcie użyj wskazanych w ćwiczeniu oznaczeń sprawy zamiast wpisów osobowych. W prowadzonej na podstawie właściwego programu dokumentacji używaj wymaganych pól oficjalnego formularza i ogranicz dostęp zgodnie z rolą oraz podstawą; nie usuwaj wymaganych pól w imię uproszczenia. Jeżeli zbiorczy raport nie wymaga danych identyfikujących, nie dopisuj ich na wszelki wypadek. Art. 5 i 32 [RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL) odnoszą się odpowiednio do zasad przetwarzania i do bezpieczeństwa odpowiedniego do ryzyka. Rozróżnij wewnętrzny dokument wymagający rzeczywistych danych od publicznego ćwiczenia, do którego żadne takie dane nie są konieczne.
+
+**Przyjęcie do własnego obiegu:** zachowaj link do oficjalnej publikacji i informację o zmianach, zanotuj wersję pliku roboczego i wskaż, kto rozstrzyga spór co do formularza lub interpretacji. Jeżeli umowa lub aneks wprowadza inną, właściwą ścieżkę, odnotuj to zamiast mechanicznego przepisywania wzoru z poprzedniego roku. Nie stosuj fikcyjnych danych poza środowiskiem ćwiczeń i nie używaj tego przykładu do ustalania zakresu świadczeń w czyjejś indywidualnej sprawie.
+
+**Metryka źródeł:** w serwisie MRPiPS odczytano wykazy i komunikat 4 grudnia 2026 r. czasu polskiego; odczytano także publiczne pliki karty i sprawozdania 2027 bez uruchamiania dodatków lub formuł. Kurs udostępnia odnośniki do formularzy, nie kopie. To materiał tekstowy i arkusz, nie nagranie.
+
 ## 24. Bibliografia i źródła
 
 Poniższy wykaz obejmuje podstawowe akty prawne i materiały urzędowe. Przed wdrożeniem dokumentów należy sprawdzić aktualne brzmienie przepisów, w szczególności przepisy przejściowe, akty zmieniające oraz warunki konkretnego finansowania.
