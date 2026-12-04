@@ -1200,6 +1200,8 @@
 
 ### 25.1. Studium przypadku – finansowanie kultu religijnego
 
+[Studia: rozdzielenie źródeł i dowody darowizny](25_1_studium_przypadku_finansowanie_kultu_religijnego.md) · [Karta ćwiczeń CSV](materialy/25_1_koszt_i_zrodlo.csv) · [6 pytań GIFT](materialy/25_1_koszt_i_zrodlo.gift)
+
 1. Darczyńca przekazuje fundacji środki na organizację nabożeństw.
 2. Fundacja finansuje wynajem pomieszczenia.
 3. Fundacja finansuje zakup przedmiotów liturgicznych.
