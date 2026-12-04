@@ -1306,6 +1306,16 @@ Ministerstwo Finansów rozróżnia przy odliczeniach dowód wpłaty na rachunek 
 
 **Zadanie:** opisz wcześnie zauważoną rozbieżność między fakturą a potwierdzeniem przekazania, nie dopisując danych do cudzych dokumentów. Najpierw wskaż, w którym miejscu łamie się powiązanie między stroną i zdarzeniem. Następnie zaproponuj właściwy typ dodatkowego dokumentu albo pozostaw sprawę do weryfikacji, jeśli nie można jej uzupełnić wiarygodnie. **Klucz:** dowód chronologii nie naprawia braku podstawy. Nie obiecuj darczyńcy wysokości odliczenia; podaj rodzaj i zakres potwierdzenia, który fundacja może stwierdzić, i oddziel go od rozliczenia podatku darczyńcy.
 
+### Studium 11. Trzy dowody i karta rozpisania kosztów
+
+![Przed przypisaniem wspólnego kosztu odróżnij faktyczne zdarzenie, warunki środków i dowód przypisania kwoty](materialy/25_1_trzy_dowody_wydatku.svg)
+
+**Wersja tekstowa:** zacznij od tego, co się stało i kto faktycznie otrzymał świadczenie. Następnie ustal warunki umowy lub udokumentowany cel darowizny. Dopiero wtedy powiąż kwotę z konkretną pozycją. Gdy któregoś z dowodów brakuje, nie wykazuj wydatku jako rozliczonego i nie dopisuj warunku po fakcie.
+
+Otwórz [kartę CSV z sześcioma syntetycznymi wierszami](materialy/25_1_koszt_i_zrodlo.csv). W wierszach A wszystkie założenia określone w studium są potwierdzone. W wierszach B kwoty w kolumnie „reszta do wyjaśnienia” oznaczają ochronne wstrzymanie, nie decyzję o zwrocie ani przekwalifikowaniu. W każdym wierszu sprawdź, czy trzy części sumują się do całkowitej kwoty, a następnie znajdź sytuację, w której zgodność rachunkowa nie oznacza jeszcze możliwości rozliczenia. **Klucz:** B1–B3 zgadzają się arytmetycznie, lecz nie wolno ich traktować jako sfinansowanych z podanego źródła.
+
+**Dwa oficjalne materiały do pracy bez odtwarzacza.** [Podręcznik wnioskodawcy PROO 2027, priorytet 1a, s. 27](https://niw.gov.pl/wp-content/uploads/2026/11/Podrecznik-Wnioskodawcy-PROO-2027-1a.pdf#page=27) i [FAQ tej samej edycji, s. 14](https://niw.gov.pl/wp-content/uploads/2026/11/FAQ-PROO-1a-2027.pdf#page=14), NIW-CRSO, polskie PDF. Odczytano wskazane strony 4 grudnia 2026 r. Wskaż, o jakiej edycji i rodzaju wniosku mówią oba źródła i dlaczego nie dowodzą, że przedstawiony koszt został zaakceptowany. Nie są to dwa filmy ani zaproszenie do wysyłania wniosku. Materiały podlinkowano bez kopiowania.
+
 ## 19. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1 – identyfikacja odbiorcy
