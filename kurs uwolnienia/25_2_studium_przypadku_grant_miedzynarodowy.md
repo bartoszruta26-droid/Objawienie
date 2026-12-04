@@ -1675,6 +1675,8 @@ W tym ćwiczeniu przyjmij umowę rozliczaną według rzeczywistych kosztów. Fun
 
 ## 22. Pytania kontrolne z odpowiedziami
 
+Warianty K i P: [osiem pytań GIFT z informacją zwrotną](materialy/25_2_dowod_i_stan.gift). Użyj ich po wykonaniu arkusza; nie zastępują odczytu podpisanej umowy.
+
 1. **Czy każdy grant zagraniczny korzysta ze zwolnienia z art. 17 ust. 1 pkt 23 CIT?**  
    Nie. Przepis dotyczy określonych źródeł bezzwrotnej pomocy i określonych podmiotów. Prywatna fundacja zagraniczna nie spełnia automatycznie tego warunku.
 

@@ -1,0 +1,49 @@
+// Lekcja 25.2. Dane fikcyjne. Wybór jednokrotny, informacja zwrotna. UTF-8.
+
+::UW_25_02_01 Wybór modelu::Co rozstrzyga, czy wariant ćwiczenia rozlicza koszt czy pakiet? {
+~Waluta wpływu na rachunek.
+=Podpisana umowa, forma finansowania i właściwy opis działania.#To dokumenty określają podstawę rozliczenia.
+~Nazwa banku grantodawcy.
+}
+
+::UW_25_02_02 Koszt 1800::Faktura na 1800 EUR została opłacona. Co to pozwala stwierdzić w modelu kosztowym? {
+~Grantodawca przyjął 1800 EUR.
+~Wykonano cały pakiet pomocy.
+=Jest dokument operacji, który trzeba uzgodnić z księgami, deklaracją i wykonaniem.#Zapłata nie przesądza kwalifikowalności ani akceptacji.
+}
+
+::UW_25_02_03 Brak partnera::Warsztat zakończono, ale partner dopiero przygotowuje walidację, przewidzianą dla tego samego pakietu. Co wynika ze stanu? {
+=Opisujemy wykonaną część i ujawniamy brak, bez oznaczania pakietu jako zakończonego.#Nie zamieniaj postępu części prac w potwierdzenie całego pakietu.
+~Deklarujemy pakiet jako gotowy, jeżeli wydano większość środków.
+~Odbiór warsztatu dowodzi walidacji partnera.
+}
+
+::UW_25_02_04 Trzy zdarzenia::System potwierdził złożenie raportu. Co wiemy bez dodatkowego potwierdzenia? {
+~Przyjęto zakres i ustalono wypłatę.
+=Złożono raport, ale to nie dowodzi decyzji ani wypłaty.#Złożenie, decyzja i płatność mają osobne ślady.
+~Kwota z arkusza odpowiada wpływowi na konto.
+}
+
+::UW_25_02_05 Własna rachunkowość::Jak traktować krajowe obowiązki dokumentowania operacji przy kwocie ryczałtowej za pakiet? {
+~Jeżeli grant jest ryczałtowy, należy usunąć dokumentację finansową.
+~Dokumentacja rachunkowa zastępuje techniczny dowód wykonania.
+=Prowadzić dokumentację wymaganą niezależnie od uproszczenia raportu grantowego.#Uproszczenie modelu grantowego nie uchyla innych obowiązków jednostki.
+}
+
+::UW_25_02_06 Odchylenie::Dowód odnosi się do roboczego załącznika starszego niż aktualna umowa. Co zrobić? {
+=Zweryfikować obowiązującą wersję i jawnie opisać rozbieżność, bez podmiany historycznych dokumentów.#Kontrola wymaga połączenia dowodu z właściwą wersją zakresu.
+~Usunąć daty i przyjąć zgodność.
+~Przesłać wersję starszą jako podpisaną.
+}
+
+::UW_25_02_07 Częściowy pakiet::Czy w modelu omawianym przez KE można obiecać w raporcie okresowym automatyczne wypłacenie części nieukończonego pakietu? {
+~Tak, należy wziąć procent wykorzystanego budżetu.
+=Nie. Obowiązuje umowa, a ewentualna częściowa płatność opisana w przewodniku dotyczy rozliczenia końcowego i podlega ocenie.#Nie ekstrapoluj wyjątku końcowego na płatność okresową.
+~Tak, każda faktura jest podstawą części płatności ryczałtowej.
+}
+
+::UW_25_02_08 Źródło i wersja::Czy film Komisji z lutego 2026 zastępuje własną umowę i aktualny opis działania? {
+~Tak, jeśli przemawia autor prezentacji.
+~Tak, jeżeli film dotyczy programu o tej samej nazwie.
+=Nie, służy objaśnianiu modelu. Najpierw sprawdza się umowę i aktualne wytyczne.#Materiał edukacyjny nie jest decyzją dotyczącą wniosku ani kontraktu.
+}
