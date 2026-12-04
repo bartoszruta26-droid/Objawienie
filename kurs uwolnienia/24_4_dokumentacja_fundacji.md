@@ -1602,6 +1602,8 @@ Regulamin gospodarczy dopuszcza sprzedaż usług nieobjętych statutem.
 
 ---
 
+[Sprawdź sześć pytań GIFT z informacją zwrotną do warsztatów 18.4–18.6](materialy/24_4_slady_dokumentacji.gift).
+
 ## 20. Pytania kontrolne z odpowiedziami
 
 **1. Czy regulamin zarządu może zmienić reprezentację?**  
