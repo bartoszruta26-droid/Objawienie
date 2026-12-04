@@ -769,11 +769,17 @@
 **Kan. 84.** Formacja członków wspólnoty obejmuje katechezę, modlitwę, ćwiczenie cnót, poznawanie symboliki przedmiotów, rozeznawanie Darów i charyzmatów oraz praktykę służby.
 
 **Kan. 85.** Formacja Potomstwa jest stopniowana:
-1° do 7 roku życia — opowieści, symbole, proste modlitwy i bezpieczne gesty;
-2° od 7 do 10 roku życia — podstawowa katecheza o cnotach i znakach;
-3° od 10 do 14 roku życia — pogłębione poznawanie cnót, modlitwy i Darów;
-4° od 14 do 18 roku życia — rozeznawanie, odpowiedzialność i rozwój talentów;
-5° od 18 roku życia — samodzielna odpowiedzialność za własną formację.
+
+1° **0–4 lata:** Bezpieczeństwo, więź, znak wody, proste modlitwy i opowieści; rodzic prowadzi;
+2° **4–8 lat:** Cnoty, sumienie, Dary, zabawa i symbole w przygotowaniu do bierzmowania;
+3° **8–12 lat:** Praktyka Darów i pogłębione poznawanie cnót; przygotowanie eucharystyczne;
+4° **12–16 lat:** Liturgika, rozeznawanie, rozwój talentów, pierwsza pomoc i zgoda;
+5° **16–20 lat:** Charyzmaty, odpowiedzialność, nadzorowany wolontariat i formacja pastoralna;
+6° **20–24 lata:** Nauczanie, współpraca, rozeznanie powołania i przygotowanie małżeńskie;
+7° **24–28 lat:** Życie rodzinne, jeśli małżeństwo zawarte, oraz dozwolona służba;
+8° **od 28. roku życia:** Formacja permanentna, odpowiedzialność i mentoring;
+
+Wiek 18 lat pozostaje odrębną granicą pełnoletności i samodzielnej odpowiedzialności prawnej osoby dorosłej, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
 
 **§ 2.** Etapy są orientacyjne. Należy uwzględniać indywidualny rozwój, niepełnosprawność, stan zdrowia, sytuację rodzinną i wolę młodego człowieka.
 
@@ -3056,15 +3062,17 @@ Niech dom będzie miejscem pokoju, stół miejscem wdzięczności, praca miejsce
 
 **§ 3.** Formacja Potomstwa w zakresie przedmiotów błogosławionych narzędziowych winna przebiegać stopniowo:
 
-1° do 7 roku życia — wprowadzenie przez zabawę i opowieści o narzędziach;
+1° **0–4 lata:** Zabawa i opowieści o narzędziach bez samodzielnego używania niebezpiecznych przedmiotów;
+2° **4–8 lat:** Podstawowa katecheza o symbolice i bezpiecznym przeznaczeniu narzędzi;
+3° **8–12 lat:** Systematyczne poznawanie siedmiu wymiarów i odpowiedzialnej pracy;
+4° **12–16 lat:** Ćwiczenie bezpiecznych czynności pod nadzorem; troska o sprzęt i otoczenie;
+5° **16–20 lat:** Praktyczne zastosowanie w nauce, pracy i rozeznaniu powołania; zakres zależny od wieku i kwalifikacji;
+6° **20–24 lata:** Samodzielna odpowiedzialność za własne przedmioty błogosławione narzędziowe oraz właściwe używanie;
+7° **24–28 lat:** Utrwalanie praktyki w rodzinie i zawodzie; przekazywanie umiejętności;
+8° **od 28. roku życia:** Mentoring i stałe doskonalenie, bez przenoszenia kompetencji zawodowych przez sam obrzęd;
 
-2° od 7 do 10 roku życia — podstawowa katecheza o symbolice narzędzi;
+Wiek 18 lat pozostaje odrębną granicą pełnoletności i samodzielnej odpowiedzialności prawnej osoby dorosłej, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
 
-3° od 10 do 14 roku życia — systematyczna formacja w siedmiu wymiarach;
-
-4° od 14 do 18 roku życia — praktyczne zastosowanie w pracy i powołaniu;
-
-5° od 18 roku życia — pełna odpowiedzialność za własne przedmioty błogosławione narzędziowe.
 
 **Kan. 213 [dawny kan. 258].** Głowa Rodu ma obowiązek prowadzić Księgę Przedmiotów błogosławionych Narzędziowych, w której zapisuje:
 
@@ -3125,15 +3133,17 @@ Niech dom będzie miejscem pokoju, stół miejscem wdzięczności, praca miejsce
 
 **Kan. 218 [dawny kan. 263].** Formacja Potomstwa w zakresie cnót, przedmiotów błogosławionych, Darów i charyzmatów winna przebiegać stopniowo:
 
-1° **do 7 roku życia:** wprowadzenie przez symbole, opowieści i proste błogosławieństwa;
+1° **0–4 lata:** Symbole, opowieści i proste błogosławieństwa pod opieką;
+2° **4–8 lat:** Podstawowa katecheza o przedmiotach błogosławionych, cnotach i Darach;
+3° **8–12 lat:** Systematyczna formacja Darów Ducha Świętego według własnego katalogu; przygotowanie eucharystyczne;
+4° **12–16 lat:** Pogłębiona formacja w charyzmatach, rozeznaniu, służbie i ochronie osoby;
+5° **16–20 lat:** Praktyka dozwolonej posługi, rozeznawanie powołania i dalsza formacja cnót;
+6° **20–24 lata:** Odpowiedzialność za własne życie duchowe, nauczanie i przygotowanie małżeńskie;
+7° **24–28 lat:** Rozwijanie dojrzałych relacji, służby i współpracy;
+8° **od 28. roku życia:** Formacja permanentna i przekazywanie doświadczenia;
 
-2° **od 7 do 10 roku życia:** podstawowa katecheza o przedmiotach błogosławionych i cnotach;
+Wiek 18 lat pozostaje odrębną granicą pełnoletności i samodzielnej odpowiedzialności prawnej osoby dorosłej, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
 
-3° **od 10 do 14 roku życia:** systematyczna formacja w Darach Ducha Świętego;
-
-4° **od 14 do 18 roku życia:** pogłębiona formacja w charyzmatach i rozeznaniu powołania;
-
-5° **od 18 roku życia:** pełna odpowiedzialność za własne życie duchowe i formację.
 
 **Kan. 219 [dawny kan. 264].** Głowa Rodu ma prawo ustanawiać:
 
@@ -3725,3 +3735,56 @@ Niech dom będzie miejscem pokoju, stół miejscem wdzięczności, praca miejsce
 ## FORMUŁA KOŃCOWA — UZUPEŁNIENIE
 
 Pełnia tradycji nie polega na skracaniu pamięci, lecz na wiernym przekazywaniu jej treści. Dlatego wszystkie dawne obowiązki, definicje, katalogi i celebracje Księgi IV pozostają zachowane w Księdze IVa, uporządkowane w jednej numeracji i odczytywane w duchu miłości, prawdy, piękna, sprawiedliwości oraz ochrony godności każdej osoby.
+
+
+---
+
+# ANEKS HARMONIZACYJNY IVa–XIII–XCIII — LITURGIA ŻYCIA W CYKLU 4 + 4
+
+Księga [XIII](./13_ksiega_XIII_sakramenty.md) określa naturę, znaki i szafarstwo sakramentów; [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) określa trzy granice formacji. Niniejsza Księga przekłada te zasady na rytm modlitwy, błogosławieństw, cnót i liturgii domowej. Przyjęcie oznacza rozpoczęcie praktyki; po czterech latach następuje orientacyjna ocena biegłości, nie automatyczne uprawnienie do sakramentu.
+
+| Wiek | Droga formacyjna | Praktyka |
+|---|---|---|
+| 0–4 | Życie chrzcielne | Bezpieczeństwo, więź, znak wody, proste modlitwy; rodzic prowadzi |
+| 4–8 | Przygotowanie do bierzmowania | Cnoty, sumienie, dary, zabawa i symbole |
+| 8–12 | Praktyka bierzmowania; przygotowanie eucharystyczne | Słowo, dziękczynienie, służba rówieśnicza pod nadzorem |
+| 12–16 | Praktyka eucharystyczna; przygotowanie do posługi chorym | Liturgika, pomoc liturgiczna, pierwsza pomoc i zgoda |
+| 16–20 | Posługa chorym; przygotowanie pastoralne | Nadzorowany wolontariat, modlitwa, teologia; zakres zależny od wieku |
+| 20–24 | Praktyka pastoralna; przygotowanie małżeńskie | Nauczanie, współpraca, odpowiedzialność, wolna zgoda |
+| 24–28 | Życie małżeńskie, jeśli zawarte | Wzajemność, rodzina, służba i mentoring |
+| 28+ | Formacja permanentna | Utrwalanie kompetencji i dobrowolne wspieranie innych |
+
+## 1. Rytm dnia i roku
+
+W każdej rodzinie ustala się dostępny rytm modlitwy: krótkie dziękczynienie rano, refleksję wieczorem, wspólne świętowanie niedzieli i okazji rodzinnych. Dziecko może uczestniczyć przez gest, obraz, śpiew lub ciszę; nie wymaga się od niego długotrwałej koncentracji. Osoba chora może odpocząć. W rocznicę sakramentu przypomina się jego znaczenie i wybiera jedno dobro do praktykowania, bez odtwarzania samego sakramentu. Wspólnota nie zastępuje liturgii sakramentalnej celebracją domową, jeśli brak właściwych przesłanek.
+
+## 2. Błogosławieństwo i przedmioty
+
+| Znak | Ćwiczenie formacyjne | Granica |
+|---|---|---|
+| Woda | Pamięć chrztu, dziękczynienie za życie | Nie powtarzać chrztu ani powierzać obrzędu czterolatkowi |
+| Sól | Rozmowa o roztropności i ochronie | Nie przypisywać magicznej ochrony |
+| Chleb | Dzielenie się, wdzięczność i gościnność | Posiłek domowy nie jest Eucharystią |
+| Popiół | Uznanie błędu i naprawa | Nie zawstydzać ani wymuszać wyznania |
+| Olej | Troska, modlitwa i współczucie | Nie utożsamiać gestu z namaszczeniem sakramentalnym ani leczeniem |
+| Świeca/ogień | Światło, nadzieja i powołanie | Nadzór dorosłych i ochrona przeciwpożarowa |
+| Ziemia | Odpowiedzialność za stworzenie | Nie przypisywać przedmiotom automatycznych skutków |
+
+## 3. Cnoty, Dary i charyzmaty
+
+Zachowuje się katalogi własne IVa i XII, szczególnie kan. 34, 53, 59, 61 oraz XII kan. 529³–529⁷. Katalog katechizmowy siedmiu Darów (mądrość, rozum, rada, męstwo, umiejętność, pobożność, bojaźń Boża) jest odrębnym wykazem porównawczym; nie zastępuje katalogu własnego: Mądrość, Rozum, Rada, Miłosierdzie, Moc, Dociekliwość i Cierpliwość. Nie wolno utożsamiać cnót, Darów i charyzmatów ani wyprowadzać uprawnień z ich nazwy. W okresie 4–8 lat poznaje się ich sens; w latach 8–12 ćwiczy ich owoce; następnie kontynuuje przez całe życie.
+
+## 4. Ocena liturgiczna i ochrona osoby
+
+Przy każdym rocznym przeglądzie uczestnik lub opiekun wybiera obserwowalne działanie: wyjaśnienie znaku, dobrowolną modlitwę, pomoc, przyjęcie korekty lub skierowanie do uprawnionego szafarza. Ocena nie mierzy łaski ani świętości. Wiek 4, 12, 16, 20, 24 i 28 lat określa cele formacyjne odpowiednie dla danej drogi, nie jest gwarancją dojrzałości. Małoletni nie prowadzą samodzielnych posług zastrzeżonych, nie ponoszą odpowiedzialności za bezpieczeństwo innych ani nie zastępują rodziców.
+
+## 5. Próby praktyczne
+
+- Dziecko 4-letnie rozpoznaje wodę jako znak i może opowiedzieć o modlitwie; rodzic nie odgrywa z nim rzeczywistego chrztu innej osoby.
+- Dziecko 8-letnie ćwiczy radę i cierpliwość, pomagając koledze w bezpiecznym zadaniu; nie dokonuje bierzmowania.
+- Osoba 12-letnia poznaje różnicę między błogosławieństwem stołu a Eucharystią.
+- Osoba 16-letnia uczestniczy w nadzorowanej pomocy choremu, za jego zgodą, bez wykonywania świadczeń medycznych bez kwalifikacji.
+- Osoba 20-letnia rozwija posługę pastoralną w zakresie rzeczywistych uprawnień; nie przedstawia wieku jako dowodu święceń.
+- Małżonkowie od 24. roku życia, jeśli zawarli małżeństwo, rozwijają wspólną modlitwę i odpowiedzialność; osoby niezamężne i nieżonate mają równą godność i możliwość formacji.
+
+**Konkordancja:** IVa kan. 84–85, 218 i normy o znakach; XIII kan. 640–773; XCIII kan. 93.7–93.12, 93.13–93.48, 93.53–93.66; XII kan. 529³–529⁷; XCIX — formacja cnót. W sprawach katolickiego szafarstwa i wieku przyjęcia stosuje się odrębne właściwe normy. Nie opóźnia się należnych sakramentów z powodu programu.

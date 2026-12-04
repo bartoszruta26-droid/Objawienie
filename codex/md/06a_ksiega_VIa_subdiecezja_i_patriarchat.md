@@ -327,3 +327,22 @@ Prawo powszechne, w tym Kodeks Prawa Kanonicznego i Kodeks Kanonów Kościołów
 ### Zasada redakcyjna
 
 Księga VIa zachowuje istotne treści Księgi VI, lecz porządkuje je, usuwa powtórzenia i jawnie rozstrzyga niektóre niejasności redakcyjne. Nie usuwa historycznych informacji o źródle: wskazuje je w konkordancji. Tam, gdzie dawna treść była sprzeczna, niepełna lub nieprecyzyjna, przyjęto wykładnię wewnętrzną i opisano jej granice zamiast przedstawiać ją jako fakt zewnętrznego prawa kościelnego lub państwowego.
+
+
+---
+
+# Uzupełnienie audytowe — powołanie, formacja i kompetencje subdiecezji
+
+Kan. 1–5, 10, 23–26 niniejszej Księgi odczytuje się łącznie z [Księgą XI](./11_ksiega_XI_odrebnosci_obrzadku.md), [XIII](./13_ksiega_XIII_sakramenty.md) i [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md). Formacja pastoralna przygotowuje do służby; nie ustanawia sama urzędu ani jurysdykcji. Własna interpretacja powołania pozostaje odrębna od zewnętrznego potwierdzenia święceń, urzędu, komunii i statusu prawnego wspólnoty.
+
+| Etap | Znaczenie formacyjne | Odrębna przesłanka |
+|---|---|---|
+| 16–20 lat | Przygotowanie pastoralne | Dobrowolne rozeznanie i kwalifikacje |
+| 20–24 lata | Praktyka w powierzonym zakresie | Rzeczywiste kompetencje i wymagane ustanowienie |
+| Od 24 lat | Biegłość jako cel formacyjny | Nie oznacza nabycia urzędu biskupiego |
+| Od 28 lat | Formacja permanentna i mentoring | Nie tworzy prawa do sukcesji |
+| 35 lat | Odrębny próg biskupstwa w XI kan. 502 i VIIIa kan. 395 | Pozostałe warunki urzędu i właściwa dyspensa, jeżeli dopuszczona |
+
+Zadania pasterskie obejmują organizowanie modlitwy, katechezy, opieki, współpracy i ochrony uczestników, ale każde zadanie podlega kontroli rzeczywistej kompetencji. Małoletni nie przejmują odpowiedzialności prawnej dorosłych. Wspólnota rozdziela swoje wewnętrzne nazwy i strukturę od cywilnej osobowości prawnej oraz od statusu diecezji katolickiej. W katolickim porządku kan. 373 KPK zastrzega erygowanie Kościołów partykularnych najwyższej władzy kościelnej; kan. 376 rozróżnia biskupów diecezjalnych i tytularnych. Wykładnia wewnętrzna nie zastępuje odpowiednich aktów zewnętrznych.
+
+**Identyfikacja:** numeracja VIa 1–33 jest lokalna; każdy odsyłacz powinien wskazywać księgę. Konkordancja VI 319–344 ↔ VIa 1–33 pozostaje zachowana; nie renumeruje się automatycznie. [Źródło porównawcze: KPK 368–430](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html).

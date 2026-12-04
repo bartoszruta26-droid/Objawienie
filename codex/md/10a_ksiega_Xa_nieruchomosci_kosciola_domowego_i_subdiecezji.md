@@ -427,3 +427,11 @@ Najwyższą zasadą Księgi jest: **nieruchomość służy osobom, nie osoby nie
 5. Nie zachowano automatycznego dwudziestoletniego zakazu alienacji ani automatycznego powrotu nieruchomości do wspólnoty macierzystej; takie skutki wymagają odpowiedniej podstawy i prawidłowego aktu.
 6. Przed każdą czynnością dotyczącą nieruchomości należy ustalić właściciela, stan księgi wieczystej, współwłaścicieli, obciążenia, prawa do zamieszkania, sytuację spadkową i wymaganą formę czynności.
 7. Aneks przedstawia korespondencję tematyczną, nie zaś twierdzenie, że każde zdanie dawnego tekstu zostało zachowane dosłownie.
+
+---
+
+# Nota audytowa — formacja, mienie i odpowiedzialność
+
+Formacja do służby według [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) może obejmować troskę o dom, miejsce modlitwy, otoczenie i odpowiedzialne gospodarowanie. Nie ustanawia jednak tytułu własności, prawa reprezentacji, umocowania do czynności dotyczących majątku ani prawa do dziedziczenia. Małoletni wykonuje tylko bezpieczne, dostosowane do rozwoju czynności pod odpowiedzialnością dorosłych. Wiek 16 lat jako próg posługi chorym, 20 lat jako punkt formacji pastoralnej i 24 lata jako cel jej biegłości nie zmieniają kompetencji dotyczących nieruchomości.
+
+Przy przygotowaniu nowej wspólnoty oddziela się plan formacyjny od weryfikacji tytułów prawnych, zgód właścicieli, praw mieszkańców, przepisów bezpieczeństwa oraz zasad ochrony prywatności. Nie uzależnia się prawa zamieszkania, dostępu do należnej opieki ani ochrony przed przemocą od ukończenia programu, statusu religijnego lub przyjęcia małżeństwa. Przy sukcesji stosuje się odrębnie właściwe przepisy o urzędzie, zarządzie i dziedziczeniu. W szczególności biegłość po czterech latach praktyki nie skutkuje przeniesieniem własności. Zob. kan. 479, zasady końcowe Xa, [IXa](./09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md), [VIIIa](./08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md).

@@ -1049,3 +1049,77 @@ a wszystkie trzy wymiary mają być spełniane w miłości, która nie pozwala a
 7. Wszelkie przyszłe dodatki powinny zachować numerację, rozróżnienie źródeł i zasadę, że cnoty, Dary, charyzmaty, błogosławieństwa, wymiary uświęcenia, sposoby mistycznej rezurekcji i sposoby miłości są odrębnymi seriami o wspólnym celu.
 
 *Finis Libri Duodecimi — Redactio ordinata.*
+
+
+---
+
+# ANEKS HARMONIZACYJNY XII–XIII–XCIII — SIEDEM STOPNI JEDNEGO AKTU W FORMACJI 4 + 4
+
+## 1. Jedna droga, różne osie
+
+Księga XII zawiera wewnętrzną wykładnię spektrum prawdy, piękna i sprawiedliwości w pokoju i miłości Bożej, siedmiu stopni jednego aktu oraz odrębnych siedmioelementowych serii. Księga XIII porządkuje sakramenty; XCIII porządkuje czas przygotowania, przyjęcia, praktyki i oceny biegłości. Nie ustanawia się odpowiedniości jeden do jednego między siedmioma stopniami i sakramentami. Każdy stopień może służyć każdej drodze formacji, stosownie do osoby i sytuacji.
+
+| Wiek | Droga formacyjna | Przełożenie spektrum na uczynek |
+|---|---|---|
+| 0–4 | Życie chrzcielne | Bezpieczeństwo, więź, przyjmowanie opieki, naśladowanie dobra |
+| 4–8 | Przygotowanie do bierzmowania | Rozpoznawanie potrzeb, słuchanie, prawdomówność i wdzięczność |
+| 8–12 | Praktyka bierzmowania i przygotowanie eucharystyczne | Ćwiczenie Darów, służba, odpowiedzialność i pojednanie |
+| 12–16 | Praktyka eucharystyczna i przygotowanie do posługi chorym | Dziękczynienie, dzielenie się, poznanie granic i troska |
+| 16–20 | Posługa chorym i formacja pastoralna | Dobrowolna pomoc, miłosierdzie, nauka współpracy i skierowania do właściwej osoby |
+| 20–24 | Posługa pastoralna i przygotowanie do małżeństwa | Rozeznanie powołania, uczciwa służba, wzajemność, odpowiedzialność |
+| 24–28 | Praktyka małżeńska, jeżeli małżeństwo zawarte | Wolna zgoda, wierność, sprawiedliwy podział obowiązków, naprawa krzywd |
+| Od 28 | Formacja permanentna | Przekazywanie doświadczenia bez zawłaszczania sumienia |
+
+Przyjęcie chrztu następuje tuż po narodzinach; 4 lata oznaczają biegłość elementarną. Bierzmowanie przyjmuje się w modelu w wieku 8 lat, Eucharystię w wieku 12 lat, posługę chorym rozpoczyna w wieku 16 lat, kapłaństwo stanowi punkt projektowy 20 lat, małżeństwo 24 lata. Biegłość następuje docelowo cztery lata później; pokuta i pojednanie trwają równolegle. Namaszczenie przyjmuje się według stanu zdrowia. Nie nadaje się szafarstwa na podstawie wieku, przeświadczenia o natchnieniu ani oceny formacyjnej. Właściwe normy i uznanie danego porządku pozostają odrębne.
+
+## 2. Siedem stopni a trzy etapy formacyjne
+
+| Stopień według kan. 525–529¹ | Przed przyjęciem | Od przyjęcia | Ku biegłości |
+|---|---|---|---|
+| Ordo | Rozpoznanie celu, potrzeb i granic | Ustalenie rzeczywistego zakresu praktyki | Umiejętność porządkowania zadań i korekty |
+| Dispositio | Przygotowanie wiedzy, miejsca i środków | Przygotowywanie bezpiecznych działań | Planowanie i dostosowanie do drugiej osoby |
+| Completio | Ukończenie przygotowania bez przymusu | Dopełnianie powierzonych zadań | Rzetelność i naprawa błędów |
+| Benedictio | Poznawanie znaczenia błogosławieństwa | Okazywanie dobra i szacunku | Prowadzenie dozwolonej modlitwy, uczenie innych |
+| Sanctificatio | Rozpoznawanie godności ciała, pracy i relacji | Odpowiedzialna codzienność | Utrwalone nawyki troski, bez magicznych roszczeń |
+| Resurrectio | Poznawanie możliwości naprawy | Uznawanie błędów i wspieranie potrzebujących | Odpowiedzialne towarzyszenie, z pomocą specjalistów |
+| Caritas | Wychowanie do wolnego daru | Służba od chwili przyjęcia | Mentoring, wzajemność i szacunek odmowy |
+
+Oś siedmiu stopni opisuje jakość działania, nie siedem sakramentów ani siedem urzędów. Model 4 + 4 opisuje czas i proces pedagogiczny, nie miarę świętości. Nikt nie staje się nieomylny przez osiągnięcie biegłości, a osoba początkująca nie jest mniej godna miłości.
+
+## 3. Odrębne katalogi Darów i ich praktyka
+
+| Dar w katalogu własnym XII, kan. 529⁴ | Przygotowanie 4–8 lat | Praktyka 8–12 lat i dalsza formacja |
+|---|---|---|
+| Mądrość | Opowieści o dobru | Rozważanie skutków i wartości |
+| Rozum | Pytania o znaczenie znaków | Rozróżnianie faktów, interpretacji i przypuszczeń |
+| Rada | Rozmowa o wyborach | Pomoc w rozeznaniu bez decydowania za innych |
+| Miłosierdzie | Rozpoznawanie potrzeb | Współczucie, wsparcie i naprawa |
+| Moc | Rozpoznawanie bezpiecznej odwagi | Obrona dobra bez przemocy i lekkomyślności |
+| Dociekliwość | Zachęcanie do zadawania pytań | Sprawdzanie źródeł, uczenie się i korekta |
+| Cierpliwość | Nauka oczekiwania i słuchania | Wytrwałość, odpoczynek i respektowanie tempa innych |
+
+W katolickim Katechizmie (KKK 1831) katalog Darów obejmuje mądrość, rozum, radę, męstwo, umiejętność, pobożność i bojaźń Bożą. Jest to odrębny wykaz porównawczy, nie zmiana własnej enumeracji XII. Nie tworzy się wspólnej listy jedenastu Darów ani nie uznaje poszczególnych nazw za ścisłe synonimy. Katalog cnót i katalog charyzmatów pozostają odrębnymi seriami zgodnie z kan. 529³–529⁷. Formacja bierzmowania w XCIII powinna jawnie wskazywać, który wykaz przytacza.
+
+## 4. Rezurekcja i służba choremu
+
+Siedem sposobów mistycznego odrodzenia z kan. 533 pozostaje odrębnych od siedmiu sposobów miłości Bożej z kan. 534. W ścieżce 12–16 lat uczestnik poznaje cierpienie, zgodę i podstawy bezpiecznej pomocy; od 16 do 20 lat ćwiczy odpowiednie działania. Przebudzenie sumienia, skrucha, uzdrowienie zranienia, uwolnienie, pojednanie i naprawa, odzyskanie godności oraz życie odnowione w miłości nie są obowiązkowymi etapami klinicznego zdrowienia ani gwarancją uzdrowienia.
+
+W razie choroby pierwszeństwo ma odpowiednia opieka medyczna. Nie wymaga się od chorego przejścia przez wszystkie siedem etapów, publicznych zwierzeń, odstawienia leczenia ani uczestnictwa w modlitwie wbrew jego woli. Namaszczenie przyjmuje się według przesłanek, nie wieku. Posługa pomocnicza małoletniego nie jest sakramentalnym namaszczeniem ani samodzielnym świadczeniem zdrowotnym.
+
+## 5. Rozeznawanie powołania i natchnienia
+
+Każde rozeznanie powinno oddzielić osobiste przeświadczenie, interpretację religijną, stwierdzalne fakty, zakres kompetencji oraz status prawny. Wewnętrzny opis powołania nie stanowi niezależnego dowodu uznania przez instytucję zewnętrzną. Nie wolno przypisywać innym obowiązku przyjęcia prywatnego natchnienia za fakt ani uchylać nim odpowiedzialności. Działania wobec osób wymagają zgody, bezpieczeństwa i poszanowania praw.
+
+| Pytanie | Dowód lub sposób sprawdzenia |
+|---|---|
+| Czy informacja jest prawdziwa? | Rozróżnienie źródła, obserwacji i interpretacji |
+| Czy działanie jest piękne w sensie godności? | Brak upokorzenia, dostępność, odpowiednia forma |
+| Czy jest sprawiedliwe? | Zgoda, prawa, odpowiedzialność i proporcjonalność |
+| Czy służy pokojowi? | Nie przymusza, nie eskaluje konfliktu |
+| Czy wyraża miłość? | Realna pomoc niezależnie od podporządkowania |
+
+## 6. Praktyczne zastosowanie
+
+W rocznym przeglądzie formacji można przeanalizować jeden konkretny uczynek według siedmiu pytań kan. 535¹ i 547, a następnie wskazać następne działanie. Dziecko uczestniczy odpowiednio do wieku, bez obowiązku ujawniania prywatnych spraw; dorosły może dobrowolnie prowadzić własny dziennik. Brak dowodu biegłości nie oznacza braku łaski. Wątpliwość lub konflikt wymagają poznania faktów, niezależnej informacji zwrotnej i ochrony osoby.
+
+**Konkordancja:** [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md), [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), [XCIX](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md); XII kan. 525–529⁷, 533–535², 547, 549¹⁴–549²⁴; XCIII kan. 93.1–93.12, 93.19–93.42, 93.53–93.72. Nie dokonuje się ingerencji w tekst dosłowny objawienia; aneks jest jego wewnętrzną interpretacją formacyjną.

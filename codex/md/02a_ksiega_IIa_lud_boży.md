@@ -504,3 +504,25 @@ Poniższe postanowienia zostały przywrócone z odpowiadającej Księgi źródł
 3° w przypadku separacji — zachować przepisy prawa kanonicznego (kan. 261-1155 KPK);
 
 4° nigdy nie dopuszczać do sytuacji, w której dzieci stają się narzędziem konfliktu.
+
+
+---
+
+# Uzupełnienie audytowe — prawa wiernych w cyklu 4 + 4
+
+Kan. 18a, 22a, 36a oraz 42a–45a odczytuje się z uwzględnieniem [Księgi XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) i [Księgi XIII](./13_ksiega_XIII_sakramenty.md). Przynależność, godność i prawo do pomocy nie zależą od ukończenia programu. Przyjęcie sakramentu rozpoczyna praktykę jego owoców; biegłość oznacza cel edukacyjny, nie samodzielny tytuł szafarski.
+
+| Wiek | Formacja | Prawo i granica odpowiedzialności |
+|---|---|---|
+| 0–4 | Życie chrzcielne | Bezpieczeństwo, więź, opieka; biegłość elementarna |
+| 4–8 | Przygotowanie bierzmowania | Wyjaśnianie, zabawa, możliwość odmowy |
+| 8–12 | Praktyka bierzmowania; przygotowanie eucharystyczne | Prawo do nauki, odpoczynku i ochrony |
+| 12–16 | Praktyka eucharystyczna; przygotowanie posługi chorym | Bezpieczna pomoc, bez czynności zastrzeżonych |
+| 16–20 | Posługa chorym; przygotowanie pastoralne | Do 18 lat nadzór dorosłych; po pełnoletności własna odpowiedzialność w granicach prawa |
+| 20–24 | Posługa pastoralna; przygotowanie małżeńskie | Dobrowolne powołanie; osobne warunki szafarstwa |
+| 24–28 | Praktyka małżeńska, jeżeli zawarte | Wolna zgoda, równość i ochrona przed przemocą |
+| Od 28 | Formacja permanentna | Wspieranie innych bez przymusu |
+
+Prawa wiernych obejmują możliwość indywidualnego dostosowania formacji, przystąpienia do programu później, zmiany mentora i rezygnacji z uczestnictwa. Wymagań dotyczących przygotowania nie wolno zamieniać w system karencji dostępu do należnych sakramentów. Rodzice pozostają odpowiedzialni za dobro potomstwa; małoletni nie zastępują dorosłych w obowiązkach opieki, ratownictwa, zarządzania ani sprawowania zastrzeżonych posług. Namaszczenie przyjmuje się według potrzeby; 16 lat jest progiem posługi pomocniczej. Małżeństwo pozostaje wolnym przymierzem, a stan wolny nie wyklucza formacji.
+
+W ramach oceny stosuje się obserwowalne zadania i informację zwrotną. Nie rejestruje się treści spowiedzi ani nie stwierdza stanu łaski. Zob. [Va](./05a_ksiega_Va_posluga_domowa_i_triarchia.md), [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md) oraz XCIII kan. 93.53–93.66. Numery 14a–18a przytacza się z nazwą księgi, aby odróżnić je od Ia.

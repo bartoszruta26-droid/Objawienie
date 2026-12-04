@@ -379,6 +379,60 @@ Niech Triarchia Domowa będzie wspólnotą modlitwy, wzajemnego szacunku, odpowi
 
 ---
 
+# ANEKS HARMONIZACYJNY Va–XIII–XCIII — WSPÓŁODPOWIEDZIALNOŚĆ TRIARCHII W CYKLU 4 + 4
+
+## 1. Fundament i zakres
+
+Wspólnota domu jest środowiskiem przyjmowania, praktykowania i przekazywania darów. Współodpowiedzialność Ojca, Matki i Potomstwa nie oznacza identycznych obowiązków ani jednakowego zakresu kompetencji. Dorosły odpowiada za bezpieczeństwo i wychowanie dziecka; dziecko jest podmiotem praw, a nie zastępcą dorosłego. Księga Va określa organizację posługi domowej, Księga XIII jej relację do sakramentów, Księga XCIII zaś chronologię, praktykę i biegłość formacyjną.
+
+## 2. Rozwój odpowiedzialności według wieku
+
+| Wiek | Droga formacyjna | Zadania rodziców i opiekunów | Udział osoby formowanej |
+|---|---|---|---|
+| 0–4 | Życie chrzcielne | Przygotowanie do chrztu, opieka, więź, modlitwa i bezpieczeństwo | Gest, zabawa, naśladowanie dobra i rozpoznawanie znaków |
+| 4–8 | Przygotowanie do bierzmowania | Wyjaśnianie darów, cnót i sumienia, wspieranie autonomii | Prosta modlitwa, pomoc w domu, przyjaźń |
+| 8–12 | Praktyka bierzmowania i przygotowanie eucharystyczne | Organizacja katechezy, wspieranie rozeznania i odpoczynku | Świadectwo, ćwiczenie cnót, pomoc rówieśnicza |
+| 12–16 | Praktyka eucharystyczna i przygotowanie do posługi chorym | Nauka liturgii, zgody, pierwszej pomocy i ochrony prywatności | Bezpieczne zadania pod nadzorem |
+| 16–20 | Posługa chorym i formacja pastoralna | Nadzór nad zadaniami małoletniego; wsparcie dorosłego w usamodzielnieniu | Wolontariat, współpraca, rozeznanie powołania |
+| 20–24 | Posługa pastoralna i przygotowanie małżeńskie | Dobrowolne wsparcie bez decydowania za dorosłego | Nauczanie, odpowiedzialność, przygotowanie relacyjne |
+| 24–28 | Praktyka małżeństwa, jeśli zawarte | Wsparcie bez ingerencji w intymność | Wzajemność, współpraca i formacja kolejnych pokoleń |
+| Od 28 | Formacja permanentna | Wymiana doświadczeń na zasadzie wzajemności | Mentoring według kompetencji i dobrowolności |
+
+Chrzest przypada tuż po narodzinach, biegłość elementarna około 4 lat; bierzmowanie 4–8–12, Eucharystia 8–12–16, posługa chorym 12–16–20, kapłaństwo 16–20–24, małżeństwo 20–24–28. Wiek 18 lat zachowuje znaczenie odrębnej granicy pełnoletności. Namaszczenie przyjmuje się według potrzeby, a wiek 16 lat jest punktem wejścia w posługę. Wiek 20 lat jest punktem modelowym kapłaństwa i formacji pastoralnej, nie ustanowieniem święceń katolickich.
+
+## 3. Zastępstwo i powierzanie zadań
+
+| Rodzaj zadania | Kto może wykonywać | Zasada ochronna |
+|---|---|---|
+| Modlitwa rodzinna, śpiew, lektura | Każdy stosownie do wieku i woli | Bez przymusu i bez zastępowania obrzędu sakramentalnego |
+| Organizacja domu i pomocy | Dorośli; małoletni tylko zadania odpowiednie do rozwoju | Odpowiedzialność pozostaje przy dorosłym |
+| Katecheza i mentoring | Przygotowana osoba w zakresie wykazanej wiedzy | Zgoda, nadzór, prawo do korekty |
+| Posługa choremu | Osoba przygotowana stosownie do zadania | Zgoda chorego, kwalifikacje, pierwszeństwo ratownictwa |
+| Udzielanie sakramentu | Właściwy szafarz w określonym porządku | Zastępstwo rodzinne nie przenosi szafarstwa |
+| Decyzja o małżeństwie | Wyłącznie osoby wyrażające własną wolną zgodę | Rodzice, mentor i wspólnota nie zastępują tej zgody |
+
+Nie można wywieść prawa do udzielania sakramentu z faktu bycia małżonkiem, rodzicem, potomkiem, zastępcą Głowy Rodu ani z ukończenia okresu formacyjnego. Jeżeli nieobecny jest właściwy szafarz, wspólnota podejmuje dozwoloną modlitwę lub zwraca się do uprawnionej osoby. Własne tytuły i normy nie są dowodem uznania katolickiego.
+
+## 4. Roczny rytm współodpowiedzialności
+
+Na początku roku rodzina wspólnie ustala jedno zadanie duchowe, jedno zadanie służebne i jeden sposób odpoczynku odpowiedni do wieku. Co kwartał rozmawia o tym, co się udało, co wymaga zmiany i czy zadania nie są nadmierne. Na koniec roku ocenia się konkretne umiejętności, a nie świętość, posłuszeństwo czy przydatność człowieka dla hierarchii. Nie zapisuje się poufnych wyznań dziecka ani treści spowiedzi. Dziecko ma prawo do bezpiecznego dorosłego spoza układu zależności.
+
+## 5. Związki i przekaz międzypokoleniowy
+
+W modelu dopuszcza się wcześniejsze związki nieformalne, z zachowaniem dobrowolności, prawa, bezpieczeństwa i odpowiedzialności za potomstwo. Nie jest to zmiana katolickiej nauki o współżyciu poza małżeństwem. Małżeństwo w wieku 24 lat jest ostatnim punktem projektowym, nie obowiązkiem ani nagrodą za posługę. Rodzice, także niepozostający w małżeństwie, zachowują obowiązki wobec dzieci. Od 28 lat można rozwijać mentoring rodzinny, ale pomoc rodzinom nie jest zastrzeżona dla małżonków ani zależna od biologicznego rodzicielstwa.
+
+## 6. Przypadki i rozstrzygnięcia
+
+- Czterolatek chce pobłogosławić rodzeństwo: może uczestniczyć w prostej modlitwie; nie powierza mu się chrztu ani odpowiedzialności za opiekę.
+- Dwunastolatek chce przejąć rolę nieobecnego dorosłego: wybiera bezpieczne zadanie i zwraca się do opiekuna.
+- Szesnastolatek chce odwiedzać chorych: zadanie jest nadzorowane, uzgodnione z chorym i nie obejmuje czynności zastrzeżonych.
+- Dwudziestolatek deklaruje powołanie: rodzina może wspierać rozeznanie; deklaracja nie rozstrzyga o święceniach lub jurysdykcji.
+- Dorosła osoba nie chce zawrzeć małżeństwa: wspólnota szanuje decyzję i umożliwia dalszą formację.
+
+**Konkordancja:** [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md), [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), zwłaszcza 93.7–93.12, 93.43–93.48, 93.53–93.66; [IXa](./09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md). Niniejsze uzupełnienie określa zastosowanie formacji, nie zmienia przesłanek sakramentalnych ani statusu prawnego wspólnoty.
+
+---
+
 ## ANEKS I. ZASADY PRAKTYCZNE POSŁUGI DOMOWEJ
 
 1. Przed celebracją należy określić jej cel, dobrowolność udziału i zakres czynności.

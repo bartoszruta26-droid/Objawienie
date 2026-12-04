@@ -740,3 +740,12 @@ Niechaj ten dokument będzie **kamieniem węgielnym** dla dalszych prac nad Ksi�
 ---
 
 *Dokument sporządzono w dniu 17 X 2026 r. na potrzeby Codex Iuris Canonici Ecclesiae Domesticae.*
+
+
+---
+
+# Nota audytowa — tradycja historyczna a projekt formacji
+
+Niniejszy plik jest studium historyczno-teologicznym, a nie samodzielną księgą normatywną o wieku i szafarstwie. Wschodnie tradycje inicjacji chrześcijańskiej obejmują praktyki, w których chrzest, chryzmacja i Eucharystia są sprawowane razem, także wobec niemowląt. Projekt czteroletniej formacji z [Księgi XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) jest własną konstrukcją pedagogiczną, nie rekonstrukcją powszechnego dawnego zwyczaju bizantyjskiego ani podstawą do odraczania sakramentów w danym Kościele.
+
+Przy korzystaniu z materiałów historycznych rozróżnia się tekst źródłowy, późniejszą recepcję, rekonstrukcję i współczesną propozycję. Wzmianka o święceniu żonatych mężczyzn w tradycjach wschodnich nie jest sama przez się pozwoleniem na zawarcie małżeństwa po święceniach. Przywołanie obrządku nie ustanawia katolickiego statusu wspólnoty, urzędu ani jurysdykcji. Porównanie służy wyjaśnianiu różnic i nie przepisuje treści historycznej w sposób retroaktywny. Zob. [XI](./11_ksiega_XI_odrebnosci_obrzadku.md), [XIII](./13_ksiega_XIII_sakramenty.md), [KKK 1233](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iii_how_is_the_sacrament_of_baptism_celebrated.html).

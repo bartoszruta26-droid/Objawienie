@@ -300,6 +300,8 @@ Niniejsza Księga nie uchyla dyscypliny celibatu obowiązującej w obrządku ła
 
 3° w obrządku domowym formacja obejmuje siedem cnót, siedem Darów Ducha Świętego i siedem Charyzmatów, zgodnie z tabelą integracyjną.
 
+4° chronologię przygotowania, przyjęcia, praktyki i docelowej biegłości określa Księga XCIII (model 4 + 4); Księga XIII określa odrębne wymagania sakramentalne i szafarstwo. Ocena formacji nie ustanawia urzędu ani uznania zewnętrznego.
+
 **Kan. 511 — Prawo partykularne:**
 
 1° w obrządku łacińskim prawem partykularnym są dekrety biskupa diecezjalnego i Konferencji Episkopatu;
@@ -355,4 +357,70 @@ tak stanowi prawo wspólne czy to koscioly katolickie czy akatolickie.
 § 2. W wykonywaniu władzy rządzenia mogą współpracować stosownie do przepisów prawa pozostali chrześcijanie
 
 -
-*Kan. 517.** Zgodnie z KKKW Kan. 984  § 1. Hierarchami są: oprócz Biskupa Rzymskiego, przede wszystkim wymienione w tym kanionie 984 KKKW osoby pełniące urzędy kościelne i ci, którzy czasowo go zastępują w rządzeniu, stosownie do przepisów prawa, oraz Ci, których przede wszystkim nie wymienono w tym spisie ale bedac pozostalymi jak Hierarchowie Kościoła partykularnego Domowego także są hierarchami.
+**Kan. 517.** Zgodnie z KKKW Kan. 984  § 1. Hierarchami są: oprócz Biskupa Rzymskiego, przede wszystkim wymienione w tym kanionie 984 KKKW osoby pełniące urzędy kościelne i ci, którzy czasowo go zastępują w rządzeniu, stosownie do przepisów prawa, oraz Ci, których przede wszystkim nie wymienono w tym spisie ale bedac pozostalymi jak Hierarchowie Kościoła partykularnego Domowego także są hierarchami.
+
+
+---
+
+# ANEKS HARMONIZACYJNY XI–XIII–XCIII — FORMACJA, POSŁUGI I ODRĘBNOŚĆ PORZĄDKÓW
+
+## 1. Trzy granice formacji i status posług
+
+Księga XI reguluje ustrój i tytuły posługi w prawie własnym; Księga XIII określa naturę, znaki, szafarstwo i owoce sakramentów; Księga XCIII wyznacza program przygotowania, praktyki od chwili przyjęcia i docelowej biegłości po czterech latach. Nie wolno z samego harmonogramu wyprowadzać urzędu, jurysdykcji, święceń ani uznania przez inny Kościół.
+
+| Droga | Przygotowanie | Przyjęcie lub wejście w praktykę | Biegłość formacyjna |
+|---|---|---|---|
+| Chrzest | Rodzice przed narodzinami | Tuż po narodzinach | 4 lata |
+| Bierzmowanie | 4–8 lat | 8 lat | 12 lat |
+| Eucharystia | 8–12 lat | 12 lat | 16 lat |
+| Posługa chorym | 12–16 lat | 16 lat | 20 lat |
+| Kapłaństwo | 16–20 lat | 20 lat | 24 lata |
+| Małżeństwo | 20–24 lata | 24 lata | 28 lat |
+| Pokuta | Od rozwoju sumienia | Według gotowości i potrzeby | Permanentnie |
+
+Wiek czterech lat oznacza elementarną kompetencję chrzcielną, nie regularne szafarstwo. Namaszczenie sakramentalne przyjmuje się według stanu zdrowia; 16 lat stanowi punkt rozpoczęcia dozwolonej posługi chorym. Wiek 20 lat jest punktem wewnętrznego projektu kapłaństwa i formacji pastoralnej. Wiek 24 lat oznacza cel biegłości pastoralnej i modelowy termin dobrowolnego małżeństwa, nie uzyskanie władzy biskupiej. Odrębny wymóg wieku 35 lat dotyczący biskupstwa w kan. 502 i przewidziana tam dyspensa pozostają niezmienione. Wiek 18 lat jest odrębną granicą pełnoletności.
+
+## 2. Konkordancja ustrojowa
+
+| Norma XI | Interpretacja w związku z XIII i XCIII |
+|---|---|
+| 496–497 | Tytuł duchownego domowego wymaga spełnienia właściwych przesłanek i formacji; nie wynika z ukończenia 8 albo 12 lat. Ukończenie inicjacji i wymagania ustanowienia rozpatruje się łącznie, nie utożsamia z tytułem duchownego katolickiego. |
+| 498 | Formacja kapłańska 16–20 i praktyka 20–24 to program przygotowania oraz rozwoju, nie samoistny akt ustanowienia. |
+| 499 | Specjalizacja w przedmiotach błogosławionych i obrzędach domowych nie jest tożsama z sakramentalnym szafarstwem. |
+| 500–502 | Wewnętrzny opis konsekracji, urzędu, wieku i zakresu odpowiedzialności nie zostaje zastąpiony oceną biegłości. |
+| 504–505 | Własna dyscyplina celibatu i posług kobiet pozostaje odrębna od katolickiej; nie jest dyspensą udzieloną przez katolicką władzę. |
+| 506–507 | Triarchia i trzy tradycje liturgiczne współdziałają z zachowaniem bezpieczeństwa, dobrowolności i granic wieku. |
+| 508, 513¹ | W materii sakramentalnej stosuje się XIII, w chronologii i ocenie formacyjnej XCIII. |
+| 510 | Formacja domowa przyjmuje oś 4 + 4 oraz odrębne katalogi cnót, Darów i charyzmatów IVa i XII. |
+
+Właściwa interpretacja kan. 496–497 wymaga uwzględnienia wszystkich wymienionych tam przesłanek, w tym inicjacji i ustanowienia, a nie tylko pojedynczego faktu przyjęcia chrztu lub bierzmowania. W razie rozbieżności co do konkretnej procedury ustanowienia należy ją rozstrzygnąć odrębnie, nie przyznawać automatycznie statusu małoletniemu. Do czasu rozstrzygnięcia wykonywane mogą być jedynie bezpieczne, dozwolone zadania.
+
+## 3. Formacja w trzech tradycjach
+
+| Tradycja | Akcent | Zastosowanie 4 + 4 |
+|---|---|---|
+| Pawłowa | Misja, nauczanie i wspólnota | Przekazywanie wiedzy, praca zespołowa, odpowiedzialna służba |
+| Marii Magdaleny | Modlitwa, miłosierdzie i odnowienie | Towarzyszenie, pojednanie, troska o osobę chorą |
+| Tomaszowa | Prawda, poznanie i rozeznanie | Czytanie źródeł, krytyczne pytania, ocena kompetencji |
+
+Tradycje nie tworzą odrębnych zestawów sakramentów. Uczestnik może korzystać ze wszystkich, a specjalizacja nie powinna ograniczać dostępu do podstawowej formacji. Kompetencja w jednym obszarze nie rozciąga się automatycznie na inne. Modlitwa o uzdrowienie nie zastępuje leczenia, a nauczanie nie zastępuje upoważnienia sakramentalnego.
+
+## 4. Kapłaństwo, celibat i małżeństwo
+
+Prawo własne zakłada możliwość małżeństwa po podjęciu posługi kapłańskiej. Wcześniejsze związki nieformalne są dopuszczone w modelu przy zachowaniu prawa, dobrowolności, odpowiedzialności i granic wieku. Nie zastępuje to katolickiej dyscypliny i nauki moralnej. Małżeństwo wymaga zgody nupturientów, nie decyzji hierarchii. Żadna osoba nie jest zobowiązana do małżeństwa ani do podjęcia kapłaństwa. Odpowiedzialność rodzicielska istnieje niezależnie od punktu modelowego.
+
+W porządku katolickim kan. 1031 KPK wyznacza zwyczajny minimalny wiek prezbiteratu 25 lat i diakonatu przejściowego 23 lata; kan. 1087 określa przeszkodę święceń do ważnego zawarcia małżeństwa. Własne przepisy nie są katolicką dyspensą. Dopuszczanie żonatych mężczyzn do święceń w Kościołach wschodnich nie stanowi ogólnego dopuszczenia małżeństwa po święceniach. Nie należy też odkładać należnej katolickiej Eucharystii do 12. roku życia, gdy wierny wcześniej spełnił wymagane przesłanki (kan. 913–914 KPK).
+
+## 5. Dokumentowanie i jawność statusu
+
+| Element | Co należy rozróżnić w informacji dla wiernych |
+|---|---|
+| Przyjęcie sakramentu | Wydarzenie, porządek religijny i właściwy szafarz |
+| Ocena formacyjna | Obserwowalne kompetencje, zakres i ograniczenia |
+| Ustanowienie wewnętrzne | Tytuł, podstawa i zakres powierzonych czynności |
+| Uznanie zewnętrzne | Rzeczywista decyzja lub dokument właściwej władzy, jeśli istnieje |
+| Kwalifikacje zawodowe | Odrębne wymagania, bez domniemania na podstawie kursu |
+
+Nie wolno przedstawiać wewnętrznego dokumentu formacyjnego jako potwierdzenia katolickich święceń, osobowości prawnej lub kwalifikacji zawodowej. Wspólnota jawnie rozróżnia własne wyznanie od zewnętrznego statusu. Przy braku potwierdzenia opisuje się stan faktyczny bez przesądzania uznania.
+
+**Konkordancja:** [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md), [Va](./05a_ksiega_Va_posluga_domowa_i_triarchia.md), [IXa](./09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md), [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), zwłaszcza 93.3–93.12, 93.37–93.48, 93.67–93.72. Uzupełnienie nie stanowi promulgacji katolickiego prawa ani potwierdzenia uznania urzędu.

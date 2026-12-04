@@ -194,3 +194,8 @@ Księga IVa ma obecnie jednolitą numerację kan. 1–250. Dawne kanony 144–28
 Wszystkie 145 kanonów Księgi IV, od 144 do 288, mają pełny odpowiednik tekstowy w Księdze IVa, kan. 99–243. Dawne obowiązki, katalogi i definicje zostały włączone do nowej numeracji i zachowują charakter obowiązkowy. Kanony 1–98 pozostają redakcją porządkującą i uzupełniającą, a kan. 244–250 ustanawiają zasady rekonstrukcji, konwersji numeracji i ochronnego stosowania norm.
 
 **Zasada dalszej redakcji:** żadnej definicji ani normy źródłowej nie zawęża się. Dalsze doprecyzowania mogą wyłącznie objaśniać i rozszerzać zachowaną treść; jej usunięcie lub zmiana wymaga jawnego aktu ustawodawczego.
+
+
+## Aktualizacja wykładni — model 4 + 4 (4 grudnia 2026)
+
+Tabela zachowuje historyczne brzmienia dawnej Księgi IV, w tym wzmiankę o dawnym kan. 263 i harmonogramie 7–10–14–18. Nie stanowi to aktualnej osi formacji. Aktualne normy formacyjne należy czytać w redakcji [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md), kan. 85, 212 § 3 i 218, oraz [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md). Dawne numery 144–288 i późniejsze numery IVa należy identyfikować nazwą księgi. Nie zmienia się cytatu źródłowego ani nie stosuje dawnego harmonogramu równolegle jako normy aktualnej.

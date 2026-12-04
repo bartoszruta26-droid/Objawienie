@@ -833,3 +833,76 @@ Dlatego niech duma prowadzi do wdzięczności, stanowczość do ochrony, spokój
 *Veritas sine iniuria, iustitia sine humiliatione, caritas sine coercitione, pax cum dignitate.*
 
 Prawda bez krzywdy, sprawiedliwość bez upokorzenia, miłość bez przymusu, pokój z godnością.
+
+
+---
+
+# ANEKS HARMONIZACYJNY XCIX–XII–XIII–XCIII — CNOTY, DOJRZAŁOŚĆ I OCENA PRAKTYKI
+
+## 1. Kompetencja nie jest miarą godności
+
+Księga XCIX określa zasady rozeznania czynów, odróżniania potrzeb od nadużyć i rozwoju cnót. Księga XII porządkuje spektrum i siedem stopni jednego aktu; XIII naturę sakramentów i szafarstwo; XCIII chronologię formacji 4 + 4. Oceniając biegłość formacyjną, bada się umiejętność wykonania dozwolonego zadania, nie wartość osoby, stan łaski ani rzekomą pewność jej zbawienia. Nie utożsamia się wieku z dojrzałością ani braku kompetencji z winą moralną.
+
+## 2. Wiek, zadania i granice oceny
+
+| Wiek | Droga | Przykład praktyki cnót | Właściwy przedmiot oceny |
+|---|---|---|---|
+| 0–4 | Życie chrzcielne | Bezpieczeństwo, przywiązanie, proste gesty wdzięczności | Jakość opieki i dostępność wychowania |
+| 4–8 | Przygotowanie do bierzmowania | Prawdomówność, dzielenie się, szacunek granic | Adekwatna do wieku rozmowa i zabawa |
+| 8–12 | Praktyka bierzmowania i przygotowanie eucharystyczne | Męstwo bez przemocy, sprawiedliwość, cierpliwość | Rozpoznanie skutków i pomoc rówieśnicza |
+| 12–16 | Praktyka eucharystyczna i przygotowanie do posługi chorym | Umiarkowanie, wdzięczność, empatia | Dozwolona praktyka i rozpoznawanie ryzyka |
+| 16–20 | Posługa chorym i formacja pastoralna | Miłosierdzie, roztropność i odpowiedzialność | Bezpieczna pomoc, zgoda, granice kwalifikacji |
+| 20–24 | Praktyka pastoralna i przygotowanie małżeńskie | Pokora, prawda, odpowiedzialność relacyjna | Rzetelna służba, dobrowolność, korekta |
+| 24–28 | Praktyka małżeńska, jeżeli zawarte | Wierność, wzajemność, sprawiedliwy podział obowiązków | Współpraca i rozwiązywanie konfliktów |
+| Od 28 | Formacja permanentna | Hojność, mentoring i współradość | Kompetencja, odpowiedzialność, szacunek autonomii |
+
+Punkty modelu: chrzest 0→4; bierzmowanie 4→8→12; Eucharystia 8→12→16; posługa chorym 12→16→20; kapłaństwo 16→20→24; małżeństwo 20→24→28. Pokuta jest drogą permanentną. Namaszczenie przyjmuje się według potrzeby zdrowotnej, a szesnasty rok oznacza jedynie punkt wejścia w posługę. Wiek 20 lat jest punktem modelowym kapłaństwa, nie potwierdzeniem katolickich święceń. Małżeństwo jest dobrowolne, a biegłość nie jest warunkiem godności osób samotnych.
+
+## 3. Siedem obszarów rozeznawania w każdym cyklu
+
+| Spektrum | Dobry odpowiednik | Przykład obserwowalnego zachowania | Błąd oceny, którego należy unikać |
+|---|---|---|---|
+| Duma i pycha | Godność, wdzięczność i pokora | Uznaje własne osiągnięcie i udział innych | Ocenianie każdej dumy jako pychy |
+| Gniew | Stanowczość i męstwo | Odmawia krzywdzie bez poniżania | Utożsamianie emocji z przemocą |
+| Acedia | Odpoczynek, nadzieja i roztropny wysiłek | Planuje realne zadanie i odpoczywa | Moralizowanie choroby lub zmęczenia |
+| Chciwość | Gospodarność i hojność | Szanuje cudzą własność i zobowiązania | Uznawanie oszczędności za chciwość |
+| Nieumiarkowanie | Miara i troska o zdrowie | Rozpoznaje własne potrzeby i granice | Zawstydzanie z powodu jedzenia lub ciała |
+| Nieczystość | Szacunek, intymność i odpowiedzialność | Respektuje zgodę, prywatność i granice | Wymuszanie intymnych zwierzeń |
+| Zazdrość | Podziw i współradość | Uznaje sukces drugiego bez umniejszania | Ocenianie każdego porównania jako winy |
+
+Nie przypisuje się każdej cnoty do jednego wieku ani sakramentu. Katalog siedmiu cnót domowych IVa i XII pozostaje odrębny od tradycyjnych katalogów cnót i od pedagogicznych spektrów XCIX. Przyporządkowania są pomocnicze. Nie zmieniają tekstu katalogów ani norm kan. 868–871, 929–930, 941–949 i 957–959.
+
+## 4. Cztery lata praktyki: kryteria formacyjne
+
+| Rok po przyjęciu | Cel | Dowód |
+|---|---|---|
+| 0–1 | Początkujący: rozpoznanie dobra, zadania pod kierunkiem | Jedno adekwatne działanie z informacją zwrotną |
+| 1–2 | Praktykant: powtarzalność i odpowiedzialność | Więcej niż jedna obserwacja w różnych sytuacjach |
+| 2–3 | Zaawansowany: rozeznanie granic i korekta | Analiza przypadku oraz umiejętność skierowania do pomocy |
+| 3–4 | Doskonalenie: stabilność, współpraca i przekazywanie wiedzy | Przegląd praktyki oraz dostosowana próba nauczania |
+| Po 4 latach | Biegłość jako cel | Ocena rzeczywistej kompetencji, nie automatyczna licencja |
+
+W wieku przedszkolnym nie przeprowadza się egzaminu moralnego; obserwacja służy poprawie warunków opieki. W wieku szkolnym stosuje się krótkie, bezpieczne zadania bez publicznych ocen sumienia. W okresie dorastania uwzględnia się zmienność rozwoju, zdrowie, potrzebę odpoczynku i autonomię. W dorosłości ocena może obejmować złożone zadania, ale nadal nie stanowi decyzji o święceniach, uprawnieniach zawodowych ani urzędzie.
+
+## 5. Rubryka jakości czynu
+
+| Wymiar | Pytanie | Przykład dowodu |
+|---|---|---|
+| Prawda | Czy opis działania odpowiada faktom? | Wyraźne oddzielenie faktu i interpretacji |
+| Piękno | Czy sposób działania szanuje godność? | Brak upokorzenia, dostępność, kultura słowa |
+| Sprawiedliwość | Czy prawa i odpowiedzialność są zachowane? | Zgoda, proporcjonalność, naprawa szkody |
+| Pokój | Czy działanie ogranicza przemoc i konflikt? | Bezpieczna odmowa, mediacja tylko za zgodą |
+| Miłość | Czy pomoc służy drugiej osobie? | Realna pomoc bez żądania podporządkowania |
+
+Można stosować opisowe poziomy: nieoceniono; wykonuje pod kierunkiem; wykonuje samodzielnie w zakresie; wykazuje biegłość. Nie sumuje się ich w ranking świętości. Poważne naruszenie bezpieczeństwa wymaga wstrzymania danej czynności oraz właściwej reakcji, nawet gdy wiedza uczestnika jest rozległa. Brak dowodu nie jest podstawą do publicznego potępienia.
+
+## 6. Przypadki formacyjne
+
+1. Czterolatek nie chce uczestniczyć w modlitwie: rodzic zapewnia bezpieczeństwo i dostosowuje formę, bez kwalifikowania odmowy jako dowodu wady.
+2. Dwunastolatek reaguje gniewem na upokorzenie: odróżnia się emocję od czynu, zapewnia ochronę i uczy bezpiecznej stanowczości.
+3. Szesnastolatek wyczerpany wolontariatem: ocenia się obciążenia i odpoczynek, nie przypisuje acedii na podstawie zmęczenia.
+4. Dwudziestolatek deklaruje szczególne powołanie: ocena obejmuje fakty, kompetencje i granice, nie stwierdzenie nadprzyrodzonego statusu.
+5. Małżonek odmawia kontaktu, który narusza jego granice: szanuje się odmowę, nie wykorzystuje wierności jako uzasadnienia przymusu.
+6. Osoba po 28. roku życia nie ukończyła wszystkich ścieżek: przygotowuje się indywidualny program, bez obniżania jej godności.
+
+**Konkordancja:** [XII](./12_ksiega_XII_objawienia.md), [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md), [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), kan. 93.53–93.66. Ocena moralna czynu, ocena kompetencji i uznanie szafarstwa pozostają odrębnymi czynnościami.

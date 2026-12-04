@@ -247,3 +247,22 @@ Ratuj życie. Chroń niewinnego. Mów prawdę, gdy możesz ją wypowiedzieć bez
 6. Tekst nie zachęca do składania fałszywych zeznań ani do obciążania niewinnych. Podkreśla konieczność indywidualnej oceny przymusu, winy, proporcjonalności, praw osoby ratowanej i praw osoby fałszywie oskarżonej.
 
 *Finis Libri Nonagesimi Quinti.*
+
+
+---
+
+## Uzupełnienie audytowe — konieczność, prawda i ochrona osoby
+
+Księga XCV, zwłaszcza kan. 549⁴⁵–549⁶⁸, opisuje ocenę moralną wypowiedzi pod przymusem, ochronę niewinnego i naprawę krzywdy. Nie jest podstawą do składania fałszywych zeznań, fabrykowania dowodów ani utrudniania postępowania. Rozpoznanie ograniczonej wolności moralnej nie jest samoistnym rozstrzygnięciem o odpowiedzialności prawnej.
+
+| Warstwa | Pytanie kontrolne |
+|---|---|
+| Fakty | Co wiadomo, czego nie wiadomo, co pochodzi z relacji innych? |
+| Bezpieczeństwo | Czy ktoś wymaga pilnej ochrony lub wezwania służb? |
+| Moralność | Czy działanie było dobrowolne; jakie istniały alternatywy? |
+| Prawo | Jakie uprawnienia i obowiązki wynikają z właściwych aktualnych przepisów? |
+| Naprawa | Jak ochronić pokrzywdzonego i zgodnie z prawem skorygować krzywdę? |
+
+W formacji moralnej od wieku szkolnego ćwiczy się rozróżnianie faktu i domysłu, odmawianie udziału w krzywdzie oraz poszukiwanie pomocy dorosłego. Nie powierza się małoletnim odpowiedzialności za prowadzenie postępowań. W formacji pastoralnej nie zastępuje się zawodowej pomocy prawnej, ochrony świadków ani czynności właściwych organów.
+
+Prawne przesłanki stanu wyższej konieczności i odpowiedzialności bada się odrębnie, m.in. na podstawie aktualnego Kodeksu karnego (art. 26); nie wyprowadza się ich wyłącznie z oceny duchowej. Zob. [Kodeks karny — tekst jednolity, Dz.U. 2026 poz. 1342](https://eli.gov.pl/eli/DU/2026/1342), [XCVI](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), [XCIX](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md).

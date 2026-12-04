@@ -17,6 +17,44 @@ Księga XIII przedstawia wewnętrzną naukę Kościoła Domowego o szafarzu świ
 
 ---
 
+### Wspólna wykładnia Ksiąg XIII i XCIII — model 4 + 4
+
+Księga XIII określa naturę, znak, przyjęcie, owoce, szafarstwo i odpowiedzialność sakramentalną; Księga XCIII określa ich chronologię formacyjną, dydaktykę, praktykę i ocenę kompetencji. Obie księgi należy czytać łącznie. Nie ustanawia się dwóch konkurencyjnych systemów sakramentów. Zachowuje się siedem sakramentów, sześć głównych dróg czasowych oraz pokutę i pojednanie jako drogę równoległą.
+
+| Droga sakramentalna | Przygotowanie | Przyjęcie lub wejście w praktykę | Biegłość formacyjna |
+|---|---|---|---|
+| Chrzest | Przed narodzinami: rodzice | Tuż po narodzinach (0 lat) | 4 lata |
+| Bierzmowanie | 4–8 lat | 8 lat | 12 lat |
+| Najświętszy Sakrament | 8–12 lat | 12 lat | 16 lat |
+| Namaszczenie i posługa chorym | 12–16 lat | 16 lat: wejście w posługę; przyjęcie namaszczenia według potrzeby | 20 lat |
+| Kapłaństwo | 16–20 lat | 20 lat: punkt modelu i rozeznanie powołania | 24 lata |
+| Małżeństwo | 20–24 lata | 24 lata: wolna zgoda | 28 lat |
+| Pokuta i pojednanie | Od rozwoju sumienia | Według gotowości i potrzeby | Formacja permanentna |
+
+W modelu przyjęcie daru jest początkiem praktyki, a nie jej zakończeniem. Wierny od razu żyje jego owocami i zaczyna przekazywać je w dostępnym mu zakresie. Biegłość po czterech latach jest celem formacyjnym, który wymaga oceny rzeczywistych kompetencji, nie automatycznym nadaniem szafarstwa. Trzy wymiary rozdysponowywania — świadectwo i nauczanie, posługa pomocnicza, rzeczywiste udzielanie sakramentu — pozostają odrębne. Właściwe udzielanie jest możliwe tylko przy spełnieniu wymagań konkretnego porządku religijnego.
+
+Szczególny charakter ma chrzest: niemowlę przyjmuje dar, lecz nie może świadomie sprawować posługi. W wieku czterech lat celem jest biegłość elementarna adekwatna do rozwoju, nie regularne szafarstwo. Namaszczenie chorych przyjmuje się według stanu zdrowia; wiek szesnastu lat jest progiem wejścia w dozwoloną posługę, nie obowiązkowym terminem otrzymania sakramentu. Wiek dwudziestu lat wyznacza modelowy punkt kapłaństwa i formacji pastoralnej; nie ustanawia katolickich święceń ani nie znosi przesłanek wieku, przygotowania i uznania. Małżeństwo pozostaje ostatnim głównym punktem, dobrowolnym, a wcześniejsze związki nieformalne są dopuszczone w projekcie w granicach prawa i odpowiedzialności. Nie jest ono warunkowane wcześniejszym podjęciem posługi kapłańskiej.
+
+W katolickim zastosowaniu porównawczym nie odracza się należnego sakramentu z powodu wieku modelowego; przyjęcie Eucharystii może nastąpić wcześniej zgodnie z kan. 913–914 KPK. Kan. 1031 KPK przewiduje co do zasady ukończone 25 lat do prezbiteratu oraz 23 lata do diakonatu przejściowego. Kan. 1087 KPK ustanawia przeszkodę święceń do ważnego zawarcia małżeństwa. Wewnętrzny projekt dopuszczający małżeństwo po kapłaństwie nie jest zmianą tej normy. Wewnętrzne stanowisko dotyczące Bożego nadania kapłaństwa nie stanowi dowodu zewnętrznego uznania urzędu lub święceń. Wolność sumienia, ochrona małoletnich, zgoda, bezpieczeństwo oraz niezbywalna godność człowieka mają pierwszeństwo przed mechanicznym stosowaniem harmonogramu.
+
+### Rozróżnienie przyjmowania, praktykowania i udzielania
+
+| Sakrament | Co otrzymuje wierny | Co praktykuje od przyjęcia | Co może przekazywać po osiągnięciu biegłości | Czego biegłość sama nie ustanawia |
+|---|---|---|---|---|
+| Chrzest | Początek życia chrześcijańskiego i włączenie do wspólnoty | Życie chrzcielne, naśladowanie dobra stosownie do rozwoju | Podstawy wiary, świadectwo i w późniejszym wieku wiedzę o chrzcie | Regularnego szafarstwa czterolatka |
+| Bierzmowanie | Umocnienie darem Ducha Świętego | Ćwiczenie darów w codziennym życiu | Katechezę, świadectwo i wsparcie młodszych | Władzy udzielania bierzmowania |
+| Eucharystia | Komunię z Chrystusem | Życie eucharystyczne, dziękczynienie i dozwoloną służbę | Wiedzę o Eucharystii, posługę liturgiczną i — po odrębnym upoważnieniu — rozdzielanie Komunii | Władzy konsekracji ani mandatu nadzwyczajnego szafarza |
+| Namaszczenie | Łaskę umocnienia w chorobie, gdy zachodzą przesłanki | Przyjęcie pomocy i odpowiedź wiary; w ścieżce posługi od 16 lat: dozwoloną opiekę | Wiedzę o bezpiecznej opiece, modlitwę na życzenie, organizację wsparcia | Kapłańskiego szafarstwa namaszczenia ani zawodu medycznego |
+| Kapłaństwo | W prawie własnym: rozeznawane powołanie do szczególnej służby | Posługę w zakresie posiadanych kompetencji i uznanych uprawnień | Formację kandydatów, wiedzę teologiczną, doświadczenie pastoralne | Święceń katolickich, sakry biskupiej ani jurysdykcji |
+| Małżeństwo | Wzajemne przymierze i dar współmałżonka | Miłość, wierność, dialog, wspólne zobowiązania | Doświadczenie małżeńskie i dobrowolne wspieranie rodzin | Prawa do udzielania małżeństwa innym parom |
+| Pokuta | Pojednanie i przebaczenie w sakramencie | Nawrócenie, naprawę krzywdy i pojednanie | Wspieranie pojednania, odpowiedzialności i przebaczenia | Władzy sakramentalnego rozgrzeszania |
+
+**Zasada wspólna:** umiejętność nauczania o sakramencie jest wartością samą w sobie, także gdy osoba nie może go udzielać. Osobną kompetencją jest zdolność do przygotowania innej osoby do przyjęcia daru. Udzielanie sakramentu nie jest ćwiczeniem pedagogicznym i nie wolno go podejmować wyłącznie w celu szkoleniowym. Praktyka od dnia przyjęcia oznacza działanie adekwatne do wieku, sytuacji, dobrowolności i zakresu odpowiedzialności.
+
+Szczegółowe programy roczne, macierze kompetencji i wzory oceny znajdują się w [Księdze XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md).
+
+---
+
 # TYTUŁ I — NATURA, CEL I PORZĄDEK SAKRAMENTÓW
 
 ## Rozdział I — Pojęcie sakramentu
@@ -130,6 +168,14 @@ Księga XIII przedstawia wewnętrzną naukę Kościoła Domowego o szafarzu świ
 
 ---
 
+## Uzupełnienie formacyjne II — Chrzest — 0–4 lata
+
+Rodzice przygotowują się do chrztu dziecka przed narodzinami. Chrzest przewiduje się tuż po narodzinach, z poszanowaniem właściwych przesłanek. Od pierwszych dni życie chrzcielne rozwija się w relacji, trosce i przykładzie rodziny. Od 0 do 1 roku podstawą jest bezpieczeństwo i więź; od 1 do 2 lat proste gesty; od 2 do 3 lat zabawa, dzielenie się i opowiadanie; od 3 do 4 lat rozpoznawanie znaków i wspólnoty. W wieku 4 lat biegłość oznacza elementarną kompetencję chrzcielną, a nie samodzielne udzielanie chrztu. Chrzest nie jest powtarzany po ważnym przyjęciu. Kan. 861 § 2 KPK o chrzcie w konieczności nie jest uzasadnieniem powierzania czterolatkom czynności ratunkowych ani regularnej posługi. Wychowawca nie ocenia łaski dziecka, lecz adekwatność opieki i nauczania.
+
+**Konkordancja:** Księga XCIII, kan. 93.13–93.18.
+
+---
+
 # TYTUŁ III — BIERZMOWANIE: UMOCNIENIE DAREM DUCHA ŚWIĘTEGO
 
 ## Rozdział I — Znaczenie bierzmowania
@@ -161,6 +207,30 @@ Księga XIII przedstawia wewnętrzną naukę Kościoła Domowego o szafarzu świ
 **Kan. 671.** Wybór świadka bierzmowania powinien uwzględniać jego dojrzałość, życie wiary i zdolność wspierania bierzmowanego. Świadek nie otrzymuje przez to władzy nad jego sumieniem.
 
 **Kan. 672.** Dary Ducha Świętego należy rozpoznawać przez owoce życia, pokorę, mądrość, służbę i miłość. Nie wolno przypisywać sobie lub innym szczególnego natchnienia w sposób, który znosi rozeznanie, odpowiedzialność i sprawdzanie prawdy.
+
+---
+
+## Uzupełnienie formacyjne III — Bierzmowanie — 4–8–12 lat
+
+Przygotowanie od czwartego do ósmego roku życia obejmuje rozwój sumienia, poznanie darów Ducha Świętego, doświadczenie wspólnoty, wiarę i dobrowolność odpowiednią do wieku. Po modelowym przyjęciu w wieku 8 lat praktyka rozpoczyna się przez rozwijanie Darów w katalogu własnym XII, kan. 529⁴, i IVa. Katalog katolicki przytacza się odrębnie dla porównania. W latach 8–12 dziecko uczy się umacniać innych przykładem, pomocą i prostą katechezą. W wieku 12 lat przegląd biegłości dotyczy wiedzy, świadectwa i zdolności rozpoznania granic; nie upoważnia do namaszczenia krzyżmem jako szafarz bierzmowania. Kan. 882–891 KPK i właściwe normy lokalne pozostają odrębnymi wymaganiami. Nie powtarza się bierzmowania dla ćwiczenia. Dorastanie wymaga opieki, a nie obciążania dziecka odpowiedzialnością duszpasterską za innych.
+
+### Katalog własny Darów Ducha Świętego i katalog porównawczy
+
+W formacji wewnętrznej obowiązuje rozróżnienie przyjęte w Księdze XII, kan. 529⁴, i Księdze IVa. Przygotowanie 4–8 lat obejmuje poznanie Darów przez opowieść, modlitwę i przykład; od przyjęcia bierzmowania w wieku 8 lat rozpoczyna się ich świadome praktykowanie, a w wieku 12 lat następuje orientacyjna ocena biegłości formacyjnej. Cnoty, Dary i charyzmaty nie są tożsamymi katalogami.
+
+| Dar według prawa własnego | Praktyka od 8 lat | Biegłość formacyjna około 12 lat | Granica |
+|---|---|---|---|
+| Mądrość | Rozważanie skutków i wartości | Rozeznanie konfliktu wartości | Nie przypisywać sobie nieomylności |
+| Rozum | Zadawanie pytań i słuchanie | Wyjaśnianie zrozumianych pojęć | Nie zastępować dowodu autorytetem |
+| Rada | Rozmowa o wyborach | Pomoc w rozeznaniu | Nie decydować za innych |
+| Miłosierdzie | Współczucie i pomoc | Wspieranie osoby potrzebującej i naprawy | Nie narzucać przebaczenia |
+| Moc | Odwaga i wytrwałość | Bezpieczna obrona dobra i granic | Nie eskalować przemocy |
+| Dociekliwość | Ciekawość, czytanie, pytania | Sprawdzanie źródeł i przyjmowanie korekty | Nie wymuszać informacji prywatnych |
+| Cierpliwość | Słuchanie i czekanie | Poszanowanie tempa rozwoju innych | Nie wymagać znoszenia krzywdy |
+
+Katolicki katalog porównawczy (KKK 1831) obejmuje mądrość, rozum, radę, męstwo, umiejętność, pobożność i bojaźń Bożą. Nie należy go przedstawiać jako tożsamego z własnym wykazem ani usuwać z niego pozycji. Oba wykazy trzeba oznaczać nazwą i źródłem; wspólne nazwy nie uzasadniają automatycznej równoważności całych serii. Porównanie nie oznacza rozszerzania uprawnień do udzielania bierzmowania.
+
+**Konkordancja:** Księga XCIII, kan. 93.19–93.24.
 
 ---
 
@@ -213,6 +283,14 @@ Księga XIII przedstawia wewnętrzną naukę Kościoła Domowego o szafarzu świ
 
 ---
 
+## Uzupełnienie formacyjne IV — Eucharystia — 8–12–16 lat
+
+Przygotowanie w wieku 8–12 lat łączy rozumienie dziękczynienia, ofiary, komunii, liturgii słowa i życia wspólnotowego z praktyką darów bierzmowania. W wieku 12 lat projekt przewiduje przyjęcie Eucharystii; w katolickiej praktyce punkt ten może być pogłębieniem wcześniejszej Komunii. Od 12 do 16 lat wierny uczestniczy w liturgii, poznaje służbę lektorską i akolicką, przygotowuje innych w ramach dozwolonej pomocy. W wieku 16 lat biegłość dotyczy znajomości Eucharystii i posługi odpowiedniej do wieku. Rozdzielanie Komunii wymaga osobnego uprawnienia, a konsekracja w katolickim porządku święceń kapłańskich (kan. 900 i 910 KPK). Pomoc liturgiczna oraz posługa nadzwyczajnego szafarza nie są tożsame. Właściwy szafarz i zasady dopuszczenia nie mogą być zastąpione oceną programu.
+
+**Konkordancja:** Księga XCIII, kan. 93.25–93.30.
+
+---
+
 # TYTUŁ V — POKUTA I POJEDNANIE: POWRÓT DO PRAWDY I MIŁOSIERDZIA
 
 ## Rozdział I — Znaczenie sakramentu
@@ -250,6 +328,14 @@ Księga XIII przedstawia wewnętrzną naukę Kościoła Domowego o szafarzu świ
 **Kan. 698.** Zadośćuczynienie powinno być konkretne, proporcjonalne i możliwe do zweryfikowania. Może obejmować zwrot rzeczy, naprawienie szkody, sprostowanie kłamstwa, zaprzestanie naruszania granic, podjęcie leczenia lub przyjęcie odpowiedzialności prawnej.
 
 **Kan. 699.** Wewnętrzne postępowanie wspólnotowe nie zastępuje obowiązku zgłoszenia przestępstwa, udzielenia pomocy osobie zagrożonej ani współpracy z właściwymi organami, gdy wymaga tego prawo.
+
+---
+
+## Uzupełnienie formacyjne V — Pokuta i pojednanie — droga permanentna
+
+Pokuta nie stanowi kolejnego szczebla, który opóźniałby pozostałe sakramenty. W każdym okresie formacyjnym należy ćwiczyć uznanie błędu, przeproszenie, naprawę krzywdy i przemianę postępowania. Do katolickiej pierwszej Komunii przygotowanie obejmuje wcześniejszą spowiedź. Rozgrzeszenie i pomoc w pojednaniu pozostają odrębne: wierny może wspierać przebaczenie, ale nie może przypisywać sobie władzy sakramentalnej. Należy odróżniać tajemnicę spowiedzi od dokumentowania oceny formacyjnej; ocena nie obejmuje treści spowiedzi. Pojednanie nie wyklucza dochodzenia sprawiedliwości ani ochrony przed krzywdą.
+
+**Konkordancja:** Księga XCIII, kan. 93.49–93.52.
 
 ---
 
@@ -316,6 +402,14 @@ Księga XIII przedstawia wewnętrzną naukę Kościoła Domowego o szafarzu świ
 **Kan. 711³.** Siedem rezurekcji oraz siedem sposobów miłości Bożej należy przytaczać zgodnie z treścią Księgi XII. Nie wolno łączyć ani zamieniać tych dwóch odrębnych serii. Pierwsza opisuje drogę mistycznego odrodzenia człowieka, druga — siedem działań jednej miłości Bożej. Ich zastosowanie do ciała, rozumu i ducha ma charakter modlitewno-formacyjny, a nie medyczny ani gwarantujący nadzwyczajny skutek.
 
 **Kan. 711⁴.** Po zakończeniu obrzędu wspólnota zapewnia choremu dalszą opiekę, możliwość przyjęcia zaleconego leczenia, odpoczynek, pomoc w codziennych czynnościach i wsparcie duchowe zgodne z jego wolą. Owoców namaszczenia nie mierzy się natychmiastowym ustąpieniem objawów, lecz także umocnieniem, pociechą, odzyskiwaniem nadziei, godności i więzi.
+
+---
+
+## Uzupełnienie formacyjne VI — Namaszczenie i posługa chorym — 12–16–20 lat
+
+Przygotowanie od 12 do 16 lat dotyczy zdrowia, pierwszej pomocy, godności, modlitwy, zgody i granic kompetencji. W wieku 16 lat rozpoczyna się systematyczna posługa pomocnicza pod nadzorem dorosłych. Od ukończenia 18 lat zakres może być stopniowo poszerzany w granicach rzeczywistych kwalifikacji. W wieku 20 lat ocenie podlega biegłość w zadaniach opiekuńczych, współpracy i skierowaniu do właściwego specjalisty. Samo namaszczenie przyjmuje się w razie przesłanek zdrowotnych, nie na podstawie wieku. W katolickim porządku namaszczenie należy do kapłana (kan. 1003 KPK). Rozbudowana wewnętrzna droga odrodzenia z kan. 711 i następnych nie może być traktowana jako kurs uprawniający świeckiego do sakramentalnego namaszczenia ani jako gwarancja efektu medycznego. Modlitwa i troska nie zastępują leczenia, a zgoda osoby chorej pozostaje podstawą pomocy.
+
+**Konkordancja:** Księga XCIII, kan. 93.31–93.36.
 
 ---
 
@@ -391,6 +485,14 @@ Księga XIII przedstawia wewnętrzną naukę Kościoła Domowego o szafarzu świ
 
 **Kan. 726.** Posługa jest służbą, nie panowaniem. Urząd nie daje prawa do naruszania sumienia, prywatności, wolności, majątku, zdrowia ani bezpieczeństwa innych osób.
 
+## Uzupełnienie formacyjne VII — Kapłaństwo — 16–20–24 lata
+
+Okres 16–20 lat łączy posługę chorym z przygotowaniem teologicznym, filozoficznym, katechetycznym, liturgicznym i pastoralnym. W wieku 20 lat przypada projektowy punkt kapłaństwa, zależny od powołania i właściwych przesłanek. W latach 20–24 człowiek praktykuje od początku tylko to, co należy do potwierdzonego zakresu posługi; rozwija umiejętność nauczania, współpracy i troski o wspólnotę. Biegłość pastoralna w wieku 24 lat nie jest potwierdzeniem święceń, sakry biskupiej, jurysdykcji ani nadprzyrodzonego natchnienia. Księga zachowuje własne rozróżnienie kapłaństwa, obrzędów święceń i urzędu jako stanowisko wewnętrzne, nie jako definicję katolicką. Według kan. 1031 § 1 KPK zwyczajny minimalny wiek prezbiteratu wynosi 25 lat, a diakonatu przejściowego 23 lata. Według kan. 1012 szafarzem święceń jest konsekrowany biskup. Przekazywanie wiedzy o powołaniu i formowanie kandydatów nie oznacza udzielania święceń. Możliwość późniejszego małżeństwa w projekcie wymaga odróżnienia od przeszkody święceń w kan. 1087.
+
+**Konkordancja:** Księga XCIII, kan. 93.37–93.42.
+
+---
+
 # TYTUŁ VIII — MAŁŻEŃSTWO: PRZYMIERZE ŻYCIA I MIŁOŚCI
 
 ## Rozdział I — Natura małżeństwa
@@ -449,6 +551,14 @@ Autentycznej interpretacji KPK może dokonać wyłącznie prawodawca kościelny 
 **Kan. 739.** Małżonkowie mają prawo do ochrony życia, zdrowia, godności, prywatności, własności i kontaktów z bliskimi. Żadne religijne uzasadnienie nie usprawiedliwia przemocy fizycznej, seksualnej, psychicznej, ekonomicznej ani duchowej.
 
 **Kan. 740.** Potomstwo nie jest własnością małżonków ani wspólnoty. Dobro dziecka, jego bezpieczeństwo, rozwój, edukacja i prawo do wysłuchania powinny być uwzględniane stosownie do wieku i dojrzałości.
+
+---
+
+## Uzupełnienie formacyjne VIII — Małżeństwo — 20–24–28 lat
+
+Przygotowanie w wieku 20–24 lat obejmuje wolną zgodę, wzajemność, odpowiedzialność, zdrowie prokreacyjne, rodzicielstwo, bezpieczeństwo i gospodarowanie. Wcześniejsze relacje i związki nieformalne są dopuszczone w projekcie przy zachowaniu zgody, prawa, odpowiedzialności oraz granic właściwych wiekowi. Nie uchyla to odmiennej katolickiej oceny współżycia poza małżeństwem. W wieku 24 lat małżeństwo jest ostatnim głównym punktem modelu, jeśli obie osoby wyrażają wolną zgodę i spełniają właściwe warunki. W tradycji łacińskiej przyjęcie i wzajemne udzielenie sakramentu zbiegają się w jednym akcie zgody. Lata 24–28 są praktyką jego owoców, a nie ponownym udzielaniem. W wieku 28 lat małżonkowie mogą wykazywać dojrzałość w dialogu i wspieraniu innych rodzin; nie otrzymują prawa do decydowania za narzeczonych. Małżeństwo nie jest obowiązkową konsekwencją formacji kapłańskiej, a rodzicielstwo i prawa dziecka nie zależą od osiągnięcia punktu modelowego.
+
+**Konkordancja:** Księga XCIII, kan. 93.43–93.48.
 
 ---
 
@@ -531,6 +641,14 @@ Autentycznej interpretacji KPK może dokonać wyłącznie prawodawca kościelny 
 
 ---
 
+## Uzupełnienie formacyjne X — Ocena i rejestry
+
+Roczne przeglądy po przyjęciu daru służą ocenie wiedzy, praktyki, etyki, komunikacji i granic kompetencji: pierwszy rok to praktyka początkująca, drugi — powtarzalność, trzeci — rozwój samodzielności, czwarty — doskonalenie. Biegłość wymaga obserwacji i oceny rzeczywistych zadań, a świadectwo musi rozróżniać wiedzę, praktykę oraz odrębnie potwierdzone uprawnienie. Nie rejestruje się domniemanej miary łaski, wyznań sumienia ani danych osób trzecich. Zasady dostosowania, nadzoru i ochrony uczestników rozwija Księga XCIII.
+
+**Konkordancja:** Księga XCIII, kan. 93.53–93.60.
+
+---
+
 # TYTUŁ XI — DUSZPASTERSTWO SAKRAMENTALNE I ŻYCIE PO SAKRAMENCIE
 
 ## Rozdział I — Sakrament nie kończy drogi
@@ -554,6 +672,14 @@ Autentycznej interpretacji KPK może dokonać wyłącznie prawodawca kościelny 
 **Kan. 767.** Kościół Domowy ma być miejscem, w którym sakramenty prowadzą do czynnej miłości: karmienia głodnych, odwiedzania chorych, przyjmowania gości, ochrony słabych, wychowania dzieci, szacunku dla małżonków i uczciwego gospodarowania dobrami.
 
 **Kan. 768.** Nie wolno wykorzystywać sakramentów do budowania kultu jednostki, wywyższania rodu, tworzenia niepodważalnej władzy ani wykluczania osób, które potrzebują pomocy.
+
+---
+
+## Uzupełnienie formacyjne XI — Formacja po przyjęciu i mentoring
+
+Każdy z czteroletnich punktów jest nowym zadaniem, nie zamknięciem poprzedniej drogi. Dziecko po 4. roku życia rozwija kompetencje chrzcielne i przygotowuje się do bierzmowania. Wiek 8, 12, 16, 20 i 24 lat łączy odpowiednie praktyki z kolejnym przygotowaniem. Po 28. roku życia rozwija się formację permanentną i międzypokoleniową niezależnie od stanu cywilnego. Wspólnota powinna umożliwiać różne drogi powołania, przerwy i późniejsze rozpoczęcie. Mentor nie jest właścicielem sumienia ucznia, a nauczanie nie jest automatycznie szafarstwem. Wartości prawdy, piękna, sprawiedliwości, pokoju i miłości Bożej wymagają, by zakres odpowiedzialności był jawny, dobrowolny i bezpieczny.
+
+**Konkordancja:** Księga XCIII, kan. 93.61–93.72.
 
 ---
 
@@ -602,6 +728,56 @@ Niech sakramenty nie będą dla człowieka ciężarem, lecz darem; nie narzędzi
 3. Księga XIII przyjmuje jako normę wewnętrzną Kościoła Domowego, że kapłan ustanowiony z powołania Bożego i natchnienia Ducha Świętego, przyjęty na podstawie prawa Bożego, jest pełnoprawnym kapłanem tego obrządku; biskup tytularny jest pełnoprawnym biskupem w tym samym porządku.
 4. Norma wewnętrzna Kościoła Domowego może być autentycznie interpretowana przez jego własnego ustawodawcę lub następcę, z zachowaniem wymogu promulgacji. Kan. 16 KPK stanowi tu punkt odniesienia porównawczego, nie zaś źródło kompetencji do interpretowania prawa Kościoła katolickiego.
 5. Uznanie statusu biskupa tytularnego, obrzędów święceń i szafarstwa przez Kościół katolicki lub inny Kościół podlega jego własnemu prawu i właściwej władzy.
-5. Odniesienia do KPK i KKKW w Księdze XI wymagają osobnej kontroli merytorycznej. Samo przytoczenie numeru kanonu nie potwierdza automatycznie wniosku wyprowadzonego w prawie wewnętrznym Kościoła Domowego.
-6. Księga XIII jest wewnętrznym opracowaniem teologiczno-prawnym Kościoła Domowego, a nie oficjalnym dokumentem Magisterium ani prawem kanonicznym Kościoła katolickiego.
-7. Księga XI pozostaje dokumentem ustrojowym i źródłowym w zakresie odrębności obrządku oraz wewnętrznego statusu posług. Szczegółowe prawo sakramentalne znajduje się w Księdze XIII.
+6. Odniesienia do KPK i KKKW w Księdze XI wymagają osobnej kontroli merytorycznej. Samo przytoczenie numeru kanonu nie potwierdza automatycznie wniosku wyprowadzonego w prawie wewnętrznym Kościoła Domowego.
+7. Księga XIII jest wewnętrznym opracowaniem teologiczno-prawnym Kościoła Domowego, a nie oficjalnym dokumentem Magisterium ani prawem kanonicznym Kościoła katolickiego.
+8. Księga XI pozostaje dokumentem ustrojowym i źródłowym w zakresie odrębności obrządku oraz wewnętrznego statusu posług. Szczegółowe prawo sakramentalne znajduje się w Księdze XIII.
+
+9. [Księga XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) rozwija wspólną formację 4 + 4; nie zmienia norm zewnętrznych. Porównanie: [KKK, siedem sakramentów](https://www.vatican.va/content/catechism/en/part_two/section_two.html), [KPK, księga IV](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html).
+
+---
+
+# ANEKS H — KONKORDANCJA OŚMIU KSIĄG: WSPÓLNY SYSTEM FORMACJI 4 + 4
+
+Księgi XIII i XCIII tworzą rdzeń sakramentalno-formacyjny. Sześć pozostałych ksiąg rozwija zastosowania tego rdzenia; nie ustanawiają odrębnych, konkurencyjnych harmonogramów. Każdy aneks harmonizacyjny pozostaje częścią odpowiedniej księgi.
+
+| Księga | Dziedzina | Zadanie praktyczne |
+|---|---|---|
+| [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md) | Liturgia, błogosławieństwa, rytm dnia i trzy harmonogramy według wieku | Uczyć znaków, modlitwy, cnót i bezpiecznej praktyki |
+| [Va](./05a_ksiega_Va_posluga_domowa_i_triarchia.md) | Triarchia, zadania rodzinne, zastępstwo i ochrona potomstwa | Przypisywać odpowiedzialność według wieku i zgody |
+| [IXa](./09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md) | Rozmnażanie dóbr, mentoring i ciągłość wspólnot | Przekazywać wiedzę i owoce, nie domniemywać transferu urzędu |
+| [XI](./11_ksiega_XI_odrebnosci_obrzadku.md) | Odrębności obrządku, tytuły i warunki urzędów | Rozróżniać biegłość, ustanowienie, jurysdykcję i uznanie zewnętrzne |
+| [XII](./12_ksiega_XII_objawienia.md) | Spektrum, siedem stopni i odrębne serie duchowe | Rozeznawać uczynek i nie mierzyć łaski wiekiem |
+| [XCIX](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Cnoty, siedem spektrów i ocena dojrzałości | Oceniać działanie, nie godność lub stan sumienia |
+| [XIII](./13_ksiega_XIII_sakramenty.md) | Natura, przyjęcie, owoce i szafarstwo sakramentów | Rozróżniać przyjęcie, praktykę i właściwego szafarza |
+| [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) | Chronologia, 28 programów rocznych i ocena | Utrwalać biegłość, dostosowywać program do osoby |
+
+## Zasady rozstrzygania rozbieżności
+
+1. W sprawie natury i udzielania sakramentu punktem odniesienia prawa własnego jest XIII; zewnętrzne uznanie rozstrzyga właściwy porządek.
+2. W sprawie wieku i praktyki stosuje się XCIII: chrzest 0→4; bierzmowanie 4→8→12; Eucharystia 8→12→16; posługa chorym 12→16→20; kapłaństwo 16→20→24; małżeństwo 20→24→28; pokuta permanentnie. Chrzest zakłada przygotowanie rodziców przed narodzinami. Namaszczenie przyjmuje się według potrzeby, wiek 16 lat jest punktem posługi pomocniczej. Wiek 20 lat jest punktem projektu kapłaństwa i formacji pastoralnej.
+3. W sprawie urzędu stosuje się XI oraz właściwe wymagania ustanowienia. Granica 35 lat z kan. 502 i możliwość przewidzianej tam dyspensy nie są zastąpione biegłością pastoralną w wieku 24 lat.
+4. W sprawie liturgii domowej i formacji znaków stosuje się IVa; w sprawie rodziny Va; przekazu i majątku IXa. Nie odracza się należnych sakramentów ani nie nadaje uprawnień przez sam harmonogram.
+5. W sprawie katalogów duchowych zachowuje się XII i IVa; wykaz KKK 1831 podaje się porównawczo, jawnie oznaczając źródło. Oceny czynów i kompetencji dokonuje się według XII, XCIX i XCIII; nie ocenia się wartości osoby.
+6. Zmiana podstawowego harmonogramu w przyszłości wymaga równoczesnej kontroli tych ośmiu ksiąg, odsyłaczy i spisu treści. Nie zmienia się historycznych cytatów bez oznaczenia redakcyjnego.
+
+```mermaid
+flowchart TD
+  XIII["XIII: sakramenty i szafarstwo"] --> XCIII["XCIII: model 4 + 4"]
+  XCIII --> IVa["IVa: liturgia i wychowanie"]
+  XCIII --> Va["Va: odpowiedzialność domu"]
+  XCIII --> IXa["IXa: przekazywanie dóbr"]
+  XCIII --> XI["XI: ustrój i posługi"]
+  XCIII --> XII["XII: rozeznanie i spektrum"]
+  XII --> XCIX["XCIX: praktyka cnót i ocena czynu"]
+  XI --> XIII
+  IVa --> XII
+  Va --> IXa
+```
+
+**Uwaga:** schemat jest mapą redakcyjną, nie hierarchią godności osób, źródeł Objawienia ani zewnętrznego prawa kanonicznego.
+
+
+
+## Konkordancja ochrony osoby — Księga 97*
+
+[Księga 97*](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md), kan. 633–639²¹, rozwija dobrowolne wsparcie osób samotnych i chorych, dostęp do właściwej opieki, ochronę intymności i pomoc po przemocy. W ramach formacji 12–16 i posługi pomocniczej 16–20 lat nie powierza się czynności intymnych, medycznych bez kwalifikacji ani sakramentalnych zastrzeżonych właściwemu szafarzowi. Wsparcie duchowe nie zastępuje leczenia i nie obejmuje kontaktów seksualnych. Wiek i biegłość formacyjna nie zmieniają tych ograniczeń. Niezależna recenzja nowej redakcji pozostaje wymagana; poprzednia wersja nie jest podstawą praktyki.

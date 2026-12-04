@@ -239,3 +239,24 @@ Poniższe postanowienia zostały przywrócone z Księgi I. Zachowano ich pierwot
 **Kan. 13.** § 1. Zgodnie z KKKW kan. 373  Celibat duchownych, wybrany ze względu na Królestwo niebieskie i tak stosowny kapłaństwu, wszędzie powinien być tak wysoko ceniony jak nakazuje tradycja Kościoła powszechnego; również powinien być w poważaniu stan duchownych związanych małżeństwem, usankcjonowany przez praktykę Kościoła pierwotnego i Kościołów wschodnich. Za celibat uznaje się wstrzemięźliwość płciową czyli zachowanie umiaru w kontaktach płciowych.
 
 § 2. Zgodnie z KKKW Kan. 387  W tym, co dotyczy stroju duchownego, należy zachować prawo partykularne.
+
+
+---
+
+# Uzupełnienie audytowe — wykładnia formacji i identyfikacja norm
+
+W zastosowaniu kan. 10a–14a należy odróżnić definicję wewnętrzną, podstawę ustanowienia, kompetencję, uprawnienie i uznanie zewnętrzne. Program [Księgi XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) opisuje przygotowanie, przyjęcie, praktykę od przyjęcia i docelową biegłość po czterech latach. Nie zmienia godności człowieka, warunków ważności sakramentów ani kompetencji władzy spoza wspólnoty.
+
+| Materia | Księga odniesienia |
+|---|---|
+| Definicje i zasady wykładni | Ia |
+| Prawa wiernych i wychowanie | IIa |
+| Kompetencje i dyspensy | IIIa, XI |
+| Natura sakramentu i szafarstwo | XIII |
+| Chronologia i ocena formacji | XCIII |
+
+Przywołanie prawa katolickiego, prawa państwowego i prawa własnego w jednej wykładni nie nadaje normie wewnętrznej mocy obowiązującej w innym porządku. W razie kolizji ustala się przedmiot, adresata, źródło, datę, zakres oraz rzeczywistą kompetencję autora normy. W szczególności nie wyprowadza się święceń ani uznania urzędu z ukończenia programu, a dyspensy wewnętrznej nie przedstawia się jako dyspensy katolickiej.
+
+Wiek modelowy 24 lat oznacza dobrowolny punkt małżeństwa, nie obowiązek dla wszystkich. Namaszczenie sakramentalne pozostaje związane z potrzebą zdrowotną. Wcześniejsze związki nieformalne należą do założeń modelu własnego; ich ocena w nauce katolickiej pozostaje odrębna. Żadna droga formacyjna nie zwalnia z odpowiedzialności wobec dziecka ani nie zastępuje jego prawa do bezpieczeństwa.
+
+**Zasada cytowania:** przy zbieżnych numerach używa się pełnej postaci „Księga Ia, kan. 14a” albo „Księga IIa, kan. 14a”. Sam numer 14a nie identyfikuje normy w całym zbiorze. Dotyczy to również numeracji lokalnych i paralelnych redakcji. Nie dokonuje się niejawnej renumeracji. [Księga XIII](./13_ksiega_XIII_sakramenty.md), [Księga IIa](./02a_ksiega_IIa_lud_boży.md).

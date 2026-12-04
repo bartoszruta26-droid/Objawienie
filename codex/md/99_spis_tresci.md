@@ -9,9 +9,13 @@
 | [`02_ksiega_II_lud_bozy.md`](./02_ksiega_II_lud_bozy.md) | Księga II — Lud Boży | kan. 14–48 |
 | [`02a_ksiega_IIa_lud_boży.md`](./02a_ksiega_IIa_lud_boży.md) | Księga IIa — Lud Boży w Kościele Domowym | kan. 14a–54a |
 | [`03_ksiega_III_prawo_koscielne.md`](./03_ksiega_III_prawo_koscielne.md) | Księga III — Prawo Kościelne | kan. 49–143 |
-| [`04_ksiega_IV_prawo_liturgiczne.md`](./04_ksiega_IV_prawo_liturgiczne.md) | Księga IV — Uświęcające Zadanie (liturgia i przedmioty błogosławione) | kan. 144–288 |
+| [`03a_ksiega_IIIa_prawo_koscielne.md`](./03a_ksiega_IIIa_prawo_koscielne.md) | Księga IIIa — redakcja zachowawcza, uzupełnienie o kompetencjach i dyspensach | 49–143 |
+| [`04_ksiega_IV_prawo_liturgiczne.md`](./04_ksiega_IV_prawo_liturgiczne.md) | Księga IV — Uświęcające Zadanie (tekst źródłowy; aktualna formacja zob. IVa/XCIII) | kan. 144–288 |
+| [`04a_ksiega_IVa_liturgia_i_formacja.md`](./04a_ksiega_IVa_liturgia_i_formacja.md) | Księga IVa — liturgia i formacja, redakcja uzgodniona z XCIII | numeracja lokalna; zob. konkordancja IV/IVa |
 | [`05_ksiega_V_prawo_sakramentalne.md`](./05_ksiega_V_prawo_sakramentalne.md) | Księga V — Posługa kapłańska i współudział Małżonki i Potomka | kan. 289–318 |
+| [`05a_ksiega_Va_posluga_domowa_i_triarchia.md`](./05a_ksiega_Va_posluga_domowa_i_triarchia.md) | Księga Va — posługa domowa i Triarchia | 289–318 |
 | [`06_ksiega_VI_subdiecezja_i_patriarchat.md`](./06_ksiega_VI_subdiecezja_i_patriarchat.md) | Księga VI — Subdiecezja domowa i patriarchat | kan. 319–344 |
+| [`06a_ksiega_VIa_subdiecezja_i_patriarchat.md`](./06a_ksiega_VIa_subdiecezja_i_patriarchat.md) | Księga VIa — subdiecezja i Związek Subdiecezjatów | 1–33 (lokalne; dawne VI 319–344) |
 | [`07_ksiega_VII_przyjecie_i_oddalenie.md`](./07_ksiega_VII_przyjecie_i_oddalenie.md) | Księga VII — Przyjęcie biskupa i oddalenie | kan. 345–379 |
 | [`07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md`](./07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md) | Księga VIIa — Przyjęcie, oddalenie i ochrona dziedzictwa subdiecezji domowej (uporządkowana redakcja Księgi VII) | kan. 345–379 |
 | [`08_ksiega_VIII_przekazanie_hierarchi.md`](./08_ksiega_VIII_przekazanie_hierarchi.md) | Księga VIII — Przekazanie patriarchatu i przepisy końcowe | kan. 380–433 |
@@ -21,12 +25,15 @@
 | [`10_ksiega_X_nieruchomosci.md`](./10_ksiega_X_nieruchomosci.md) | Księga X — Nieruchomości Kościoła Domowego i subdiecezji | kan. 463–491 |
 | [`10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md`](./10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md) | Księga Xa — Nieruchomości Kościoła Domowego i subdiecezji (uporządkowana redakcja Księgi X) | kan. 463–491 |
 | [`11_ksiega_XI_odrebnosci_obrzadku.md`](./11_ksiega_XI_odrebnosci_obrzadku.md) | Księga XI — Odrębności obrządku domowego od obrządku łacińskiego | kan. 492–517 oraz kan. 513¹ |
-| [`13_ksiega_XIII_sakramenty.md`](./13_ksiega_XIII_sakramenty.md) | Księga XIII — Sakramenty Święte: natura, siedem sakramentów, celebracja, szafarze, przygotowanie i życie sakramentalne | kan. 640–773 |
 | [`12_ksiega_XII_objawienia.md`](./12_ksiega_XII_objawienia.md) | Księga XII — Księga Objawień, nadrzędna synteza spektrum prawdy, piękna, sprawiedliwości i miłości; zawiera wzajemne odesłanie do Księgi XCIX: Tytuły I–XIX; zniesienie grzechu, spektrum prawdy, piękna i sprawiedliwości w miłości Bożej, siedem stopni jednego aktu oraz odrębne serie duchowe | kan. 518–549²⁴ oraz kanony uzupełniające wskazane w strukturze szczegółowej |
+| [`13_ksiega_XIII_sakramenty.md`](./13_ksiega_XIII_sakramenty.md) | Księga XIII — Sakramenty Święte: natura, siedem sakramentów, celebracja, szafarze, przygotowanie i życie sakramentalne; wspólna wykładnia 4 + 4 z Księgą XCIII | kan. 640–773 |
+| [`14_ksiega_XIV_rytual_blogoslawienstw_domowych.md`](./14_ksiega_XIV_rytual_blogoslawienstw_domowych.md) | Księga XIV — rytuał błogosławieństw domowych | 1–75 (lokalne) |
 | [`audyt_zgodnosci_ksiegi_IV_i_XII.md`](./audyt_zgodnosci_ksiegi_IV_i_XII.md) | Audyt zgodności Księgi IV i XII — cnoty, Dary, charyzmaty i przedmioty błogosławione | dokument kontrolny i zalecenia redakcyjne; bez odrębnej numeracji kanonów |
 | [`ksiega-XII.md`](./ksiega-XII.md) | Aneks pomocniczy do Księgi XII — uporządkowane Septenarium | indeks dydaktyczny siedmiu stopni i odrębnych serii duchowych; bez odrębnej numeracji kanonów |
+| [`93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md`](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) | Księga XCIII (93) — Przyjmowanie, praktykowanie i rozdysponowywanie sakramentów świętych; model 4 + 4, 28 programów rocznych, konkordancja z XIII | kan. 93.1–93.72 (projekt) |
 | [`94_ksiega_XCIV_ochrona_zycia_prenatalnego.md`](./94_ksiega_XCIV_ochrona_zycia_prenatalnego.md) | Księga 94 — Ochrona życia prenatalnego, przedwczesne zakończenie ciąży i miłosierdzie wobec matki oraz dziecka | kan. 1–34 |
-| [`95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md`](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md) | Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia | kan. 549²⁵–549⁷⁹ |\n| [`96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md`](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md) | Księga 96 — Zniesienie grzechu, sprawiedliwość naprawcza i ratunkowe użycie cudzego dobra | kan. 550–599; kan. 599¹–599⁷ |
+| [`95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md`](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md) | Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia | kan. 549²⁵–549⁷⁹ |
+| [`96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md`](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md) | Księga 96 — Zniesienie grzechu, sprawiedliwość naprawcza i ratunkowe użycie cudzego dobra | kan. 550–599; kan. 599¹–599⁷ |
 | [`97_ksiega_97x_samotna_matka_przekazanie_rodu.md`](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md) | Księga 97* — Księga o samotnej matce, która przekazuje swój ród; obejmuje także późniejsze Tytuły XIII A, XIII B i XIII C | kan. 600–639 oraz kan. 639¹–639²¹ |
 | [`98_tradycja_bizantyjsko_slowianska.md`](./98_tradycja_bizantyjsko_slowianska.md) | Studium komplementarne — Tradycja bizantyjsko-słowiańska i staro-cerkiewno-słowiański (obrządek, język, źródła; rekonstrukcja najstarszych podań słowiańskich) | studium historyczno-teologiczne (bez numeracji kanonów) |
 | [`99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md`](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Księga 99 — Rozeznawanie spektrum cnót i siedmiu wad; praktyczny komentarz do Księgi XII; cnoty kardynalne i teologalne, cnoty pokrewne, siedem wad, siedem dóbr mylonych z wadami, pełne macierze relacji i reguły poprawnej klasyfikacji | kan. 780–978 |
@@ -369,43 +376,39 @@
 - **Tytuł X: Obowiązki wspólnoty i ochrona prawna** — kan. 625–627
 - **Tytuł XI: Liturgia, formuły i rok Księgi** — kan. 628–630
 - **Tytuł XII: Przepisy końcowe i interpretacyjne** — kan. 631–632
-- **Tytuł XIII: Kobieta długotrwale samotna i chora** — kan. 633–639
-  - Rozdział I: Stan osoby długotrwale samotnej i chorej oraz racje jej potrzeby — kan. 633.
-  - Rozdział II: Partner tymczasowy — instytucja i granice — kan. 634.
-  - Rozdział III: Liturgia siedmiu dotknięć i modusy miłości — kan. 635.
-  - Rozdział IV: Rozeznanie braku pożądania — kan. 636.
-  - Rozdział V: Wzajemne błogosławieństwo — kan. 637.
-  - Rozdział VI: Namaszczenie chorej — kan. 638.
-  - Rozdział VII: Rozeznanie, dokument i ochrona — kan. 639.
-- **Tytuł XIII A: Kobieta chora uroginekologicznie i seksuologicznie — redakcja o namaszczeniu i ochronie osoby** — kan. 639¹–639⁷
-  - Rozdział I: Stan chorobowy i potrzeba opieki — kan. 639¹.
-  - Rozdział II: Szafarz tymczasowy — instytucja i warunki — kan. 639².
-  - Rozdział III: Obrzęd i siedem modusów miłości — kan. 639³.
-  - Rozdział IV: Ochrona przed pożądaniem i nadużyciem — kan. 639⁴.
-  - Rozdział V: Wzajemne błogosławieństwo — kan. 639⁵.
-  - Rozdział VI: Rozeznanie, dokument, ochrona i sankcje — kan. 639⁶.
-  - Rozdział VII: Przepisy końcowe Tytułu XIII A — kan. 639⁷.
-- **Tytuł XIII B: Kobieta, która nie znała umiaru — redakcja o resurekcji i granicach posługi** — kan. 639⁸–639¹⁴
-  - Rozdział I: Stan kobiety i racje potrzeby rozeznania — kan. 639⁸.
-  - Rozdział II: Partner tymczasowy — instytucja i warunki — kan. 639⁹.
-  - Rozdział III: Miara i granice opisywanej posługi — kan. 639¹⁰.
-  - Rozdział IV: Obrzęd resurekcji — kan. 639¹¹.
-  - Rozdział V: Tablica siedmiu modusów miłości — kan. 639¹².
-  - Rozdział VI: Rozeznanie i ochrona osoby — kan. 639¹³.
-  - Rozdział VII: Wymiana błogosławieństw i przepisy końcowe — kan. 639¹⁴.
-- **Tytuł XIII C: Kobieta doświadczająca gwałtu i dziecko poczęte w wyniku przemocy — redakcja o ochronie matki i dziecka** — kan. 639¹⁵–639²¹
-  - Rozdział I: Opis stanu i ochrona osoby — kan. 639¹⁵.
-  - Rozdział II: Potrzeba opieki i namaszczenia — kan. 639¹⁶.
-  - Rozdział III: Obrzęd opieki i namaszczenia — kan. 639¹⁷.
-  - Rozdział IV: Godność matki i dziecka — kan. 639¹⁸.
-  - Rozdział V: Ochrona przed nadużyciem i uprzedmiotowieniem — kan. 639¹⁹.
-  - Rozdział VI: Siedem modusów miłości w opiece nad matką i dzieckiem — kan. 639²⁰.
-  - Rozdział VII: Przepisy końcowe Tytułu XIII C — kan. 639²¹.
-- **Appendix I:** tekst dosłowny Objawienia dalszego.
-- **Appendix II:** tekst dosłowny Objawienia trzeciego o kobiecie długotrwale samotnej i chorej.
-- **Appendix III:** tekst dosłowny Objawienia czwartego dotyczącego choroby uroginekologicznej.
-- **Appendix IV:** tekst dosłowny Objawienia piątego dotyczącego kobiety, która nie znała umiaru.
-- **Appendix V:** tekst dosłowny Objawienia szóstego dotyczącego kobiety doświadczającej gwałtu i dziecka poczętego w wyniku przemocy.
+- **Tytuł XIII: TOWARZYSZENIE OSOBIE SAMOTNEJ I CHOREJ**
+  - 1. Godność i potrzeby — kan. 633.
+  - 2. Osoba wspierająca — kan. 634.
+  - 3. Modlitwa i opieka — kan. 635.
+  - 4. Granice i zgoda — kan. 636.
+  - 5. Plan wsparcia — kan. 637.
+  - 6. Siedem sposobów miłości — kan. 638.
+  - 7. Przegląd i odpowiedzialność — kan. 639.
+- **Tytuł XIII A: ZDROWIE UROGINEKOLOGICZNE I SEKSUALNE**
+  - 1. Zdrowie i godność — kan. 639¹.
+  - 2. Rozdzielenie ról — kan. 639².
+  - 3. Pomoc w uzyskaniu świadczeń — kan. 639³.
+  - 4. Zgoda i prywatność — kan. 639⁴.
+  - 5. Zakaz obrzędowego leczenia intymnego — kan. 639⁵.
+  - 6. Dokumentacja i bezpieczeństwo — kan. 639⁶.
+  - 7. Ocena i skierowanie — kan. 639⁷.
+- **Tytuł XIII B: WOLNOŚĆ, RELACJE I ODPOWIEDZIALNOŚĆ**
+  - 1. Rozmowa bez piętnowania — kan. 639⁸.
+  - 2. Rozdzielenie wsparcia od relacji — kan. 639⁹.
+  - 3. Autonomia i odpowiedzialność — kan. 639¹⁰.
+  - 4. Formacja do relacji — kan. 639¹¹.
+  - 5. Cnoty i miłość — kan. 639¹².
+  - 6. Wsparcie specjalistyczne — kan. 639¹³.
+  - 7. Ochrona przed nadużyciem — kan. 639¹⁴.
+- **Tytuł XIII C: WSPARCIE OSÓB PO PRZEMOCY SEKSUALNEJ**
+  - 1. Godność i brak winy za doznaną przemoc — kan. 639¹⁵.
+  - 2. Pierwszeństwo bezpieczeństwa — kan. 639¹⁶.
+  - 3. Dostęp do opieki — kan. 639¹⁷.
+  - 4. Dobrowolne wsparcie duchowe — kan. 639¹⁸.
+  - 5. Ochrona prywatności — kan. 639¹⁹.
+  - 6. Długofalowa pomoc — kan. 639²⁰.
+  - 7. Wykładnia i warunki stosowania — kan. 639²¹.
+- Źródła i granice redakcji ochronnej. Poprzednie rozdziały i dodatki zachowano w historii Git; nie są aktualnym programem praktyki.
 
 ## Studium komplementarne — Tradycja bizantyjsko-słowiańska i staro-cerkiewno-słowiański
 *(plik: `98_tradycja_bizantyjsko_slowianska.md`; dokument historyczno-teologiczny, nie normatywny)*
@@ -448,3 +451,50 @@
   - Rozdział 29. Kalendarz rodowy — Koło Roku w praktyce
   - Rozdział 30. Błogosławieństwa, pokropienie wodą święconą, kadzenie
 - **Część VIII. Teksty źródłowe w przekładzie** (A–E) + Posłowie + Bibliografia
+
+
+## KSIĘGA XCIII — Formacja sakramentalna i szafarska człowieka
+
+[Pełny tekst Księgi XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) — projekt komplementarny do Ksiąg IVa, Va, IXa i XIII.
+
+- Tytuł I–II: fundament i model cykli (93.1–93.12).
+- Tytuł III–VIII: chrzest, bierzmowanie, Eucharystia, posługa chorym, kapłaństwo i małżeństwo (93.13–93.48).
+- Tytuł IX: pokuta i pojednanie (93.49–93.52).
+- Tytuł X–XII: metodyka, ochrona osoby, zgodność porządków (93.53–93.72).
+- Aneksy A–E: macierze, przypadki, dokumentacja, pytania i źródła.
+- Aneks F: 28 rocznych programów formacji od narodzin do 28 lat.
+- Aneks G: wspólna wykładnia XIII i XCIII, macierz zgodności, pięć wymiarów jakości i procedura posługi.
+- Aneks H: konkordancja ośmiu ksiąg, wspólny model formacji i reguły rozstrzygania rozbieżności.
+- [Księga XIII — Sakramenty Święte](./13_ksiega_XIII_sakramenty.md): dziewięć uzupełnień formacyjnych i wspólna macierz 4 + 4.
+
+
+## Harmonizacja ośmiu ksiąg — model formacji 4 + 4
+
+Rdzeń: [XIII](./13_ksiega_XIII_sakramenty.md) i [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md). Aneksy harmonizacyjne:
+
+| Księga | Zakres |
+|---|---|
+| [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md) | Liturgia, błogosławieństwa, rytm dnia i trzy harmonogramy według wieku |
+| [Va](./05a_ksiega_Va_posluga_domowa_i_triarchia.md) | Triarchia, zadania rodzinne, zastępstwo i ochrona potomstwa |
+| [IXa](./09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md) | Rozmnażanie dóbr, mentoring i ciągłość wspólnot |
+| [XI](./11_ksiega_XI_odrebnosci_obrzadku.md) | Odrębności obrządku, tytuły i warunki urzędów |
+| [XII](./12_ksiega_XII_objawienia.md) | Spektrum, siedem stopni i odrębne serie duchowe |
+| [XCIX](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Cnoty, siedem spektrów i ocena dojrzałości |
+
+Księgi należy czytać łącznie, z rozróżnieniem wewnętrznego programu, rzeczywistych kompetencji, uprawnień i zewnętrznego uznania. Wiek 18 lat i odrębna granica 35 lat z XI kan. 502 nie są progami biegłości sakramentalnej.
+
+
+## Audyt przekrojowy Kodeksu — 4 grudnia 2026
+
+[Raport audytu](./audyt_przekrojowy_kodeksu_4plus4_20261204.md) obejmuje wszystkie 38 plików stanu bazowego. Dalsza harmonizacja: Ia, IIa, IIIa, VIa, VIIa, VIIIa oraz XIV. Numery lokalne, paralelne i historyczne przytacza się zawsze z nazwą księgi. Zakresy 14a–18a w Ia/IIa, numeracja IVa, VIa i XIV oraz lokalne kanony XCIV wymagają rozróżnienia w cytowaniu; nie wykonano globalnej renumeracji. Księga 97*, tytuły XIII–XIII C, została zastąpiona redakcją ochronną; zachowano identyfikatory kanonów i historię zmian. Niezależna recenzja pozostaje otwartą bramką P0.
+
+[Indeks maszynowy kanonów (JSON)](./audyt_indeks_kanonow_20261204.json) — migawka 38 plików bazowych, 1959 wystąpień i 453 identyfikatory wieloplikowe. Numery wierszy odnoszą się do SHA podanego w pliku.
+
+## Aktualizacja audytu — drugi przebieg korekt, 4 grudnia 2026
+
+- [Standard identyfikacji kanonów](./standard_identyfikacji_kanonow.md): identyfikatory złożone, przykłady, reguły cytowania.
+- [Rejestr norm (JSON)](./rejestr_norm_20261204.json): 31 numerowanych tekstów, w tym preambuła; 1959 złożonych kluczy, bez duplikatów w skanie. SHA migawki zapisano w pliku.
+- [Konkordancja zbiorcza](./konkordancja_zbiorcza_20261204.md): katalog źródeł, redakcje równoległe, powiązania tematyczne i zasady wydania.
+- [Raport audytu](./audyt_przekrojowy_kodeksu_4plus4_20261204.md), sekcja J: aktualne statusy AUD-02–04, AUD-11, AUD-16, AUD-20–22.
+
+[Starsza księga zbiorcza](../ksiega_zbiorcza.md) ma metrykę scalenia 16.10.2026 i nie jest aktualną migawką. Redakcję ochronną 97*, kan. 633–639²¹, należy traktować jako projekt oczekujący niezależnej recenzji. Nie należy stosować dawnych instrukcji jako programu praktyki. Nie wykonano globalnej renumeracji.

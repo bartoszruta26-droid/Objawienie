@@ -351,3 +351,23 @@ Niech potrzebujący otrzyma pomoc, właściciel prawdę i ochronę, sprawca moż
 5. Tekst nie ustanawia zachęty do zabierania cudzych rzeczy. Ustanawia obowiązek poszukiwania pomocy, minimalizacji szkody, prawdziwego rozliczenia i restytucji.
 
 *Finis Libri Nonagesimi Sexti.*
+
+
+---
+
+## Uzupełnienie audytowe — ratunek, własność i naprawa
+
+Kan. 560–599² opisują zasady moralnego rozeznania konieczności. Nie ustanawiają uprawnienia do dysponowania cudzym majątkiem na podstawie wewnętrznej decyzji duchowej. Ocenę prawną należy oddzielić od moralnej i od rozliczenia rzeczywistej szkody.
+
+| Płaszczyzna | Właściwe rozstrzygnięcie |
+|---|---|
+| Bezpieczeństwo | Wezwanie pomocy i działania odpowiednie do sytuacji |
+| Zgoda | Nie domniemywać zgody właściciela z milczenia lub zależności |
+| Konieczność | Indywidualna ocena rzeczywistych przesłanek |
+| Własność | Ustalenie tytułu, szkody i praw stron |
+| Restytucja | Dobrowolne, zgodne z prawem rozliczenie; brak wymuszania przebaczenia |
+| Odpowiedzialność | Rozpoznanie przez kompetentne organy, gdy wymagane |
+
+Użycie rzeczy bez uprzedniej zgody nie staje się automatycznie pożyczką; nie można retroaktywnie tworzyć fikcyjnej umowy. Zasada nieoprocentowanej pomocy jest propozycją dobrowolnej solidarności, nie jednostronnym zniesieniem obowiązujących zobowiązań. Art. 26 Kodeksu karnego i art. 142 Kodeksu cywilnego dotyczą odrębnych porządków odpowiedzialności, które wymagają analizy aktualnego tekstu i konkretnej sytuacji. Nie należy utożsamiać braku winy moralnej z brakiem odpowiedzialności cywilnej albo z wyłączeniem roszczenia.
+
+W programie 4 + 4 uczy się rozpoznawania potrzeb, bezpiecznego wezwania pomocy, zgody i uczciwego rozliczenia; nie wykorzystuje się ćwiczeń formacyjnych do realnego zabierania cudzego mienia. Biegłość duchowa nie daje uprawnienia do reprezentowania właściciela ani działania za osoby trzecie. Zob. [Kodeks karny, Dz.U. 2026 poz. 1342](https://eli.gov.pl/eli/DU/2026/1342), [Kodeks cywilny, Dz.U. 2026 poz. 795](https://eli.gov.pl/eli/DU/2026/795), [XCV](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md), [Xa](./10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md).
