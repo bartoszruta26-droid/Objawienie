@@ -603,3 +603,10 @@ Niech każdy błogosławiony znak prowadzi do konkretnego dobra: do chleba podzi
 4. Rozróżnienie sakramentów, sakramentaliów i błogosławieństw oraz zabezpieczenia dotyczące chorych przyjęto z Księgi XIII, w szczególności kan. 645, 700–711⁴ i 747–750.
 5. Teksty modlitw w niniejszej Księdze są nowymi formularzami wewnętrznymi. Wskazania czytań biblijnych podają miejsca w Piśmie Świętym, nie zastępują tekstu konkretnego przekładu.
 6. Księga XIV nie jest oficjalnym rytuałem Kościoła katolickiego i nie może być przedstawiana jako taki.
+
+
+---
+
+## Uzupełnienie audytowe — symbolika siedmiu poziomów a chronologia 4 + 4
+
+Macierz kan. 72 zachowuje siedem symbolicznych odniesień sakramentalnych, w tym pokutę w czwartym wierszu. Nie jest kolejnością wieku przyjmowania sakramentów. Według [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) chrzest 0→4, bierzmowanie 4→8→12, Eucharystia 8→12→16, posługa chorym 12→16→20, kapłaństwo 16→20→24 i małżeństwo 20→24→28 tworzą chronologię formacyjną; pokuta to droga równoległa. Namaszczenie przyjmuje się według potrzeby, a wiek 16 lat jest progiem dozwolonej pomocy. W wieku 20 lat chodzi o wewnętrzny punkt modelowy posługi pastoralnej; nie znosi się odrębnych wymagań święceń ani urzędu. Rytuał błogosławieństw nie ustanawia szafarzy sakramentów, nie daje uprawnień medycznych i nie zastępuje leczenia. Uczestnictwo małoletnich wymaga bezpiecznej, dobrowolnej formy i odpowiedzialności dorosłych. Własne katalogi Darów, cnót i charyzmatów pozostają odrębne od katolickich wykazów porównawczych. Numery XIV 1–75 są lokalne: należy wskazywać księgę przy każdym odsyłaczu. Zob. [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md), [XIII](./13_ksiega_XIII_sakramenty.md).

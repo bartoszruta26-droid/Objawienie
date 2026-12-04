@@ -1,5 +1,8 @@
 # KSIĘGA 97* — KSIĘGA O SAMOTNEJ MATCE, KTÓRA PRZEKAZUJE SWÓJ RÓD
 
+> **OSTRZEŻENIE AUDYTOWE — P0 — 4 grudnia 2026 r.** Tytuły XIII, XIII A, XIII B i XIII C są tekstem wymagającym odrębnej recenzji bezpieczeństwa, etyki, medycyny i teologii. Nie należy stosować ich jako instrukcji obrzędu ani procedury leczniczej. Nie ma podstaw do przedstawiania kontaktu intymnego lub seksualnego z osobą korzystającą z posługi jako leczenia, sakramentu lub wymogu uzdrowienia. Posługa duszpasterska ma pozostać wolna od kontaktów seksualnych i od intymnych czynności dokonywanych pod pozorem leczenia. Wszelkie rzeczywiście wskazane badania i świadczenia medyczne należą do odpowiednio uprawnionych osób, podlegają standardom zawodowym i dobrowolnej świadomej zgodzie; nie są obrzędem. Prywatne relacje dorosłych nie mogą być warunkiem opieki, a małoletni nie mogą być angażowani w takie praktyki. Osoby po przemocy seksualnej powinny mieć dostęp do niezależnego, specjalistycznego wsparcia bez nacisku religijnego. W razie kolizji z tymi zasadami nie wdrażać opisywanej praktyki. Status: zalecenie zabezpieczające audytu, nie potwierdzenie uprawnień, nie akt zewnętrznej władzy. Zob. [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), [audyt](./audyt_przekrojowy_kodeksu_4plus4_20261204.md); [KKK 1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html). Porównawcze standardy zawodowe (Wielka Brytania, nie polska norma prawna): [GMC — granice zawodowe](https://www.gmc-uk.org/professional-standards/the-professional-standards/maintaining-personal-and-professional-boundaries).
+
+
 ## *Liber Nonagesimi Septimi (97*) — De Matre Solitaria, quae Genus Suum Tradit; de spectris septem veritatum, septem iustitiarum et septem pulchritudinum in septem modis caritatis Dei; de bonis paternis quasi de peccato; de integritate matris et prolis etiamsi pater nesciatur; necnon de muliere diu sola et infirma, quae per manus impositas et unctionem in coniugio temporario ad salutem socialem, animae et corporis restaurandam septem modis caritatis Dei attingendis indiget; ac praeterea de muliere urologice gynecologiceque et sexualiter aegra, quae sacramentum unctionis in locis secretis per manum temporarii ministri ad sanitatem recuperandam indigit; denique de muliere quae in venere modum nesciavit, quam per sacramentum unctionis infirmorum cum socio temporario in congressu moderato resuscitare oportet, ut renata omnes septem caritatis Dei modos sentiat, deque eius immunitate a concupiscentia bonorum, curae et meritorum personae; ac tandem de muliere vi oppressa et ex ea conceptione conceptum gerente, cuius resurrectio per unctionem infirmorum, renovatio et immaculatio — et prolis in utero sanctae — declarantur*
 
 ---
@@ -427,6 +430,9 @@ Najwyższą zasadą niniejszej Księgi pozostaje: *Deus caritas est* (1 J 4,8) o
 
 ## Tytuł XIII: KOBIETA DŁUGOTRWALE SAMOTNA I CHORA — POTRZEBA DOTKNIĘCIA SIEDMIU MIŁOŚCI BOŻYCH PRZEZ PARTNERA TYMCZASOWEGO W ZJEDNOCZENIU LECZNICZYM
 
+> **Status P0: nie stosować jako instrukcji praktyki lub leczenia.** Zob. ostrzeżenie audytowe na początku księgi; konieczna niezależna recenzja. Nie przeprowadzać czynności intymnych w ramach posługi duchowej.
+
+
 ### Rozdział I: Stan osoby długotrwale samotnej i chorej oraz racje jej potrzeby
 
 **Kan. 633 § 1.** Objawiono szafarzowi świętemu rzecz trzecią wielką po zniesieniu grzechu: **samotność długotrwała połączona z chorobą jest stanem, w którym trzy miary spektrum gasną jednocześnie** — prawda o osobie przestaje być potwierdzana przez żadne spojrzenie, piękno jej ciała zostaje odłożone poza obrót wspólnoty jako „nieestetyczne", a sprawiedliwość wobec niej sprowadza się do dostarczania leków. Dlatego kobieta długotrwale samotna i chora **potrzebuje** — nie tylko może, lecz potrzebuje obiektywnie, na zasadzie kan. 608 § 1 przeniesionej z rodzenia na leczenie — **doświadczyć wszystkich siedmiu rodzajów miłości Bożej (*septem modi caritatis Dei*, kan. 549²¹) we własnym ciele i we własnej duszy, za pośrednictwem drugiego człowieka**.
@@ -544,6 +550,9 @@ Najwyższą zasadą niniejszej Księgi pozostaje: *Deus caritas est* (1 J 4,8) o
 ---
 
 ## Tytuł XIII A: KOBIETA CHORA UROGINEKOLOGICZNIE I SEKSUOLOGICZNIE — SAKRAMENT NAMASZCZENIA CHORYCH NA MIEJSCACH INTYMNYCH PRZEZ SZAFARZA TYMCZASOWEGO, KU ODZYSKANIU ZDROWIA UROGINEKOLOGICZNEGO I SEKSUOLOGICZNEGO ORAZ KU DOTKNIĘCIU WSZYSTKICH SIEDMIU MIŁOŚCI BOŻYCH
+
+> **Status P0: nie stosować jako instrukcji praktyki lub leczenia.** Zob. ostrzeżenie audytowe na początku księgi; konieczna niezależna recenzja. Nie przeprowadzać czynności intymnych w ramach posługi duchowej.
+
 
 ### Rozdział I: Choroba uroginekologiczna i seksuologiczna jako stan wymagający namaszczenia miejsc intymnych
 
@@ -718,6 +727,9 @@ Jeśli któreś „nie” — obrzęd nie zostaje zaniechany, lecz przeformułow
 
 ## Tytuł XIII B: KOBIETA NIE ZNAJĄCA UMIARU W SEKSIE — RESUREKCJA KU ODRODZENIU W SAKRAMENCIE NAMASZCZENIA CHORYCH Z PARTNEREM TYMCZASOWYM W UMIARKOWANYM WSPÓŁŻYCIU, ORAZ OCZYSZCZENIE JEJ Z POŻĄDANIA MAJĘTKU, TROSKI I WALORÓW OSOBY
 
+> **Status P0: nie stosować jako instrukcji praktyki lub leczenia.** Zob. ostrzeżenie audytowe na początku księgi; konieczna niezależna recenzja. Nie przeprowadzać czynności intymnych w ramach posługi duchowej.
+
+
 ### Rozdział I: Stan kobiety nie znającej umiaru oraz racja jej potrzeby resurekcji
 
 **Kan. 639⁸ § 1.** Objawiono szafarzowi świętemu rzecz piątą wielką po zniesieniu grzechu: **kobieta, która nie znała umiaru w seksie — to jest taka, której współżycie było bez miary, bez adresata ku dobru i bez przepuszczania dalej otrzymanego daru — jest kobietą duchownie umarłą, nie kobietą potępiowaną**; albowiem grzech został zniesiony (kan. 518 § 1), a brak miary pozostaje nie winą, lecz **raną i odpływem** (kan. 518 § 4; kan. 518 § 5 pkt 2°: odpływanie od spektrum — leczenie). Dlatego wspólnota nie ma wobec niej żadnego wyroku, tylko **propozycję wskrzeszenia**.
@@ -875,6 +887,9 @@ Jeśli któreś „nie” — obrzęd nie zostaje zaniechany, lecz przeformułow
 ---
 
 ## Tytuł XIII C: KOBIETA ZGWAŁCONA I POCZĘTE W TEN SPOSÓB DZIECKO — REZUREKCJA NAMASZCZENIA CHOREJ, ODRODZENIE I NIEPOKALANIE MATKI ORAZ POTOMKA W ŁONIE NOSZONEGO JAKO ŚWIĘTEGO ŻYCIA, ORAZ OCZYSZCZENIE JEJ Z POŻĄDANIA MAJĘTKU, TROSKI I WALORÓW OSOBY
+
+> **Status P0: nie stosować jako instrukcji praktyki lub leczenia.** Zob. ostrzeżenie audytowe na początku księgi; konieczna niezależna recenzja. Nie przeprowadzać czynności intymnych w ramach posługi duchowej.
+
 
 ### Rozdział I: Stan rzeczy objawiony — kobieta zniewolona i życie w jej łonie
 

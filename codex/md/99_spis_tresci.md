@@ -9,9 +9,13 @@
 | [`02_ksiega_II_lud_bozy.md`](./02_ksiega_II_lud_bozy.md) | Księga II — Lud Boży | kan. 14–48 |
 | [`02a_ksiega_IIa_lud_boży.md`](./02a_ksiega_IIa_lud_boży.md) | Księga IIa — Lud Boży w Kościele Domowym | kan. 14a–54a |
 | [`03_ksiega_III_prawo_koscielne.md`](./03_ksiega_III_prawo_koscielne.md) | Księga III — Prawo Kościelne | kan. 49–143 |
-| [`04_ksiega_IV_prawo_liturgiczne.md`](./04_ksiega_IV_prawo_liturgiczne.md) | Księga IV — Uświęcające Zadanie (liturgia i przedmioty błogosławione) | kan. 144–288 |
+| [`03a_ksiega_IIIa_prawo_koscielne.md`](./03a_ksiega_IIIa_prawo_koscielne.md) | Księga IIIa — redakcja zachowawcza, uzupełnienie o kompetencjach i dyspensach | 49–143 |
+| [`04_ksiega_IV_prawo_liturgiczne.md`](./04_ksiega_IV_prawo_liturgiczne.md) | Księga IV — Uświęcające Zadanie (tekst źródłowy; aktualna formacja zob. IVa/XCIII) | kan. 144–288 |
+| [`04a_ksiega_IVa_liturgia_i_formacja.md`](./04a_ksiega_IVa_liturgia_i_formacja.md) | Księga IVa — liturgia i formacja, redakcja uzgodniona z XCIII | numeracja lokalna; zob. konkordancja IV/IVa |
 | [`05_ksiega_V_prawo_sakramentalne.md`](./05_ksiega_V_prawo_sakramentalne.md) | Księga V — Posługa kapłańska i współudział Małżonki i Potomka | kan. 289–318 |
+| [`05a_ksiega_Va_posluga_domowa_i_triarchia.md`](./05a_ksiega_Va_posluga_domowa_i_triarchia.md) | Księga Va — posługa domowa i Triarchia | 289–318 |
 | [`06_ksiega_VI_subdiecezja_i_patriarchat.md`](./06_ksiega_VI_subdiecezja_i_patriarchat.md) | Księga VI — Subdiecezja domowa i patriarchat | kan. 319–344 |
+| [`06a_ksiega_VIa_subdiecezja_i_patriarchat.md`](./06a_ksiega_VIa_subdiecezja_i_patriarchat.md) | Księga VIa — subdiecezja i Związek Subdiecezjatów | 1–33 (lokalne; dawne VI 319–344) |
 | [`07_ksiega_VII_przyjecie_i_oddalenie.md`](./07_ksiega_VII_przyjecie_i_oddalenie.md) | Księga VII — Przyjęcie biskupa i oddalenie | kan. 345–379 |
 | [`07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md`](./07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md) | Księga VIIa — Przyjęcie, oddalenie i ochrona dziedzictwa subdiecezji domowej (uporządkowana redakcja Księgi VII) | kan. 345–379 |
 | [`08_ksiega_VIII_przekazanie_hierarchi.md`](./08_ksiega_VIII_przekazanie_hierarchi.md) | Księga VIII — Przekazanie patriarchatu i przepisy końcowe | kan. 380–433 |
@@ -22,12 +26,14 @@
 | [`10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md`](./10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md) | Księga Xa — Nieruchomości Kościoła Domowego i subdiecezji (uporządkowana redakcja Księgi X) | kan. 463–491 |
 | [`11_ksiega_XI_odrebnosci_obrzadku.md`](./11_ksiega_XI_odrebnosci_obrzadku.md) | Księga XI — Odrębności obrządku domowego od obrządku łacińskiego | kan. 492–517 oraz kan. 513¹ |
 | [`13_ksiega_XIII_sakramenty.md`](./13_ksiega_XIII_sakramenty.md) | Księga XIII — Sakramenty Święte: natura, siedem sakramentów, celebracja, szafarze, przygotowanie i życie sakramentalne; wspólna wykładnia 4 + 4 z Księgą XCIII | kan. 640–773 |
+| [`14_ksiega_XIV_rytual_blogoslawienstw_domowych.md`](./14_ksiega_XIV_rytual_blogoslawienstw_domowych.md) | Księga XIV — rytuał błogosławieństw domowych | 1–75 (lokalne) |
 | [`12_ksiega_XII_objawienia.md`](./12_ksiega_XII_objawienia.md) | Księga XII — Księga Objawień, nadrzędna synteza spektrum prawdy, piękna, sprawiedliwości i miłości; zawiera wzajemne odesłanie do Księgi XCIX: Tytuły I–XIX; zniesienie grzechu, spektrum prawdy, piękna i sprawiedliwości w miłości Bożej, siedem stopni jednego aktu oraz odrębne serie duchowe | kan. 518–549²⁴ oraz kanony uzupełniające wskazane w strukturze szczegółowej |
 | [`audyt_zgodnosci_ksiegi_IV_i_XII.md`](./audyt_zgodnosci_ksiegi_IV_i_XII.md) | Audyt zgodności Księgi IV i XII — cnoty, Dary, charyzmaty i przedmioty błogosławione | dokument kontrolny i zalecenia redakcyjne; bez odrębnej numeracji kanonów |
 | [`ksiega-XII.md`](./ksiega-XII.md) | Aneks pomocniczy do Księgi XII — uporządkowane Septenarium | indeks dydaktyczny siedmiu stopni i odrębnych serii duchowych; bez odrębnej numeracji kanonów |
 | [`93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md`](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) | Księga XCIII (93) — Przyjmowanie, praktykowanie i rozdysponowywanie sakramentów świętych; model 4 + 4, 28 programów rocznych, konkordancja z XIII | kan. 93.1–93.72 (projekt) |
 | [`94_ksiega_XCIV_ochrona_zycia_prenatalnego.md`](./94_ksiega_XCIV_ochrona_zycia_prenatalnego.md) | Księga 94 — Ochrona życia prenatalnego, przedwczesne zakończenie ciąży i miłosierdzie wobec matki oraz dziecka | kan. 1–34 |
-| [`95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md`](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md) | Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia | kan. 549²⁵–549⁷⁹ |\n| [`96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md`](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md) | Księga 96 — Zniesienie grzechu, sprawiedliwość naprawcza i ratunkowe użycie cudzego dobra | kan. 550–599; kan. 599¹–599⁷ |
+| [`95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md`](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md) | Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia | kan. 549²⁵–549⁷⁹ |
+| [`96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md`](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md) | Księga 96 — Zniesienie grzechu, sprawiedliwość naprawcza i ratunkowe użycie cudzego dobra | kan. 550–599; kan. 599¹–599⁷ |
 | [`97_ksiega_97x_samotna_matka_przekazanie_rodu.md`](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md) | Księga 97* — Księga o samotnej matce, która przekazuje swój ród; obejmuje także późniejsze Tytuły XIII A, XIII B i XIII C | kan. 600–639 oraz kan. 639¹–639²¹ |
 | [`98_tradycja_bizantyjsko_slowianska.md`](./98_tradycja_bizantyjsko_slowianska.md) | Studium komplementarne — Tradycja bizantyjsko-słowiańska i staro-cerkiewno-słowiański (obrządek, język, źródła; rekonstrukcja najstarszych podań słowiańskich) | studium historyczno-teologiczne (bez numeracji kanonów) |
 | [`99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md`](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Księga 99 — Rozeznawanie spektrum cnót i siedmiu wad; praktyczny komentarz do Księgi XII; cnoty kardynalne i teologalne, cnoty pokrewne, siedem wad, siedem dóbr mylonych z wadami, pełne macierze relacji i reguły poprawnej klasyfikacji | kan. 780–978 |
@@ -480,3 +486,8 @@ Rdzeń: [XIII](./13_ksiega_XIII_sakramenty.md) i [XCIII](./93_ksiega_XCIII_forma
 | [XCIX](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Cnoty, siedem spektrów i ocena dojrzałości |
 
 Księgi należy czytać łącznie, z rozróżnieniem wewnętrznego programu, rzeczywistych kompetencji, uprawnień i zewnętrznego uznania. Wiek 18 lat i odrębna granica 35 lat z XI kan. 502 nie są progami biegłości sakramentalnej.
+
+
+## Audyt przekrojowy Kodeksu — 4 grudnia 2026
+
+[Raport audytu](./audyt_przekrojowy_kodeksu_4plus4_20261204.md) obejmuje wszystkie 38 plików stanu bazowego. Dalsza harmonizacja: Ia, IIa, IIIa, VIa, VIIa, VIIIa oraz XIV. Numery lokalne, paralelne i historyczne przytacza się zawsze z nazwą księgi. Zakresy 14a–18a w Ia/IIa, numeracja IVa, VIa i XIV oraz lokalne kanony XCIV wymagają rozróżnienia w cytowaniu; nie wykonano globalnej renumeracji. Księga 97*, tytuły XIII–XIII C, ma status ostrzeżenia audytowego P0: nie stosować jako instrukcji praktyki ani leczenia przed niezależną recenzją.

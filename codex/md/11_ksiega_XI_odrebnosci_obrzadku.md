@@ -357,7 +357,7 @@ tak stanowi prawo wspólne czy to koscioly katolickie czy akatolickie.
 § 2. W wykonywaniu władzy rządzenia mogą współpracować stosownie do przepisów prawa pozostali chrześcijanie
 
 -
-*Kan. 517.** Zgodnie z KKKW Kan. 984  § 1. Hierarchami są: oprócz Biskupa Rzymskiego, przede wszystkim wymienione w tym kanionie 984 KKKW osoby pełniące urzędy kościelne i ci, którzy czasowo go zastępują w rządzeniu, stosownie do przepisów prawa, oraz Ci, których przede wszystkim nie wymienono w tym spisie ale bedac pozostalymi jak Hierarchowie Kościoła partykularnego Domowego także są hierarchami.
+**Kan. 517.** Zgodnie z KKKW Kan. 984  § 1. Hierarchami są: oprócz Biskupa Rzymskiego, przede wszystkim wymienione w tym kanionie 984 KKKW osoby pełniące urzędy kościelne i ci, którzy czasowo go zastępują w rządzeniu, stosownie do przepisów prawa, oraz Ci, których przede wszystkim nie wymienono w tym spisie ale bedac pozostalymi jak Hierarchowie Kościoła partykularnego Domowego także są hierarchami.
 
 
 ---
