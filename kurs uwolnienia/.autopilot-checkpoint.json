@@ -3,17 +3,18 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "8ee7b1057baa0dd47904e7ad667a55bb59a49992",
-  "cycleUtc": "2026-12-04T04:24:00Z",
+  "verifiedContentHead": "6e3dbda1d8bbafa607a55d31d359ad7f03d982b6",
+  "cycleUtc": "2026-12-04T05:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.39.5-7",
+  "autopilot": "0.39.9-1",
   "verifiedCommits": [
-    "0ee6bc8eb3ff7fc855b1f062d472efaf689a14be",
-    "d6117de2e57a6fe079cac8d8f0cab454ff7686ae",
-    "d614d88148bac8c9b0279fd06d3e3fcf2b35095d",
-    "ca541748a47c916d8674c933b3c6d539325a4e2e",
-    "23c5e949f17ad0e74b84ac97261f61023beccfd4",
-    "8ee7b1057baa0dd47904e7ad667a55bb59a49992"
+    "2a70975224e2e617e10eb5a1a657b07f7a6aca24",
+    "443f201ab499653cd95278b9264146cd116d7820",
+    "558439cf532da4ea99c3038854eff895b72d2889",
+    "c8ba431046f95539b9216e777ff6d31ea8822801",
+    "09c8742abee73e1e12baeed30b4dbfda9ac11c19",
+    "40ed2a6ae287311fbaac1ddf01546b0ffd591f67",
+    "6e3dbda1d8bbafa607a55d31d359ad7f03d982b6"
   ],
   "resume": [
     {
@@ -67,35 +68,48 @@
       "action": "Film kampanii ZPP 0Vq0iqYXp3Q: metadane potwierdzone. Odtwarzanie i napisy niepotwierdzone; tekst RPP i Pacjent.gov.pl wystarczy do zadania."
     },
     {
-      "id": "UW-25-4",
+      "id": "UW-25-4-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "10 GIFT przeszło parser; potrzebny próbny import na autoryzowanej instancji Moodle."
+    },
+    {
+      "id": "UW-25-4-VIDEO",
       "state": "READY",
-      "action": "Odczytać istniejące 25.4 i wybrać nierozwiązane rozróżnienie w wieloobszarowej działalności fundacji na podstawie aktualnych źródeł; nie powtarzać materiału 25.1–25.3."
+      "action": "Archiwalne webinarium NIW OvBEKRLRUDQ: tytuł i kanał potwierdzone; odtwarzania i napisów nie zweryfikowano. Dostępny pełny wariant tekstowy z dokumentów bieżącej edycji."
+    },
+    {
+      "id": "UW-26-1",
+      "state": "READY",
+      "action": "Opracowano próbę warunkowego startu projektu. Następny krok: ćwiczenie z arkuszem dowodów akceptacyjnych i wstrzymania, przetestować scenariusze wspólnej zależności oraz dołączyć GIFT i adekwatne źródło edukacyjne. Nie dublować 25.4 i nie uznawać pilotażu w fundacji za wykonany."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/25_3_studium_przypadku_wsparcie_opiekuna.md": "548119fc7e42a4a8d3ec1dddff490239681752e8",
-    "kurs uwolnienia/materialy/25_3_cztery_stany_zastepstwa.svg": "f3d291e4f009fd25bec62671abb963ed1ea987f0",
-    "kurs uwolnienia/materialy/25_3_przekazanie_i_odbior.csv": "22186b1b7d98afb0db0b2b2424b98ed3d4699834",
-    "kurs uwolnienia/materialy/25_3_przekazanie_i_odbior.gift": "938aa5a03005768c61a6b4c25cc55d21a06cbb6d",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "2a9f4c7d1b33b943ca14ab9de48afc9d6f366790",
-    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "392290765e1ebb7e9557afefaf19ad26c8ade14e"
+    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "6e39ff3654a83d23685567486285081f42a5cbfa",
+    "kurs uwolnienia/materialy/25_4_rozliczenie_czesci_kosztu.csv": "80fb15aed9086148e5498a99f99c12085c401ddd",
+    "kurs uwolnienia/materialy/25_4_jeden_dowod_dwa_rozliczenia.svg": "57e6e9adafa40c5e44d4d51d940b1bd47a4cea39",
+    "kurs uwolnienia/materialy/25_4_rozliczenie_czesci_kosztu.gift": "f3346b4c83fb4995fa49db6ba2bffa4ffed9fb01",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "e279575521080099651c36234d67a6c706d9a7ab",
+    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "5ade21504282f8b979bd04ef4d9df1ab31386fd1",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "075782fe75398e94c753395bcda2aa8de1a1274d"
   },
   "validation": {
-    "lessonCharacters": 93767,
-    "csvRows": 6,
-    "csv": "fictional sequence, 120 minutes supported",
-    "giftQuestions": 8,
+    "lessonCharacters": 112369,
+    "capstoneCharacters": 94181,
+    "csvRows": 4,
+    "csv": "8000 allocated, 8400 claims, 3200 overlap; alternative 8000 claims with 2800 overlap; B1 candidate 2000",
+    "giftQuestions": 10,
     "gift": "parser passed",
     "svg": "XML and Inkscape render",
-    "mermaid": "structural check, 7 edges",
-    "html": "Pandoc for 25.3 and new relative links verified",
+    "mermaid": "structural check, 8 nodes, 8 edges",
+    "html": "Pandoc for 25.4 and 26.1, section anchors checked",
     "moodle": "not run",
     "media": {
-      "zpp": "YouTube oEmbed title and channel only; text RPP and Pacjent.gov.pl checked"
+      "niw": "YouTube oEmbed title and channel only; text equivalent uses official NIW regulations and applicant manual"
     },
     "sources": {
-      "OW NGO 2027": "Official ministerial list, annexes 3 and 4 downloaded and read; absence of case-specific decision",
-      "rodo": "arts. 5, 6, 9; Polish official text"
+      "nowefio": "NIW 2027 priorities 2–4 official PDF text, pp. 23–25 and 49–50; applicant manual p. 33",
+      "gdpr": "official EUR-Lex Polish art. 5(1)(c)",
+      "laws": "references to accounting act arts. 20–25 and public benefit act arts. 10 and 16"
     }
   }
 }
