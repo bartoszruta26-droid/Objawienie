@@ -1,0 +1,5 @@
+id,konstrukcja_15,odpowiedzialnosc_10,programy_15,budzet_15,rachunkowosc_15,bezpieczenstwo_10,kontrola_10,rezultaty_10,odtwarzalnosc_0_5_poza_suma,suma_100,warunek_krytyczny,wynik
+K01,13,9,9,14,13,9,9,7,3,83,NIESPELNIONY,DO_POPRAWY_KRYTYCZNE
+K02,12,8,8,12,11,7,7,6,3,71,BRAK_STWIERDZONEGO_BLEDU,ZALICZENIE_SYMULACJI
+K03,10,6,6,10,8,7,6,6,4,59,BRAK_STWIERDZONEGO_BLEDU,DO_POPRAWY_PUNKTY
+K04,11,7,8,13,10,7,7,8,3,71,NIEUSTALONY,OCENA_WSTRZYMANA

@@ -2044,6 +2044,30 @@ Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizac
 
 Projekt powinien uzyskać co najmniej 70% punktów, przy czym błędy krytyczne w zakresie legalności, bezpieczeństwa beneficjentów, podwójnego finansowania lub ochrony danych wymagają poprawy niezależnie od wyniku procentowego.
 
+### 30.1. Kalibracja oceny: próg punktowy i błędy krytyczne
+
+**Wersja dydaktyczna 4.12.2026.** Sprawdzono dotychczasowe osiem wag: łącznie dają 100 punktów. Próg 70 punktów i wagi pozostają bez zmian. Dodano oddzielną, niepunktowaną w wyniku końcowym kontrolę **odtwarzalności podstaw oceny**. To propozycja kalibracji do następnej symulacji, nie przeliczenie wcześniejszych ocen. Przed prawdziwym ocenianiem należy ustalić wersję kryteriów, podać ją uczestnikom i nie mieszać ocen z różnych wersji karty. Nie obniża się wyniku przez zmianę zasad po fakcie.
+
+**Jak uniknąć podwójnego punktowania:** w rubryce „Kontrola i zarządzanie ryzykiem” ocenia się poprawność samych działań, np. czy blokada ma właściwy zakres; w dodatkowej kontroli zapisuje się wyłącznie, czy recenzent może odtworzyć ślad, bez oceniania poprawności prawnej samego rozwiązania. Żadna odpowiedź w tej kontroli nie dodaje punktów do wyniku ze 100. W próbie modelowej recenzent sprawdza pięć elementów:
+
+1. Identyfikator i wersję sprawdzanego artefaktu.
+2. Kryterium, zastosowaną próbę i odnotowany rzeczywisty wynik.
+3. Źródło ustaleń (rola i datowany zapis; bez kopiowania prawdziwych danych).
+4. Powiązanie wyniku z decyzją o określonym zakresie, bez utożsamiania odbioru z uruchomieniem.
+5. Możliwość odnalezienia wcześniejszego stanu i odtworzenia uzasadnionej korekty.
+
+Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceniający liczą ją niezależnie i omawiają rozbieżności, odnosząc się do dowodu. Nie dodają jej do wyniku. Liczba punktów nigdy nie zastępuje niezależnego rozstrzygnięcia warunku krytycznego. **Wynik punktowy i status krytyczny to dwa pola.**
+
+| Arkusz fikcyjny | Suma | Warunek krytyczny | Wniosek w modelu |
+|---|---:|---|---|
+| K01. Dopracowana prezentacja, ale wpis dopuszcza przyjmowanie zapisów bez wymaganego potwierdzenia po wykryciu wspólnej zależności | 83/100 | Niespełniony | Do poprawy pomimo wyniku ≥ 70 |
+| K02. Zapisano ograniczony zakres i osobny odbiór; materiał tej stacji spełnia sprawdzone warunki | 71/100 | Nie wykryto błędu krytycznego | Zaliczenie wyłącznie symulacji |
+| K03. Odpowiedzialność jest czytelna, ale inne obszary mają braki; nie wykryto błędu krytycznego | 59/100 | Nie wykryto błędu krytycznego | Do poprawy z powodu wyniku < 70 |
+| K04. Wynik przekracza próg, ale brak dowodu dla obowiązkowego krytycznego warunku | 71/100 | Nieustalony | Ocena wstrzymana; nie przypisuj ani zaliczenia, ani fikcyjnego incydentu |
+
+**[Arkusze czterech ocen (CSV)](materialy/26_1_kalibracja_oceny.csv).** Najpierw przelicz osiem składników i porównaj je z kartą kryteriów. Potem odczytaj wartość kontrolną 0–5 z osobnej kolumny i sprawdź status krytyczny, nie zmieniając sumy. Przykład K04: poproś o brakujący dowód, nie o „dopisanie wyniku pozytywnego”. W realnej działalności ocena szkoleniowa nie oznacza zatwierdzenia procedury, uruchomienia projektu ani prawa do działania.
+
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.
