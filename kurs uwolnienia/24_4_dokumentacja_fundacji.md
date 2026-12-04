@@ -1489,6 +1489,30 @@ Dla wybranego zdarzenia można odtworzyć podstawę statutową, decyzję organu,
 
 ---
 
+### 18.4. Warsztat: trzy różne ślady sprawozdawczości
+
+**Stan źródeł: 4 grudnia 2026 r., Polska.** Zadanie dotyczy rozróżnienia odbiorcy, wersji i dowodu dokonania czynności. To ćwiczenie, nie instrukcja wysłania dokumentu za konkretną fundację.
+
+#### Decyzja o właściwej ścieżce
+
+1. **Roczne sprawozdanie z działalności fundacji:** zasadą z art. 12 ust. 2 ustawy o fundacjach jest złożenie sprawozdania właściwemu ministrowi. Sprawdź aktualny wpis i wytyczne organu. Art. 12 ust. 2b przewiduje elektroniczną postać na właściwym formularzu oraz jeden z przewidzianych podpisów elektronicznych; art. 12 ust. 3 dotyczy publicznego udostępnienia sprawozdania, o którym mowa w ust. 2. Złożenie do organu i publiczne udostępnienie to dwa czynnościowe kroki, a przesłanie niepodpisanego projektu nie jest dowodem spełnienia wymogu. [Art. 12 ustawy o fundacjach, ELI](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf#page=3), [wzór urzędowy – Dz.U. 2022 poz. 2791](https://eli.gov.pl/eli/DU/2022/2791/ogl).
+2. **Sprawozdania OPP:** status OPP nie wystarcza do zastosowania wyjątku. Art. 12 ust. 2a wymaga rzeczywistego zamieszczenia w bazie NIW obu sprawozdań wskazanych w przepisie, zgodnie z ustawą o działalności pożytku publicznego i o wolontariacie. Nie utożsamiaj publicznego odczytu jednego pliku, roboczego podglądu albo samego posiadania dostępu z prawidłowym przejściem całej ścieżki. Gdy któregoś z dokumentów lub dowodów brakuje, nie oznaczaj wyjątku jako spełnionego, tylko potwierdź stan i właściwy sposób postępowania. [Baza, terminy i instrukcje NIW](https://niw.gov.pl/opp/sprawozdania-opp/), [ustawa i art. 23](https://eli.gov.pl/eli/DU/2025/1338/ogl).
+3. **Rozliczenie konkretnego zadania lub dotacji:** ustal podstawę i odbiorcę odrębnie w umowie, regulaminie i harmonogramie rozliczeń. Umowne sprawozdanie z zadania nie zastępuje obowiązków wynikających z innych przepisów. Z kolei fakt, że w umowie nie ma obowiązku składania dodatkowego raportu okresowego, nie przesądza o rocznej sprawozdawczości fundacji ani o dokumentacji księgowej.
+
+| Pakiet | Co musi się zgadzać przed zamknięciem wewnętrznym | Dowód, który zachowuje zespół | Co nie wystarcza |
+|---|---|---|---|
+| Działalność fundacji, ścieżka ministra | Rok, właściwy organ, formularz, dokument końcowy i reprezentacja | Kopia rzeczywiście wysłanej wersji, potwierdzenie przekazania we właściwym kanale oraz ślad publicznego udostępnienia, gdy dotyczy | Projekt w edytorze, wydruk uchwały bez sprawdzenia pliku, dowód wysyłki przesyłki o nieznanej zawartości |
+| Para sprawozdań OPP, baza NIW | Właściwa organizacja i rok, oba wymagane sprawozdania, faktyczny stan publikacji | Potwierdzenie dostępności obu wersji w odpowiedniej pozycji bazy oraz wewnętrzny ślad zatwierdzenia, gdzie wymagany | Jeden widoczny plik, zrzut ekranu z przyciskiem „Zapisz”, status OPP bez sprawdzenia publikacji |
+| Konkretna dotacja lub umowa | Identyfikator umowy, okres, wymagany zestaw, osoba uprawniona, umowny kanał | Dowód złożenia tego konkretnego rozliczenia i ewentualna korespondencja o uzupełnieniu | Samo roczne sprawozdanie fundacji, przelew zwrotu lub arkusz bez wskazania konkretnego zobowiązania |
+
+**Przykład A: „Widzę tylko merytoryczne”.** Fikcyjna fundacja OPP zachowała link do opublikowanego sprawozdania merytorycznego, ale w banku dokumentów z rokiem obrotowym nie widać publikacji finansowej. Nie podpisuj wewnętrznego wniosku „wyjątek na pewno spełniony”. Ustal, czy finansowe zostało rzeczywiście zamieszczone we właściwej pozycji i zgodnie z przepisami. Nie myl zamieszczenia pliku z zatwierdzeniem go przez właściwy organ. Wątpliwość dokumentuj oddzielnie od decyzji o sposobie naprawy.
+
+**Przykład B: „Potwierdzenie nie pokazuje wersji”.** Fundacja bez OPP ma dwa pliki o tej samej nazwie: wersję podpisaną i wersję roboczą z inną datą wygenerowania. Potwierdzenie przyjęcia przesyłki nie wystarcza do przypisania dokumentu, jeżeli zespół nie umie powiązać go z wysłaną wersją. W archiwum wskaż identyfikator dokumentu, wersję lub skrót obliczony dla kopii z akt oraz powiązanie z potwierdzeniem. To zalecenie organizacyjne, nie dodatkowy ustawowy wymóg sporządzenia skrótu.
+
+**Przykład C: „Rok obrotowy to nie zawsze kalendarz”.** W ćwiczeniu jedna OPP ma rok kalendarzowy, druga rok od 1 września 2025 r. do 31 sierpnia 2026 r. Instrukcja NIW dla sprawozdań za 2025 r. ilustruje odmienne ścieżki terminów dla tych okresów. Nie wpisuj wszystkim fundacjom jednej daty na podstawie nagłówka komunikatu. W rzeczywistej sprawie ustal okres, właściwy przepis i aktualną instrukcję dla danego roku, zamiast przenosić przykład na dowolną edycję.
+
+**Kontrola pary:** uczestnik łączy typ dokumentu, odbiorcę, rok i dowód; następnie odróżnia „przygotowano”, „podpisano”, „przekazano”, „udostępniono” oraz „zweryfikowano”. W każdym wierszu wskazuje najbliższą czynność naprawczą, nie próbuje składać żadnego dokumentu w czasie ćwiczenia. Do publicznego śladu nie dołącza odruchowo list uczestników, treści korespondencji ani plików roboczych: zakres dokumentu sprawdza według właściwego wzoru i podstawy prawnej.
+
 ## 19. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Hierarchia dokumentów
