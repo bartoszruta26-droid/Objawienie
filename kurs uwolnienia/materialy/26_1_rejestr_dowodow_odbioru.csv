@@ -1,0 +1,9 @@
+id,wariant,czas_symulacji,wersja_docelowa,wersja_dowodu,zakres,kryterium,obserwacja,status_symulacji,rola,nastepny_krok
+D01,A,09:05,INFO-W1,INFO-W1,INFO,separacja ścieżek informacji i zapisów,sprawdzono stronę odrębną od kanału pilotażu,ODEBRANO_DOWOD,recenzent,potrzebna decyzja dla INFO
+D02,A,09:15,PILOT-W1,PILOT-W1,PILOT,upoważnienie do uruchomienia,brak właściwego poświadczenia,BRAK_DOWODU,koordynator,utrzymaj blokadę zapisów i zobowiązań
+D03,A,09:30,INFO-W1,INFO-W1,INFO,odrębność i udokumentowana decyzja,potwierdzono brak wspólnego kanału i zobowiązania,DOPUSZCZONO_TYLKO_INFO,osoba uprawniona,nie rozszerzać na PILOT
+D04,B,09:45,W1,W1,INFO_I_PILOT,brak nierozpoznanej wspólnej zależności,ujawniono wspólny kanał bez dowodu jego blokady,WSTRZYMANO_OBA,osoba uprawniona,sprawdź wspólny kanał w środowisku testowym
+D05,B,09:50,W2,W1,WSPOLNY_KANAL,wynik dla dokładnej wersji docelowej,dowód dotyczy W1 a nie W2,NIEADEKWATNA_WERSJA,recenzent,wykonaj próbę W2 bez realnych danych
+D06,B,09:56,W2,W2,WSPOLNY_KANAL,kanał nadal nie przyjmuje wpisów,próba syntetyczna ujawniła przekroczenie zakresu,WSTRZYMANO_I_POTWIERDZONO_BLOKADE_TESTOWA,osoba uprawniona,zachowaj poprzedni wpis; nowa próba
+D07,B,10:15,W2,W2,WSPOLNY_KANAL,potwierdzona blokada przyjmowania wpisów,poprawiona próba W2 zaliczona,ODEBRANO_DOWOD,recenzent,przekaż odrębnie do uprawnionej roli
+D08,B,10:25,W2,W2,PILOT,osobna decyzja po odbiorze,brak decyzji właściwej roli,NIE_WZNOWIONO,koordynator,zachowaj blokadę do nowej decyzji

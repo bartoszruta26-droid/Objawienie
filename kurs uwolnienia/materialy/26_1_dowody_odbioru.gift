@@ -1,0 +1,59 @@
+::UW_26_01_DOWODY_01::Co odróżnia odbiór materiału od uruchomienia usługi? {
+=Informacja o przyjęciu dowodu nie zastępuje odrębnej decyzji właściwej roli#Przyjęcie wyniku i upoważnienie do działania mają inny zakres.
+~Przyjęcie dowodu pozwala uruchomić całą usługę#Przyjęcie wyniku i upoważnienie do działania mają inny zakres.
+~Nie ma różnicy, jeśli obie czynności zapisano tego samego dnia#Przyjęcie wyniku i upoważnienie do działania mają inny zakres.
+}
+
+::UW_26_01_DOWODY_02::Który dowód jest wystarczająco identyfikowalny dla ćwiczenia wersjonowania? {
+~Zrzut bez wersji z archiwum osobistego#Dowód ma przypisywać obserwację do określonej wersji i zakresu.
+~Obietnica, że w aktualnym pliku będzie tak samo#Dowód ma przypisywać obserwację do określonej wersji i zakresu.
+=Sprawdzalna ścieżka w ustalonej wersji i opis wykonanej próby#Dowód ma przypisywać obserwację do określonej wersji i zakresu.
+}
+
+::UW_26_01_DOWODY_03::Co oznacza ukrycie odnośnika do formularza bez próby ujemnej? {
+~Można uznać całość za zamkniętą bez odnotowania zależności#Widoczność odnośnika i działanie kanału to różne fakty.
+=Nie ma dowodu, że kanał rzeczywiście przestał przyjmować wpisy#Widoczność odnośnika i działanie kanału to różne fakty.
+~Blokada jest zawsze skuteczna, bo użytkownik nie widzi przycisku#Widoczność odnośnika i działanie kanału to różne fakty.
+}
+
+::UW_26_01_DOWODY_04::Kiedy wolno dopuścić samą część informacyjną w scenariuszu A? {
+=Gdy niezależność i właściwa decyzja dla tej części są udokumentowane#Dopuszczenie części wymaga osobnego zakresu, braku zależności blokującej i decyzji.
+~Gdy pilotaż ma bezpieczną nazwę w rejestrze#Dopuszczenie części wymaga osobnego zakresu, braku zależności blokującej i decyzji.
+~Gdy istnieje dowolny zielony wynik z poprzedniej wersji#Dopuszczenie części wymaga osobnego zakresu, braku zależności blokującej i decyzji.
+}
+
+::UW_26_01_DOWODY_05::W D04 ujawniono wspólny kanał bez dowodu jego blokady. Jaka decyzja wynika ze scenariusza? {
+~Wyłącznie zmiana statusu po stronie pilotażu#Wspólny nierozstrzygnięty warunek dotyczy obu części w wariancie B.
+~Uruchomienie informacji bez sprawdzenia wspólnej zależności#Wspólny nierozstrzygnięty warunek dotyczy obu części w wariancie B.
+=Wstrzymanie obu zależnych części i zapis wspólnego warunku#Wspólny nierozstrzygnięty warunek dotyczy obu części w wariancie B.
+}
+
+::UW_26_01_DOWODY_06::W D05 dowód z W1 odniesiono do W2. Co jest jego ograniczeniem? {
+~Nie ma różnicy, jeśli tytuł dokumentu pozostaje ten sam#Zmiana wersji może zmienić zachowanie i zakres dowodu.
+=Nie dowodzi wyniku w docelowej W2 i trzeba odtworzyć odpowiednią próbę#Zmiana wersji może zmienić zachowanie i zakres dowodu.
+~Należy zmienić nazwę dowodu na W2 i zachować status#Zmiana wersji może zmienić zachowanie i zakres dowodu.
+}
+
+::UW_26_01_DOWODY_07::Jak po ujawnieniu błędu skorygować ślad decyzji w scenariuszu D06? {
+=Zachować poprzedni wpis i dopisać skuteczne wstrzymanie z zakresem#Korekta ma pozwolić odtworzyć moment, zakres i obecny stan.
+~Usunąć poprzedni wpis, aby nie było dwóch wersji#Korekta ma pozwolić odtworzyć moment, zakres i obecny stan.
+~Zamknąć kontrolę przed zweryfikowaniem odcięcia#Korekta ma pozwolić odtworzyć moment, zakres i obecny stan.
+}
+
+::UW_26_01_DOWODY_08::Co wykazano w D07, a czego nadal brakuje w D08? {
+~Wynik próby automatycznie podniósł uprawnienia zespołu#Nowy dowód to materiał do decyzji, a nie samodzielna decyzja.
+~D08 oznacza, że cała próba W2 się nie powiodła#Nowy dowód to materiał do decyzji, a nie samodzielna decyzja.
+=Wynik poprawionej próby został odebrany, lecz brak decyzji o wznowieniu#Nowy dowód to materiał do decyzji, a nie samodzielna decyzja.
+}
+
+::UW_26_01_DOWODY_09::Czy można do arkusza szkoleniowego wkleić realny wrażliwy wpis, by udowodnić działanie blokady? {
+~Tak, jeśli dane są potrzebne do efektownego przykładu#W ćwiczeniu nie wykorzystujemy realnych danych uczestników.
+=Nie, scenariusz i próba mają pozostać syntetyczne#W ćwiczeniu nie wykorzystujemy realnych danych uczestników.
+~Tak, o ile arkusz ma krótką nazwę#W ćwiczeniu nie wykorzystujemy realnych danych uczestników.
+}
+
+::UW_26_01_DOWODY_10::Co zrobić po zmianie zależności, jeśli istnieje wcześniejszy zaliczony odbiór? {
+=Sprawdzić nowy zakres oraz warunki przed opieraniem decyzji na dawnym dowodzie#Zmiana zależności wymaga oceny; nie zakładaj kontynuacji uprawnień.
+~Zachować dawny wynik jako automatyczną zgodę dla wszystkich wersji#Zmiana zależności wymaga oceny; nie zakładaj kontynuacji uprawnień.
+~Powtórzyć publikację i dopiero potem sprawdzić#Zmiana zależności wymaga oceny; nie zakładaj kontynuacji uprawnień.
+}
