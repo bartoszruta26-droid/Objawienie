@@ -770,16 +770,16 @@
 
 **Kan. 85.** Formacja Potomstwa jest stopniowana:
 
-1° **0–4 lat:** Bezpieczeństwo, więź, znak wody, proste modlitwy; rodzic prowadzi;
-2° **4–8 lat:** Cnoty, sumienie, dary, zabawa i symbole;
-3° **8–12 lat:** Słowo, dziękczynienie, służba rówieśnicza pod nadzorem;
-4° **12–16 lat:** Liturgika, pomoc liturgiczna, pierwsza pomoc i zgoda;
-5° **16–20 lat:** Nadzorowany wolontariat, modlitwa, teologia; zakres zależny od wieku;
-6° **20–24 lat:** Nauczanie, współpraca, odpowiedzialność, wolna zgoda;
-7° **24–28 lat:** Wzajemność, rodzina, służba i mentoring;
-8° **28+ lat:** Utrwalanie kompetencji i dobrowolne wspieranie innych;
+1° **0–4 lata:** Bezpieczeństwo, więź, znak wody, proste modlitwy i opowieści; rodzic prowadzi;
+2° **4–8 lat:** Cnoty, sumienie, Dary, zabawa i symbole w przygotowaniu do bierzmowania;
+3° **8–12 lat:** Praktyka Darów i pogłębione poznawanie cnót; przygotowanie eucharystyczne;
+4° **12–16 lat:** Liturgika, rozeznawanie, rozwój talentów, pierwsza pomoc i zgoda;
+5° **16–20 lat:** Charyzmaty, odpowiedzialność, nadzorowany wolontariat i formacja pastoralna;
+6° **20–24 lata:** Nauczanie, współpraca, rozeznanie powołania i przygotowanie małżeńskie;
+7° **24–28 lat:** Życie rodzinne, jeśli małżeństwo zawarte, oraz dozwolona służba;
+8° **od 28. roku życia:** Formacja permanentna, odpowiedzialność i mentoring;
 
-Wiek 18 lat pozostaje odrębną granicą pełnoletności, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
+Wiek 18 lat pozostaje odrębną granicą pełnoletności i samodzielnej odpowiedzialności prawnej osoby dorosłej, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
 
 **§ 2.** Etapy są orientacyjne. Należy uwzględniać indywidualny rozwój, niepełnosprawność, stan zdrowia, sytuację rodzinną i wolę młodego człowieka.
 
@@ -3062,16 +3062,16 @@ Niech dom będzie miejscem pokoju, stół miejscem wdzięczności, praca miejsce
 
 **§ 3.** Formacja Potomstwa w zakresie przedmiotów błogosławionych narzędziowych winna przebiegać stopniowo:
 
-1° **0–4 lat:** Bezpieczeństwo, więź, znak wody, proste modlitwy; rodzic prowadzi;
-2° **4–8 lat:** Cnoty, sumienie, dary, zabawa i symbole;
-3° **8–12 lat:** Słowo, dziękczynienie, służba rówieśnicza pod nadzorem;
-4° **12–16 lat:** Liturgika, pomoc liturgiczna, pierwsza pomoc i zgoda;
-5° **16–20 lat:** Nadzorowany wolontariat, modlitwa, teologia; zakres zależny od wieku;
-6° **20–24 lat:** Nauczanie, współpraca, odpowiedzialność, wolna zgoda;
-7° **24–28 lat:** Wzajemność, rodzina, służba i mentoring;
-8° **28+ lat:** Utrwalanie kompetencji i dobrowolne wspieranie innych;
+1° **0–4 lata:** Zabawa i opowieści o narzędziach bez samodzielnego używania niebezpiecznych przedmiotów;
+2° **4–8 lat:** Podstawowa katecheza o symbolice i bezpiecznym przeznaczeniu narzędzi;
+3° **8–12 lat:** Systematyczne poznawanie siedmiu wymiarów i odpowiedzialnej pracy;
+4° **12–16 lat:** Ćwiczenie bezpiecznych czynności pod nadzorem; troska o sprzęt i otoczenie;
+5° **16–20 lat:** Praktyczne zastosowanie w nauce, pracy i rozeznaniu powołania; zakres zależny od wieku i kwalifikacji;
+6° **20–24 lata:** Samodzielna odpowiedzialność za własne przedmioty błogosławione narzędziowe oraz właściwe używanie;
+7° **24–28 lat:** Utrwalanie praktyki w rodzinie i zawodzie; przekazywanie umiejętności;
+8° **od 28. roku życia:** Mentoring i stałe doskonalenie, bez przenoszenia kompetencji zawodowych przez sam obrzęd;
 
-Wiek 18 lat pozostaje odrębną granicą pełnoletności, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
+Wiek 18 lat pozostaje odrębną granicą pełnoletności i samodzielnej odpowiedzialności prawnej osoby dorosłej, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
 
 
 **Kan. 213 [dawny kan. 258].** Głowa Rodu ma obowiązek prowadzić Księgę Przedmiotów błogosławionych Narzędziowych, w której zapisuje:
@@ -3133,16 +3133,16 @@ Wiek 18 lat pozostaje odrębną granicą pełnoletności, a nie progiem sakramen
 
 **Kan. 218 [dawny kan. 263].** Formacja Potomstwa w zakresie cnót, przedmiotów błogosławionych, Darów i charyzmatów winna przebiegać stopniowo:
 
-1° **0–4 lat:** Bezpieczeństwo, więź, znak wody, proste modlitwy; rodzic prowadzi;
-2° **4–8 lat:** Cnoty, sumienie, dary, zabawa i symbole;
-3° **8–12 lat:** Słowo, dziękczynienie, służba rówieśnicza pod nadzorem;
-4° **12–16 lat:** Liturgika, pomoc liturgiczna, pierwsza pomoc i zgoda;
-5° **16–20 lat:** Nadzorowany wolontariat, modlitwa, teologia; zakres zależny od wieku;
-6° **20–24 lat:** Nauczanie, współpraca, odpowiedzialność, wolna zgoda;
-7° **24–28 lat:** Wzajemność, rodzina, służba i mentoring;
-8° **28+ lat:** Utrwalanie kompetencji i dobrowolne wspieranie innych;
+1° **0–4 lata:** Symbole, opowieści i proste błogosławieństwa pod opieką;
+2° **4–8 lat:** Podstawowa katecheza o przedmiotach błogosławionych, cnotach i Darach;
+3° **8–12 lat:** Systematyczna formacja Darów Ducha Świętego według własnego katalogu; przygotowanie eucharystyczne;
+4° **12–16 lat:** Pogłębiona formacja w charyzmatach, rozeznaniu, służbie i ochronie osoby;
+5° **16–20 lat:** Praktyka dozwolonej posługi, rozeznawanie powołania i dalsza formacja cnót;
+6° **20–24 lata:** Odpowiedzialność za własne życie duchowe, nauczanie i przygotowanie małżeńskie;
+7° **24–28 lat:** Rozwijanie dojrzałych relacji, służby i współpracy;
+8° **od 28. roku życia:** Formacja permanentna i przekazywanie doświadczenia;
 
-Wiek 18 lat pozostaje odrębną granicą pełnoletności, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
+Wiek 18 lat pozostaje odrębną granicą pełnoletności i samodzielnej odpowiedzialności prawnej osoby dorosłej, a nie progiem sakramentalnym. Szczegółową chronologię określa Księga XCIII. Dawny harmonogram 7–10–14–18 zachowuje znaczenie historycznej redakcji, nie stanowi drugiej obowiązującej osi formacji.
 
 
 **Kan. 219 [dawny kan. 264].** Głowa Rodu ma prawo ustanawiać:

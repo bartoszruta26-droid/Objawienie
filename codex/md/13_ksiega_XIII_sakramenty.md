@@ -212,7 +212,23 @@ Rodzice przygotowują się do chrztu dziecka przed narodzinami. Chrzest przewidu
 
 ## Uzupełnienie formacyjne III — Bierzmowanie — 4–8–12 lat
 
-Przygotowanie od czwartego do ósmego roku życia obejmuje rozwój sumienia, poznanie darów Ducha Świętego, doświadczenie wspólnoty, wiarę i dobrowolność odpowiednią do wieku. Po modelowym przyjęciu w wieku 8 lat praktyka rozpoczyna się przez mądrość, rozum, radę, męstwo, umiejętność, pobożność i bojaźń Bożą. W latach 8–12 dziecko uczy się umacniać innych przykładem, pomocą i prostą katechezą. W wieku 12 lat przegląd biegłości dotyczy wiedzy, świadectwa i zdolności rozpoznania granic; nie upoważnia do namaszczenia krzyżmem jako szafarz bierzmowania. Kan. 882–891 KPK i właściwe normy lokalne pozostają odrębnymi wymaganiami. Nie powtarza się bierzmowania dla ćwiczenia. Dorastanie wymaga opieki, a nie obciążania dziecka odpowiedzialnością duszpasterską za innych.
+Przygotowanie od czwartego do ósmego roku życia obejmuje rozwój sumienia, poznanie darów Ducha Świętego, doświadczenie wspólnoty, wiarę i dobrowolność odpowiednią do wieku. Po modelowym przyjęciu w wieku 8 lat praktyka rozpoczyna się przez rozwijanie Darów w katalogu własnym XII, kan. 529⁴, i IVa. Katalog katolicki przytacza się odrębnie dla porównania. W latach 8–12 dziecko uczy się umacniać innych przykładem, pomocą i prostą katechezą. W wieku 12 lat przegląd biegłości dotyczy wiedzy, świadectwa i zdolności rozpoznania granic; nie upoważnia do namaszczenia krzyżmem jako szafarz bierzmowania. Kan. 882–891 KPK i właściwe normy lokalne pozostają odrębnymi wymaganiami. Nie powtarza się bierzmowania dla ćwiczenia. Dorastanie wymaga opieki, a nie obciążania dziecka odpowiedzialnością duszpasterską za innych.
+
+### Katalog własny Darów Ducha Świętego i katalog porównawczy
+
+W formacji wewnętrznej obowiązuje rozróżnienie przyjęte w Księdze XII, kan. 529⁴, i Księdze IVa. Przygotowanie 4–8 lat obejmuje poznanie Darów przez opowieść, modlitwę i przykład; od przyjęcia bierzmowania w wieku 8 lat rozpoczyna się ich świadome praktykowanie, a w wieku 12 lat następuje orientacyjna ocena biegłości formacyjnej. Cnoty, Dary i charyzmaty nie są tożsamymi katalogami.
+
+| Dar według prawa własnego | Praktyka od 8 lat | Biegłość formacyjna około 12 lat | Granica |
+|---|---|---|---|
+| Mądrość | Rozważanie skutków i wartości | Rozeznanie konfliktu wartości | Nie przypisywać sobie nieomylności |
+| Rozum | Zadawanie pytań i słuchanie | Wyjaśnianie zrozumianych pojęć | Nie zastępować dowodu autorytetem |
+| Rada | Rozmowa o wyborach | Pomoc w rozeznaniu | Nie decydować za innych |
+| Miłosierdzie | Współczucie i pomoc | Wspieranie osoby potrzebującej i naprawy | Nie narzucać przebaczenia |
+| Moc | Odwaga i wytrwałość | Bezpieczna obrona dobra i granic | Nie eskalować przemocy |
+| Dociekliwość | Ciekawość, czytanie, pytania | Sprawdzanie źródeł i przyjmowanie korekty | Nie wymuszać informacji prywatnych |
+| Cierpliwość | Słuchanie i czekanie | Poszanowanie tempa rozwoju innych | Nie wymagać znoszenia krzywdy |
+
+Katolicki katalog porównawczy (KKK 1831) obejmuje mądrość, rozum, radę, męstwo, umiejętność, pobożność i bojaźń Bożą. Nie należy go przedstawiać jako tożsamego z własnym wykazem ani usuwać z niego pozycji. Oba wykazy trzeba oznaczać nazwą i źródłem; wspólne nazwy nie uzasadniają automatycznej równoważności całych serii. Porównanie nie oznacza rozszerzania uprawnień do udzielania bierzmowania.
 
 **Konkordancja:** Księga XCIII, kan. 93.19–93.24.
 
@@ -717,3 +733,46 @@ Niech sakramenty nie będą dla człowieka ciężarem, lecz darem; nie narzędzi
 8. Księga XI pozostaje dokumentem ustrojowym i źródłowym w zakresie odrębności obrządku oraz wewnętrznego statusu posług. Szczegółowe prawo sakramentalne znajduje się w Księdze XIII.
 
 9. [Księga XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) rozwija wspólną formację 4 + 4; nie zmienia norm zewnętrznych. Porównanie: [KKK, siedem sakramentów](https://www.vatican.va/content/catechism/en/part_two/section_two.html), [KPK, księga IV](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html).
+
+---
+
+# ANEKS H — KONKORDANCJA OŚMIU KSIĄG: WSPÓLNY SYSTEM FORMACJI 4 + 4
+
+Księgi XIII i XCIII tworzą rdzeń sakramentalno-formacyjny. Sześć pozostałych ksiąg rozwija zastosowania tego rdzenia; nie ustanawiają odrębnych, konkurencyjnych harmonogramów. Każdy aneks harmonizacyjny pozostaje częścią odpowiedniej księgi.
+
+| Księga | Dziedzina | Zadanie praktyczne |
+|---|---|---|
+| [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md) | Liturgia, błogosławieństwa, rytm dnia i trzy harmonogramy według wieku | Uczyć znaków, modlitwy, cnót i bezpiecznej praktyki |
+| [Va](./05a_ksiega_Va_posluga_domowa_i_triarchia.md) | Triarchia, zadania rodzinne, zastępstwo i ochrona potomstwa | Przypisywać odpowiedzialność według wieku i zgody |
+| [IXa](./09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md) | Rozmnażanie dóbr, mentoring i ciągłość wspólnot | Przekazywać wiedzę i owoce, nie domniemywać transferu urzędu |
+| [XI](./11_ksiega_XI_odrebnosci_obrzadku.md) | Odrębności obrządku, tytuły i warunki urzędów | Rozróżniać biegłość, ustanowienie, jurysdykcję i uznanie zewnętrzne |
+| [XII](./12_ksiega_XII_objawienia.md) | Spektrum, siedem stopni i odrębne serie duchowe | Rozeznawać uczynek i nie mierzyć łaski wiekiem |
+| [XCIX](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Cnoty, siedem spektrów i ocena dojrzałości | Oceniać działanie, nie godność lub stan sumienia |
+| [XIII](./13_ksiega_XIII_sakramenty.md) | Natura, przyjęcie, owoce i szafarstwo sakramentów | Rozróżniać przyjęcie, praktykę i właściwego szafarza |
+| [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) | Chronologia, 28 programów rocznych i ocena | Utrwalać biegłość, dostosowywać program do osoby |
+
+## Zasady rozstrzygania rozbieżności
+
+1. W sprawie natury i udzielania sakramentu punktem odniesienia prawa własnego jest XIII; zewnętrzne uznanie rozstrzyga właściwy porządek.
+2. W sprawie wieku i praktyki stosuje się XCIII: chrzest 0→4; bierzmowanie 4→8→12; Eucharystia 8→12→16; posługa chorym 12→16→20; kapłaństwo 16→20→24; małżeństwo 20→24→28; pokuta permanentnie. Chrzest zakłada przygotowanie rodziców przed narodzinami. Namaszczenie przyjmuje się według potrzeby, wiek 16 lat jest punktem posługi pomocniczej. Wiek 20 lat jest punktem projektu kapłaństwa i formacji pastoralnej.
+3. W sprawie urzędu stosuje się XI oraz właściwe wymagania ustanowienia. Granica 35 lat z kan. 502 i możliwość przewidzianej tam dyspensy nie są zastąpione biegłością pastoralną w wieku 24 lat.
+4. W sprawie liturgii domowej i formacji znaków stosuje się IVa; w sprawie rodziny Va; przekazu i majątku IXa. Nie odracza się należnych sakramentów ani nie nadaje uprawnień przez sam harmonogram.
+5. W sprawie katalogów duchowych zachowuje się XII i IVa; wykaz KKK 1831 podaje się porównawczo, jawnie oznaczając źródło. Oceny czynów i kompetencji dokonuje się według XII, XCIX i XCIII; nie ocenia się wartości osoby.
+6. Zmiana podstawowego harmonogramu w przyszłości wymaga równoczesnej kontroli tych ośmiu ksiąg, odsyłaczy i spisu treści. Nie zmienia się historycznych cytatów bez oznaczenia redakcyjnego.
+
+```mermaid
+flowchart TD
+  XIII["XIII: sakramenty i szafarstwo"] --> XCIII["XCIII: model 4 + 4"]
+  XCIII --> IVa["IVa: liturgia i wychowanie"]
+  XCIII --> Va["Va: odpowiedzialność domu"]
+  XCIII --> IXa["IXa: przekazywanie dóbr"]
+  XCIII --> XI["XI: ustrój i posługi"]
+  XCIII --> XII["XII: rozeznanie i spektrum"]
+  XII --> XCIX["XCIX: praktyka cnót i ocena czynu"]
+  XI --> XIII
+  IVa --> XII
+  Va --> IXa
+```
+
+**Uwaga:** schemat jest mapą redakcyjną, nie hierarchią godności osób, źródeł Objawienia ani zewnętrznego prawa kanonicznego.
+

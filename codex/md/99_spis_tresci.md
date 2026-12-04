@@ -462,4 +462,21 @@
 - Aneksy A–E: macierze, przypadki, dokumentacja, pytania i źródła.
 - Aneks F: 28 rocznych programów formacji od narodzin do 28 lat.
 - Aneks G: wspólna wykładnia XIII i XCIII, macierz zgodności, pięć wymiarów jakości i procedura posługi.
+- Aneks H: konkordancja ośmiu ksiąg, wspólny model formacji i reguły rozstrzygania rozbieżności.
 - [Księga XIII — Sakramenty Święte](./13_ksiega_XIII_sakramenty.md): dziewięć uzupełnień formacyjnych i wspólna macierz 4 + 4.
+
+
+## Harmonizacja ośmiu ksiąg — model formacji 4 + 4
+
+Rdzeń: [XIII](./13_ksiega_XIII_sakramenty.md) i [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md). Aneksy harmonizacyjne:
+
+| Księga | Zakres |
+|---|---|
+| [IVa](./04a_ksiega_IVa_liturgia_i_formacja.md) | Liturgia, błogosławieństwa, rytm dnia i trzy harmonogramy według wieku |
+| [Va](./05a_ksiega_Va_posluga_domowa_i_triarchia.md) | Triarchia, zadania rodzinne, zastępstwo i ochrona potomstwa |
+| [IXa](./09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md) | Rozmnażanie dóbr, mentoring i ciągłość wspólnot |
+| [XI](./11_ksiega_XI_odrebnosci_obrzadku.md) | Odrębności obrządku, tytuły i warunki urzędów |
+| [XII](./12_ksiega_XII_objawienia.md) | Spektrum, siedem stopni i odrębne serie duchowe |
+| [XCIX](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Cnoty, siedem spektrów i ocena dojrzałości |
+
+Księgi należy czytać łącznie, z rozróżnieniem wewnętrznego programu, rzeczywistych kompetencji, uprawnień i zewnętrznego uznania. Wiek 18 lat i odrębna granica 35 lat z XI kan. 502 nie są progami biegłości sakramentalnej.
