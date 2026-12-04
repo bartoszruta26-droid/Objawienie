@@ -3,16 +3,17 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "3a3f8c4d3acc927aab9a8de648f620227faa8471",
-  "cycleUtc": "2026-12-04T01:24:00Z",
+  "verifiedContentHead": "5c6962492cd3ba606b38f2eadd5cfa10df73327f",
+  "cycleUtc": "2026-12-04T02:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.5-7",
   "verifiedCommits": [
-    "edbc1ed005df3f7ca88fa2ed82051422c31560cd",
-    "6837e75ddcfc96bae904d3595d73a3ea3991b552",
-    "3a1b13b82ea190a796f17ffcdf1096858be70b5c",
-    "5e84c42985d68630f0b8e73b9ecdb353d610a1c4",
-    "3a3f8c4d3acc927aab9a8de648f620227faa8471"
+    "7555579e2fa25bb1bb01662da29fba0f23a23f8a",
+    "a98eda212ce0b67bc9242ae8299895c584aaddf2",
+    "541420e9edc1156a8e6a55345be29e5486b799ee",
+    "c81b6e6b86d8df5b1b5140db860b5b2521684f28",
+    "59b83cff068471942503feb2a51ebc8d3a341c25",
+    "5c6962492cd3ba606b38f2eadd5cfa10df73327f"
   ],
   "resume": [
     {
@@ -36,32 +37,40 @@
       "action": "Sprawdzono składnię 6 pytań GIFT, potrzeba autoryzowanego testu Moodle."
     },
     {
-      "id": "UW-25-1",
+      "id": "UW-25-1-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Bank 6 sprawdzony parserem; potrzebny import w autoryzowanym Moodle."
+    },
+    {
+      "id": "UW-25-1-VIDEO",
       "state": "READY",
-      "action": "Odczytać istniejące 25.1, sprawdzić aktualność kluczowych polskich źródeł i dołożyć brakujący praktyczny scenariusz bez powielania. Utrzymać rozróżnienie wymogów programu i oceny konkretnego wydatku."
+      "action": "Webinar NIW z PROO 2027 1a: metadane odczytane, slajd 15 sprawdzony. Odtwarzanie i napisy niepotwierdzone. Nie powtarzać dodania tego samego linku."
+    },
+    {
+      "id": "UW-25-2",
+      "state": "READY",
+      "action": "Odczytać istniejące 25.2 i wybrać brakujące uzupełnienie; sprawdzić aktualne źródła i zachować rozdzielenie celów i dowodów."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/24_4_dokumentacja_fundacji.md": "78d9f64ea453e70d6046301d2b067f7240fb9373",
-    "kurs uwolnienia/materialy/24_4_cztery_slady.csv": "c2fdea4145ce1324a6cf8541300004f2dd740bbd",
-    "kurs uwolnienia/materialy/24_4_cztery_slady.svg": "1d1b4322eb767077d0e2e381cec52fc8f7b23c8a",
-    "kurs uwolnienia/materialy/24_4_slady_dokumentacji.gift": "0a3245818ba03f54baa07fb975603a773d10758c",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "2d1c6c53e7faa2683f302b09854cb9bddeba19db",
-    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "3eb3426bb31eee789e975c4d8030e8bb9191fb1d"
+    "kurs uwolnienia/25_1_studium_przypadku_finansowanie_kultu_religijnego.md": "723af901ecbfb2b32a2390e754b9841dc85a3a07",
+    "kurs uwolnienia/materialy/25_1_trzy_dowody_wydatku.svg": "744766a1ceccf23a0fec5a041053dd8e1c405e96",
+    "kurs uwolnienia/materialy/25_1_koszt_i_zrodlo.csv": "061f86e7239fd7e035a832829fba841348ff438f",
+    "kurs uwolnienia/materialy/25_1_koszt_i_zrodlo.gift": "2448e228144112006e3e8552184ea218a229aaa8",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "610cd636ea1ee07d933b3cf5cc09277c2867429b",
+    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "8082b968ca8df8a4d5fdcfb41cf8a06b7f41f4d5"
   },
   "validation": {
-    "lessonCharacters": 85647,
+    "lessonCharacters": 87374,
     "csvRows": 6,
-    "csv": "unique fictional records, no formula prefixes",
+    "csv": "synthetic records, sums agree",
     "giftQuestions": 6,
-    "gift": "parsed and checked with local validator",
+    "gift": "parser passed",
     "svg": "XML, rendered Inkscape and alt in Pandoc HTML",
-    "html": "Pandoc for 24.4; new links verified",
+    "html": "Pandoc for 25.1; new links verified",
     "moodle": "not run",
     "media": {
-      "niw": "two official PDFs verified at specified pages",
-      "prs": "issuer page read",
-      "video": "no suitable verified publisher clip added"
+      "niw": "webinar listed by NIW, title/channel from oEmbed, PDF slide 15 read; no playback or captions check"
     }
   }
 }
