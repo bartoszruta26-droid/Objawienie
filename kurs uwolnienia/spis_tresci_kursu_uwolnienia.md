@@ -1168,6 +1168,8 @@
 
 ### 24.3. Dokumentacja opiekuńcza
 
+[Warsztat: jak odróżnić dokumenty opieki wytchnieniowej NGO z edycji 2026 i 2027](24_3_dokumentacja_opiekuncza.md) · [Karta ćwiczeń CSV (dane fikcyjne)](materialy/24_3_karta_weryfikacji_edycji.csv)
+
 1. Regulamin pomocy opiekunom.
 2. Regulamin przyznawania świadczeń.
 3. Wniosek o pomoc.
