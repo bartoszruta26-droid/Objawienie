@@ -1216,6 +1216,40 @@ Jeżeli grantodawca stosuje uproszczone rozliczenie ryczałtowe lub kwotę rycza
 **Kontrola logiczna:** uzgodnienie faktury bez dowodu realizacji nie naprawia brakującej pracy. Weryfikacja wykonania bez rejestru finansowego nie naprawia braku dokumentu tam, gdzie jest wymagany. Jeżeli umowa ma kilka form finansowania, opisz osobno właściwą ścieżkę dla każdej pozycji. Nie zakładaj, że dotacja niepowiązana z kosztami, koszt jednostkowy, stawka ryczałtowa i kwota ryczałtowa są synonimami. Tło normatywne dla modeli finansowania w budżecie ogólnym UE wyjaśnia [rozporządzenie (UE, Euratom) 2024/2509, zwłaszcza art. 125 i 184](https://eur-lex.europa.eu/eli/reg/2024/2509/oj/pol). Teksty UE nie przesądzają skutków polskiego CIT, VAT ani obowiązków przysługujących danemu grantowi od prywatnego darczyńcy.
 
 
+### 15.5. Warsztat: pakiet jest złożony, ale czy został przyjęty?
+
+W przykładzie Horizon Europe przewodnik Komisji **How to manage your lump sum grants**, wyd. 1.5 z 1 czerwca 2026 r., opisuje osobno deklarowanie pakietów, wypłaty i dokumentację (rozdz. 6, 7 i 9). Źródło stosuj w granicach właściwego modelu i podpisanej umowy. Dla pakietu wspólnego nie wystarcza, że **nasza** część jest ukończona: trzeba udokumentować również wykonanie odpowiednich prac partnerów, zanim koordynator zgłosi pakiet jako zakończony. Publikacja pliku w repozytorium lub uzyskanie numeru zgłoszenia nadal nie jest decyzją grantodawcy.
+
+| Stan | Wystarczający opis w ćwiczeniu | Co trzeba jeszcze ustalić |
+|---|---|---|
+| Dowód roboczy | Zespół zapisał protokół albo wersję produktu i opisał, którego zadania dotyczy | Czy ślad odpowiada aktualnej wersji załącznika i obejmuje całą pracę |
+| Weryfikacja wewnętrzna | Odpowiedzialne osoby porównały dowody zakresem, stylem i datą | Czy partner potwierdził swoją część oraz czy raport zawiera odchylenia |
+| Złożono do oceny | Istnieje potwierdzony zapis wysłania odpowiedniej wersji i właściwego okresu | Jakiej decyzji jeszcze nie wydano i kto odpowie na uwagi |
+| Przyjęto lub odrzucono | Właściwy system lub instytucja pozostawiły decyzję co do tego pakietu | Czy decyzja dotyczy materiału, pakietu, kwoty czy tylko uzupełnienia |
+| Rozliczono | Potwierdzono operację i jej podstawę, o ile nastąpiła | Czy saldo, księgi i dalsze obowiązki są nadal otwarte |
+
+~~~mermaid
+flowchart TD
+    A["Ustal umowę i aktualny opis działania"] --> B["Przypisz zadania, wykonawców i dowody"]
+    B --> C{"Czy na dziś da się wykazać pracę wszystkich?"}
+    C -->|Nie| D["Oznacz brak lub odchylenie i ustal właściwą ścieżkę"]
+    C -->|Tak| E["Koordynator składa właściwą wersję raportu"]
+    E --> F{"Czy istnieje decyzja dotycząca tego pakietu?"}
+    F -->|Nie| G["Złożono: nie deklaruj akceptacji ani płatności"]
+    F -->|Tak| H["Zapisz zakres decyzji i sprawdź odrębnie wypłatę"]
+~~~
+
+**Opis schematu:** jeśli wykonanie nie zostało wykazane, nie ma przejścia od zapisu dokumentu wprost do „przyjęto”. Jeśli został złożony raport, oczekuje on na rozpatrzenie. Częściowy albo późniejszy efekt trzeba przedstawić we właściwej procedurze, bez uzupełniania fikcyjnego stanu.
+
+W modelu opisanym w przewodniku KE nie zakładaj częściowej płatności pakietu w rozliczeniu okresowym. Niepełny pakiet może zostać ukończony i przedstawiony później, a ewentualne częściowe przyjęcie przy rozliczeniu końcowym zależy od warunków, przyczyn i oceny przewidzianej w tym modelu. Równie ważne jest rozróżnienie między niewykonaniem zaplanowanej pracy a wynikiem badawczym, który po prawidłowym przeprowadzeniu pracy nie potwierdził oczekiwań. Nie przenoś tej zasady automatycznie na umowy wymagające określonego rezultatu lub innej przesłanki. [Przewodnik KE, rozdziały 6–7](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/how-to-manage-your-lump-sum-grants_en.pdf).
+
+**Scenariusz do pracy w parach.** Pakiet P-02 obejmuje polski warsztat i uzgodnioną walidację po stronie partnera. Na dzień przygotowania raportu warsztat przeprowadzono i odebrano wewnętrznie. Partner załączył szkic porównania, ale nie zakończył walidacji. Zapłacono fakturę za salę. Koordynator pyta, czy można wpisać, że cały pakiet został przyjęty, skoro wydano większość budżetu. Kursant pełni jedną z dwóch ról: osoba kompletująca dowody albo odbiorca odpowiedzialny za raport.
+
+**Odpowiedź wzorcowa:** oddziel fakt poniesienia kosztu od gotowości pakietu. Wskaż zweryfikowaną część wraz z wersją, datą i dowodem, a brak opisz jako pracę partnera w toku. Nie podawaj procentu budżetu jako dowodu procentu prawidłowego wykonania ani nie przedstawiaj wewnętrznego odbioru warsztatu jako decyzji grantodawcy. Ustal, czy właściwy krok to dokończenie pakietu w kolejnym okresie, przedstawienie odchylenia lub sprawdzenie trybu zmiany umowy. Przy rozliczeniu końcowym nie obiecuj konkretnej części płatności.
+
+**Karta przekazania:** wpisz (1) wersję załącznika, (2) konkretne zadanie i wykonawcę, (3) rodzaj i wersję dowodu, (4) datę i źródło potwierdzenia, (5) stan weryfikacji, złożenia i decyzji, (6) własną odpowiedzialność i następną czynność. Jako ślady stosuj dane i pliki potrzebne do udowodnienia realizacji; nie zamieszczaj w raporcie warsztatowym prawdziwych nazwisk, kart zdrowia, danych uczestników ani pełnych dokumentów podwykonawcy. W środowisku roboczym używaj fikcyjnych identyfikatorów i wskazuj, gdzie w organizacji pozostaje wersja dostępna uprawnionym osobom.
+
+
 ---
 
 ## 16. Raport końcowy – struktura i wzór
@@ -1625,11 +1659,11 @@ Fundacja organizuje spotkanie społeczne, na którym osoba publiczna promuje swo
 
 ### Ćwiczenie 8. Raport końcowy wykazuje saldo
 
-Fundacja otrzymała 100 000 EUR i poniosła 94 800 EUR kosztów.
+W tym ćwiczeniu przyjmij umowę rozliczaną według rzeczywistych kosztów. Fundacja otrzymała 100 000 EUR i wstępnie wykazała 94 800 EUR kosztów. Różnica arytmetyczna nie przesądza zatwierdzonego salda.
 
 **Zadanie:** co zrobić z pozostałymi 5 200 EUR?
 
-**Odpowiedź modelowa:** zastosować umowę: zwrot, pomniejszenie płatności końcowej lub inną dopuszczoną procedurę. Nie wolno samodzielnie zmienić celu ani zatrzymać salda bez podstawy.
+**Odpowiedź modelowa:** najpierw uzgodnić kwotę zaakceptowaną i zasady umowy; następnie zastosować przewidzianą procedurę salda. Nie wolno samodzielnie zmienić celu ani zatrzymać kwoty bez podstawy. Do pakietu rozliczanego kwotą ryczałtową nie przenosi się tej arytmetyki jako jedynego warunku płatności.
 
 ---
 
