@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="465" viewBox="0 0 1000 465" role="img" aria-labelledby="title description">
+  <title id="title">Dwa tory dowodowe w rozliczaniu grantu</title>
+  <desc id="description">Koszt rzeczywisty wymaga uzgodnienia deklaracji z księgami, dokumentami i wykonaniem. Kwota ryczałtowa za pakiet wymaga potwierdzenia prac i warunków z umowy. Złożenie raportu nie jest przyjęciem ani wypłatą.</desc>
+  <rect x="1" y="1" width="998" height="463" rx="24" fill="#f3f6fa" stroke="#a8bdcd" stroke-width="2"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#152c42">
+    <text x="42" y="58" font-size="32" font-weight="700">Grant zagraniczny: dwa tory dowodowe</text>
+    <text x="42" y="95" font-size="18">Zacznij od podpisanej umowy i aktualnego opisu działania.</text>
+    <rect x="42" y="124" width="444" height="215" rx="16" fill="#fff" stroke="#274d73" stroke-width="2"/>
+    <rect x="514" y="124" width="444" height="215" rx="16" fill="#fff" stroke="#176451" stroke-width="2"/>
+    <g font-size="24" font-weight="700">
+      <text x="68" y="165">K: koszt rzeczywisty</text>
+      <text x="540" y="165">P: ryczałt za pakiet</text>
+    </g>
+    <g font-size="19">
+      <text x="68" y="206">1. Kategoria i warunki umowy</text>
+      <text x="68" y="239">2. Deklaracja, księgi i dowody</text>
+      <text x="68" y="272">3. Związek kosztu z pracą</text>
+      <text x="68" y="305">4. Ścieżka zatwierdzenia</text>
+      <text x="540" y="206">1. Zadania i wersja załącznika</text>
+      <text x="540" y="239">2. Zgodność zakresu i wykonawcy</text>
+      <text x="540" y="272">3. Ślad pracy i odbioru</text>
+      <text x="540" y="305">4. Zgłoszenie i osobno decyzja</text>
+    </g>
+    <rect x="42" y="362" width="916" height="64" rx="14" fill="#fff1df" stroke="#824900" stroke-width="2"/>
+    <text x="67" y="401" font-size="20" font-weight="700" fill="#562b00">Złożono raport ≠ przyjęto pakiet ≠ wypłacono pieniądze.</text>
+  </g>
+</svg>

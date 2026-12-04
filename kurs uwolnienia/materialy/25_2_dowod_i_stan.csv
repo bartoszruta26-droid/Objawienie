@@ -1,0 +1,7 @@
+model,pakiet,zadanie,wersja_zalacznika,dowod,stan_wewnetrzny,stan_u_grantodawcy,kwota_eur,uwaga
+K,K01,umowa_z_wykonawca,A1-v1,K-UM-01,potwierdzony,nie_zlozono,,dowod podstawy zobowiazania
+K,K01,odbior_uslugi,A1-v1,K-OD-01,potwierdzony,nie_zlozono,,potwierdza zwiazek z zadaniem
+K,K01,operacja_ksiegowa,A1-v1,K-FV-01,potwierdzony,nie_zlozono,1800,kwota dokumentu nie kwota zaakceptowana
+P,P02,warsztat,A1-v2,P-OD-01,potwierdzony,nie_zlozono,,praca zespolu krajowego
+P,P02,walidacja_partner,A1-v2,P-SZK-01,w_toku,nie_zlozono,,szkic nie jest dowodem zakonczenia
+P,P02,pakiet_zbiorczy,A1-v2,P-REG-02,niepelny,nie_zlozono,,nie wolno wnioskowac o akceptacji

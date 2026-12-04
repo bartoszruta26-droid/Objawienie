@@ -1247,6 +1247,12 @@ W modelu opisanym w przewodniku KE nie zakładaj częściowej płatności pakiet
 
 **Odpowiedź wzorcowa:** oddziel fakt poniesienia kosztu od gotowości pakietu. Wskaż zweryfikowaną część wraz z wersją, datą i dowodem, a brak opisz jako pracę partnera w toku. Nie podawaj procentu budżetu jako dowodu procentu prawidłowego wykonania ani nie przedstawiaj wewnętrznego odbioru warsztatu jako decyzji grantodawcy. Ustal, czy właściwy krok to dokończenie pakietu w kolejnym okresie, przedstawienie odchylenia lub sprawdzenie trybu zmiany umowy. Przy rozliczeniu końcowym nie obiecuj konkretnej części płatności.
 
+![Porównanie ścieżki kosztu rzeczywistego i pakietu ryczałtowego; złożenie raportu nie jest przyjęciem ani zapłatą.](materialy/25_2_dwa_tory_dowodowe.svg)
+
+**Opis planszy:** po lewej uzgadnia się deklarację kosztu z dokumentami, księgami i wykonaną pracą; po prawej dowodzi się wykonania uzgodnionego pakietu i rejestruje decyzję. Obydwie ścieżki zaczynają się od umowy. Każdy etap złożenia i akceptacji ma odrębne potwierdzenie.
+
+**Karta ćwiczeń:** użyj [sześciu fikcyjnych rekordów CSV](materialy/25_2_dowod_i_stan.csv). Przy kwocie z faktury nie dopisuj akceptacji. W wariancie P celowo nie wpisano kwot rzeczywistych, ponieważ arkusz sprawdza dowód wykonania, a nie odtwarza ksiąg. Puste pole nie oznacza zera. Odszukaj zadanie, które powstrzymuje zadeklarowanie pakietu, oraz wybierz dowód do uzupełnienia. Odpowiedź: P-02 czeka na zakończenie walidacji partnera i zapis właściwej ścieżki raportowej. Kwotę zaakceptowaną przez grantodawcę można podać dopiero wtedy, gdy jest ona rzeczywiście potwierdzona.
+
 **Karta przekazania:** wpisz (1) wersję załącznika, (2) konkretne zadanie i wykonawcę, (3) rodzaj i wersję dowodu, (4) datę i źródło potwierdzenia, (5) stan weryfikacji, złożenia i decyzji, (6) własną odpowiedzialność i następną czynność. Jako ślady stosuj dane i pliki potrzebne do udowodnienia realizacji; nie zamieszczaj w raporcie warsztatowym prawdziwych nazwisk, kart zdrowia, danych uczestników ani pełnych dokumentów podwykonawcy. W środowisku roboczym używaj fikcyjnych identyfikatorów i wskazuj, gdzie w organizacji pozostaje wersja dostępna uprawnionym osobom.
 
 
