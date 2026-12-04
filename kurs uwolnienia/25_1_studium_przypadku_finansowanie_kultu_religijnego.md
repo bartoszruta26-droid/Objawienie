@@ -1270,6 +1270,27 @@ Darczyńca przekazuje pieniądze na rachunek parafii, a kapłan podpisuje potwie
 
 ---
 
+### Studium 9. Dwa wydarzenia w tej samej sali i jeden dokument kosztowy
+
+**Źródła sprawdzono 4 grudnia 2026 r., Polska.** Zadanie dotyczy rozdzielania dowodu kosztu i zgodności z konkretnym zobowiązaniem, nie kwalifikowania rzeczywistej fundacji do dotacji ani prawa do ulgi.
+
+W fikcyjnym przykładzie instytucja organizuje przed południem ogólnodostępny warsztat dla wolontariuszy, po południu zaś nabożeństwo. Rachunek za salę obejmuje obie części. W dokumentach ćwiczenia **zakładamy wprost**, że dana umowa dotacji obejmuje wyłącznie warsztat i dopuszcza udokumentowany koszt wspólny przypisany według przyjętej metody. Darowizna prywatna została przeznaczona wyłącznie na organizację nabożeństwa. To założenia studium, nie wniosek o zasadach wszystkich konkursów. Nie wolno przenosić ich na jakikolwiek rzeczywisty nabór bez sprawdzenia regulaminu, umowy, budżetu, własności i zakresu działalności.
+
+**Kolejność analizy:** najpierw ustal, jakie dwie czynności faktycznie przeprowadzono. Potem dla każdej ustal źródło środków, zgodność celu z dokumentem i podstawę przypisania kosztu. Na końcu powiąż sumy z księgowym opisem dokumentu. Nie przemianowuj nabożeństwa na zajęcia szkoleniowe, aby dopasować nazwę do dotacji; nie uznawaj też całego rachunku za wydatek prywatny tylko dlatego, że na fakturze wpisano jedną usługę najmu. Jeżeli zasady nie pozwalają na dzielenie lub brakuje wiarygodnych danych, oddziel problem do wyjaśnienia, nie twórz proporcji po fakcie.
+
+| Co leży na stole | Pytanie do kontroli | Czego nadal brakuje |
+|---|---|---|
+| Umowa dotacji, opis warsztatu i koszty zaplanowane tylko na warsztat | Czy ten typ kosztu, okres i planowany sposób podziału odpowiadają konkretnej umowie? | Nie decyduje jeszcze, jak długo rzeczywiście korzystano z sali i co obejmuje kwota. |
+| Prywatna darowizna z celem zapisanym dla nabożeństwa | Czy wydatek przypisany do darowizny mieści się w tym celu? | Samo otrzymanie środków nie daje prawa do deklarowania ulgi darczyńcy ani rozliczania dotacji. |
+| Faktura lub rachunek za salę | Czy pozycje i okres można powiązać z wydarzeniami, wraz z rzeczywistym wykorzystaniem? | Sama poprawna faktura nie zastępuje postanowień programu ani ewidentnej podstawy podziału. |
+| Harmonogram udostępnienia i potwierdzony zapis korzystania | Czy proponowany klucz odpowiada naturze wydatku, a umowa pozwala go użyć? | Danych ruchu nie wolno dopisywać; w sprawie wątpliwej poprzedź ujęcie wyjaśnieniem. |
+
+**Wariant liczbowy do sprawdzenia arkusza, nie przepis.** Przyjmij potwierdzoną wspólną opłatę 1 800 zł, wynajem na sześć godzin w tej samej stawce: cztery godziny na warsztat i dwie godziny na nabożeństwo. Jeśli wszystkie założenia w tym ćwiczeniu są spełnione, arytmetyczny podział części wspólnej wynosi 1 200 zł i 600 zł. Zachowaj rachunek jako dowód całości, a rozpisanie jako dowód tego, jak powiązano dwie kwoty z tą samą pozycją. Gdy stawki są różne lub przedmiot umowy nie pozwala na rozliczenie takiego klucza, to wyliczenie odpada. Nie zgłaszaj 1 800 zł do obu źródeł.
+
+**Wariant odwrotny:** z umowy nie wynika zgoda na rozliczenie wspólnej pozycji, a jedyny rozkład czasu pochodzi z niepotwierdzonego planu. Nie przenoś kwoty do deklaracji o wykorzystaniu środków. Ustal sposób wyjaśnienia w odpowiedniej ścieżce i zachowaj rozróżnienie między dokumentem księgowym a oceną możliwości rozliczenia. Jeżeli środki są dotacją JST, zwrot niewykorzystanej, nienależnej, pobranej w nadmiernej wysokości lub wykorzystanej niezgodnie z przeznaczeniem wymaga zbadania właściwej podstawy i okoliczności, m.in. art. 251–253 ustawy o finansach publicznych. Nie obliczaj terminu zwrotu na podstawie fikcyjnego przykładu. [Tekst jednolity – Dz.U. 2026 poz. 1447, ELI](https://eli.gov.pl/eli/DU/2026/1447/ogl).
+
+**Karta źródeł:** w podręczniku i FAQ [PROO 2027, priorytet 1a](https://niw.gov.pl/nasze-programy/proo/edycja-2027/priorytet-1a/nabor-wnioskow/) wybierz fragment odnoszący koszty do zadania i programu. Wyjaśnij różnicę między ogólną informacją o związku kosztu z zadaniem a wiążącym ustaleniem w konkretnej sprawie. Dokumenty NIW służą wyłącznie do porównania sposobu czytania warunków programu; nie potwierdzają finansowania żadnej z czynności opisanych w fikcyjnym przykładzie.
+
 ## 19. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1 – identyfikacja odbiorcy
