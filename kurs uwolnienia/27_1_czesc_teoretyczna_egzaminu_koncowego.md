@@ -760,7 +760,7 @@ B. Wpłata jest całkowicie dobrowolna i nie warunkuje dostępu do świadczenia.
 C. Wpłata jest warunkiem otrzymania konkretnej usługi lub korzyści.  
 D. Darowizna została udokumentowana przelewem.
 
-**3. Kto co do zasady rozlicza podatek od spadków i darowizn przy darowiźnie otrzymanej przez osobę fizyczną?**
+**3. Na kim co do zasady ciąży obowiązek podatkowy przy nabyciu darowizny przez osobę fizyczną, niezależnie od tego, kto może pełnić funkcję płatnika?**
 
 A. Wyłącznie darczyńca.  
 B. Obdarowany, z uwzględnieniem ustawowych zwolnień i obowiązków.  
@@ -868,13 +868,13 @@ D. Każdorazowo kościelną osobą prawną.
 
 A. Tak, z chwilą wpisu do KRS.  
 B. Tak, jeżeli nie prowadzi działalności gospodarczej.  
-C. Nie, status OPP wymaga spełnienia warunków ustawowych i odpowiedniego wpisu.  
+C. Nie. Oprócz spełnienia warunków ustawowych potrzebny jest odrębny wpis informacji o statusie OPP do KRS.  
 D. Tak, jeżeli otrzymuje darowizny.
 
 **18. Czy organizacja posiadająca status OPP ma obowiązki sprawozdawcze także wtedy, gdy nie otrzymała 1,5% podatku?**
 
 A. Nie.  
-B. Tak, obowiązki wynikają ze statusu i ustawy, a nie tylko z otrzymania środków.  
+B. Tak. Brak wpływu środków z 1,5% nie znosi obowiązków raportowania wynikających ze statusu OPP.  
 C. Tylko wtedy, gdy ma pracowników.  
 D. Tylko wtedy, gdy prowadzi działalność gospodarczą.
 
@@ -1194,7 +1194,10 @@ Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzam
 
 | Pytanie | Podstawa sprawdzona 04.12.2026 | Zasadniczy test treści |
 |---|---|---|
+| 3 | [Ustawa o podatku od spadków i darowizn, art. 5 i 18](https://eli.gov.pl/eli/DU/2026/478/ogl); [nowelizacja epizodyczna, Dz.U. 2026 poz. 775](https://eli.gov.pl/eli/DU/2026/775/ogl). | Podatnikiem jest obdarowany. Funkcja płatnika przy niektórych czynnościach notarialnych nie zmienia tego, kto jest podatnikiem; warunkowe zwolnienia są inną kwestią. |
 | 8 | [Ministerstwo Finansów: PIT/O, s. 5, broszura dla rozliczeń za 2025 r.](https://www.podatki.gov.pl/media/z5abnlba/pit-o-broszura-za-2025-r.pdf#page=5) i [publiczny opis odliczenia na cele kultu religijnego](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit). | 6% dotyczy wskazanych kategorii i ustawowego wspólnego limitu; nie przenoś tej liczby na każdy tytuł ani każdą organizację. |
+| 17 | [Działalność pożytku publicznego i wolontariat, art. 20 i 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=17). | Wpis fundacji jako podmiotu nie jest wpisem informacji o spełnieniu wymagań OPP. |
+| 18 | [Art. 23 ust. 1–2c](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=18), [instrukcja NIW z marca 2026 r.](https://niw.gov.pl/wp-content/uploads/2026/03/instrukcja-zamieszczania-sprawozdan-w-bazie-sprawozdan-organizacji-pozytku-publicznego_03_2026.pdf#page=4), [Dz.U. 2026 poz. 1040, art. 1 pkt 10](https://eli.gov.pl/eli/DU/2026/1040/ogl). | Ustawowy obowiązek i prawo do otrzymania środków z 1,5% to odrębne kwestie. Zmiana progu z ust. 6c dotyczy formy sprawozdania merytorycznego, a nie zniesienia obowiązku. |
 | 31 | [Tekst jednolity ustawy o działalności pożytku publicznego i o wolontariacie, art. 44 ust. 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | „Dłuższy niż 30 dni”, a nie „od 30 dni włącznie”. Pytanie dotyczy wyłącznie warunku czasu, nie wszystkich możliwych wymagań dokumentacyjnych. |
 | 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
 | 49 | [Ministerstwo Finansów: etapy KSeF 2.0](https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/) i [zakres obowiązkowego KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). | Zachowaj datę sceny w pytaniu. Etap uruchomienia nie dowodzi obowiązku dla każdej czynności i każdego podmiotu. |
