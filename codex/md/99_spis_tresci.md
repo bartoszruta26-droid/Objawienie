@@ -489,3 +489,12 @@ Księgi należy czytać łącznie, z rozróżnieniem wewnętrznego programu, rze
 [Raport audytu](./audyt_przekrojowy_kodeksu_4plus4_20261204.md) obejmuje wszystkie 38 plików stanu bazowego. Dalsza harmonizacja: Ia, IIa, IIIa, VIa, VIIa, VIIIa oraz XIV. Numery lokalne, paralelne i historyczne przytacza się zawsze z nazwą księgi. Zakresy 14a–18a w Ia/IIa, numeracja IVa, VIa i XIV oraz lokalne kanony XCIV wymagają rozróżnienia w cytowaniu; nie wykonano globalnej renumeracji. Księga 97*, tytuły XIII–XIII C, została zastąpiona redakcją ochronną; zachowano identyfikatory kanonów i historię zmian. Niezależna recenzja pozostaje otwartą bramką P0.
 
 [Indeks maszynowy kanonów (JSON)](./audyt_indeks_kanonow_20261204.json) — migawka 38 plików bazowych, 1959 wystąpień i 453 identyfikatory wieloplikowe. Numery wierszy odnoszą się do SHA podanego w pliku.
+
+## Aktualizacja audytu — drugi przebieg korekt, 4 grudnia 2026
+
+- [Standard identyfikacji kanonów](./standard_identyfikacji_kanonow.md): identyfikatory złożone, przykłady, reguły cytowania.
+- [Rejestr norm (JSON)](./rejestr_norm_20261204.json): 31 numerowanych tekstów, w tym preambuła; 1959 złożonych kluczy, bez duplikatów w skanie. SHA migawki zapisano w pliku.
+- [Konkordancja zbiorcza](./konkordancja_zbiorcza_20261204.md): katalog źródeł, redakcje równoległe, powiązania tematyczne i zasady wydania.
+- [Raport audytu](./audyt_przekrojowy_kodeksu_4plus4_20261204.md), sekcja J: aktualne statusy AUD-02–04, AUD-11, AUD-16, AUD-20–22.
+
+[Starsza księga zbiorcza](../ksiega_zbiorcza.md) ma metrykę scalenia 16.10.2026 i nie jest aktualną migawką. Redakcję ochronną 97*, kan. 633–639²¹, należy traktować jako projekt oczekujący niezależnej recenzji. Nie należy stosować dawnych instrukcji jako programu praktyki. Nie wykonano globalnej renumeracji.

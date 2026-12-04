@@ -177,3 +177,43 @@ Kolejka otwarta: P0 AUD-16 (nie wdrażać), AUD-02–04 (globalny indeks identyf
 | 4547ba1 | Pełny indeks i grupy wieloplikowe |
 
 AUD-02–04: uzupełniono inwentaryzację identyfikatorów w pełnym zakresie. Nadal otwarte są semantyczne rozstrzygnięcie poszczególnych odsyłaczy oraz wybór ewentualnej renumeracji. Bramka P0 AUD-16 pozostaje otwarta; ostrzeżenia nie zastępują odrębnej recenzji ani bezpiecznej redakcji. Wszystkie dotychczasowe zmiany są w roboczym PR #86, bez scalenia.
+
+## J. Kontynuacja audytu — 4 grudnia 2026 r., drugi przebieg korekt
+
+Stan wyjściowy: `3d71e484bf8b5bed55145420eab32455b2c2ddf1`. Zmiany zapisano na gałęzi PR #86. Wpisy w sekcji G przedstawiają stan poprzedniego przebiegu; niniejsza sekcja aktualizuje ich status, nie usuwa historycznych dowodów.
+
+| ID | Wykonana korekta i dowód | Aktualny status |
+|---|---|---|
+| AUD-16 | Księga 97*: zastąpiono 28 kanonów 633–639²¹ w czterech tytułach redakcją ochronną; zachowano wszystkie 61 identyfikatorów. `939394f` | Redakcja projektowa zapisana; niezależna recenzja medyczna, etyczna i teologiczna nadal otwarta (P0) |
+| AUD-16 | Uzgodniono 28 haseł indeksu, XIII i XCIII z nową redakcją. `f127ef0` | Zapis i odczyt zgodne; poprzednie instrukcje nie stanowią programu praktyki |
+| AUD-11 | Poprawiono osiem przepisów/ustępów IIIa: 53 § 1, 106 § 1, 107 § 1 i § 3–4, 108–110; zachowano 95 identyfikatorów. `989ff17` | Korekta wskazanych norm; dalsza kontrola całego języka kompetencji otwarta |
+| AUD-02–04 | [Standard identyfikacji](./standard_identyfikacji_kanonow.md): klucz księga + kanon + opcjonalne segmenty; oddzielna wersja SHA. `9ade831` | Projekt standardu zapisany; bez renumeracji |
+| AUD-02–04 | [Rejestr norm](./rejestr_norm_20261204.json): 31 numerowanych tekstów w tym preambuła, 1959 wystąpień, 1959 pełnych kluczy, zero duplikatów pełnego klucza. `a582a7c`, `a7bb3f5` | Skan wykonany; semantyczna kontrola cytatów i wszystkich odsyłaczy nadal otwarta |
+| AUD-20 | XCIV: granice punktu 600 g, decyzje kliniczne, prawa pacjentki, aktualizacja kontekstu legislacyjnego i odsyłacz do 97*. `ba26455` | Uzupełnienie porównawcze; nie zastępuje niezależnej recenzji klinicznej ani prawnej |
+| AUD-21 | XCV i XCVI: rozdzielenie faktów, oceny moralnej, konieczności prawnej, ochrony pokrzywdzonego, mienia i restytucji. `ba26455` | Uzupełnienie porównawcze; recenzja prawna otwarta |
+| AUD-02–04, AUD-22 | [Konkordancja zbiorcza](./konkordancja_zbiorcza_20261204.md): wykaz 31 źródeł, 10 par redakcji, macierz tematyczna, zasady przyszłego wydania; odświeżono rejestr XCIV–XCVI. `e6a0087` | Katalog i rejestr zapisane; nie regenerowano tekstu scalonego |
+| AUD-22 | `codex/ksiega_zbiorcza.md` według własnej metryki pochodzi z 16.10.2026 r.; nie odzwierciedla aktualnej redakcji | Oznaczono w konkordancji i indeksie jako starszą migawkę; nie zmieniano pliku poza zakresem katalogu md |
+
+### Kontrole wykonane w przebiegu
+
+- Porównanie sekwencji identyfikatorów 97* (61) i IIIa (95) przed i po korekcie.
+- Ponowny odczyt wszystkich zapisanych plików z niezmiennych SHA.
+- Sprawdzenie 28 nazw nowych kanonów 97* w indeksie i dwóch odsyłaczy rdzeniowych XIII/XCIII.
+- Sprawdzenie 12 wybranych dokumentów pod kątem dawnych nazw problematycznych praktyk 97*: badane wzorce nie wystąpiły poza oznaczeniami nowej redakcji; kontrola nie jest pełnym przeglądem semantycznym całego repozytorium.
+- Test normalizacji identyfikatorów 639²¹, 549⁷⁰ i 93.7 oraz rozdzielenia Ia:14a i IIa:14a.
+- Kontrola zgodności SHA blobów wszystkich 31 tekstów z migawką rejestru `ba26455c2d9bd6f0eabdea2491c510ea90b9ecb9`. Zmiany XCIV–XCVI nie zmieniły sekwencji kluczy.
+- Odczyt metryki starszej księgi zbiorczej, bez automatycznego przepisywania źródeł.
+
+### Źródła porównawcze użyte w kontynuacji
+
+[KPK 998–1165](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html); [RPP — intymność i godność](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych); [WHO — wsparcie osób po przemocy](https://www.who.int/publications/i/item/WHO-RHR-14.26/); [SMFM/ACOG — Periviable Birth](https://publications.smfm.org/publications/272-acog-smfm-obstetric-care-consensus-6-periviable-birth/); [Sejm — proces legislacyjny nr 223](https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=223), [druk 3421](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3421); [MZ — wytyczne 30.08.2024](https://www.gov.pl/web/zdrowie/wytyczne-w-sprawie-obowiazujacych-przepisow-prawnych-dotyczacych-dostepu-do-procedury-przerwania-ciazy); [KK — Dz.U. 2026 poz. 1342](https://eli.gov.pl/eli/DU/2026/1342), [KC — Dz.U. 2026 poz. 795](https://eli.gov.pl/eli/DU/2026/795). Źródła służą porównaniu i określeniu granic projektu, nie pełnemu potwierdzeniu aktualności wszystkich twierdzeń Kodeksu.
+
+### Następna kolejka
+
+1. Niezależna recenzja ochronna 97* (P0) oraz ocena innych potencjalnych kolizji z zasadami ochrony osób.
+2. Semantyczna weryfikacja odsyłaczy; pełne identyfikatory dopisywać wyłącznie po potwierdzeniu treści norm.
+3. Konsekwentne oznaczenie wersji źródłowych i równoległych; decyzja o podstawie wydania zbiorczego.
+4. Recenzje XCIV–XCVI, IIIa, XIII/XCIII.
+5. Walidacja wszystkich kotwic, linków i diagramów; dopiero potem aktualizacja zbiorczego wydania i odrębna decyzja o scaleniu.
+
+Nie wykonano niezależnych recenzji klinicznych, prawnych ani doktrynalnych. Nie zamknięto P0, nie renumerowano kanonów, nie regenerowano starszej księgi zbiorczej, nie scalano z main.
