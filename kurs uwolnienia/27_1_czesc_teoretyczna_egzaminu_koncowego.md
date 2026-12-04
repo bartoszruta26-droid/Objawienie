@@ -774,27 +774,27 @@ B. Tak, jeśli przelew jest bankowy.
 C. Nie, decyduje rzeczywista treść i okoliczności czynności.  
 D. Tak, jeśli odbiorcą jest fundacja.
 
-**5. Które stwierdzenie o zbiórce publicznej jest prawidłowe?**
+**5. Co może stanowić zbiórkę publiczną w rozumieniu ustawy, jeśli nie zachodzi żadne ustawowe wyłączenie?**
 
 A. Każdy przelew na rachunek fundacji jest zbiórką publiczną.  
 B. Zbiórka publiczna jest zawsze grantem.  
-C. Zbiórka publiczna jest odrębnym pojęciem ustawowym, którego zakres trzeba ustalić według ustawy.  
+C. Zbieranie ofiar w gotówce lub w naturze w miejscu publicznym na określony zgodny z prawem cel objęty ustawą.  
 D. Zbiórka publiczna jest tym samym co sponsoring.
 
 ### Blok II. Finansowanie kultu religijnego
 
-**6. Który przepis Konstytucji ma zasadnicze znaczenie dla wolności sumienia i religii?**
+**6. Który artykuł Konstytucji RP wprost gwarantuje każdemu wolność sumienia i religii?**
 
 A. Art. 53.  
 B. Art. 2.  
 C. Art. 10.  
 D. Art. 90.
 
-**7. Czy sama deklaracja „darowizna na kult religijny” gwarantuje prawo do odliczenia podatkowego?**
+**7. Czy sam opis przelewu „darowizna na kult religijny” wystarcza do odliczenia tej wpłaty w PIT?**
 
 A. Tak, niezależnie od odbiorcy.  
 B. Tak, jeżeli wpłata przekracza 100 zł.  
-C. Nie, trzeba zbadać cel, status odbiorcy i warunki ustawy podatkowej.  
+C. Nie, trzeba zbadać rzeczywisty cel, okoliczności przekazania i warunki odliczenia, w tym dokumentację.  
 D. Tak, jeśli odbiorca prowadzi stronę internetową.
 
 **8. Jaki limit jest zasadniczo związany z określonymi odliczeniami darowizn w PIT, w tym na cele kultu religijnego?**
@@ -807,7 +807,7 @@ D. Brak jakiegokolwiek limitu.
 **9. Które stwierdzenie o 1,5% podatku jest prawidłowe?**
 
 A. Jest to zawsze darowizna prywatna zawierana umową.  
-B. Jest to mechanizm ustawowego przekazania części podatku na rzecz uprawnionej OPP.  
+B. Jest to ustawowe przekazanie części podatku należnego na rzecz uprawnionej OPP z wykazu.  
 C. Jest to dotacja z budżetu gminy.  
 D. Jest to wynagrodzenie fundacji za usługę.
 
@@ -1124,15 +1124,15 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 
 | Nr | Odpowiedź | Uzasadnienie |
 |---:|:---:|---|
-| 1 | B | Darowizna jest bezpłatnym świadczeniem kosztem majątku darczyńcy. |
-| 2 | C | Warunek uzyskania usługi może wskazywać na świadczenie wzajemne. |
+| 1 | B | Art. 888 § 1 KC wskazuje nieodpłatny charakter świadczenia kosztem majątku darczyńcy; nie jest to zapłata za reklamę ani pożyczka. |
+| 2 | C | Uzależnienie konkretnej usługi od wpłaty jest wskazówką odpłatności. Ustal treść relacji i ewentualny bezpośredni związek wpłaty z usługą; nie przesądzaj rozliczenia VAT na podstawie jednej wskazówki. |
 | 3 | B | Podatnikiem podatku od spadków i darowizn jest co do zasady nabywca, z uwzględnieniem zwolnień. |
-| 4 | C | O kwalifikacji decyduje treść czynności, a nie sama nazwa. |
-| 5 | C | Zbiórka publiczna ma ustawową definicję i zakres. |
-| 6 | A | Art. 53 Konstytucji reguluje wolność sumienia i religii. |
-| 7 | C | Konieczna jest weryfikacja celu, odbiorcy i warunków odliczenia. |
+| 4 | C | Przy wykładni umowy bada się m.in. zgodny zamiar stron i jej cel (art. 65 § 2 KC); opis przelewu jest jednym z dowodów, a nie samodzielną kwalifikacją. |
+| 5 | C | Art. 1 ustawy wymaga m.in. ofiar w gotówce lub w naturze i miejsca publicznego. Art. 2 przewiduje wyłączenia; sam przelew na rachunek nie spełnia tej definicji. |
+| 6 | A | Gwarancja wynika z art. 53 ust. 1 Konstytucji RP. Nie ustanawia on prawa do konkretnej preferencji podatkowej. |
+| 7 | C | Art. 26 ustawy o PIT przewiduje odrębne warunki odliczenia. Tytuł przelewu nie dowodzi sam rzeczywistego celu, nie zastępuje wymaganego dowodu wpłaty i nie rozstrzyga pozostałych przesłanek. |
 | 8 | B | W PIT limit wynosi zasadniczo 6% dochodu lub przychodu dla wskazanych ustawą kategorii. |
-| 9 | B | 1,5% to ustawowy mechanizm przekazania części podatku na rzecz uprawnionej OPP. |
+| 9 | B | Na zasadach art. 45c ustawy o PIT przekazującym środki jest naczelnik urzędu skarbowego, na wniosek podatnika, a beneficjentem jest OPP z wykazu. To nie prywatna darowizna. |
 | 10 | C | Fundacja i kościelna osoba prawna to odrębne kategorie. |
 | 11 | C | O kwalifikacji decyduje treść stosunku prawnego i okoliczności. |
 | 12 | B | Umowa i dokumenty konkursowe określają warunki finansowania. |
