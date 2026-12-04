@@ -3,14 +3,14 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "da6b09201a755ef659cd0abccae9bb24b6822e7c",
-  "cycleUtc": "2026-12-04T06:24:00Z",
+  "verifiedContentHead": "3553fec4f7c08290bdcbb9643cb2387ddf6aadd4",
+  "cycleUtc": "2026-12-04T07:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.39.9-2",
+  "autopilot": "0.39.9-6",
   "verifiedCommits": [
-    "a86ebc5c8fb7a5aa79a469bf45c558d87c997e7c",
-    "5bb9d12ae79bae0c969966fa6f0f862af0ff7976",
-    "da6b09201a755ef659cd0abccae9bb24b6822e7c"
+    "a99613336c5a0a6598e6a5b708d2b540a61b8de9",
+    "f0c06f20050168f5179d3a8257ca85ff956ef0f7",
+    "3553fec4f7c08290bdcbb9643cb2387ddf6aadd4"
   ],
   "resume": [
     {
@@ -76,7 +76,7 @@
     {
       "id": "UW-26-1",
       "state": "READY",
-      "action": "§27.7 rejestr odbioru i §30.1 kalibracja zapisane. Kolejny krok: projekt próbnej części praktycznej modułu 27 zgodnej ze spisem treści, poza już pokrytymi zgodami uruchomienia; zachować oryginalną kartę, oddzielić recenzję, import i prawdziwe wdrożenie."
+      "action": "§27.7 rejestr odbioru i §30.1 kalibracja zapisane; nie dublować. Późniejsze ćwiczenie 27.2 dotyczy zmian już zatwierdzonego planu."
     },
     {
       "id": "UW-26-1-QUIZ-IMPORT",
@@ -87,33 +87,48 @@
       "id": "UW-26-1-PM2-MEDIA",
       "state": "TEXT_ALTERNATIVE_VERIFIED",
       "action": "EU Academy PM C1: oficjalny opis KE potwierdza animacje; brak potwierdzenia odtwarzania i napisów. Wariant tekstowy wystarcza do ćwiczenia i nie wymaga logowania."
+    },
+    {
+      "id": "UW-27-2-3-PRACTICE",
+      "state": "READY_FOR_REVIEW",
+      "action": "§44.4 i §13.4 zweryfikowane; kolejny krok: audyt rzeczywistej zgodności warunków zaliczenia 27.1–27.3 i sprawdzenie przejścia między modułami. Nie zmieniaj progów ani nie powielaj kalibracji bez dowodu niespójności."
+    },
+    {
+      "id": "UW-27-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Bank samokontroli 10 pytań przeszedł parser; autoryzowany test Moodle nadal otwarty."
+    },
+    {
+      "id": "UW-27-2-WAI",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "W3C: strona wydawcy i transkrypt z opisem obrazu potwierdzone; nie sprawdzono odtwarzania i napisów. Alternatywa PL i ćwiczenie wystarczą bez filmu."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/materialy/26_1_rejestr_dowodow_odbioru.csv": "09866f70bc5f8abea75fdc3d83b5997e24588c8a",
-    "kurs uwolnienia/materialy/26_1_od_dowodu_do_wznowienia.svg": "8cbd598e509e0fe38bbffd83e8c28cfc28b51d87",
-    "kurs uwolnienia/materialy/26_1_dowody_odbioru.gift": "5912468f9f2bc66fac2971717fd7407c85b1ed52",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "dc21b17afac4c575345912d7db9bd9d58b7e6401",
-    "kurs uwolnienia/materialy/26_1_kalibracja_oceny.csv": "6714ddeb3a6c0066e578895d81fc17019844b2ef",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "0ec8548e6afd9ec0d30c9e34c111118882389fdc",
-    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "cbb166430e6777e58c450081e76d1f31eab01f38"
+    "kurs uwolnienia/27_2_czesc_praktyczna_egzaminu_koncowego.md": "0a37b5b37f4b7ff47cc3538175a7eefc66b99bc4",
+    "kurs uwolnienia/materialy/27_2_zmiana_planu_zdarzenia.csv": "1c3d37c174dca758b4d40a9e7e96df213a61b4e4",
+    "kurs uwolnienia/materialy/27_2_slady_zmiany.svg": "bfbcc58d7ed4d276cf16f4810dca862894b76fdb",
+    "kurs uwolnienia/27_3_ocena_kompetencji.md": "493001a10fedbec3652fd9cffb2eb725bdc8f9a2",
+    "kurs uwolnienia/materialy/27_3_moderacja_dowodow.csv": "b49da67d483fa7cc0393ce9a434ade5b182f5ff0",
+    "kurs uwolnienia/materialy/27_2_zmiana_i_ocena.gift": "88dd43c49dd3c38a6c68cad4ef1450bc1235e8df",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "ad3d322121a5ca21a94fb13e72a2571a6c42e661"
   },
   "validation": {
-    "capstoneCharacters": 107570,
-    "acceptanceCSVRows": 8,
-    "gradingCSVRows": 4,
-    "grading": "existing eight weights sum to 100; four scenario outcomes and non-scoring trace checks independently recomputed",
+    "practicalCharacters": 102042,
+    "competencyCharacters": 76318,
+    "variants": 2,
+    "moderationSamples": 4,
+    "practicalCSVRows": 8,
+    "moderationCSVRows": 4,
+    "grading": "No change to the inherited 200-point scale or 0–4 levels",
     "giftQuestions": 10,
-    "gift": "parser passed, unique keys and feedback",
-    "svg": "XML and Inkscape render, visual check",
-    "mermaid": "10 edges structured, no render",
-    "html": "Pandoc for 26.1, both section anchors checked",
+    "gift": "parser passed, unique keys, 1 keyed answer with feedback for each choice",
+    "svg": "XML, aria title/description, Inkscape export and visual check",
+    "mermaid": "7 edges checked structurally, render not run",
+    "html": "Pandoc heading IDs and publisher link verified",
     "moodle": "not run",
     "media": {
-      "pm2Essentials": "Commission publisher announcement and course metadata, player/captions/reuse not verified; Polish text exercise complete"
-    },
-    "sources": {
-      "pm2": "Guide 3.1 publication metadata EN/PL; official catalogue and glossary: acceptance, transition, decision log; use as a methodology only"
+      "wai": "Official W3C WAI page and English transcript with description confirmed; playback, captions and reuse not confirmed"
     }
   }
 }
