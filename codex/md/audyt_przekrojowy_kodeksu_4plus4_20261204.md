@@ -70,3 +70,18 @@ Oś 4 + 4: chrzest 0→4; bierzmowanie 4→8→12; Eucharystia 8→12→16; pos�
 
 
 Pliki numerowane bez dosłownej nazwy w indeksie: 03a_ksiega_IIIa_prawo_koscielne.md, 06a_ksiega_VIa_subdiecezja_i_patriarchat.md, 14_ksiega_XIV_rytual_blogoslawienstw_domowych.md. Należy odróżnić brak linku od celowego przytoczenia redakcji historycznej.
+
+## D. Skan 4/4 — pliki 37–38
+
+| Plik | Znaki | Wiersze | ID kanonów | Powtórzone ID | Brak celu linku | Wzmianki starej osi | Nieparzyste ogrodzenia | Nagłówki z jedną gwiazdką |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| konkordancja_Ksiegi_IV_z_IVa.md | 48717 | 197 | 0 | 0 | 0 | 1 | 0 | 0 |
+| ksiega-XII.md | 8474 | 144 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+### Kandydaci do kontroli
+
+- **konkordancja_Ksiegi_IV_z_IVa.md**: duplikaty brak; linki brak; stara oś 132; nagłówki brak; nieparzyste ogrodzenia 0.
+
+## E. Podsumowanie skanu bazowego
+
+Pokrycie: 38/38 plików; 1841024 znaków; 25682 wierszy; 1925 rozpoznanych ID (suma w plikach, nie globalna unikalność); 0 powtórzonych ID w obrębie plików; 0 niedostępnych celów prostych odsyłaczy; 9 wzmianek dawnej chronologii; 0 plików z nieparzystym ogrodzeniem; 1 nagłówków zaczynających się pojedynczą gwiazdką. Dalsza kontrola merytoryczna nie wynika automatycznie z tych wyników.
