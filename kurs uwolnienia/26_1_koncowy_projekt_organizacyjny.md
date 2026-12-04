@@ -1848,6 +1848,30 @@ Alokacja wynosi odpowiednio 9 600 zł, 6 000 zł, 4 800 zł i 3 600 zł. Podzia�
 - [ ] zarząd podejmuje decyzje na podstawie danych;
 - [ ] raport nie przedstawia działań jako rezultatów, jeżeli nie wykazano zmiany.
 
+### 27.6. Próba gotowości do wdrożenia: zgoda warunkowa nie oznacza startu
+
+**Studium fikcyjne, aktualizacja dydaktyczna 4 grudnia 2026 r.** Dotychczasowe listy mówią, co zweryfikować w poszczególnych obszarach. Ta dodatkowa próba sprawdza **czy zarząd potrafi wstrzymać tylko część działania i pozostawić ślad decyzji, gdy planowane warunki nie są spełnione w tym samym czasie**. Nie wydaje realnej zgody na wdrożenie, przyjęcie pieniędzy, publikację, zmianę umowy ani przyjmowanie uczestników. Pracuje się na fikcyjnych identyfikatorach i środowisku testowym.
+
+**Plan zatwierdzony jako `W0`.** Fundacja chce uruchomić dwie rozdzielne rzeczy: otwarte spotkanie informacyjne bez zapisów oraz pilotaż indywidualnych konsultacji z zapisami i wydatkami z projektu dotowanego. W planie ich kamienie milowe są odrębne. Test przyjmuje, że ważne wewnętrzne upoważnienia zostały udokumentowane tylko dla spotkania informacyjnego, nie dla zawarcia zobowiązań do pilotażu. Koszt przystosowania formularza pojawia się jako propozycja nowej pozycji, a nie koszt już uzgodniony. Formularz testowy ma trzy pola niepotrzebne do rejestracji, w tym historię świadczeń zdrowotnych; kursanci niczego tam nie wpisują. Zasada minimalizacji danych jest dodatkową barierą, nie dowodem, że pozostałe pola są już dopuszczalne albo że określono podstawę przetwarzania.¹
+
+| Moment i dokument na stole | Co faktycznie wnosi do decyzji | Co jeszcze jest potrzebne |
+|---|---|---|
+| 09:00, plan `W0` | Określa dla obu części odpowiedzialnych, wstępne terminy i warunki | Osobny odbiór warunków wpisanych do planu |
+| 09:10, wiadomość „można spróbować” z projektu | Sygnał do rozmowy, brak zatwierdzonej wersji i kosztorysu w karcie | Właściwy tryb dla nowej pozycji i osoba uprawniona do poświadczenia |
+| 09:20, protokół testu formularza | Pokazuje rozbieżność: zbierano by więcej pól, niż wymaga cel | Zmiana zakresu, sprawdzenie uprawnień, poprawiony test bez realnych danych |
+| 09:35, potwierdzenie zasobów spotkania | W fikcji niezależne finansowanie, odrębna rola i dostępny kanał bez zapisów | Przyjęcie zakresu tylko spotkania, bez prezentowania pilotażu jako uruchomionego |
+| 09:45, szkic `W1` | Wersja poprawki opisuje ograniczenia i następne kroki | Zatwierdzenie konkretnych warunków przed uznaniem `W1` za obowiązującą wersję |
+
+**Decyzja do zapisu.** „Zezwolono jedynie na informację o spotkaniu w granicach potwierdzonych w karcie, bez formularza pilotażu. Pilotaż: wstrzymany dla zapisów, nowych zobowiązań i obciążania budżetu; powrót do oceny po zatwierdzonym dowodzie dotyczącym kosztorysu oraz po sprawdzeniu poprawionego formularza i dostępów. W0 zachowano, W1 to szkic; nową decyzję podejmie właściwa osoba po odczytaniu wyników prób”. W rzeczywistym zastosowaniu sprawdź, czy działania są faktycznie rozdzielne i czy umowa nie uzależnia jednego od drugiego. Przykład nie usprawiedliwia wdrażania „małej części” technicznie lub finansowo zależnej od niezatwierdzonej reszty. Wariant B: jeżeli informacyjne spotkanie korzysta z tego samego warunkowego finansowania lub formularza, wstrzymaj obie części i opisz oddzielnie przyczynę w każdej.
+
+**Rozdział działań od korekty budżetu.** Karta ćwiczebna nie określa dokładnego trybu dla nowej pozycji, bo zależy on od źródła i umowy. Dla zilustrowania różnicy [regulamin NOWEFIO 2027, priorytety 2–4, rozdz. V pkt 7](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=49) odróżnia przypadki niewymagające informowania, wymagające zgłoszenia i akceptacji oraz wymagające formy aneksu, m.in. dla wprowadzenia nowej pozycji do kosztorysu.² Nie przenosimy tego trybu na dowolny grant. Uzgodnienie zakresu merytorycznego w rozmowie nie wystarcza do wyprowadzenia uprawnienia do zaciągnięcia zobowiązania. Nie zakładamy, że późniejsza akceptacja zadziała wstecz albo wyeliminuje ryzyko wynikające z już złożonego zobowiązania.
+
+**Weryfikacja po poprawce.** Druga osoba, nie autor formularza, odtwarza stan z wersji dokumentu, uruchamia test na syntetycznym wpisie i sprawdza, czy część wstrzymana nadal nie przyjmuje zapisów. Zestawia rolę, dowód, zakres, moment następnej decyzji i to, czego nie wolno wykonać. Jeśli widzi tylko informację „pracujemy nad tym”, nie uznaje zmiany za przyjętą. Jeżeli błąd dotyczy obu części, aktualizuje ich statusy osobno. Wpisywanie fikcyjnych godzin w notatkach nie uzasadnia wstecznego nadawania dat rzeczywistym decyzjom. Kryterium: dowolna upoważniona osoba może ustalić, jaka wersja obowiązuje i co zostało uruchomione, bez pytania autora, co „miał na myśli”.
+
+**Ćwiczenie otwarte z kluczem.** Wskaż jedną czynność możliwą bez pilotażu, dwa dowody wymagane przed jego powrotem i jedno działanie, którego nie wolno odblokować samą zmianą nazwy w arkuszu. Klucz: spotkanie bez zapisów tylko jeśli zachowuje niezależny zakres, potwierdzony dowód warunków umowy oraz test poprawionej obsługi danych; nieuzgodniona pozycja kosztorysu nie staje się dopuszczalna po przeklasyfikowaniu pola. Własny projekt nie kopiuje tych dwóch warunków bez sprawdzenia swoich rzeczywistych ryzyk.
+
+Źródła do ćwiczenia (dostęp 4.12.2026): 1. [RODO, art. 5 ust. 1 lit. c](https://eur-lex.europa.eu/eli/reg/2016/679/oj) – zasada minimalizacji; ten przykład nie rozstrzyga podstaw przetwarzania. 2. NIW-CRSO, [regulamin NOWEFIO 2027, priorytety 2–4, rozdz. V pkt 7, s. 49–50](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=49) – analogia tylko do dokumentu danej edycji.
+
 ## 28. Kryteria odbioru końcowego
 
 Projekt można uznać za ukończony, jeżeli:
