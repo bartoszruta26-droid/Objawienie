@@ -979,6 +979,25 @@ Są to propozycje organizacyjne. Muszą zostać przyjęte i opublikowane przed e
 
 Jeżeli brak dotyczy kilku kompetencji lub wiarygodność dowodów jest niewystarczająca, organizator może wymagać ponownego wykonania większej części egzaminu. Decyzja powinna być proporcjonalna, uzasadniona i zgodna z wcześniej ogłoszonym regulaminem.
 
+### 12.5. Próba decyzji po ogłoszeniu wyniku
+
+Ćwiczenie dla prowadzących. **Przegląd** odpowiada na pytanie, czy poprawnie oceniono pracę oddaną wcześniej. **Nowa próba** sprawdza ten sam efekt uczenia się na nowym materiale, o ile opublikowane zasady dopuszczają taką próbę. Brak pliku w kopii egzaminatora nie przesądza o błędzie uczestnika ani o zaliczeniu.
+
+1. Wskaż pierwotny dowód i właściwą wersję rubryki. Gdy nie można odtworzyć pakietu, przekaż sprawę organizatorowi zgodnie z przyjętą procedurą. Nie zgaduj wyniku.
+2. Ustal, czy materiał pojawił się po ocenie, czy tylko odzyskano wcześniej oddany plik. Zapisz wniosek oddzielnie od oceny pierwotnej.
+3. Napisz uczestnikowi, co ustalono, co pozostaje otwarte i jaki jest następny krok. Nie obiecuj zmiany wyniku przed sprawdzeniem wszystkich właściwych kryteriów i bramek.
+
+| Kod | Materiał i okoliczność | Właściwa ścieżka w ćwiczeniu | Co zachować |
+|---|---|---|---|
+| P01 | K4, D04_v1: Ta sama praca i rubryka; błąd sumowania | Przegląd pierwotnej oceny | Protokół przeliczenia powiązany z oceną pierwotną |
+| P02 | K5, D05_v1: Po poprawnej ocenie uczestnik nadesłał nowy wskaźnik | Nowa próba tylko wtedy gdy dopuszcza ją regulamin | Oddzielny identyfikator nowego materiału i data nowej oceny |
+| P03 | K7, D07_v2: Rejestr przyjęcia potwierdza wiersz; brak go w kopii egzaminatora | Wstrzymanie i odtworzenie pakietu | Kompletny pierwotny pakiet lub zapis braku i przekazania organizatorowi |
+| P04 | K6, D06_v1: Zachowany dowód oceniono według późniejszej wersji rubryki | Przegląd pierwotnej oceny | Porównanie obu wersji i ponowna ocena tego samego dowodu |
+
+**Przykład informacji dla P03:** „Potwierdziliśmy przyjęcie materiału D07_v2. Kopia użyta do oceny nie zawierała jednego zapisanego wiersza. Odtwarzamy pierwotny pakiet; na tym etapie nie rozstrzygamy wyniku i nie prosimy o nową pracę”.
+
+[Cztery fikcyjne przypadki w CSV (UTF-8)](materialy/27_3_proba_po_wyniku.csv) zawierają po jednym dodatkowym pytaniu. Tabela w rozdziale wystarcza do ćwiczenia. Materiał nie jest rejestrem uczestników ani przeprowadzonym pilotażem. Zobacz także [zakres przeglądu](#133-zakres-przeglądu) i [wzór informacji zwrotnej](#145-wzór-informacji-zwrotnej).
+
 ---
 
 ## 13. Zastrzeżenia i ponowny przegląd oceny
