@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "2c70b2be11cb8c5e39e5001d2385b026127d08c8",
-  "cycleUtc": "2026-12-04T11:24:00Z",
+  "verifiedContentHead": "5002cadf318751a3c6663b22fffc608ba45c4f3b",
+  "cycleUtc": "2026-12-04T12:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.9-8",
   "verifiedCommits": [
-    "618498fd4b9d83d7515ad51b08f3a8c99bd6eafd",
-    "2c70b2be11cb8c5e39e5001d2385b026127d08c8"
+    "57cf13224300dca591dd3b1addef5d63c6d55828",
+    "5002cadf318751a3c6663b22fffc608ba45c4f3b"
   ],
   "resume": [
     {
@@ -115,7 +115,7 @@
     {
       "id": "UW-27-1-BANK-REVIEW",
       "state": "PARTIAL_REVIEW",
-      "action": "26 pytań z udokumentowanym audytem źródeł: 3, 8, 17, 18 i 29–50. Pozostały 24 pytania nieprzejrzane w tych przebiegach. Wszystkie 50 pytań ma po 4 odpowiedzi i komplet kluczy; A2 B33 C14 D1 bez zmian. Następne: wybrać nierozpatrzone pytania podatkowe ze zbioru 1–28 i sprawdzić właściwe źródła dla sceny. Nie zmieniaj ogłoszonej wersji i nie udostępniaj klucza uczestnikom."
+      "action": "33 pytania z udokumentowanym audytem źródeł: 1–9, 17–18 i 29–50. Pozostało 17 pytań: 10–16 oraz 19–28. Nadal 50 pytań po 4 odpowiedzi, klucze A2 B33 C14 D1 bez zmian. Następne: wybrać nierozpatrzone pytania o granty, fundacje lub status OPP. Nie zmieniaj ogłoszonej wersji i nie udostępniaj klucza uczestnikom."
     }
   ],
   "blobs": {
@@ -123,7 +123,7 @@
     "kurs uwolnienia/27_3_ocena_kompetencji.md": "f7f5831de826941a686417a86d84ad566673cf36",
     "kurs uwolnienia/materialy/27_3_bramki_oceny.svg": "c94bde8071650dc92b7854f84b5ae90a871a964f",
     "kurs uwolnienia/materialy/27_3_probki_progow.csv": "c618e3d95eb2cd313c4ae56cb0c00ccd24519823",
-    "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "40e9ce3ff012e879df12acb54fa242d29d5688e4",
+    "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "99cc0396e51387654bdab67907537e34c10b9eb1",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
     "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "a9d8825e766c3920e938ce1ad9ffca4d56cae760"
@@ -132,8 +132,15 @@
     "thresholdSamples": 9,
     "theoryQuestionPairs": 50,
     "theoryPrimarySourceChecks": [
+      1,
+      2,
       3,
+      4,
+      5,
+      6,
+      7,
       8,
+      9,
       17,
       18,
       29,
