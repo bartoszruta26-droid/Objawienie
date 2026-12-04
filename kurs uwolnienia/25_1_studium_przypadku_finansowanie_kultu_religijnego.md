@@ -1316,6 +1316,10 @@ Otwórz [kartę CSV z sześcioma syntetycznymi wierszami](materialy/25_1_koszt_i
 
 **Dwa oficjalne materiały do pracy bez odtwarzacza.** [Podręcznik wnioskodawcy PROO 2027, priorytet 1a, s. 27](https://niw.gov.pl/wp-content/uploads/2026/11/Podrecznik-Wnioskodawcy-PROO-2027-1a.pdf#page=27) i [FAQ tej samej edycji, s. 14](https://niw.gov.pl/wp-content/uploads/2026/11/FAQ-PROO-1a-2027.pdf#page=14), NIW-CRSO, polskie PDF. Odczytano wskazane strony 4 grudnia 2026 r. Wskaż, o jakiej edycji i rodzaju wniosku mówią oba źródła i dlaczego nie dowodzą, że przedstawiony koszt został zaakceptowany. Nie są to dwa filmy ani zaproszenie do wysyłania wniosku. Materiały podlinkowano bez kopiowania.
 
+**Materiały audiowizualne i źródła internetowe.** [Webinar informacyjny PROO 2027 1a](https://www.youtube.com/watch?v=_aFFhXPbXgo), Narodowy Instytut Wolności – CRSO, YouTube, spotkanie z 17 listopada 2026 r. W dniu 4 grudnia 2026 r. sprawdzono wskazanie nagrania na [urzędowej stronie edycji](https://niw.gov.pl/nasze-programy/proo/edycja-2027/priorytet-1a/nabor-wnioskow/) oraz tytuł i kanał w metadanych YouTube. Tytuł i materiały wydarzenia są po polsku; ścieżka audio, odtwarzanie, napisy i licencja ponownego użycia nie są potwierdzone. Nie skopiowano filmu.
+
+**Zadanie także bez filmu:** [slajd 15 „Budżet i koszty kwalifikowalne”](https://niw.gov.pl/wp-content/uploads/2026/11/Prezentacja-z-webinaru-PROO-1a-2027-17.11.2026.pdf#page=15) odczytano w pliku wydawcy. Wyjaśnij różnicę między powiązaniem pozycji kosztowej z ustalonym działaniem i rezultatem a zaakceptowaniem rzeczywistej pozycji finansowej. Odnieś odpowiedź do B1 z karty CSV: sam temat spotkania nie daje zgody na podział i rozliczenie wspólnej pozycji. Slajd i FAQ to wskazówki do konkretnej edycji, nie zastępują regulaminu, umowy ani zbadania stanu faktycznego. Prezentacja jest wariantem tekstowo-wizualnym do tego pytania, nie pełną transkrypcją.
+
 ## 19. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1 – identyfikacja odbiorcy
