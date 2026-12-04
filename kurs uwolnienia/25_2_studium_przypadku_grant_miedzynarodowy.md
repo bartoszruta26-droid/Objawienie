@@ -1197,6 +1197,25 @@ Jeżeli grantodawca stosuje uproszczone rozliczenie ryczałtowe lub kwotę rycza
 
 **Działanie:** złożyć wniosek o przesunięcie środków, jeżeli wymagany, albo wykazać saldo do zwrotu zgodnie z umową.
 
+### 15.4. Warsztat: ta sama faktura, dwa różne pytania kontrolne
+
+**Uzupełnienie dydaktyczne, źródła sprawdzone 4 grudnia 2026 r.** Modele poniżej są rozłączne i całkowicie fikcyjne. Służą porównaniu śladu dowodowego, nie ustaleniu prawa do pieniędzy w konkretnej umowie. Najpierw odczytaj rodzaj finansowania w podpisanej wersji umowy, a potem odpowiadający mu opis prac, budżet i warunki rozliczenia. Nazwa „grant z zagranicy”, waluta przelewu i słowo „ryczałt” w korespondencji nie rozstrzygają żadnego z tych pytań.
+
+**Wariant K: rzeczywiste wydatki.** Fikcyjna fundacja rozlicza pracę wykonaną w swoim projekcie według umowy odwołującej się do kosztów rzeczywiście poniesionych. Wykonawca wystawił fakturę na 1 800 EUR, a fundacja zapisała i opłaciła operację. Nie oznacza to automatycznie, że 1 800 EUR można zadeklarować. W segregatorze szkoleniowym mają się spotkać: podpisana umowa grantowa i reguły kwalifikowalności danej kategorii, zamówienie lub umowa z wykonawcą, rezultat i dowód odbioru, zapis w księgach, dokument źródłowy, ewentualny dowód zapłaty oraz wyjaśnienie sposobu przeliczenia lub przypisania. W modelu unijnej AGA dla kosztów rzeczywistych dokumentacja ma pozwolić przejść od zadeklarowanej kwoty do ksiąg i dowodów, a nie tylko od faktury do przelewu. [AGA, art. 6 i 20](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf).
+
+**Wariant P: kwota ryczałtowa przypisana do pakietu.** W alternatywnym modelu ta sama fikcyjna usługa wchodzi w zakres pakietu prac. Fundacja nadal ma własną operację do ujęcia i udokumentowania odpowiednio do polskich reguł. Ale dla rozliczenia tej kwoty ryczałtowej sama faktura i kwota przelewu nie dowodzą wykonania warunków z załącznika opisującego działanie. Pokaż, jakie zadania z umowy wykonano, przez kogo, w której wersji, jaki materiał powstał i jak przebiegł odbiór. Nie twórz dodatkowej listy faktur dla grantodawcy tylko po to, aby naśladowała raport kosztowy. Równocześnie nie usuwaj dowodów wymaganych przez prawo krajowe, inne umowy lub procedury fundacji. Przewodnik KE opisuje odrębnie obowiązki umowne i krajowe; polski [tekst ustawy o rachunkowości](https://eli.gov.pl/eli/DU/2026/522/ogl) jest źródłem do weryfikacji obowiązków jednostki, nie zamiennikiem umowy grantowej.
+
+| Rzecz do sprawdzenia | Wariant K: rzeczywiste koszty | Wariant P: kwota ryczałtowa za pakiet | Błąd w warsztacie |
+|---|---|---|---|
+| Początek weryfikacji | Właściwa kategoria i reguła kwalifikowalności | Pakiet, zadania i zakres w aktualnym opisie działania | Wybór metody na podstawie waluty faktury |
+| Dowód prac | Potwierdza związek wydatku z zadaniem | Wykazuje, co i przez kogo wykonano w pakiecie | Ten sam ogólnik „projekt zrealizowano” dla wszystkiego |
+| Dowód finansowy | Uzgadnia kwotę deklarowaną z zapisem i dokumentami | Może być potrzebny we własnej dokumentacji, nie zastępuje dowodu wykonania | Brak rozróżnienia między obowiązkiem rachunkowym a raportem dla grantodawcy |
+| Rozbieżność | Wyjaśnij różnicę między fakturą, księgą i deklaracją | Wyjaśnij różnicę między wykonaną pracą a wersją załącznika | Samowolne przenoszenie kwot lub podmienianie zakresu po fakcie |
+| Zakończenie | Zatwierdzenie deklaracji kosztowej według umowy | Ocena pakietu według modelu umowy i oficjalnej decyzji | „Zrobione” w wewnętrznym arkuszu przedstawione jako przyjęcie przez instytucję |
+
+**Kontrola logiczna:** uzgodnienie faktury bez dowodu realizacji nie naprawia brakującej pracy. Weryfikacja wykonania bez rejestru finansowego nie naprawia braku dokumentu tam, gdzie jest wymagany. Jeżeli umowa ma kilka form finansowania, opisz osobno właściwą ścieżkę dla każdej pozycji. Nie zakładaj, że dotacja niepowiązana z kosztami, koszt jednostkowy, stawka ryczałtowa i kwota ryczałtowa są synonimami. Tło normatywne dla modeli finansowania w budżecie ogólnym UE wyjaśnia [rozporządzenie (UE, Euratom) 2024/2509, zwłaszcza art. 125 i 184](https://eur-lex.europa.eu/eli/reg/2024/2509/oj/pol). Teksty UE nie przesądzają skutków polskiego CIT, VAT ani obowiązków przysługujących danemu grantowi od prywatnego darczyńcy.
+
+
 ---
 
 ## 16. Raport końcowy – struktura i wzór
