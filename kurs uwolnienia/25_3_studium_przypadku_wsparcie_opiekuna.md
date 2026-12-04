@@ -1351,6 +1351,17 @@ Przed przyznaniem pomocy zarząd powinien potwierdzić:
 9. Dobra procedura chroni zarówno beneficjenta, opiekuna, wolontariusza, fundację, jak i darczyńcę.
 10. Najważniejszym rezultatem programu jest bezpieczne i godne życie osoby wymagającej pomocy oraz możliwość zachowania przez opiekuna zdrowia, relacji rodzinnych i uczestnictwa społecznego.
 
+### Ćwiczenie końcowe: dwa podobne telefony, dwa różne cele
+
+- **Organizacyjny:** wiadomo, że planowany wykonawca nie przyjdzie. Nie ma informacji o nagłym zagrożeniu. Odbiorcą jest właściwy koordynator, który ma ustalić usunięcie luki. Zapisuje się, kto rzeczywiście odebrał zgłoszenie oraz kto przejął działanie, a nie sam fakt wysłania wiadomości.
+- **Alarmowy:** w drugim fikcyjnym scenariuszu świadek dostrzega nagłe zagrożenie zdrowia. Najpierw uruchamia pomoc, nie procedurę rozliczenia. W zakresie wskazanym przez dyspozytora podaje miejsce, to, co się stało, i dostępne informacje o stanie osoby. Po wezwanie nie sięga się tylko po to, aby rozwiązać rutynowy problem kadrowy. Źródłem do ćwiczenia jest polski [poradnik Rzecznika Praw Pacjenta](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne).
+
+**Zadanie dla pary:** odczytaj oba scenariusze. Nazwij, którą rozmowę rozpoczniesz i czego ta rozmowa ma doprowadzić. Zapisz dwa zdania bez informacji niepotrzebnych dla danego odbiorcy. Nie odgrywaj faktycznego telefonu na numer alarmowy i nie włączaj do ćwiczenia prawdziwych danych podopiecznego. **Klucz:** koordynator ma doprowadzić do potwierdzenia ciągłości; w drugim przykładzie właściwa służba ma otrzymać zgłoszenie niezależnie od obiegu fundacji. Żadne z tych zdarzeń samo przez się nie potwierdza wykonania zaplanowanej usługi.
+
+### Materiał audiowizualny i równoważny tekst
+
+**[Numer 112 i 999. Jak prawidłowo wezwać pomoc?](https://www.youtube.com/watch?v=0Vq0iqYXp3Q)**, Związek Przedsiębiorców i Pracodawców, kampania „Nie bójmy się ratować”, YouTube, 18.03.2024. Na 4 grudnia 2026 r. potwierdzono publikację, polski tytuł i kanał w metadanych. Nie potwierdzono odtwarzania, audio, napisów ani licencji; materiału nie wgrywano do repozytorium i nie analizowano go jako dokumentu medycznego. Jest ilustracją do powyższego ćwiczenia. Do ustalenia zasad alarmowych użyj [tekstu Rzecznika Praw Pacjenta](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne) oraz [Pacjent.gov.pl](https://pacjent.gov.pl/kiedy-wezwac-karetke). Oba źródła wystarczają do rozwiązania zadania bez odtwarzacza.
+
 ## 26. Bibliografia i źródła
 
 ### 26.1. Akty prawne
@@ -1391,6 +1402,8 @@ Przed przyznaniem pomocy zarząd powinien potwierdzić:
 2. Dyrektor KIS, interpretacja indywidualna z 9 lipca 2025 r., sygn. 0112-KDIL2-1.4011.544.2025.1.MKA – świadczenia pieniężne w ramach pomocy społecznej wypłacane przez fundację. https://eureka.mf.gov.pl/informacje/podglad/648029
 
 Interpretacje indywidualne chronią w granicach opisanego w nich stanu faktycznego i adresata. Nie są powszechnym zwolnieniem dla wszystkich fundacji ani wszystkich wypłat.
+
+**Źródła zweryfikowane do warsztatu o zastępstwie (4 grudnia 2026 r.):** [Konwencja, Dz.U. 2012 poz. 1169, art. 19 i 21](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=wdu20120001169), [RODO art. 5, 6 i 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), [wykaz załączników MRPiPS dla NGO, edycja 2027](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027), [Rzecznik Praw Pacjenta: rozmowa z dyspozytorem](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne). To źródła do wskazanych twierdzeń w uzupełnieniu, nie ponowny audyt podatkowy całego rozdziału.
 
 ### 26.4. Materiały dydaktyczne i literatura pomocnicza
 
