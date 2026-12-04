@@ -164,3 +164,16 @@ Przed jakimkolwiek wykorzystaniem praktycznym należy wyłączyć z programu szk
 | e0c46b0 | Preambuła, Xa i 98 |
 
 Kolejka otwarta: P0 AUD-16 (nie wdrażać), AUD-02–04 (globalny indeks identyfikatorów i pełne odsyłacze), AUD-11 (rewizja dawnego języka kompetencji), AUD-20–21 (recenzja kliniczna/prawna), AUD-22 (walidacja diagramów i URL), AUD-24 (recenzja teologiczna). Nie scalano zmian z main. Odczyt i porównanie zapisanych tekstów nie są niezależną recenzją ani potwierdzeniem ważności sakramentalnej. Raport nie jest aktem promulgacji.
+
+## I. Pełny indeks maszynowy identyfikatorów kanonów
+
+[Indeks JSON](./audyt_indeks_kanonow_20261204.json) obejmuje wszystkie 38 plików Markdown bazowego SHA `ef1bcefa627a1551d77d54cd6ca70acab94ce258`. Zawiera 1959 wystąpień rozpoznanych oznaczeń, 1261 różnych identyfikatorów, 453 identyfikatory występujące w więcej niż jednym pliku i 0 grup duplikatów wewnątrz jednego pliku według rozszerzonego wzorca. Każdy rekord przechowuje ścieżkę, SHA bloba i numer wiersza. Indeks jest migawką, nie mapą bieżących numerów wierszy po edycjach. Wspólne identyfikatory nie są automatycznie błędami: obejmują równoległe i historyczne redakcje oraz numerację lokalną. Nie dokonano automatycznej zmiany numeracji.
+
+| Commit | Zakres |
+|---|---|
+| 28e6817 | Rejestr 24 ustaleń |
+| e40642c | Indeks plików 1–12 |
+| 28a8d12 | Indeks plików 13–24 |
+| 4547ba1 | Pełny indeks i grupy wieloplikowe |
+
+AUD-02–04: uzupełniono inwentaryzację identyfikatorów w pełnym zakresie. Nadal otwarte są semantyczne rozstrzygnięcie poszczególnych odsyłaczy oraz wybór ewentualnej renumeracji. Bramka P0 AUD-16 pozostaje otwarta; ostrzeżenia nie zastępują odrębnej recenzji ani bezpiecznej redakcji. Wszystkie dotychczasowe zmiany są w roboczym PR #86, bez scalenia.
