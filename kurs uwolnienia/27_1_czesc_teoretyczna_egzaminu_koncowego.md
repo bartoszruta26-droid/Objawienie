@@ -1081,7 +1081,7 @@ B. Ustawa o rachunkowości oraz przyjęta zgodnie z nią polityka rachunkowości
 C. Wyłącznie regulamin wolontariatu.  
 D. Wyłącznie decyzja koordynatora projektu.
 
-**46. Dlaczego środki celowe wymagają wyodrębnionej analityki?**
+**46. Dlaczego w ewidencji należy wyodrębnić środki otrzymane w ramach umowy o realizację zadania publicznego objętej art. 16 ust. 1 ustawy o działalności pożytku publicznego?**
 
 A. Aby można było je dowolnie przenosić między projektami.  
 B. Aby wykazać źródło, przeznaczenie, wykorzystanie i saldo zgodnie z umową oraz przepisami.  
@@ -1169,11 +1169,11 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 | 43 | D | Fundacja jest odrębną osobą prawną. Funkcja w organie ani status fundatora nie dają prawa do podziału majątku między siebie. Pytanie nie obejmuje prawnie należnych świadczeń ani likwidacji. |
 | 44 | B | Przeznaczenie wyniku na cele statutowe nie uchyla automatycznie obowiązków podatkowych ani rejestrowych. W CIT i VAT ocenia się odrębne przepisy, a status OPP nie zastępuje ich testów. |
 | 45 | B | Rachunkowość opiera się na ustawie i prawidłowo przyjętej polityce. |
-| 46 | B | Analityka umożliwia kontrolę przeznaczenia i rozliczenie środków. |
-| 47 | B | Cele społeczne nie tworzą automatycznego zwolnienia z CIT. |
+| 46 | B | Art. 16 ust. 5 wymaga wyodrębnienia środków w ewidencji dla wskazanej umowy. Sposób śledzenia uzgadnia się z przepisami i umową; nie zakładaj obowiązku oddzielnego rachunku bankowego tylko z tego artykułu. |
+| 47 | B | Dla podstawy wskazanej w art. 17 ust. 1 pkt 4 sprawdź ustawowy rodzaj celu, zakres dochodu, przeznaczenie, wydatkowanie i wyłączenia. Nie myl zwolnienia dochodu ze zwolnieniem podmiotu ze wszystkich obowiązków. |
 | 48 | C | Art. 29a ust. 1 wskazuje na bezpośredni wpływ dotacji na cenę. Sam związek z finansowanym projektem nie zastępuje tej przesłanki. |
 | 49 | B | KSeF ma harmonogram etapowy, wyjątki i tryby szczególne. |
-| 50 | B | Sprawozdanie finansowe i raport grantowy mają różne podstawy oraz cele. |
+| 50 | B | Sprawozdanie finansowe przedstawia jednostkę objętą przepisami rachunkowymi. Raport z zadania dotyczy wykonania określonego projektu, a jego treść może wynikać zarówno z umowy, jak i z prawa właściwego dla dotacji. |
 
 ### 17.1. Analiza błędów
 
@@ -1211,12 +1211,15 @@ Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzam
 | 43 | [Ustawa o fundacjach, art. 3 ust. 3, art. 7 ust. 2 i art. 10](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf); [Kodeks cywilny, art. 33 i 38, Dz.U. 2026 poz. 795](https://eli.gov.pl/api/acts/DU/2026/795/text.pdf#page=6). | Rozróżnij własność, kompetencję do reprezentacji i ewentualne świadczenie należne z innego tytułu. Nie chodzi o fundację rodzinną ani o podział majątku po likwidacji. |
 | 44 | [Ustawa o CIT, art. 17 i 27](https://eli.gov.pl/eli/DU/2026/554/ogl), [ustawa o VAT, art. 5 i 15](https://eli.gov.pl/eli/DU/2026/1263/ogl), [MF: Fundacja](https://podatki.gov.pl/poradniki-i-informatory/fundacja). | Oddziel zwolnienie dochodu od kwalifikacji konkretnej czynności w VAT i obowiązku składania deklaracji. Nie wyprowadzaj z celu statutowego zwolnienia obejmującego wszystkie podatki. |
 | 45 | [Ustawa o rachunkowości, art. 10](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=18), [ustawa o działalności pożytku publicznego, art. 10a](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=8) oraz [rozporządzenie dotyczące UEPiK](https://eli.gov.pl/eli/DU/2025/1880/ogl). | Pytanie dotyczy podmiotu prowadzącego księgi. Uproszczona ewidencja ma odrębną podstawę i warunki; z odpowiedzi nie wynika obowiązek prowadzenia pełnych ksiąg przez każdą organizację. |
+| 46 | [Ustawa o działalności pożytku publicznego, art. 16 ust. 1 i 5](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=14). | Nie rozszerzaj tego ustępu na każdy rodzaj środków celowych. W innych programach sprawdź przesłankę umowną i przepisy właściwe dla finansowania. |
+| 47 | [Ustawa o CIT, art. 17 ust. 1 pkt 4, ust. 1a–1c](https://eli.gov.pl/api/acts/DU/2026/554/text.pdf#page=90) (ust. 1b [s. 98](https://eli.gov.pl/api/acts/DU/2026/554/text.pdf#page=98)), [wyjaśnienie MF](https://podatki.gov.pl/poradniki-i-informatory/fundacja). | Podstawa dla OPP z pkt 6c to inny test niż pkt 4. Sam wpis celu w statucie nie dowodzi spełnienia warunków żadnego z tych zwolnień. |
 | 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
 | 49 | [Ministerstwo Finansów: etapy KSeF 2.0](https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/) i [zakres obowiązkowego KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). | Zachowaj datę sceny w pytaniu. Etap uruchomienia nie dowodzi obowiązku dla każdej czynności i każdego podmiotu. |
+| 50 | [Ustawa o rachunkowości, art. 45](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=40); jako przykład grantowy [art. 18 ustawy o działalności pożytku publicznego](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=14), z uwzględnieniem [Dz.U. 2026 poz. 1040, zmiany art. 18 ust. 4 pkt 3](https://eli.gov.pl/api/acts/DU/2026/1040/text.pdf#page=3). | Rozróżnij jednostkę i projekt, dzień bilansowy i okres projektu, standard rachunkowy i dokumentację wykonania. Nie zakładaj, że jeden dokument zastępuje drugi. |
 
 W wersji roboczej pozycje poprawnych odpowiedzi rozkładają się nierównomiernie (A: 2, B: 33, C: 14, D: 1). To sygnał do zrównoważenia wersji przed wydaniem uczestnikom, nie podstawa do podmienienia prawidłowych odpowiedzi. Przy mieszaniu opcji przetestuj klucz na ostatecznej wersji; sam rozkład liter nie zastępuje walidacji pytań.
 
-Weryfikacja struktury 50 pytań i udokumentowana kontrola źródeł dla 23 pytań nie są potwierdzeniem aktualności pozostałych 27 pytań. Zob. [27.3 §7.6](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej) w sprawie przekazania wyniku T i warunków jakościowych.
+Weryfikacja struktury 50 pytań i udokumentowana kontrola źródeł dla 26 pytań nie są potwierdzeniem aktualności pozostałych 24 pytań. Zob. [27.3 §7.6](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej) w sprawie przekazania wyniku T i warunków jakościowych.
 
 ---
 
