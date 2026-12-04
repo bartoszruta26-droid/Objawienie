@@ -1254,6 +1254,8 @@
 ## MODUŁ 26. Końcowy projekt organizacyjny
 
 - [26.1: próba gotowości do wdrożenia i zapis zgody warunkowej](26_1_koncowy_projekt_organizacyjny.md#276-próba-gotowości-do-wdrożenia-zgoda-warunkowa-nie-oznacza-startu)
+- [26.1: rejestr dowodów odbioru i wstrzymania](26_1_koncowy_projekt_organizacyjny.md#277-rejestr-dowodów-odbioru-i-wstrzymania) · [10 pytań GIFT](materialy/26_1_dowody_odbioru.gift)
+- [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
 
