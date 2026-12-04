@@ -776,3 +776,8 @@ flowchart TD
 
 **Uwaga:** schemat jest mapą redakcyjną, nie hierarchią godności osób, źródeł Objawienia ani zewnętrznego prawa kanonicznego.
 
+
+
+## Konkordancja ochrony osoby — Księga 97*
+
+[Księga 97*](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md), kan. 633–639²¹, rozwija dobrowolne wsparcie osób samotnych i chorych, dostęp do właściwej opieki, ochronę intymności i pomoc po przemocy. W ramach formacji 12–16 i posługi pomocniczej 16–20 lat nie powierza się czynności intymnych, medycznych bez kwalifikacji ani sakramentalnych zastrzeżonych właściwemu szafarzowi. Wsparcie duchowe nie zastępuje leczenia i nie obejmuje kontaktów seksualnych. Wiek i biegłość formacyjna nie zmieniają tych ograniczeń. Niezależna recenzja nowej redakcji pozostaje wymagana; poprzednia wersja nie jest podstawą praktyki.

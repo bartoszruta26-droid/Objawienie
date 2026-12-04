@@ -980,3 +980,8 @@ flowchart TD
 Przygotowuję się, aby otrzymać. Otrzymuję, aby żyć darem. Od chwili otrzymania uczę się służyć tym, co już potrafię i do czego jestem uprawniony. Przez doświadczenie, korektę, pokorę i pracę wzrastam ku biegłości. Biegłość nie czyni mnie właścicielem daru: umożliwia bardziej odpowiedzialne służenie innym. A kiedy sam uczę i wspieram, nie przestaję być uczniem.
 
 Niech prawda kształtuje słowo, piękno — sposób działania, sprawiedliwość — zakres odpowiedzialności, pokój — sposób rozwiązywania sporów, a miłość Boża — cel każdego uczynku.
+
+
+## Konkordancja ochrony osoby — Księga 97*
+
+[Księga 97*](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md), kan. 633–639²¹, rozwija dobrowolne wsparcie osób samotnych i chorych, dostęp do właściwej opieki, ochronę intymności i pomoc po przemocy. W ramach formacji 12–16 i posługi pomocniczej 16–20 lat nie powierza się czynności intymnych, medycznych bez kwalifikacji ani sakramentalnych zastrzeżonych właściwemu szafarzowi. Wsparcie duchowe nie zastępuje leczenia i nie obejmuje kontaktów seksualnych. Wiek i biegłość formacyjna nie zmieniają tych ograniczeń. Niezależna recenzja nowej redakcji pozostaje wymagana; poprzednia wersja nie jest podstawą praktyki.

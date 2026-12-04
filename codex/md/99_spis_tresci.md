@@ -376,43 +376,39 @@
 - **Tytuł X: Obowiązki wspólnoty i ochrona prawna** — kan. 625–627
 - **Tytuł XI: Liturgia, formuły i rok Księgi** — kan. 628–630
 - **Tytuł XII: Przepisy końcowe i interpretacyjne** — kan. 631–632
-- **Tytuł XIII: Kobieta długotrwale samotna i chora** — kan. 633–639
-  - Rozdział I: Stan osoby długotrwale samotnej i chorej oraz racje jej potrzeby — kan. 633.
-  - Rozdział II: Partner tymczasowy — instytucja i granice — kan. 634.
-  - Rozdział III: Liturgia siedmiu dotknięć i modusy miłości — kan. 635.
-  - Rozdział IV: Rozeznanie braku pożądania — kan. 636.
-  - Rozdział V: Wzajemne błogosławieństwo — kan. 637.
-  - Rozdział VI: Namaszczenie chorej — kan. 638.
-  - Rozdział VII: Rozeznanie, dokument i ochrona — kan. 639.
-- **Tytuł XIII A: Kobieta chora uroginekologicznie i seksuologicznie — redakcja o namaszczeniu i ochronie osoby** — kan. 639¹–639⁷
-  - Rozdział I: Stan chorobowy i potrzeba opieki — kan. 639¹.
-  - Rozdział II: Szafarz tymczasowy — instytucja i warunki — kan. 639².
-  - Rozdział III: Obrzęd i siedem modusów miłości — kan. 639³.
-  - Rozdział IV: Ochrona przed pożądaniem i nadużyciem — kan. 639⁴.
-  - Rozdział V: Wzajemne błogosławieństwo — kan. 639⁵.
-  - Rozdział VI: Rozeznanie, dokument, ochrona i sankcje — kan. 639⁶.
-  - Rozdział VII: Przepisy końcowe Tytułu XIII A — kan. 639⁷.
-- **Tytuł XIII B: Kobieta, która nie znała umiaru — redakcja o resurekcji i granicach posługi** — kan. 639⁸–639¹⁴
-  - Rozdział I: Stan kobiety i racje potrzeby rozeznania — kan. 639⁸.
-  - Rozdział II: Partner tymczasowy — instytucja i warunki — kan. 639⁹.
-  - Rozdział III: Miara i granice opisywanej posługi — kan. 639¹⁰.
-  - Rozdział IV: Obrzęd resurekcji — kan. 639¹¹.
-  - Rozdział V: Tablica siedmiu modusów miłości — kan. 639¹².
-  - Rozdział VI: Rozeznanie i ochrona osoby — kan. 639¹³.
-  - Rozdział VII: Wymiana błogosławieństw i przepisy końcowe — kan. 639¹⁴.
-- **Tytuł XIII C: Kobieta doświadczająca gwałtu i dziecko poczęte w wyniku przemocy — redakcja o ochronie matki i dziecka** — kan. 639¹⁵–639²¹
-  - Rozdział I: Opis stanu i ochrona osoby — kan. 639¹⁵.
-  - Rozdział II: Potrzeba opieki i namaszczenia — kan. 639¹⁶.
-  - Rozdział III: Obrzęd opieki i namaszczenia — kan. 639¹⁷.
-  - Rozdział IV: Godność matki i dziecka — kan. 639¹⁸.
-  - Rozdział V: Ochrona przed nadużyciem i uprzedmiotowieniem — kan. 639¹⁹.
-  - Rozdział VI: Siedem modusów miłości w opiece nad matką i dzieckiem — kan. 639²⁰.
-  - Rozdział VII: Przepisy końcowe Tytułu XIII C — kan. 639²¹.
-- **Appendix I:** tekst dosłowny Objawienia dalszego.
-- **Appendix II:** tekst dosłowny Objawienia trzeciego o kobiecie długotrwale samotnej i chorej.
-- **Appendix III:** tekst dosłowny Objawienia czwartego dotyczącego choroby uroginekologicznej.
-- **Appendix IV:** tekst dosłowny Objawienia piątego dotyczącego kobiety, która nie znała umiaru.
-- **Appendix V:** tekst dosłowny Objawienia szóstego dotyczącego kobiety doświadczającej gwałtu i dziecka poczętego w wyniku przemocy.
+- **Tytuł XIII: TOWARZYSZENIE OSOBIE SAMOTNEJ I CHOREJ**
+  - 1. Godność i potrzeby — kan. 633.
+  - 2. Osoba wspierająca — kan. 634.
+  - 3. Modlitwa i opieka — kan. 635.
+  - 4. Granice i zgoda — kan. 636.
+  - 5. Plan wsparcia — kan. 637.
+  - 6. Siedem sposobów miłości — kan. 638.
+  - 7. Przegląd i odpowiedzialność — kan. 639.
+- **Tytuł XIII A: ZDROWIE UROGINEKOLOGICZNE I SEKSUALNE**
+  - 1. Zdrowie i godność — kan. 639¹.
+  - 2. Rozdzielenie ról — kan. 639².
+  - 3. Pomoc w uzyskaniu świadczeń — kan. 639³.
+  - 4. Zgoda i prywatność — kan. 639⁴.
+  - 5. Zakaz obrzędowego leczenia intymnego — kan. 639⁵.
+  - 6. Dokumentacja i bezpieczeństwo — kan. 639⁶.
+  - 7. Ocena i skierowanie — kan. 639⁷.
+- **Tytuł XIII B: WOLNOŚĆ, RELACJE I ODPOWIEDZIALNOŚĆ**
+  - 1. Rozmowa bez piętnowania — kan. 639⁸.
+  - 2. Rozdzielenie wsparcia od relacji — kan. 639⁹.
+  - 3. Autonomia i odpowiedzialność — kan. 639¹⁰.
+  - 4. Formacja do relacji — kan. 639¹¹.
+  - 5. Cnoty i miłość — kan. 639¹².
+  - 6. Wsparcie specjalistyczne — kan. 639¹³.
+  - 7. Ochrona przed nadużyciem — kan. 639¹⁴.
+- **Tytuł XIII C: WSPARCIE OSÓB PO PRZEMOCY SEKSUALNEJ**
+  - 1. Godność i brak winy za doznaną przemoc — kan. 639¹⁵.
+  - 2. Pierwszeństwo bezpieczeństwa — kan. 639¹⁶.
+  - 3. Dostęp do opieki — kan. 639¹⁷.
+  - 4. Dobrowolne wsparcie duchowe — kan. 639¹⁸.
+  - 5. Ochrona prywatności — kan. 639¹⁹.
+  - 6. Długofalowa pomoc — kan. 639²⁰.
+  - 7. Wykładnia i warunki stosowania — kan. 639²¹.
+- Źródła i granice redakcji ochronnej. Poprzednie rozdziały i dodatki zachowano w historii Git; nie są aktualnym programem praktyki.
 
 ## Studium komplementarne — Tradycja bizantyjsko-słowiańska i staro-cerkiewno-słowiański
 *(plik: `98_tradycja_bizantyjsko_slowianska.md`; dokument historyczno-teologiczny, nie normatywny)*
@@ -490,6 +486,6 @@ Księgi należy czytać łącznie, z rozróżnieniem wewnętrznego programu, rze
 
 ## Audyt przekrojowy Kodeksu — 4 grudnia 2026
 
-[Raport audytu](./audyt_przekrojowy_kodeksu_4plus4_20261204.md) obejmuje wszystkie 38 plików stanu bazowego. Dalsza harmonizacja: Ia, IIa, IIIa, VIa, VIIa, VIIIa oraz XIV. Numery lokalne, paralelne i historyczne przytacza się zawsze z nazwą księgi. Zakresy 14a–18a w Ia/IIa, numeracja IVa, VIa i XIV oraz lokalne kanony XCIV wymagają rozróżnienia w cytowaniu; nie wykonano globalnej renumeracji. Księga 97*, tytuły XIII–XIII C, ma status ostrzeżenia audytowego P0: nie stosować jako instrukcji praktyki ani leczenia przed niezależną recenzją.
+[Raport audytu](./audyt_przekrojowy_kodeksu_4plus4_20261204.md) obejmuje wszystkie 38 plików stanu bazowego. Dalsza harmonizacja: Ia, IIa, IIIa, VIa, VIIa, VIIIa oraz XIV. Numery lokalne, paralelne i historyczne przytacza się zawsze z nazwą księgi. Zakresy 14a–18a w Ia/IIa, numeracja IVa, VIa i XIV oraz lokalne kanony XCIV wymagają rozróżnienia w cytowaniu; nie wykonano globalnej renumeracji. Księga 97*, tytuły XIII–XIII C, została zastąpiona redakcją ochronną; zachowano identyfikatory kanonów i historię zmian. Niezależna recenzja pozostaje otwartą bramką P0.
 
 [Indeks maszynowy kanonów (JSON)](./audyt_indeks_kanonow_20261204.json) — migawka 38 plików bazowych, 1959 wystąpień i 453 identyfikatory wieloplikowe. Numery wierszy odnoszą się do SHA podanego w pliku.
