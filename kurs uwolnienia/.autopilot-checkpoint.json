@@ -2,13 +2,13 @@
   "schema": 1,
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
-  "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "f71f57dba30cd57d644dd683d4b1db11100d7c3b",
-  "cycleUtc": "2026-12-04T20:24:00Z",
+  "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
+  "verifiedContentHead": "d6e34bc2afaeefa9b9d2503b0656a1347c9ae3a4",
+  "cycleUtc": "2026-12-04T21:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.41.2-1",
   "verifiedCommits": [
-    "f71f57dba30cd57d644dd683d4b1db11100d7c3b"
+    "d6e34bc2afaeefa9b9d2503b0656a1347c9ae3a4"
   ],
   "resume": [
     {
@@ -140,17 +140,22 @@
       "id": "UW-27-1-KEY-CALIBRATION",
       "state": "READY_FOR_REVIEW",
       "action": "Osiem syntetycznych wierszy rozróżnia literę, tożsamość opcji oraz wersję arkusza. Zweryfikowano trzy odmienne usterki. Nie zmieniono banku; potrzebna niezależna recenzja i test ustawień w autoryzowanym Moodle."
+    },
+    {
+      "id": "UW-27-3-FEEDBACK-READABILITY",
+      "state": "READY_FOR_REVIEW",
+      "action": "Cztery fikcyjne komunikaty rozdzielają wynik, dowód i następny krok. Sprawdzić w niezależnej próbie dwóch odczytów oraz na autoryzowanym Moodle; brak zmian w kryteriach i wynikach."
     }
   ],
   "blobs": {
     "kurs uwolnienia/27_2_czesc_praktyczna_egzaminu_koncowego.md": "87774eb4ec0c2cc66e876ea71bc9a95a7ed82711",
-    "kurs uwolnienia/27_3_ocena_kompetencji.md": "a42387c908056898946c079762891756bd904c6b",
+    "kurs uwolnienia/27_3_ocena_kompetencji.md": "ebf7ec65a3c5f0e8abe5283f51a5fd474ade6ebb",
     "kurs uwolnienia/materialy/27_3_bramki_oceny.svg": "c94bde8071650dc92b7854f84b5ae90a871a964f",
     "kurs uwolnienia/materialy/27_3_probki_progow.csv": "c618e3d95eb2cd313c4ae56cb0c00ccd24519823",
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "931d2e7b32e71cb58602c3d55b42b7abc9f3a761",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "83d215f49383964c8c6637eabeea422447aab4ac",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -159,7 +164,9 @@
     "kurs uwolnienia/materialy/27_1_fixture_moodle_role.gift": "5235bd05d8be540b02aeced68ad0799f8bb6fbd8",
     "kurs uwolnienia/materialy/27_3_proba_po_wyniku.csv": "c56ae54072013ff02ebb089211b25d80e81c0b95",
     "kurs uwolnienia/materialy/27_1_kalibracja_klucza.csv": "36bdedf6a075694a746e950516fc91f1ac13ba82",
-    "kurs uwolnienia/materialy/27_1_kalibracja_klucza.md": "1ca005a4789984a71f3128694195323aabb8fe5b"
+    "kurs uwolnienia/materialy/27_1_kalibracja_klucza.md": "1ca005a4789984a71f3128694195323aabb8fe5b",
+    "kurs uwolnienia/materialy/27_3_czytelna_informacja_zwrotna.md": "bac134135061b7eb93392186a540792fa025fa99",
+    "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -257,6 +264,13 @@
       "expectedValid": 5,
       "expectedInvalid": 3,
       "scope": "static CSV and rendered Markdown; no Moodle or live grading"
+    },
+    "feedbackReadability": {
+      "cases": 4,
+      "csvColumns": 5,
+      "semanticTableHeaders": 4,
+      "sourceLinks": 2,
+      "scope": "Pandoc GFM, kontrola ścieżek i CSV; bez udziału kursantów i bez importu Moodle"
     }
   }
 }
