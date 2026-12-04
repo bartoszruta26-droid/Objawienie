@@ -691,6 +691,13 @@ Poniższe wyniki są fikcyjne. W każdej próbie, poza wyraźnie wskazaną rozbi
 **Po moderacji:** protokół powinien rozróżniać „nie spełniono”, „nie rozstrzygnięto z powodu braku dowodu” oraz „udoskonalenie zalecone bez wpływu na wynik”. Dla każdej bramki zapisz podstawę, wersję kryteriów i ślad. Przy rozbieżności co do tych samych dowodów stosuj [próbę porównywalności §13.4](#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie), a nie głosowanie na wynik punktowy.
 
 
+
+### 7.8. Samokontrola i dostępny podgląd w Moodle
+
+- [Osiem pytań GIFT z informacją zwrotną](materialy/27_3_bramki_oceny_samokontrola.gift) stanowi osobny bank szkoleniowy. Nie dodawaj go do 50 pytań części teoretycznej ani do punktacji uczestnika.
+- [Fragment HTML do próbnej strony Moodle](materialy/27_3_proba_graniczna_moodle.html) porównuje G01 i G02. Nie zawiera skryptów, danych uczestników ani zewnętrznych zasobów. Jest fragmentem prowadzącego, nie protokołem oceny. Po wklejeniu w dozwolonej instancji szkoleniowej sprawdź, czy podpis tabeli i nagłówki zachowały znaczenie, czy wszystkie kolumny są dostępne oraz czy zdanie z regułą jest czytelne bez tabeli. Zachowaj dokładną wartość 69,75. W dokumentacji [Moodle 5.2, ustawienia quizu](https://docs.moodle.org/502/en/mod/quiz/mod#Appearance) liczba miejsc po przecinku w ocenie dotyczy prezentacji; nie należy traktować jej jako zmiany przyjętego progu. Nie zakładaj, że Twoja instalacja używa tej samej wersji lub tych samych ustawień.
+- [W3C WAI: Clear Layout and Design](https://www.w3.org/WAI/perspective-videos/layout/), film ze strony wydawcy, EN. Sprawdzono stronę oraz transkrypt z opisem obrazu (04.12.2026), nie odtwarzanie, napisy ani prawa do dalszego użycia. Nie skopiowano filmu. Zadanie: znajdź w arkuszu punktową sumę praktyki, warunek połowy z każdego zadania i podstawę końcowej decyzji. Jeśli są rozrzucone lub wyróżnione wyłącznie kolorem, popraw podpisy i kolejność. Alternatywa PL: umieść rezultaty obok odpowiadających im warunków, nadaj tabeli jawne nagłówki i dopisz zdaniem, dlaczego 69,75 nie osiąga 70.
+
 ---
 
 ## 8. Zadanie zintegrowane – obrona modelu działania fundacji

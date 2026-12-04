@@ -1095,11 +1095,11 @@ B. Nie, zwolnienie wymaga spełnienia warunków ustawowych.
 C. Tak, jeżeli ma statut.  
 D. Tak, jeśli nie wypłaca wynagrodzeń.
 
-**48. Kiedy dotacja może mieć znaczenie dla podstawy opodatkowania VAT?**
+**48. Co trzeba sprawdzić, oceniając dotację pod kątem podstawy opodatkowania według art. 29a ust. 1 ustawy o VAT?**
 
 A. Zawsze, niezależnie od celu.  
 B. Nigdy.  
-C. Gdy spełnia ustawowe przesłanki, w szczególności ma bezpośredni wpływ na cenę lub jest związana z konkretną czynnością opodatkowaną.  
+C. Czy dotacja bezpośrednio wpływa na cenę określonych towarów lub usług; samo przypisanie środków do projektu tego nie przesądza.  
 D. Wyłącznie wtedy, gdy pochodzi z zagranicy.
 
 **49. Które stwierdzenie o KSeF jest prawidłowe na 28 listopada 2026 r.?**
@@ -1171,7 +1171,7 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 | 45 | B | Rachunkowość opiera się na ustawie i prawidłowo przyjętej polityce. |
 | 46 | B | Analityka umożliwia kontrolę przeznaczenia i rozliczenie środków. |
 | 47 | B | Cele społeczne nie tworzą automatycznego zwolnienia z CIT. |
-| 48 | C | Dotacja może wpływać na podstawę VAT, jeżeli spełnia ustawowe przesłanki. |
+| 48 | C | Art. 29a ust. 1 wskazuje na bezpośredni wpływ dotacji na cenę. Sam związek z finansowanym projektem nie zastępuje tej przesłanki. |
 | 49 | B | KSeF ma harmonogram etapowy, wyjątki i tryby szczególne. |
 | 50 | B | Sprawozdanie finansowe i raport grantowy mają różne podstawy oraz cele. |
 
@@ -1187,6 +1187,21 @@ Prowadzący powinien grupować błędy według rodzaju:
 - **błąd etyczny:** pominięcie dobrowolności, konfliktu interesów, godności i ochrony beneficjenta.
 
 Wynik liczbowy należy uzupełnić krótką informacją o obszarach wymagających powtórzenia.
+
+### 17.2. Jak sprawdzać klucz przed użyciem w nowej edycji
+
+Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzamin udostępnij wyłącznie wersję uczestnika bez §17, rozwiązań i notatek egzaminatora; podlinkowany plik roboczy nie jest arkuszem uczestnika. Jeżeli mieszasz odpowiedzi w zatwierdzonej wersji lub importujesz pytania do systemu, przypisz poprawność do treści odpowiedzi, nie do historycznej litery. Przed egzaminem porównaj identyfikator pytania, treść kluczowanej odpowiedzi i wynik dwóch prób z pojedynczym wyborem, a po zatwierdzeniu zachowaj identyfikator wersji. Nie podmieniaj klucza po ocenieniu bez formalnej weryfikacji i śladu.
+
+| Pytanie | Podstawa sprawdzona 04.12.2026 | Zasadniczy test treści |
+|---|---|---|
+| 8 | [Ministerstwo Finansów: PIT/O, s. 5, broszura dla rozliczeń za 2025 r.](https://www.podatki.gov.pl/media/z5abnlba/pit-o-broszura-za-2025-r.pdf#page=5) i [publiczny opis odliczenia na cele kultu religijnego](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit). | 6% dotyczy wskazanych kategorii i ustawowego wspólnego limitu; nie przenoś tej liczby na każdy tytuł ani każdą organizację. |
+| 31 | [Tekst jednolity ustawy o działalności pożytku publicznego i o wolontariacie, art. 44 ust. 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | „Dłuższy niż 30 dni”, a nie „od 30 dni włącznie”. Pytanie dotyczy wyłącznie warunku czasu, nie wszystkich możliwych wymagań dokumentacyjnych. |
+| 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
+| 49 | [Ministerstwo Finansów: etapy KSeF 2.0](https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/) i [zakres obowiązkowego KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). | Zachowaj datę sceny w pytaniu. Etap uruchomienia nie dowodzi obowiązku dla każdej czynności i każdego podmiotu. |
+
+W wersji roboczej pozycje poprawnych odpowiedzi rozkładają się nierównomiernie (A: 2, B: 33, C: 14, D: 1). To sygnał do zrównoważenia wersji przed wydaniem uczestnikom, nie podstawa do podmienienia prawidłowych odpowiedzi. Przy mieszaniu opcji przetestuj klucz na ostatecznej wersji; sam rozkład liter nie zastępuje walidacji pytań.
+
+Weryfikacja strukturalna i kontrola tych czterech punktów nie są aktualizacją prawną pozostałych 46 pytań. Zob. [27.3 §7.6](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej) w sprawie przekazania wyniku T i warunków jakościowych.
 
 ---
 

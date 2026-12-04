@@ -1,0 +1,47 @@
+::UW_27_03_PROGI_01:: Próba G01: T wynosi 60, surowa praktyka 140, C wynosi 85 i spełniono pozostałe bramki. Ile wynosi W? {
+=70,00 i osiąga próg.#P w formule to 70. Suma wynosi 18 plus 35 plus 17.
+~69,50, więc nie osiąga progu.#To mieszanie przeliczenia praktyki z wynikiem z innego przykładu.
+~105,00 i osiąga próg.#Nie podstawia się 140 na miejsce wyniku P w skali do stu.
+}
+
+::UW_27_03_PROGI_02:: W modelu kursu surowa praktyka 139 na 200 figuruje jako ocena warunkowa. Co to oznacza przed poprawą? {
+=P wynosi 69,5; praktyka jeszcze niezaliczona. Poprawa jest możliwa tylko według regulaminu.#Ocena warunkowa nie zmienia surowego wyniku.
+~P wynosi 70, ponieważ 69,5 zaokrągla się przy protokole.#Model nie pozwala zastąpić progu zaokrągleniem.
+~Praktykę już zaliczono, jeśli T jest wysokie.#Inna część nie zastępuje warunku praktyki.
+}
+
+::UW_27_03_PROGI_03:: Przy punktach całkowitych uczestnik ma 12 na 25 w pierwszym zadaniu i 160 na 200 w praktyce. Co wykazał? {
+=Spełnił próg sumy, ale nie warunek połowy punktów w pierwszym zadaniu.#O połowie decyduje osobno wynik każdego zadania.
+~Spełnił oba warunki, bo 160 przewyższa 140.#Nie można skompensować minimum jednego zadania sumą.
+~Uzyskał zero za całą praktykę.#Niezaliczenie bramki i wartość liczbowa pozostają dwoma zapisami.
+}
+
+::UW_27_03_PROGI_04:: Siedem poziomów kompetencji wynosi po 2, a łączne wagi mają sumę 100. Ile wynosi C? {
+=50, więc minimum poziomu w każdej kompetencji nie zapewnia progu 60.#Poziom 2 to połowa wagi każdego składnika.
+~60, ponieważ wszystkie poziomy są co najmniej 2.#Próg i minimum to odrębne testy.
+~100, bo wagi mają sumę 100.#Wagi należy pomnożyć przez ułamek poziomu.
+}
+
+::UW_27_03_PROGI_05:: Brak K7 wynika z błędu organizacyjnego, nie z zachowania uczestnika. Jak zapisać ten etap? {
+=Nie rozstrzygać K7 bez dowodu i zastosować ogłoszoną ścieżkę wyjaśnienia.#Brak okazji nie jest automatycznie zerem.
+~Uzupełnić oczywistym minimum 2.#Przypuszczenie nie zastępuje oceny.
+~Wykreślić K7 oraz zmienić wagi wstecz.#To zmienia warunki bez podstawy.
+}
+
+::UW_27_03_PROGI_06:: Wyświetlacz pokazuje 70 po zaokrągleniu liczby 69,75. Jak ocenić próg W modelu? {
+=69,75 jest poniżej progu; użyć pełnej wartości w decyzji.#Format wyświetlenia nie zwiększa wyniku.
+~70 jest wynikiem rozstrzygającym w każdej sytuacji.#Etykieta ekranu nie zmienia definicji progu.
+~Wynik jest nieznany mimo pełnej wartości.#Niepewność nie polega na tym, że znamy dwie formy wyświetlenia.
+}
+
+::UW_27_03_PROGI_07:: Potwierdzono rażące naruszenie, które podlega bramce krytycznej ogłoszonej przed egzaminem. Co zrobić przy wysokim W? {
+=Odnotować wynik liczbowy i niespełniony warunek z dowodem i uzasadnieniem.#W nie kompensuje bramki krytycznej.
+~Przyznać zaliczenie tylko za sumę.#Pomija niezależny warunek.
+~Usunąć zapis pierwotnego wyniku.#Protokół zachowuje oba ślady.
+}
+
+::UW_27_03_PROGI_08:: Po zmianie kolejności odpowiedzi pytanie ma ten sam identyfikator i inną literę klucza. Jak zweryfikować poprawność? {
+=Porównać treść poprawnej opcji i przypisane punkty z wersją zatwierdzoną.#Literę wyznacza kolejność, nie treść.
+~Wymagać utrzymania automatycznie tej samej litery.#Po zmianie kolejności może ona wskazywać inną treść.
+~Sprawdzić wyłącznie liczbę odpowiedzi.#To nie dowodzi poprawności klucza.
+}

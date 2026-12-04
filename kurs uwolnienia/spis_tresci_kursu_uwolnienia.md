@@ -1320,7 +1320,7 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.3. Ocena kompetencji
 
-[Rozdział 27.3. Model oceny](27_3_ocena_kompetencji.md) · [Próba zgodności ocen](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie)
+[Rozdział 27.3. Model oceny](27_3_ocena_kompetencji.md) · [Próba zgodności ocen](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie) · [Próby graniczne wyniku](27_3_ocena_kompetencji.md#77-dziewięć-prób-granicznych-dla-egzaminatora)
 
 1. Znajomość podstaw prawnych.
 2. Umiejętność rozróżniania instrumentów finansowania.
