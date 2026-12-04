@@ -320,3 +320,22 @@ Wewnętrzne rozpoznanie Bożego powołania, sakrament kapłaństwa, sakra biskup
 ### Zasada redakcyjna
 
 Księga VIIa porządkuje dawną Księgę VII i zachowuje jej zasadnicze dziedziny regulacji. Nie przenosi jednak automatycznie wszystkich dawnych sformułowań, zwłaszcza tam, gdzie mieszały one władzę wewnętrzną z kompetencjami Stolicy Apostolskiej, władanie z własnością, dobra duchowe z majątkiem cywilnym albo oddalenie osoby z oddaleniem obrządku i wspólnoty. Treści te zostały rozdzielone i wyjaśnione, a nie przemilczane. Dawna Księga VII pozostaje źródłem historycznym; Księga VIIa jest uporządkowaną redakcją wewnętrzną.
+
+
+---
+
+# Uzupełnienie audytowe — przyjęcie, dokumentacja i ciągłość formacji
+
+Kan. 345–349, 352–355 i 370 należy stosować z rozróżnieniem przynależności do wspólnoty, przyjęcia sakramentu, osiągnięcia kompetencji formacyjnej, ustanowienia do posługi oraz zewnętrznego uznania. Żadna z tych czynności nie zastępuje pozostałych. [Księga XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) opisuje orientacyjne etapy 4 + 4, a [Księga XIII](./13_ksiega_XIII_sakramenty.md) określa materię sakramentalną.
+
+Przyjęcie do wspólnoty osoby rozpoczynającej formację w wieku innym niż modelowy nie wymaga sztucznego powtarzania ważnie przyjętych sakramentów ani oczekiwania czterech lat na należny sakrament. Rozpoznaje się wcześniejsze doświadczenie, gotowość, rzeczywiste uprawnienia i potrzeby wsparcia. Nie uzależnia się prawa do opieki ani ochrony przed krzywdą od ukończenia programu.
+
+| Rejestr | Co odnotować | Czego nie wnioskować |
+|---|---|---|
+| Przynależność | Dobrowolna deklaracja i zakres uczestnictwa | Święcenia, urząd lub pełna komunia zewnętrzna |
+| Sakrament | Udokumentowane przyjęcie i właściwy porządek | Biegłość wyłącznie z daty przyjęcia |
+| Formacja | Kompetencje, ograniczenia i następny krok | Stan łaski lub godność osoby |
+| Posługa | Podstawa, zakres, nadzór i okres | Jurysdykcja poza zakresem |
+| Uznanie zewnętrzne | Wiarygodny akt i jego treść | Uznanie na podstawie milczenia lub własnego tytułu |
+
+Przy oddaleniu lub zmianie urzędu nie przypisuje się automatycznej utraty godności, sakramentu, dorobku edukacyjnego ani praw członków rodziny. Należy odróżnić zawieszenie konkretnej posługi ze względów bezpieczeństwa od oceny osoby, której przysługuje prawo do obrony i odpowiedniej pomocy. Dane małoletnich, treści spowiedzi i informacje zdrowotne nie należą do jawnego rejestru formacyjnego. Zob. [IIa](./02a_ksiega_IIa_lud_boży.md), [VIa](./06a_ksiega_VIa_subdiecezja_i_patriarchat.md), [VIIIa](./08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md).
