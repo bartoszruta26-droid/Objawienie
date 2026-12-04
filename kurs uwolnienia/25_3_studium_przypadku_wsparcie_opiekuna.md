@@ -1086,6 +1086,27 @@ Jeżeli osoba chora może samodzielnie podejmować decyzje, należy respektować
 
 Wolontariusz powinien otrzymać wyłącznie informacje potrzebne do wykonania uzgodnionych zadań. Nie powinien mieć dostępu do dokumentów finansowych, pełnej historii choroby ani danych innych członków rodziny.
 
+### 17.5. Trzy odbiorniki danych: osoba na miejscu, koordynator i rozliczenie
+
+W przypadku zdrowia zbieranie i przesyłanie danych nie może być automatyczne. RODO rozdziela zasady przetwarzania (art. 5), jego podstawę (art. 6) oraz warunki odnoszące się do szczególnych kategorii danych (art. 9). Ustalenie zgody na wejście osoby zastępującej nie rozstrzyga samo przez się podstawy kopiowania dokumentacji medycznej lub późniejszego wykorzystywania danych do innych celów. W organizacji podstawy, odbiorców, zabezpieczenia i zakres ustala właściwy administrator dla rzeczywistej usługi; ten warsztat nie dobiera podstawy dla indywidualnych przypadków. [Polski tekst RODO, art. 5, 6 i 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL).
+
+| Odbiorca | Co wynika z jego zadania | Przykład nadmiernego ujawnienia |
+|---|---|---|
+| Potwierdzony wykonawca | Otrzymuje dane potrzebne do realizacji ustalonych czynności, zgodnie z uprawnieniami i procedurą | Przesłanie całej karty informacyjnej na grupę, zanim w ogóle ustalono odbiorcę |
+| Koordynator | Potrzebuje stanu obsady, odebrania zgłoszenia i informacji niezbędnych do organizacji ciągłości | Dopisywanie prywatnej historii rodziny do publicznego harmonogramu wolontariuszy |
+| Rozliczenie | Właściwe osoby otrzymują wymagane dowody wykonania i dokumenty związane z rozliczeniem | Wklejanie przebiegu choroby do arkusza zbiorczego bez celu i uzasadnienia |
+| Właściwa pomoc w nagłym przypadku | Dane potrzebne do skierowania pomocy i odpowiedzi na pytania dyspozytora | Opóźnianie zgłoszenia, żeby przesłać skany dokumentów lub uzyskać potwierdzenie od biura |
+
+**Uwaga:** pseudonim albo identyfikator nie oznacza sam z siebie anonimowości. Informacja może nadal dotyczyć osoby możliwej do zidentyfikowania. W ćwiczeniu nie wystarczy zastąpienie prawdziwego nazwiska inicjałami; używaj wyłącznie w pełni fikcyjnych danych. Nagłe zagrożenie rozpatruje się według właściwej procedury pomocy i nie opóźnia jej dla rutynowego obiegu dokumentów. Po zdarzeniu nie rozsyłaj do całej grupy zbędnych danych.
+
+### 17.6. Dwa dokumenty tej samej edycji: plan i wykonanie
+
+W urzędowym wykazie **„Opieka Wytchnieniowa” dla Organizacji Pozarządowych, edycja 2027** udostępniono osobne formularze. [Załącznik nr 3: indywidualny plan usług](https://www.gov.pl/attachment/131e6292-7e6b-46d8-bc4e-db4a1345eb16) odnosi się do oceny indywidualnej i opisuje okres, wymiar, miejsce i przyznany zakres. [Załącznik nr 4: karta realizacji usług](https://www.gov.pl/attachment/8963aba5-0e3f-47d0-bcaf-855c1f86bb1f) ma odrębną funkcję: wpisy o rzeczywiście świadczonych usługach, w tym dacie, formie, godzinach i wymaganych potwierdzeniach. 4 grudnia 2026 r. odczytano oba udostępnione pliki DOCX. Nie zastępują się nawzajem. Obydwa należy odczytywać z zasadami danej edycji, konkretną umową i bieżącymi wyjaśnieniami organu. Nie przedstawiamy ich jako wzorów dla każdej fundacji, programu JST ani innej edycji.
+
+**Do porównania:** wpis „przyznano 15:00–18:00 według grafiku” opisuje plan, a „przejęto o 16:00, zakończono o 18:00” opisuje odrębny rezultat, jeśli rzeczywiście nastąpił. Model ćwiczenia nie rozstrzyga, czy koszt powstał w wyniku odwołania, czy dana opłata jest kwalifikowalna, ani jaka dokumentacja finansowa będzie wymagana. Rozliczenie rzeczywistej usługi i rozliczanie ewentualnych innych kosztów są oddzielnymi pytaniami. Niedostępny podpis lub niepełny zapis nie uprawniają do wymyślenia potwierdzenia.
+
+**Zadanie:** ułóż dwa krótkie zdania. W pierwszym odnotuj, co zaplanowano i czego nie potwierdzono. W drugim zapisz, które informacje po niestandardowym przebiegu trafiłyby do rzeczywistego formularza na podstawie obowiązujących postanowień. Jeśli masz jedynie gazetkę ze starszej edycji, sprawdź rok, typ realizatora i właściwy załącznik przed użyciem. W [oficjalnym wykazie MRPiPS](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027) oba formularze mają wyraźnie różne funkcje. Z przykładów szkoleniowych nie należy wnioskować o naborze, przyznaniu wsparcia lub jego dostępności dla konkretnej placówki.
+
 ## 18. Zarządzanie ryzykiem
 
 | Ryzyko | Skutek | Działanie zapobiegawcze |
