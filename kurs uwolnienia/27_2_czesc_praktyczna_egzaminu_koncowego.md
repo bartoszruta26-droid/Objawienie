@@ -1617,7 +1617,7 @@ flowchart TD
 | B: częściowa akceptacja | W B2 organizacja spotkań G ma 4 100 zł, obsługa zdalna G ma 900 zł. P2 dopuszcza trzy spotkania stacjonarne i jedno zdalne od D+4. Oferta 1 200 zł nie mieści się w zatwierdzonej pozycji. | Decyzja nie obejmuje 300 zł różnicy; zaznacz osobno wersję zatwierdzoną i status wykonania. |
 | B: tańsza oferta bez dostępności | Cena spełnia limit, ale wersja nie spełnia wymogów udziału. W tym wariancie ćwiczenia zmiana pozostaje niewykonalna. | Wymieniono równoważny sposób uczestnictwa, osobę sprawdzającą oraz wynik testu lub warunek ponownej decyzji. |
 
-Za rozwiązanie równoważne uznaj osobny aneks dla każdej pozycji lub jeden aneks, jeśli zachowuje identyfikatory i odrębne granice. Nie uznawaj jako dowodu tabeli z poprawną sumą, jeśli nie odróżnia ona decyzji częściowej od pełnej. Nie nagradzaj formy wypowiedzi kosztem poprawności. Do obserwacji obrony użyj zasad [rozdziału 27.3](27_3_ocena_kompetencji.md).
+Za rozwiązanie równoważne uznaj osobny aneks dla każdej pozycji lub jeden aneks, jeśli zachowuje identyfikatory i odrębne granice. Nie uznawaj jako dowodu tabeli z poprawną sumą, jeśli nie odróżnia ona decyzji częściowej od pełnej. Nie nagradzaj formy wypowiedzi kosztem poprawności. Do obserwacji obrony użyj [§13.4 rozdziału 27.3](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie). Po ćwiczeniu można wykonać [samokontrolę GIFT](materialy/27_2_zmiana_i_ocena.gift); nie zastępuje ona obrony dokumentów.
 
 #### Źródła i materiały do pracy
 

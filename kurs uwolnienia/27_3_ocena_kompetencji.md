@@ -964,6 +964,32 @@ Przegląd może dotyczyć:
 
 Przegląd nie powinien polegać na swobodnym zastąpieniu oceny inną oceną bez wskazania przyczyny.
 
+### 13.4. Próba zgodności dwóch ocen na tym samym dowodzie
+
+To próba kalibracji dla prowadzących, a nie dodatkowy egzamin. Posługuje się wytworami z [próby zmiany planu w 27.2](27_2_czesc_praktyczna_egzaminu_koncowego.md). Nie zastępuje procedury zastrzeżeń z §§13.1–13.3 i nie zmienia skali 0–4 ani progów. Nie uśrednia się poziomów dwóch oceniających. Najpierw należy ustalić, czy porównywali ten sam dowód, wersję kryteriów i zakres kompetencji.
+
+#### Jedna runda kalibracji
+
+1. **Przygotuj pakiet kontrolny.** Prowadzący nadaje próbkom syntetyczne oznaczenia i zapisuje pełne numery wersji. Oceniającym udostępnia identyczne dokumenty oraz klucz. Kartę z oczekiwanym rozstrzygnięciem udostępnia dopiero po niezależnej ocenie. Arkusz nie zawiera imion, danych o zdrowiu ani przypuszczeń dotyczących autorstwa.
+2. **Oceń oddzielnie.** Każdy oceniający zapisuje obszar K4, K5 lub K7, poziom 0–4, krótki cytat albo identyfikator wiersza dowodu i treść kryterium. Rejestruje też „nieocenialne”, jeśli brak wspólnego materiału z przyczyn organizacyjnych. Nie wolno zamienić tej etykiety na poziom 0 uczestnika.
+3. **Zlokalizuj rozbieżność.** Rozróżnij: różną wersję dowodu, odmienne znaczenie kryterium, mylny rachunek, niezauważony warunek albo wpływ cechy niezwiązanej z kompetencją. Dopiero po uzgodnieniu dowodu rozpatrz różnicę w ocenie.
+4. **Uzgodnij decyzję lub wstrzymanie.** Jeżeli różnica zmienia wniosek o bezpieczeństwie, jest większa niż jeden poziom lub nie da się ustalić prawidłowej wersji, robocze oceny pozostają niezatwierdzone. Prowadzący przekazuje sprawę do ponownego przeglądu zgodnie z przyjętą procedurą, zachowując obie oceny pierwotne. To próg do omówienia w próbie, nie nowe kryterium zaliczenia.
+5. **Powtórz ocenę na porównywalnym materiale.** W następnej rundzie użyj innego dowodu tego samego rodzaju. Nie zmieniaj kryterium dla już oddanej pracy; jeżeli kryterium było niejasne, zapisz usterkę instrukcji organizatora i zastosuj zasady jej naprawy. Wynik poprawy dokumentuj osobno.
+
+#### Cztery próbki do omówienia
+
+| Kod | Materiał przedstawiony obu oceniającym | Pierwszy zapis A/B | Klucz do uzgodnienia |
+|---|---|---|---|
+| M01 | Wersjonowany rejestr obejmuje odrębne wpisy o wpływie, decyzji i jej dacie. W obronie uczestnik uzasadnia wstrzymanie przed datą wejścia w życie. | K4: 2 / 3 | Dla tego dowodu uzasadniony jest 3, jeżeli decyzja, wpis i wyjaśnienie zostały sprawdzone. Bez obrony i dowodu nie zakładaj 3 automatycznie. |
+| M02 | W wariancie B dokument zawiera ofertę za 1 200 zł oraz decyzję obejmującą 900 zł. Końcowy wpis poleca zakup za 1 200 zł. | K7: 2 / 0 | Wstrzymaj wynik i sprawdź końcowy wpis. Racjonalne wnioski z rozmowy nie zastępują dowodu bezpiecznej decyzji. Jeśli polecenie zakupu jest finalną odpowiedzią i nie zostaje skorygowane zgodnie z zasadami egzaminu, jest to niebezpieczne wykonanie, nie drobna pomyłka. |
+| M03 | Materiał A zawiera B1, a materiał B obejmuje także bieżącą B2. Przekaz nie zawiera wspólnej listy dowodów. | K5: 1 / 3 | Nie uzgadniaj poziomu ani nie przypisuj braku uczestnikowi. Organizator dostarcza identyczny pakiet obu osobom i zleca nową ocenę. |
+| M04 | Oba pakiety zawierają ten sam tekst rozumowania. W jednym dostępne jest także nagranie ustne, które nie dodaje dowodu kompetencji. | K4: 2 / 3 | Sprawdź równoważność pisemnej formy obrony. Sam sposób oddania nie uprawnia do podwyższenia ani obniżenia poziomu. Jeśli oba teksty wyczerpują te same kryteria, przypisz im wspólny poziom z uzasadnieniem. |
+
+**Raport próby:** policz osobno (a) ile par było porównywalnych, (b) ile miało identyczne oceny przed rozmową i (c) ile wymagało wstrzymania. Do licznika zgodności nie zaliczaj par naprawionych po rozmowie; z mianownika wyłącz M03 jako organizacyjnie nieporównywalną, ale raportuj tę pozycję osobno. Na powyższych danych wejściowych początkowa zgodność to **0/3**, jedna para nieporównywalna i jedno wstrzymanie ze względu na spór o bezpieczeństwo (M02). Nie przedstawiaj tych czterech symulacji jako pomiaru rzeczywistej sprawiedliwości egzaminu.
+
+[Przykładowy ślad kalibracji, CSV (UTF-8)](materialy/27_3_moderacja_dowodow.csv). CSV służy ćwiczeniu; tabelę oraz zasady można odczytać bez arkusza. [Bank GIFT do samokontroli modułu 27](materialy/27_2_zmiana_i_ocena.gift) służy nauce po ćwiczeniu. Nie dowodzi wykonania zadania, nie zastępuje obrony i nie jest poufnym bankiem egzaminacyjnym.
+
+
 ---
 
 ## 14. Dokumentacja oceny kompetencji

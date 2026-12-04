@@ -1,0 +1,61 @@
+// Samokontrola modułu 27. Nie jest to poufny bank egzaminacyjny.
+
+::UW_27_ZO_01::Kiedy wolno użyć wersji B2 w wariancie A? {
+=Od D+4 po sprawdzeniu warunków i aktualnych zobowiązań#Decyzja określa datę i granice zmiany. Samo przygotowanie lub przyjęcie wniosku ich nie ustanawia.
+~Od wpływu wniosku#Decyzja określa datę i granice zmiany. Samo przygotowanie lub przyjęcie wniosku ich nie ustanawia.
+~Od przygotowania karty przez koordynatora#Decyzja określa datę i granice zmiany. Samo przygotowanie lub przyjęcie wniosku ich nie ustanawia.
+}
+
+::UW_27_ZO_02::Ile pozostaje w pozycji materiałów po zmianie A i po doliczeniu nowego zobowiązania z kontrwariantu? {
+=Brakuje 150 zł#Nowy limit 1200 zł pomniejsz o 400, 500 i 450 zł. Kwota 650 to wolne środki przed przesunięciem.
+~Pozostaje 300 zł#Nowy limit 1200 zł pomniejsz o 400, 500 i 450 zł. Kwota 650 to wolne środki przed przesunięciem.
+~Pozostaje 650 zł#Nowy limit 1200 zł pomniejsz o 400, 500 i 450 zł. Kwota 650 to wolne środki przed przesunięciem.
+}
+
+::UW_27_ZO_03::W wariancie B ofertę na 1200 zł porównano z decyzją obejmującą 900 zł. Który zapis jest właściwy? {
+=Tryb zaakceptowany, a zakup pozostaje wstrzymany do zgodnego rozwiązania#Zgoda na tryb, limit pozycji i zakup to odrębne stany.
+~Tryb zaakceptowany i cała oferta zaakceptowana#Zgoda na tryb, limit pozycji i zakup to odrębne stany.
+~Tryb niezaakceptowany, ponieważ kwota jest niższa#Zgoda na tryb, limit pozycji i zakup to odrębne stany.
+}
+
+::UW_27_ZO_04::Co należy zrobić z tańszą ofertą B, która nie spełnia wymogów dostępności? {
+=Nie zamawiać jej w tej wersji i zweryfikować równoważne rozwiązanie#Cena nie potwierdza dostępności ani osiągnięcia celu.
+~Zamówić ją, ponieważ spełnia limit#Cena nie potwierdza dostępności ani osiągnięcia celu.
+~Zastąpić uzgodnione wymagania prośbą o pomoc rodziny#Cena nie potwierdza dostępności ani osiągnięcia celu.
+}
+
+::UW_27_ZO_05::Jak udokumentować dwie finansowane części usługi w wariancie A? {
+=Przypisać osobne niepokrywające się składniki i udokumentować oba#Dwa źródła w modelu nie mogą rozliczyć tej samej części wydatku.
+~Ująć koszt 2500 zł w każdym ze źródeł#Dwa źródła w modelu nie mogą rozliczyć tej samej części wydatku.
+~Ująć całość w tym źródle, które ma wcześniejszą datę rozliczenia#Dwa źródła w modelu nie mogą rozliczyć tej samej części wydatku.
+}
+
+::UW_27_ZO_06::Jak kwalifikować próbkę M03 w pomiarze zgodności ocen? {
+=Jako nieporównywalną do czasu udostępnienia tego samego pakietu#Organizacyjna różnica wersji nie dowodzi braku kompetencji uczestnika.
+~Jako zgodną, bo obaj egzaminatorzy mieli dokumenty#Organizacyjna różnica wersji nie dowodzi braku kompetencji uczestnika.
+~Jako poziom 0 uczestnika, niezależnie od przyczyny#Organizacyjna różnica wersji nie dowodzi braku kompetencji uczestnika.
+}
+
+::UW_27_ZO_07::Co zrobić najpierw, gdy w M02 oceny różnią się co do bezpieczeństwa? {
+=Wstrzymać zatwierdzenie i uzgodnić konkretny końcowy dowód#Rozbieżność krytyczna nie znika po wyliczeniu średniej.
+~Policzyć średnią z dwóch ocen#Rozbieżność krytyczna nie znika po wyliczeniu średniej.
+~Uznać wyższą ocenę bez przeglądu#Rozbieżność krytyczna nie znika po wyliczeniu średniej.
+}
+
+::UW_27_ZO_08::Czy samo nagranie w M04 uzasadnia wyższy poziom? {
+=Nie, jeśli nie dostarcza dodatkowego dowodu związanego z kryterium#Ocena zależy od treści i rzeczywistych kryteriów, nie od formy.
+~Tak, ponieważ wypowiedź ustna zawsze jest trudniejsza#Ocena zależy od treści i rzeczywistych kryteriów, nie od formy.
+~Tak, jeśli nagranie jest dłuższe od tekstu#Ocena zależy od treści i rzeczywistych kryteriów, nie od formy.
+}
+
+::UW_27_ZO_09::Ile porównywalnych par osiągnęło zgodność przed rozmową w zestawie M01–M04? {
+=0 z 3#M03 wyłączono z mianownika i raportuje się ją osobno.
+~1 z 4#M03 wyłączono z mianownika i raportuje się ją osobno.
+~0 z 4#M03 wyłączono z mianownika i raportuje się ją osobno.
+}
+
+::UW_27_ZO_10::Czego dowodzi zaliczenie banku GIFT do tej próby? {
+=Rozpoznania zasad w samokontroli, ale nie wykonania i obrony dokumentów#Wykonanie wymaga własnego produktu, śladu i uzasadnienia.
+~Samodzielności we wszystkich siedmiu kompetencjach#Wykonanie wymaga własnego produktu, śladu i uzasadnienia.
+~Prawidłowego działania rejestru fundacji#Wykonanie wymaga własnego produktu, śladu i uzasadnienia.
+}
