@@ -1183,6 +1183,8 @@
 
 ### 24.4. Dokumentacja fundacji
 
+[Warsztaty: sprawozdania fundacji, OPP i wpis do KRS](24_4_dokumentacja_fundacji.md) · [Karta ćwiczeń CSV](materialy/24_4_cztery_slady.csv) · [6 pytań GIFT](materialy/24_4_slady_dokumentacji.gift)
+
 1. Statut.
 2. Regulamin zarządu.
 3. Regulamin działalności statutowej.
