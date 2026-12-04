@@ -1176,6 +1176,8 @@ Organizator powinien przygotować:
 **Warunki i termin ponownej oceny, jeśli przewidziano:**  
 ........................................................................
 
+[Próba czytelności informacji zwrotnej](materialy/27_3_czytelna_informacja_zwrotna.md) pokazuje, jak w czterech fikcyjnych komunikatach oddzielić wynik, dowód i następny krok. Nie zmienia zasad oceny ani prawa do kolejnej próby.
+
 ### 14.6. Wzór planu poprawy
 
 | Działanie | Odpowiedzialny | Termin | Dowód wykonania | Status |
