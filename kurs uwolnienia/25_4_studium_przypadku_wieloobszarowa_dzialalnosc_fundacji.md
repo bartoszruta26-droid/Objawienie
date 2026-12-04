@@ -915,6 +915,16 @@ Trzy osobne statusy: **robocze, wysłane, wypłacone**. W roboczym rozliczeniu z
 
 **Przegląd zarządczy, maksymalnie sześć pytań:** Czy podział odpowiada odbiorowi? Do jakiej formy przypisano pracę? Czy udział finansuje właściwe źródło? Czy nie wykazujemy tej samej części dwukrotnie, także jako nazwanego inaczej wkładu? Czy sposób pomiaru odpowiada umowie? Czy odrębna osoba potwierdziła sumy, wersję, status i dalsze kroki? Jeżeli dwie odpowiedzi są nieznane, nie kompensuj ich przekonaniem o merytorycznej wartości usługi. Raportuj fakt i odpowiedzialność, a nie deklarację, że „wszystkie pliki są już w systemie”.
 
+### 12.8. Materiały audiowizualne i źródła internetowe do laboratorium 25.4
+
+| Materiał | Język i rola | Co sprawdzono, czego nie sprawdzono |
+|---|---|---|
+| [Webinarium pt. Rozliczenie zadania finansowanego ze środków publicznych](https://www.youtube.com/watch?v=OvBEKRLRUDQ), Narodowy Instytut Wolności, YouTube | PL; materiał archiwalny do rozmowy o śladzie wykonania i dokumentach, nie o aktualnej stawce lub limicie | 4.12.2026: tytuł i kanał odczytano z YouTube oEmbed; publikacja sprzed edycji 2027. Nie zweryfikowano odtwarzania, napisów ani licencji ponownego użycia. Tylko link, nie kopia. |
+| [Regulamin NOWEFIO 2027, priorytety 2–4](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=24), NIW-CRSO, urzędowy PDF | PL; przeczytaj rozdz. II pkt 5–6 i porównaj kategorię merytoryczną z obsługą. Następnie sprawdź rozdz. V pkt 7, by odróżnić zmianę budżetu od śladu korekty | 4.12.2026: odczytano wskazane części. Dotyczy wyłącznie określonej edycji i priorytetów; indywidualna umowa pozostaje odrębna. |
+| [Podręcznik NOWEFIO 2027, s. 33](https://niw.gov.pl/wp-content/uploads/2026/11/Podrecznik-dla-Wnioskodawcow-NOWEFIO-edycja-2027.pdf#page=33), NIW-CRSO, urzędowy PDF | PL; równoważna wersja tekstowa zadania: oddziel dokumentację finansową od ryczałtu oraz wskaż umowną podstawę zgłoszenia B1 | 4.12.2026: odczytano stronę o kategorii II i sprawdzono tytuł wydawcy. Podręcznik pomaga czytać regulamin, lecz go nie zastępuje. |
+
+**Zadanie wspólne dla wersji z nagraniem i bez.** Wypisz po jednym przykładzie dowodu wykonania usługi, dokumentu wspierającego jej ujęcie w ewidencji i warunku koniecznego do zgłoszenia w raporcie fundatora. W filmie archiwalnym nie szukaj obowiązującego w 2027 r. progu ani procedury aneksowania; aktualne źródło rozstrzyga te kwestie w pokazanej edycji. Odpowiedź modelowa: dwa osobne protokoły odbioru dokumentują rozłączność A1 i B1; dowód `FV-07` wraz z kluczem objaśnia ujęcie w księgach; warunki konkretnej umowy B pozwalają ocenić B1, a regulamin A objaśnia odrębne rozliczenie obsługi. Nie trzeba oglądać filmu, żeby poprawnie wykonać zadanie. Dostępny jest [bank 10 pytań GIFT](materialy/25_4_rozliczenie_czesci_kosztu.gift); to narzędzie powtórki, nie indywidualna ocena kwalifikowalności.
+
 ## 13. Przykładowa struktura odpowiedzialności
 
 ### 13.1. Role
