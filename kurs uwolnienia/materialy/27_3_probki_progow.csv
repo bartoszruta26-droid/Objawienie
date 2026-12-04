@@ -1,0 +1,10 @@
+id,T,stan_jakosci_teorii,Z1,Z2,Z3,Z4,Z5,Z6,Z7,praktyka_suma,P,K1,K2,K3,K4,K5,K6,K7,C,W,bramka_krytyczna,rozstrzygniecie,warunek_niespelniony
+G01,60,spelniony,13,25,20,17,22,18,25,140,70,4,4,3,3,3,3,4,85,70,ok,zalicza,
+G02,60,spelniony,13,25,20,17,22,18,29,144,72,4,3,3,3,3,3,3,78.75,69.75,ok,nie_zalicza,W
+G03,88,spelniony,12,30,25,20,25,23,25,160,80,4,4,3,3,3,3,4,85,83.4,ok,nie_zalicza,minimum_Z1
+G04,86,spelniony,13,25,20,17,22,18,24,139,69.5,4,4,3,3,3,3,4,85,77.55,ok,nie_zalicza,suma_P_mozliwa_poprawa
+G05,100,spelniony,20,30,25,20,20,20,25,160,80,2,2,2,2,2,2,2,50,80,ok,nie_zalicza,C
+G06,82,spelniony,20,29,25,19,19,19,25,156,78,4,4,4,4,4,4,1,92.5,82.1,ok,nie_zalicza,minimum_K7
+G07,82,spelniony,20,29,25,19,19,19,25,156,78,4,4,3,3,3,3,4,85,80.6,naruszona,nie_zalicza,krytyczna
+G08,82,spelniony,20,29,25,19,19,19,25,156,78,4,4,3,3,3,3,,,,ok,nierozstrzygniete,brak_K7_blad_organizacji
+G09,58,spelniony,20,30,25,20,20,20,25,160,80,4,4,3,3,3,3,4,85,74.4,ok,nie_zalicza,T

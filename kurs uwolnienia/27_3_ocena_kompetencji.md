@@ -554,9 +554,9 @@ Przykład:
 - P = 78;
 - C = 85.
 
-W = 0,30 × 82 + 0,50 × 78 + 0,20 × 85 = 80.
+W = 0,30 × 82 + 0,50 × 78 + 0,20 × 85 = 24,60 + 39,00 + 17,00 = 80,60.
 
-Wynik końcowy wynosi 80 punktów.
+Wynik ważony wynosi 80,60 punktu. To przykład rachunku; nie rozstrzyga zaliczenia bez weryfikacji warunków z §7.2.
 
 ### 7.2. Warunki rekomendowanego zaliczenia
 
@@ -639,6 +639,57 @@ Przykładowe sytuacje wymagające odrębnej analizy:
 - przedstawienie fikcyjnego dokumentu jako rzeczywiście zawartej umowy.
 
 Sama pomyłka nie jest równoznaczna z oszustwem. Egzaminator musi odróżnić błąd, brak wiedzy, niedbalstwo i świadome działanie nieuczciwe. Ocena powinna uwzględniać możliwość samodzielnego wykrycia i skorygowania błędu.
+
+
+### 7.6. Od ocen części do decyzji końcowej
+
+**Odróżnij obliczenie od decyzji.** Zestawienie poniżej czyta łącznie zasady [teorii 27.1](27_1_czesc_teoretyczna_egzaminu_koncowego.md#182-warunki-zaliczenia), [praktyki 27.2](27_2_czesc_praktyczna_egzaminu_koncowego.md#22-punktacja) i §§7.1–7.5. Nie dodaje progów i nie zmienia regulaminu ogłoszonego dla danej edycji. Przykłady zakładają model rekomendowany; inna wcześniej ogłoszona reguła wymaga wskazania konkretnego punktu, nie decyzji uznaniowej po obejrzeniu wyników.
+
+| Kontrola | Dane wejściowe | Co wpisać i czego nie wnioskować |
+|---|---|---|
+| T: teoria | Liczba pytań z prawidłową, pojedynczą odpowiedzią × 2; 27.1 §18.2 ma także warunki jakościowe. | Zapisz liczbę punktów i stan części wynikający z regulaminu. Nie przedstawiaj 60 punktów jako dowodu spełnienia warunków jakościowych. |
+| P: praktyka | Surowa suma z siedmiu zadań, w punktach /200; P w formule to ta suma ÷ 2. Kontroluj oddzielnie połowę maksimum w **każdym** zadaniu. | Na kartę wpisz 7 wyników i oba wyniki liczbowe. Gdy obowiązują punkty całkowite, połowa z 25 oznacza co najmniej 13; przy dopuszczonych połówkach 12,5 spełnia warunek. Nie podnoś 12 do 13. |
+| C: kompetencje | Siedem potwierdzonych poziomów 0–4 i wagi z §7.3. | Oddziel próg C ≥60 i minimum poziomu 2 w każdej kompetencji (z wyjątkiem uprzednio określonej reguły z §7.2). Wszystkie poziomy 2 dają C=50, nie C=60. |
+| Kryterium krytyczne | Zapisane wcześniej wymaganie, konkretny dowód, możliwość wyjaśnienia i udokumentowana decyzja (§7.5). | Jeżeli obowiązująca bramka została potwierdzona jako niespełniona, suma jej nie kompensuje. Nie oznaczaj błędu krytycznego dlatego, że brakuje notatki. |
+| W: wynik łączny | T i P na skali do 100 oraz C; wagi 30/50/20. | Porównaj niezaokrąglony wynik z 70 zgodnie z §7.4. Na koniec zweryfikuj wszystkie pozostałe warunki; nawet W≥70 nie zmienia stanu części. |
+
+**Ocena warunkowa w praktyce:** wiersz 120–139 z 27.2 §45.1 oznacza możliwość poprawy pod warunkiem, że przewiduje ją regulamin. Nie oznacza już zaliczonej praktyki, prawa do automatycznego podniesienia wyniku ani możliwości wpisania P=70 przed ponowną oceną. Zachowaj pierwotny zapis, rozróżnij wersje dowodu i przelicz dopiero na podstawie skutecznie sprawdzonej poprawki. Jeżeli nie ma podstawy do poprawy według regulaminu, nie wpisuj „oczekuje na poprawę” wyłącznie dlatego, że wynik mieści się w tym przedziale.
+
+![Do zaliczenia potrzeba wyniku ważonego i spełnienia każdej obowiązującej bramki](materialy/27_3_bramki_oceny.svg)
+
+```mermaid
+flowchart TD
+    A["Zachowaj wyniki 27.1, 27.2 i warunki edycji"] --> B["Przelicz P i C; oblicz W bez zaokrąglania"]
+    B --> C{"Czy materiał pozwala rozstrzygnąć bramki?"}
+    C -->|Nie| D["Wyjaśnij brak lub odnotuj tryb uzupełnienia"]
+    C -->|Tak| E{"Czy spełniono progi i każdą obowiązującą bramkę?"}
+    E -->|Nie| F["Zapisz niespełniony warunek i podstawę"]
+    E -->|Tak| G["Zapisz zaliczenie i podstawę"]
+    D --> H["Zachowaj wersje dowodów i ślad decyzji"]
+    F --> H
+    G --> H
+```
+
+**Uwaga o dwóch różnych sytuacjach:** (a) uczestnik miał zapewnioną okazję przedstawienia dowodu i go nie przedstawił, co może skutkować poziomem 0 według §4.1; (b) dokumentu brakuje z powodu przerwanej oceny, awarii albo błędu organizacyjnego. W (b) najpierw ustal fakty i zapisz, dlaczego decyzja pozostaje nierozstrzygnięta; nie wpisuj przypadkowej wartości i nie przedstawiaj tego jako zaliczenia. Gdy niespełnienie innej samodzielnej bramki jest już udokumentowane, sam brak dokumentu nie unieważnia stwierdzonego faktu; dalszą decyzję podejmij według ogłoszonego trybu.
+
+### 7.7. Dziewięć prób granicznych dla egzaminatora
+
+Poniższe wyniki są fikcyjne. W każdej próbie, poza wyraźnie wskazaną rozbieżnością, teoria jakościowo jest zaliczona, istnieje komplet dowodów i nie ma potwierdzonych błędów krytycznych. Wynik C pochodzi z wektorów K1–K7, a suma P z rzeczywistych wag siedmiu zadań pokazanych w [tabeli CSV](materialy/27_3_probki_progow.csv). Nie traktuj prób jako odrębnej skali ani banku egzaminacyjnego.
+
+| Próba | T | Praktyka /200 | C | W bez zaokrąglenia | Oczekiwany wniosek w modelu |
+|---|---:|---:|---:|---:|---|
+| G01 | 60 | 140 | 85 | 70,00 | Zaliczenie na granicy, jeśli wszystkie bramki lokalne są spełnione. |
+| G02 | 60 | 144 | 78,75 | 69,75 | T, P, C i minima lokalne spełnione; nie spełniono W≥70. |
+| G03 | 88 | 160 | 85 | 83,40 | Pierwsze zadanie praktyczne 12/25; nie spełniono połowy w każdym zadaniu mimo wysokiej sumy. |
+| G04 | 86 | 139 | 85 | 77,55 | P=69,5; 120–139 może uruchomić poprawę według regulaminu, nie daje zaliczenia. |
+| G05 | 100 | 160 | 50 | 80,00 | Wszystkie poziomy są równe 2, lecz C nie osiąga 60. |
+| G06 | 82 | 156 | 92,5 | 82,10 | K7 ma poziom 1; C jest wysokie, ale domyślne minimum każdej kompetencji nie jest spełnione. |
+| G07 | 82 | 156 | 85 | 80,60 | Potwierdzony błąd krytyczny objęty uprzednio przyjętą zasadą; wynik nie kompensuje bramki. |
+| G08 | 82 | 156 | — | — | Brak K7 wskutek błędu organizacji; wstrzymanie decyzji w scenie, nie automatyczne 0 ani zaliczenie. |
+| G09 | 58 | 160 | 85 | 74,40 | W powyżej 70; teoria poniżej 60. |
+
+**Po moderacji:** protokół powinien rozróżniać „nie spełniono”, „nie rozstrzygnięto z powodu braku dowodu” oraz „udoskonalenie zalecone bez wpływu na wynik”. Dla każdej bramki zapisz podstawę, wersję kryteriów i ślad. Przy rozbieżności co do tych samych dowodów stosuj [próbę porównywalności §13.4](#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie), a nie głosowanie na wynik punktowy.
+
 
 ---
 
@@ -1069,6 +1120,8 @@ Organizator powinien przygotować:
 | K5 – projekty |  |  |
 | K6 – zarządzanie fundacją |  |  |
 | K7 – ryzyko |  |  |
+
+**Kontrola przed decyzją:** wersja kryteriów ………; teoria §18.2 ………; praktyka suma /200 ………, minimum w każdym zadaniu ………; kompetencje: próg C i minimum każdej ………; kryterium krytyczne i podstawa ………; W niezaokrąglony ……… . Odróżnij brak dowodu od potwierdzonego niespełnienia (§7.6).
 
 **Decyzja dydaktyczna:** zaliczono / nie zaliczono / wymagane uzupełnienie zgodnie z regulaminem.
 

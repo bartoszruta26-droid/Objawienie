@@ -1667,7 +1667,7 @@ Za rozwiązanie równoważne uznaj osobny aneks dla każdej pozycji lub jeden an
 | 120–139 | Dostateczna warunkowa – do decyzji prowadzącego i po poprawie |
 | 0–119 | Niezaliczony |
 
-Próg zaliczenia określono na 140 punktów, przy zachowaniu warunków minimalnych dla każdego zadania i warunku bezpieczeństwa. Tabela ocen jest propozycją organizacyjną kursu, a nie ustawową skalą egzaminacyjną.
+Próg zaliczenia określono na 140 punktów, przy zachowaniu warunków minimalnych dla każdego zadania i obowiązującego w danej edycji warunku bezpieczeństwa. Wynik 120–139 sam nie zalicza praktyki. Jeżeli regulamin przewiduje poprawę, zapisz odrębnie wynik przed nią i wynik uzyskany po weryfikacji nowego dowodu. Do modelu 27.3 przelicz wynik surowy przez podzielenie przez 2, nie zastępując punktacji nazwą oceny. Zob. [27.3 §7.6, od ocen części do decyzji](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej). Tabela ocen jest propozycją organizacyjną kursu, a nie ustawową skalą egzaminacyjną.
 
 ---
 
