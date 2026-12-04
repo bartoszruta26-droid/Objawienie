@@ -1021,7 +1021,7 @@ D. Uzależnienie pomocy od obowiązkowego uczestnictwa religijnego.
 
 ### Blok IX. Działalność odpłatna
 
-**38. Czy pobieranie opłat automatycznie oznacza działalność gospodarczą?**
+**38. Czy samo pobieranie opłaty przez polską fundację za działanie w ustawowej sferze zadań publicznych przesądza, że jest to działalność gospodarcza?**
 
 A. Tak.  
 B. Nie, istnieje odrębna forma odpłatnej działalności pożytku publicznego, jeżeli spełnione są warunki ustawowe.  
@@ -1031,14 +1031,14 @@ D. Nie, każda opłata jest darowizną.
 **39. Co należy sprawdzić przy kwalifikacji działalności odpłatnej?**
 
 A. Wyłącznie nazwę programu.  
-B. Przesłanki ustawowe, relację wynagrodzenia do kosztów, limity wynagrodzeń i rozdzielenie form działalności.  
+B. Podstawę z art. 8, opłaty i koszty danego rodzaju działalności, przeciętne wynagrodzenie osób wykonujących tę działalność oraz wymagane wyodrębnienie rachunkowe.  
 C. Wyłącznie wysokość darowizn.  
 D. Tylko liczbę wolontariuszy.
 
-**40. Czy ten sam przedmiot działalności może być dowolnie prowadzony równocześnie jako odpłatna działalność pożytku publicznego i działalność gospodarcza?**
+**40. Czy polska fundacja może równocześnie prowadzić odpłatną działalność pożytku publicznego i działalność gospodarczą w odniesieniu do tego samego przedmiotu działalności?**
 
 A. Tak, bez żadnych ograniczeń.  
-B. Nie, ustawa przewiduje ograniczenia dotyczące łączenia tych form dla tego samego przedmiotu działalności.  
+B. Nie, ustawowy zakaz dotyczy łączenia tych dwóch form dla tego samego przedmiotu działalności.  
 C. Tak, jeżeli prowadzi go inny pracownik.  
 D. Tak, jeżeli przychód jest niski.
 
@@ -1074,7 +1074,7 @@ D. Tak, jeśli nie wypłaca dywidendy.
 
 ### Blok XI. Obowiązki księgowe i podatkowe
 
-**45. Co określa zasady prowadzenia rachunkowości w jednostce?**
+**45. Co określa zasady rachunkowości fundacji, która prowadzi księgi rachunkowe na podstawie ustawy o rachunkowości?**
 
 A. Wyłącznie umowa darowizny.  
 B. Ustawa o rachunkowości oraz przyjęta zgodnie z nią polityka rachunkowości.  
@@ -1199,6 +1199,8 @@ Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzam
 | 17 | [Działalność pożytku publicznego i wolontariat, art. 20 i 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=17). | Wpis fundacji jako podmiotu nie jest wpisem informacji o spełnieniu wymagań OPP. |
 | 18 | [Art. 23 ust. 1–2c](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=18), [instrukcja NIW z marca 2026 r.](https://niw.gov.pl/wp-content/uploads/2026/03/instrukcja-zamieszczania-sprawozdan-w-bazie-sprawozdan-organizacji-pozytku-publicznego_03_2026.pdf#page=4), [Dz.U. 2026 poz. 1040, art. 1 pkt 10](https://eli.gov.pl/eli/DU/2026/1040/ogl). | Ustawowy obowiązek i prawo do otrzymania środków z 1,5% to odrębne kwestie. Zmiana progu z ust. 6c dotyczy formy sprawozdania merytorycznego, a nie zniesienia obowiązku. |
 | 31 | [Tekst jednolity ustawy o działalności pożytku publicznego i o wolontariacie, art. 44 ust. 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | „Dłuższy niż 30 dni”, a nie „od 30 dni włącznie”. Pytanie dotyczy wyłącznie warunku czasu, nie wszystkich możliwych wymagań dokumentacyjnych. |
+| 38–40 | [Działalność pożytku publicznego, art. 8–10](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=7). | Sama opłata nie przesądza o działalności gospodarczej, ale art. 9 ust. 1 wskazuje warunki zmiany kwalifikacji. Wyodrębnienie rachunkowe nie uchyla zakazu z art. 9 ust. 3 dotyczącego tego samego przedmiotu działalności. |
+| 45 | [Ustawa o rachunkowości, art. 10](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=18), [ustawa o działalności pożytku publicznego, art. 10a](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=8) oraz [rozporządzenie dotyczące UEPiK](https://eli.gov.pl/eli/DU/2025/1880/ogl). | Pytanie dotyczy podmiotu prowadzącego księgi. Uproszczona ewidencja ma odrębną podstawę i warunki; z odpowiedzi nie wynika obowiązek prowadzenia pełnych ksiąg przez każdą organizację. |
 | 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
 | 49 | [Ministerstwo Finansów: etapy KSeF 2.0](https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/) i [zakres obowiązkowego KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). | Zachowaj datę sceny w pytaniu. Etap uruchomienia nie dowodzi obowiązku dla każdej czynności i każdego podmiotu. |
 
