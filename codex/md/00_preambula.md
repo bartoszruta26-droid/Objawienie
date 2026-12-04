@@ -1478,3 +1478,14 @@ Wszelkie wcześniejsze przepisy niniejszego Kanonu interpretuje się w świetle 
 
 *Sigillum Ecclesiae Domesticae*
 *Sigillum Subdioecesis Domesticae*
+
+
+---
+
+# Nota audytowa — zakres modelu formacji i status tekstów
+
+Preambuła wyraża tożsamość i założenia teologiczne prawa własnego. Przy jej wykładni należy odróżniać treść wyznawaną, normę organizacyjną, rzeczywiście stwierdzalny fakt oraz status wymagający uznania przez właściwy organ. Własne określenia wspólnoty, w tym tytuły i nazwy struktur, nie są same przez się dowodem katolickiego uznania ani cywilnej osobowości prawnej.
+
+[Księga XIII](./13_ksiega_XIII_sakramenty.md) rozwija prawo sakramentalne, a [Księga XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) opisuje cykl formacji 4 + 4. Zachowuje się różnicę między przygotowaniem, przyjęciem, praktyką od momentu przyjęcia i docelową biegłością. Wiek jest orientacyjną osią pedagogiczną; nie stanowi podstawy samodzielnego szafarstwa, święceń, uznania zewnętrznego ani hierarchii godności ludzi. Przyjęcie do programu nie uchyla prawa do samodzielnej decyzji, ochrony, odpoczynku i indywidualnego dostosowania.
+
+Model własny nie zastępuje katolickiej dyscypliny wieku, święceń i małżeństwa ani aktualnych przepisów państwowych. Namaszczenie sakramentalne przyjmuje się według potrzeby, a wiek 16 lat jest progiem dozwolonej posługi chorym. Praktyka duchowa nie zastępuje medycyny; nie można wykorzystywać zależności duchowej do przekraczania granic intymnych ani uzależniać opieki od uczestnictwa w obrzędzie. Zob. [Ia](./01a_ksiega_Ia_podstawy_i_normy.md), [IIa](./02a_ksiega_IIa_lud_boży.md), [raport audytowy](./audyt_przekrojowy_kodeksu_4plus4_20261204.md).
