@@ -3,52 +3,56 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "37e681751c51c715007ca8c3cf2b1f08faac538e",
-  "cycleUtc": "2026-12-03T23:24:00Z",
+  "verifiedContentHead": "19e831c7d21cce5419dad862741e958c79341766",
+  "cycleUtc": "2026-12-04T00:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.39.5-6",
+  "autopilot": "0.39.5-7",
   "verifiedCommits": [
-    "461e1c484b2ccff33c8ae1ed4e781d4dc119f507",
-    "132301c77a5f87098d7f7b5b4cb563e12a4249bf",
-    "f7de5ce0d23078c283b561dc910a2dd1a39bb414",
-    "b4c928b7ec6f37e8670e617ad6f0c8e61c164424",
-    "37e681751c51c715007ca8c3cf2b1f08faac538e"
+    "2537807ef3b7a2a0d2eda5b0c6c78cd608bb49b2",
+    "6e3c192a6ba2d2e1c87a5e20ff6cdc32a6e32c42",
+    "565ef08b209fff2bf9c23e613659867510ad8c1c",
+    "19e831c7d21cce5419dad862741e958c79341766"
   ],
   "resume": [
     {
       "id": "UW-23-MEDIA",
       "state": "READY",
-      "action": "Sprawdzić bezpośrednio u wydawców polski materiał audiowizualny do kontroli, budżetu lub rozliczenia projektu i dodać wariant tekstowy bez kopiowania."
+      "action": "Wideo NIW z 23.1 i 23.2 ma zweryfikowane metadane; jeśli środowisko pozwala, sprawdzić odtwarzanie i napisy, zachowując warianty tekstowe."
     },
     {
       "id": "UW-22-VIDEO-VERIFY",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "Odtwarzacz filmu MF zatrzymał się na 0:00 i wskazał niedostępność napisów w tej próbie. Wariant tekstowy opiera się na podręczniku MF. Nie powtarzać identycznej próby bez zmiany warunków."
+    },
+    {
+      "id": "UW-24-4",
       "state": "READY",
-      "action": "Jeśli dostępne, potwierdzić odtwarzanie i napisy filmu MF lub zweryfikować status zamiennika od wydawcy."
+      "action": "Sprawdzić stan 24.4 oraz wybrać brakujący praktyczny formularz lub studium przypadku. W 24.3 kontrolować rok i adresata wzoru."
     },
     {
       "id": "UW-23-QUIZ-IMPORT",
       "state": "WAITING_FOR_TEST_INSTANCE",
-      "action": "Próba importu 8 pytań modułu 23 i 8 z modułu 22 w autoryzowanej instancji szkoleniowej."
+      "action": "Import próbny 8 pytań z modułu 23 i 8 z modułu 22 po uzyskaniu dostępu do autoryzowanej instancji szkoleniowej."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/23_1_kontrola_wewnetrzna.md": "89bf24dd458f6a329f0442b1ad0808bb6f3b9005",
-    "kurs uwolnienia/23_2_nadzor_zewnetrzny.md": "66e0f7d61cf29fe6228ca12d52af256fd2f2164d",
-    "kurs uwolnienia/materialy/23_1_23_2_kontrola_i_nadzor.gift": "03286ad2fbc02e148c3bda82a2809b5468c8589e",
-    "kurs uwolnienia/materialy/23_1_trzy_slady_kosztu.svg": "cf79c2b46ad8f5e80b664877cb4becc9c1d3a682",
-    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "3710bea9fd32e2c6c93030a81413757726cb97bb"
+    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "c3be1b404443f666ff6c153a5507f4839959db16",
+    "kurs uwolnienia/22_2_podatek_vat.md": "8155eb6759fc27205e45962cea11c92b0e1e4fb1",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "b147264f1be72427e063ced0a0ec6d828e170973"
   },
   "validation": {
-    "csvRows": 8,
-    "giftQuestions": 8,
-    "gift": "structural",
-    "svg": "Inkscape rendered and inspected",
-    "mermaid": "structural",
+    "csvRows": 6,
+    "csv": "parsed with unique synthetic cases",
+    "html": "Pandoc for 23.1, 23.2, 24.3",
+    "officialTemplates2027": {
+      "no4": "DOCX ZIP/XML inspected",
+      "no12": "XLSX ZIP/XML inspected",
+      "no13": "official index verified"
+    },
     "moodle": "not run",
     "media": {
-      "mfVideo": "provider metadata HTTP 200; playback and captions not checked",
-      "nikAudioCandidate": "publisher link HTTP 500 on two requests; not included; official text used",
-      "prooFaq": "read question 34 of PROO 1a 2027 PDF"
+      "niw": "two YouTube publisher metadata HTTP 200; playback/captions not checked",
+      "mf": "title and channel confirmed; 26:32 shown, 0:00 after two attempts; captions unavailable in test; source PDF retained"
     }
   }
 }
