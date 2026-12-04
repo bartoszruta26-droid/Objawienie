@@ -1,0 +1,5 @@
+dowod,czesc,zakres,liczba_godzin,stawka_pln,alokacja_pln,roszczenie_a_robocze_pln,roszczenie_b_robocze_pln,roszczenie_a_po_korekcie_pln,roszczenie_b_kandydat_pln
+FV-07,A1,obsluga_A_kat_II,16,200,3200,3200,3200,0,0
+FV-07,B1,merytoryczny_B,10,200,2000,0,2000,0,2000
+FV-07,C1,wlasciwa_forma_odplatna,6,200,1200,0,0,0,0
+FV-07,Z1,zaplecze_ogolne,8,200,1600,0,0,0,0

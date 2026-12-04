@@ -1,0 +1,9 @@
+wariant,zdarzenie,dzien_wzgledny,dowod,kwota_zl,rola_rozstrzygajaca
+A,wniosek_przesuniecie,0,ZA-A,800,grantodawca
+A,potwierdzenie_wplywu,1,WIAD-A1,,brak_decyzji
+A,decyzja_ze_skutkiem_D+4,3,DEC-A,800,grantodawca
+A,nowe_zobowiazanie_w_kontrwariancie,2,ZAM-A,450,przedstawiciel_z_umocowaniem
+B,wniosek_tryb_i_kwota,0,ZA-B,1200,grantodawca
+B,decyzja_czesciowa_ze_skutkiem_D+4,3,DEC-B,900,grantodawca
+B,oferta_zwykla,3,OF-B1,1200,brak_decyzji
+B,oferta_bez_dostepnosci_w_kontrwariancie,3,OF-B2,900,brak_decyzji

@@ -1,0 +1,7 @@
+id;edycja;grupa;cel;zalacznik;blad_do_wykrycia
+FIK-E26-A;2026;NGO;sprawozdanie po zmianie;8;nie_uzywaj_wczesniejszej_wersji_bez_sprawdzenia_zmian
+FIK-E26-B;2026;NGO;zestawienie kosztow po zmianie;12;nie_myl_ze_sprawozdaniem_NGO_2027
+FIK-E27-A;2027;NGO;karta realizacji uslug;4;nie_zastepuj_formularzem_z_kursu
+FIK-E27-B;2027;NGO;sprawozdanie;12;nie_myl_z_zestawieniem_NGO_2026
+FIK-E27-C;2027;NGO;zestawienie kosztow;13;nie_wybieraj_wedlug_samego_numeru
+FIK-JST;2027;JST;okresl_wlasciwy_program;nie_ustalono;nie_przenos_formularzy_NGO

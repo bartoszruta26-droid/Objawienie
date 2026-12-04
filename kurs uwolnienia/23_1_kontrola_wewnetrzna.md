@@ -1773,6 +1773,66 @@ Osoba zatwierdzająca zamknięcie:
 
 ---
 
+## 17.7. Próba krzyżowa: najpierw ustal, co rzeczywiście się powtarza
+
+**Cel:** sprawdzić, czy kontroler umie odtworzyć pozycję usługi i jej przypisania do źródeł finansowania, zamiast rozpoznawać duplikaty wyłącznie po numerze faktury, kwocie lub nazwie kontrahenta. [Arkusz szkoleniowy CSV](materialy/23_1_kontrola_powtorzenia_kosztu.csv) zawiera osiem fikcyjnych wierszy. Używa średnika i kropki dziesiętnej; podczas importu ustaw odpowiednie separatory. Nie jest szablonem ewidencji księgowej ani obowiązkowym wzorem dokumentu. Nie zawiera danych beneficjentów.
+
+### 17.7.1. Trzy ślady muszą zgadzać się co do tej samej operacji
+
+| Ślad | Pytanie kontrolne | Co nadal pozostaje nieudowodnione |
+|---|---|---|
+| Dowód księgowy i ujęcie operacji | Która pozycja dokumentu i który zapis odpowiadają konkretnej usłudze lub wydatkowi? | Wykonanie usługi i dopuszczenie kosztu przez warunki projektu |
+| Ślad realizacji | Czy wykazano, że przewidziane działanie faktycznie miało miejsce w określonym zakresie? | Ostateczne przypisanie kwoty do źródła i rozliczenie płatności |
+| Płatność i alokacja | Gdzie widnieje rozrachunek, jaka kwota przypada na każdą pozycję i z czego ją finansowano? | Sama płatność nie poświadcza wykonania ani kwalifikowalności |
+
+Czytaj oryginalny dowód wraz z właściwym zapisem i dokumentami powiązanymi. Gdy do jednej operacji istnieje kilka dokumentów, mają swoje różne funkcje; nie zapisuj ich jako kilku nowych wydatków tylko dlatego, że mają osobne identyfikatory. Przykład ustawowej podstawy pracy z dowodem: art. 20–22 [ustawy o rachunkowości](https://eli.gov.pl/eli/DU/2026/522/ogl), w zakresie, w jakim jednostka ją stosuje. Pełny tryb sprostowania zależy od rodzaju dowodu i przepisów szczególnych; kurs nie poleca dopisywania danych wstecz ani nie zastępuje konsultacji księgowej.
+
+![Trzy ślady dla jednej pozycji: księgowanie, wykonanie, płatność i przypisanie źródła](materialy/23_1_trzy_slady_kosztu.svg)
+
+**Wersja tekstowa schematu:** dla jednej pozycji dopasuj dowód księgowy i właściwy zapis, potwierdzenie wykonania oraz płatność z jej przypisaniem. Żaden z trzech śladów osobno nie uzasadnia zatwierdzenia całego kosztu; ich zakres wynika z konkretnego procesu i umowy.
+
+### 17.7.2. Klucz dla wszystkich pięciu operacji
+
+- **FIK-01:** ta sama pozycja usługi i ten sam dowód wykonania przypisane po 600 zł do dwóch programów, łącznie 1200 zł przy pozycji 600 zł. To konkretna niezgodność, nie wyłącznie podobieństwo numeru. Nie zatwierdzaj drugiego przypisania do czasu wyjaśnienia. Jeżeli pozycje są już w złożonym sprawozdaniu, ustal zakres korekty i kontaktu z instytucją zgodnie z jej trybem; nie usuwaj pierwotnego śladu.
+- **FIK-02:** wspólny dokument i płatność, lecz dwie odrębne pozycje usług z odrębnymi dowodami. Nie ma podstawy do automatycznego zakwestionowania obu wpisów. Sprawdź spójność 1000 zł, daty, okresy obu programów i oryginalne dokumenty.
+- **FIK-03:** płatność oznaczono, ale brak dowodu wykonania w zestawie ćwiczenia. „Brak dowodu w zestawie” nie oznacza jeszcze „usługa nie wykonana”. Ustal, kto ma potwierdzić stan, odnotuj źródło i dopóki brak nie został wyjaśniony nie uznawaj wiersza za kompletny.
+- **FIK-04:** pojedyncze przypisanie i odsyłacze do dwóch śladów. Oznaczenie „do sprawdzenia” przypomina, że CSV pokazuje identyfikatory, a nie treść dokumentów. Wymaga kontroli próbki zgodnie z warunkami umowy.
+- **FIK-05:** 250 zł z programu i 250 zł ze środków własnych równa się limitowi 500 zł. To wynik arytmetyczny, nie rozstrzygnięcie o dopuszczalności podziału. Sprawdź podstawę wkładu własnego, dopuszczalność przypisania, dowód kwoty i zgodę wynikającą z dokumentów konkretnego projektu.
+
+**Kontrola po korekcie:** ponownie oblicz sumę po pozycji usługi, sprawdź uzgodnienie z płatnością oraz sprawdź pierwotny i skorygowany zapis. Do rejestru wpisz identyfikator pozycji, zakres brakującego dowodu, właściciela działania i termin ponownej kontroli. Jeśli potwierdziłeś usunięcie konkretnego problemu, nie przypisuj temu automatycznie zgodności wszystkich kosztów. Dla działań realizowanych na rzecz osób z niepełnosprawnościami używaj w ćwiczeniach wyłącznie danych fikcyjnych; w realnym procesie zakres udostępnianych informacji musi wynikać z celu i podstawy, zgodnie m.in. z [art. 5 i 32 RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/pol), z uwzględnieniem procedury administratora. Kod w pliku roboczym nie gwarantuje anonimowości danych rzeczywistych.
+
+### 17.7.3. Materiały urzędowe i pytanie do dyskusji
+
+- [Informacja NIK o systemie wsparcia osób z niepełnosprawnością i ich opiekunów](https://www.nik.gov.pl/aktualnosci/sprawy-spoleczne/nieprawidlowosci-w-funkcjonowaniu-systemu-wsparcia-osob-z-niepelnosprawnoscia-i-ich-opiekunow.html), NIK, 6 marca 2026 r., tekst po polsku. Sprawdzono stronę wydawcy i opis ustaleń (4 grudnia 2026 r. czasu polskiego). Ustalenie o podwójnym finansowaniu i brakach dokumentacji dotyczy kontroli analizowanych programów, nie dowodzi, że te same błędy są w każdej fundacji. **Zadanie:** wskaż dwa ryzyka wymienione w podsumowaniu i dwa różne działania, które w ćwiczeniu ujawnią je przed zatwierdzeniem sprawozdania.
+- [Wyciąg z regulaminu PROO 2027, priorytet 1a, część B, rozdział VIII](https://niw.gov.pl/wp-content/uploads/2026/11/Wyciagu-z-Regulaminu-PROO-2027-1a.pdf#page=46), NIW-CRSO, PDF po polsku, odczytano fragment dotyczący rozliczenia i przechowywania dokumentacji (4 grudnia 2026 r.). To **przykład dla oznaczonego programu, edycji i priorytetu**, nie reguła dla wszelkich dotacji. W przykładzie rozliczenie przez rezultaty nie znosi obowiązku posiadania dowodów wydatków. **Zadanie:** zaznacz, gdzie w zestawie ćwiczenia szukać śladu rezultatu, a gdzie dowodu wydatku.
+
+Materiały są odnośnikami do tekstów urzędowych, nie nagraniami. Nie skopiowano dokumentów ani nie potwierdzano uprawnień do ich ponownej publikacji. Karta i przykładowe identyfikatory są autorskim materiałem szkoleniowym.
+
+### 17.7.4. Faktura elektroniczna w którym miejscu łączy się z wynikiem projektu?
+
+[FAQ PROO 1a 2027, pytanie 34](https://niw.gov.pl/wp-content/uploads/2026/11/FAQ-PROO-1a-2027.pdf#page=11) omawia weryfikację dokumentów mimo rozliczania przez rezultaty. Dla tej właśnie edycji NIW-CRSO wyjaśnia, że w przypadku faktury elektronicznej, m.in. z KSeF, papierowy wydruk z opisem nie jest konieczny, jeżeli ewidencja zapewnia trwałe, jednoznaczne i sprawdzalne powiązanie faktury z realizowanym zadaniem. Sam format elektroniczny ani numer faktury nie spełniają za tę fundację warunku powiązania. Nie wynika z odpowiedzi, że wydruk nigdy nie będzie potrzebny w innych programach lub postępowaniach ani że dowód płatności i wykonania są zbędne. Źródło instytucji odpowiada za wskazaną edycję i priorytet; w rzeczywistej sprawie sprawdza się właściwą umowę i regulamin.
+
+**Próba odtworzenia:** Daj innej osobie jedynie fikcyjny identyfikator FIK-J2a i bezpieczny dostęp do fikcyjnego rejestru. Poproś, aby odtworzyła pozycję wydatku, dokumentację wykonania i przypisaną część płatności bez zgadywania. Jeśli narzędzie pokazuje wyłącznie ogólny wpis „zadanie A”, ale nie pozwala ustalić pozycji, to kontrola nie przeszła, choć istnieje faktura w systemie. Jeżeli używasz poglądowego nagrania [„Środy z KSeF”, moduł VI](https://www.youtube.com/watch?v=HZRusOLUXq0), pamiętaj, że wydawca omawia aplikację mobilną, nie rozliczanie dotacji PROO. Wariant tekstowy to [warsztat KSeF w 22.2](22_2_podatek_vat.md) oraz PDF NIW powyżej, a nie wspólna instrukcja urzędowa dwóch instytucji.
+
+**Kontrola wydawcy:** 4 grudnia 2026 r. czasu polskiego odczytano pytanie 34 w aktualnym PDF wskazanej edycji. Tytuł nagrania i kanał Ministerstwa Finansów potwierdził interfejs metadanych YouTube (HTTP 200). Link do filmu jest tu odsyłaczem do materiału już użytego w 22.2, nie nowym nagraniem. Nie potwierdzono odtwarzania, napisów ani licencji; materiałów nie kopiowano.
+
+### 17.7.5. Dowód oznakowania nie jest obowiązkiem ujawnienia listy uczestników
+
+**Scena do ćwiczenia:** Osoba przygotowująca sprawozdanie proponuje zamieścić w internecie listę obecności, bo formularz ma właściwe znaki finansowania i ma „potwierdzić rezultat”. Inna osoba proponuje tylko zrzut strony informacyjnej bez daty i bez zachowania wersji. Obie propozycje mieszają trzy cele: dowód realizacji, dowód oznakowania i publikację informacji o finansowaniu. Zweryfikuj wymagania umowy osobno dla każdego celu. Dokument wewnętrzny może wymagać oznakowania bez stawania się materiałem publicznym.
+
+| Dokument albo informacja | W którym celu może być potrzebny | Jakiego automatycznego wniosku unikać |
+|---|---|---|
+| Oznakowana strona wydarzenia lub wpis informacyjny | Wykazanie, że publiczna informacja zawierała wymagane oznaczenia | Że trzeba pokazać uczestników, ich nazwiska albo listy podpisów. |
+| Lista obecności lub potwierdzenie wykonania | Odpowiedni dowód rezultatu lub wykonania usługi, jeśli określają to dokumenty programu | Że całą listę należy opublikować lub dołączyć zawsze do każdego innego dokumentu. |
+| Wewnętrzny zapis potwierdzający wersję i datę | Powiązanie dowodu z konkretną publikacją i okresem realizacji | Że sam zrzut przesądza o wydatku, kwalifikowalności czy rozliczeniu. |
+| Pakiet dla uprawnionego odbiorcy | Wykazanie tego, czego rzeczywiście dotyczy jego żądanie | Że jest równoważny publicznemu linkowi lub może być rozsyłany bez sprawdzenia zakresu. |
+
+**Próba odtworzenia na fikcyjnej karcie:** Nadaj informacyjnej publikacji identyfikator FIK-PROM-01, zapisz datę i wersję wymagań, zaznacz gdzie znajduje się dowód oznakowania, a gdzie przechowuje się potwierdzenie rezultatu. Następnie poproś drugą osobę, aby ustaliła, co faktycznie dowiedziono bez oglądania danych uczestników. W arkuszu nie podawaj nazwisk, danych kontaktowych, orzeczeń ani danych, które z innymi informacjami wskazują konkretne osoby. Jeżeli w realnej sprawie wymagany jest pełny dokument, udostępnij go właściwym osobom we właściwym trybie, a nie w obiegu szkoleniowym.
+
+**Materiał audiowizualny:** [„Aktualizacja Wytycznych promocji NIW-CRSO – webinarium informacyjne”](https://www.youtube.com/watch?v=1CY9FfnwHZI), Narodowy Instytut Wolności, YouTube. Zweryfikowano tytuł i kanał w usłudze metadanych 4 grudnia 2026 r. (HTTP 200). Materiał dotyczy wcześniejszej aktualizacji; nie opieraj na nim wniosku o wymaganiach obecnej umowy. Polski tytuł publikacji nie jest potwierdzeniem języka ścieżki, napisów ani dostępności odtwarzania; nie potwierdzono licencji osadzania lub ponownego użycia.
+
+**Wariant PL bez filmu:** [strona NIW z wersjami wytycznych i zarządzeniem zmieniającym z 13 stycznia 2026 r.](https://niw.gov.pl/dla-beneficjentow/zasady-promocji-i-oznakowania-zadan-publicznych-dla-umow-podpisanych-od-17-04-2024-r/) oraz [przykład wymagań w regulaminie PROO 2027, priorytet 1a](https://niw.gov.pl/wp-content/uploads/2026/11/Wyciagu-z-Regulaminu-PROO-2027-1a.pdf#page=40). Na ćwiczeniach porównaj zakres tych materiałów z [zasadą minimalizacji i ograniczenia celu z art. 5 RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL). **Klucz:** podaj przynajmniej jeden dowód oznakowania, który nie wymaga publikacji listy, i jedną informację, którą zachowujesz tylko w uprawnionym obiegu. Wymogi i wersje podlegają sprawdzeniu według własnej umowy i aktualnego programu; kurs nie odwzorowuje logotypów, nie kopiuje filmu i nie przesądza, jakie dokumenty wolno opublikować w danej sprawie.
+
 # 18. Przykłady praktyczne i studia przypadków
 
 ## Przypadek 1. Zakup sprzętu bez potwierdzenia budżetu

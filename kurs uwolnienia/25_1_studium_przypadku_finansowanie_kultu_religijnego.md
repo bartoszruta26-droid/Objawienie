@@ -1270,6 +1270,56 @@ Darczyńca przekazuje pieniądze na rachunek parafii, a kapłan podpisuje potwie
 
 ---
 
+### Studium 9. Dwa wydarzenia w tej samej sali i jeden dokument kosztowy
+
+**Źródła sprawdzono 4 grudnia 2026 r., Polska.** Zadanie dotyczy rozdzielania dowodu kosztu i zgodności z konkretnym zobowiązaniem, nie kwalifikowania rzeczywistej fundacji do dotacji ani prawa do ulgi.
+
+W fikcyjnym przykładzie instytucja organizuje przed południem ogólnodostępny warsztat dla wolontariuszy, po południu zaś nabożeństwo. Rachunek za salę obejmuje obie części. W dokumentach ćwiczenia **zakładamy wprost**, że dana umowa dotacji obejmuje wyłącznie warsztat i dopuszcza udokumentowany koszt wspólny przypisany według przyjętej metody. Darowizna prywatna została przeznaczona wyłącznie na organizację nabożeństwa. To założenia studium, nie wniosek o zasadach wszystkich konkursów. Nie wolno przenosić ich na jakikolwiek rzeczywisty nabór bez sprawdzenia regulaminu, umowy, budżetu, własności i zakresu działalności.
+
+**Kolejność analizy:** najpierw ustal, jakie dwie czynności faktycznie przeprowadzono. Potem dla każdej ustal źródło środków, zgodność celu z dokumentem i podstawę przypisania kosztu. Na końcu powiąż sumy z księgowym opisem dokumentu. Nie przemianowuj nabożeństwa na zajęcia szkoleniowe, aby dopasować nazwę do dotacji; nie uznawaj też całego rachunku za wydatek prywatny tylko dlatego, że na fakturze wpisano jedną usługę najmu. Jeżeli zasady nie pozwalają na dzielenie lub brakuje wiarygodnych danych, oddziel problem do wyjaśnienia, nie twórz proporcji po fakcie.
+
+| Co leży na stole | Pytanie do kontroli | Czego nadal brakuje |
+|---|---|---|
+| Umowa dotacji, opis warsztatu i koszty zaplanowane tylko na warsztat | Czy ten typ kosztu, okres i planowany sposób podziału odpowiadają konkretnej umowie? | Nie decyduje jeszcze, jak długo rzeczywiście korzystano z sali i co obejmuje kwota. |
+| Prywatna darowizna z celem zapisanym dla nabożeństwa | Czy wydatek przypisany do darowizny mieści się w tym celu? | Samo otrzymanie środków nie daje prawa do deklarowania ulgi darczyńcy ani rozliczania dotacji. |
+| Faktura lub rachunek za salę | Czy pozycje i okres można powiązać z wydarzeniami, wraz z rzeczywistym wykorzystaniem? | Sama poprawna faktura nie zastępuje postanowień programu ani ewidentnej podstawy podziału. |
+| Harmonogram udostępnienia i potwierdzony zapis korzystania | Czy proponowany klucz odpowiada naturze wydatku, a umowa pozwala go użyć? | Danych ruchu nie wolno dopisywać; w sprawie wątpliwej poprzedź ujęcie wyjaśnieniem. |
+
+**Wariant liczbowy do sprawdzenia arkusza, nie przepis.** Przyjmij potwierdzoną wspólną opłatę 1 800 zł, wynajem na sześć godzin w tej samej stawce: cztery godziny na warsztat i dwie godziny na nabożeństwo. Jeśli wszystkie założenia w tym ćwiczeniu są spełnione, arytmetyczny podział części wspólnej wynosi 1 200 zł i 600 zł. Zachowaj rachunek jako dowód całości, a rozpisanie jako dowód tego, jak powiązano dwie kwoty z tą samą pozycją. Gdy stawki są różne lub przedmiot umowy nie pozwala na rozliczenie takiego klucza, to wyliczenie odpada. Nie zgłaszaj 1 800 zł do obu źródeł.
+
+**Wariant odwrotny:** z umowy nie wynika zgoda na rozliczenie wspólnej pozycji, a jedyny rozkład czasu pochodzi z niepotwierdzonego planu. Nie przenoś kwoty do deklaracji o wykorzystaniu środków. Ustal sposób wyjaśnienia w odpowiedniej ścieżce i zachowaj rozróżnienie między dokumentem księgowym a oceną możliwości rozliczenia. Jeżeli środki są dotacją JST, zwrot niewykorzystanej, nienależnej, pobranej w nadmiernej wysokości lub wykorzystanej niezgodnie z przeznaczeniem wymaga zbadania właściwej podstawy i okoliczności, m.in. art. 251–253 ustawy o finansach publicznych. Nie obliczaj terminu zwrotu na podstawie fikcyjnego przykładu. [Tekst jednolity – Dz.U. 2026 poz. 1447, ELI](https://eli.gov.pl/eli/DU/2026/1447/ogl).
+
+**Karta źródeł:** w podręczniku i FAQ [PROO 2027, priorytet 1a](https://niw.gov.pl/nasze-programy/proo/edycja-2027/priorytet-1a/nabor-wnioskow/) wybierz fragment odnoszący koszty do zadania i programu. Wyjaśnij różnicę między ogólną informacją o związku kosztu z zadaniem a wiążącym ustaleniem w konkretnej sprawie. Dokumenty NIW służą wyłącznie do porównania sposobu czytania warunków programu; nie potwierdzają finansowania żadnej z czynności opisanych w fikcyjnym przykładzie.
+
+### Studium 10. Darowizna rzeczowa, pieniężna i faktura, której nie wystawił darczyńca
+
+Są trzy różne drogi do tej samej rzeczy. W pierwszej fikcyjny darczyńca przekazuje pieniądze na rachunek fundacji, a fundacja kupuje przedmiot na własny rachunek. W drugiej darczyńca przekazuje fundacji istniejącą rzecz. W trzeciej osoby opisują płatność jako darowiznę, ale środki wpłacono bezpośrednio na osobisty rachunek osoby trzeciej. Wspólny motyw działania nie sprawia, że dokumenty tych trzech spraw można stosować zamiennie. Sprawdza się, co faktycznie przekazano, kto przyjął, w czyim imieniu oraz jaki dowód dotyczy właśnie tego zdarzenia.
+
+Ministerstwo Finansów rozróżnia przy odliczeniach dowód wpłaty na rachunek obdarowanego przy darowiźnie pieniężnej oraz dowód identyfikujący darczyńcę i wartość świadczenia wraz z oświadczeniem obdarowanego o jego przyjęciu przy darowiźnie niepieniężnej. To część sprawdzania prawa do ulgi, nie obietnica ulgi przy każdym przekazaniu. [Ministerstwo Finansów: PIT](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit), [Ministerstwo Finansów: CIT](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-cit). Sprawdzono 4 grudnia 2026 r.; w konkretnej sytuacji trzeba zastosować właściwą podstawę i warunki dla roku i podatnika.
+
+| Fikcyjna sytuacja | Co dokumentuje konkretny krok | Czego nie potwierdza |
+|---|---|---|
+| Darczyńca wpłaca pieniądze na rachunek wskazanego obdarowanego, fundacja kupuje rzecz | Dowód wpłaty dotyczy przekazania pieniędzy; faktura fundacji dokumentuje jej zakup | Nie wykazuje, że darczyńca darował rzecz w naturze albo że każdy wydatek jest kwalifikowalny z dotacji |
+| Darczyńca przekazuje rzecz w naturze, fundacja ją przyjmuje | Dokument identyfikuje darczyńcę i wartość świadczenia, a obdarowany potwierdza przyjęcie | Sam dawny paragon zakupu darczyńcy nie wykazuje jeszcze przyjęcia przez obdarowanego |
+| Pieniądze trafiają na prywatny rachunek, a dokument roboczy nazywa odbiorcę fundacją | Potwierdzenie bankowe pokazuje rzeczywisty kierunek przelewu; status reprezentacji wymaga udowodnienia | Nie zastąpi dowodu wpłaty na rachunek obdarowanego ani nie daje podstaw do automatycznej zmiany opisu zdarzenia |
+| Rzecz służy później innemu podmiotowi na podstawie odrębnej umowy | Umowa lub protokół pokazuje dalsze wykorzystanie i podmiot uprawniony w konkretnym okresie | Nie zmienia wstecz rodzaju wcześniej otrzymanego świadczenia |
+
+**Zadanie:** opisz wcześnie zauważoną rozbieżność między fakturą a potwierdzeniem przekazania, nie dopisując danych do cudzych dokumentów. Najpierw wskaż, w którym miejscu łamie się powiązanie między stroną i zdarzeniem. Następnie zaproponuj właściwy typ dodatkowego dokumentu albo pozostaw sprawę do weryfikacji, jeśli nie można jej uzupełnić wiarygodnie. **Klucz:** dowód chronologii nie naprawia braku podstawy. Nie obiecuj darczyńcy wysokości odliczenia; podaj rodzaj i zakres potwierdzenia, który fundacja może stwierdzić, i oddziel go od rozliczenia podatku darczyńcy.
+
+### Studium 11. Trzy dowody i karta rozpisania kosztów
+
+![Przed przypisaniem wspólnego kosztu odróżnij faktyczne zdarzenie, warunki środków i dowód przypisania kwoty](materialy/25_1_trzy_dowody_wydatku.svg)
+
+**Wersja tekstowa:** zacznij od tego, co się stało i kto faktycznie otrzymał świadczenie. Następnie ustal warunki umowy lub udokumentowany cel darowizny. Dopiero wtedy powiąż kwotę z konkretną pozycją. Gdy któregoś z dowodów brakuje, nie wykazuj wydatku jako rozliczonego i nie dopisuj warunku po fakcie.
+
+Otwórz [kartę CSV z sześcioma syntetycznymi wierszami](materialy/25_1_koszt_i_zrodlo.csv). W wierszach A wszystkie założenia określone w studium są potwierdzone. W wierszach B kwoty w kolumnie „reszta do wyjaśnienia” oznaczają ochronne wstrzymanie, nie decyzję o zwrocie ani przekwalifikowaniu. W każdym wierszu sprawdź, czy trzy części sumują się do całkowitej kwoty, a następnie znajdź sytuację, w której zgodność rachunkowa nie oznacza jeszcze możliwości rozliczenia. **Klucz:** B1–B3 zgadzają się arytmetycznie, lecz nie wolno ich traktować jako sfinansowanych z podanego źródła.
+
+**Dwa oficjalne materiały do pracy bez odtwarzacza.** [Podręcznik wnioskodawcy PROO 2027, priorytet 1a, s. 27](https://niw.gov.pl/wp-content/uploads/2026/11/Podrecznik-Wnioskodawcy-PROO-2027-1a.pdf#page=27) i [FAQ tej samej edycji, s. 14](https://niw.gov.pl/wp-content/uploads/2026/11/FAQ-PROO-1a-2027.pdf#page=14), NIW-CRSO, polskie PDF. Odczytano wskazane strony 4 grudnia 2026 r. Wskaż, o jakiej edycji i rodzaju wniosku mówią oba źródła i dlaczego nie dowodzą, że przedstawiony koszt został zaakceptowany. Nie są to dwa filmy ani zaproszenie do wysyłania wniosku. Materiały podlinkowano bez kopiowania.
+
+**Materiały audiowizualne i źródła internetowe.** [Webinar informacyjny PROO 2027 1a](https://www.youtube.com/watch?v=_aFFhXPbXgo), Narodowy Instytut Wolności – CRSO, YouTube, spotkanie z 17 listopada 2026 r. W dniu 4 grudnia 2026 r. sprawdzono wskazanie nagrania na [urzędowej stronie edycji](https://niw.gov.pl/nasze-programy/proo/edycja-2027/priorytet-1a/nabor-wnioskow/) oraz tytuł i kanał w metadanych YouTube. Tytuł i materiały wydarzenia są po polsku; ścieżka audio, odtwarzanie, napisy i licencja ponownego użycia nie są potwierdzone. Nie skopiowano filmu.
+
+**Zadanie także bez filmu:** [slajd 15 „Budżet i koszty kwalifikowalne”](https://niw.gov.pl/wp-content/uploads/2026/11/Prezentacja-z-webinaru-PROO-1a-2027-17.11.2026.pdf#page=15) odczytano w pliku wydawcy. Wyjaśnij różnicę między powiązaniem pozycji kosztowej z ustalonym działaniem i rezultatem a zaakceptowaniem rzeczywistej pozycji finansowej. Odnieś odpowiedź do B1 z karty CSV: sam temat spotkania nie daje zgody na podział i rozliczenie wspólnej pozycji. Slajd i FAQ to wskazówki do konkretnej edycji, nie zastępują regulaminu, umowy ani zbadania stanu faktycznego. Prezentacja jest wariantem tekstowo-wizualnym do tego pytania, nie pełną transkrypcją.
+
 ## 19. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1 – identyfikacja odbiorcy
@@ -1337,6 +1387,8 @@ Członek zarządu fundacji jest jednocześnie osobą prowadzącą spotkania i ch
 **Oczekiwany kierunek:** ujawnienie interesu, weryfikacja statutu, wyłączenie z decyzji w zakresie wymaganym przez prawo i dokumenty wewnętrzne, niezależne zatwierdzenie, pełna dokumentacja.
 
 ---
+
+[Sprawdź sześć pytań GIFT z informacją zwrotną do nowych studiów](materialy/25_1_koszt_i_zrodlo.gift).
 
 ## 20. Pytania kontrolne z odpowiedziami
 

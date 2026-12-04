@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "course": "kurs uwolnienia",
+  "branch": "autopilot/kurs-uwolnienia-rozwoj",
+  "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
+  "verifiedContentHead": "f71f57dba30cd57d644dd683d4b1db11100d7c3b",
+  "cycleUtc": "2026-12-04T20:24:00Z",
+  "mode": "NATIVE",
+  "autopilot": "0.41.2-1",
+  "verifiedCommits": [
+    "f71f57dba30cd57d644dd683d4b1db11100d7c3b"
+  ],
+  "resume": [
+    {
+      "id": "UW-23-MEDIA",
+      "state": "READY",
+      "action": "Wideo NIW z 23.1 i 23.2 ma zweryfikowane metadane; jeśli środowisko pozwala, sprawdzić odtwarzanie i napisy, zachowując warianty tekstowe."
+    },
+    {
+      "id": "UW-22-VIDEO-VERIFY",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "Odtwarzacz filmu MF zatrzymał się na 0:00 i wskazał niedostępność napisów w tej próbie. Wariant tekstowy opiera się na podręczniku MF. Nie powtarzać identycznej próby bez zmiany warunków."
+    },
+    {
+      "id": "UW-23-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Import próbny 8 pytań z modułu 23 i 8 z modułu 22 po uzyskaniu dostępu do autoryzowanej instancji szkoleniowej."
+    },
+    {
+      "id": "UW-24-4-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Sprawdzono składnię 6 pytań GIFT, potrzeba autoryzowanego testu Moodle."
+    },
+    {
+      "id": "UW-25-1-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Bank 6 sprawdzony parserem; potrzebny import w autoryzowanym Moodle."
+    },
+    {
+      "id": "UW-25-1-VIDEO",
+      "state": "READY",
+      "action": "Webinar NIW z PROO 2027 1a: metadane odczytane, slajd 15 sprawdzony. Odtwarzanie i napisy niepotwierdzone. Nie powtarzać dodania tego samego linku."
+    },
+    {
+      "id": "UW-25-2-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Osiem GIFT zweryfikowano parserem; import dopiero w autoryzowanym Moodle."
+    },
+    {
+      "id": "UW-25-2-VIDEO",
+      "state": "READY",
+      "action": "Webinar KE 11.02.2026 XtmFlPBLV54: strona DG RTD, tytuł i kanał potwierdzone. Odtwarzanie i napisy niepotwierdzone; tekst KE 1.5 rozdz. 6, 7 i 9 sprawdzony."
+    },
+    {
+      "id": "UW-25-3-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Osiem GIFT zweryfikowano parserem; import dopiero w autoryzowanym Moodle."
+    },
+    {
+      "id": "UW-25-3-VIDEO",
+      "state": "READY",
+      "action": "Film kampanii ZPP 0Vq0iqYXp3Q: metadane potwierdzone. Odtwarzanie i napisy niepotwierdzone; tekst RPP i Pacjent.gov.pl wystarczy do zadania."
+    },
+    {
+      "id": "UW-25-4-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "10 GIFT przeszło parser; potrzebny próbny import na autoryzowanej instancji Moodle."
+    },
+    {
+      "id": "UW-25-4-VIDEO",
+      "state": "READY",
+      "action": "Archiwalne webinarium NIW OvBEKRLRUDQ: tytuł i kanał potwierdzone; odtwarzania i napisów nie zweryfikowano. Dostępny pełny wariant tekstowy z dokumentów bieżącej edycji."
+    },
+    {
+      "id": "UW-26-1",
+      "state": "READY",
+      "action": "§27.7 rejestr odbioru i §30.1 kalibracja zapisane; nie dublować. Późniejsze ćwiczenie 27.2 dotyczy zmian już zatwierdzonego planu."
+    },
+    {
+      "id": "UW-26-1-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "10 pytań GIFT sprawdzonych parserem; potrzebny próbny import na autoryzowanej instancji Moodle."
+    },
+    {
+      "id": "UW-26-1-PM2-MEDIA",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "EU Academy PM C1: oficjalny opis KE potwierdza animacje; brak potwierdzenia odtwarzania i napisów. Wariant tekstowy wystarcza do ćwiczenia i nie wymaga logowania."
+    },
+    {
+      "id": "UW-27-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Bank samokontroli 10 pytań przeszedł parser; autoryzowany test Moodle nadal otwarty."
+    },
+    {
+      "id": "UW-27-2-WAI",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "W3C: strona wydawcy i transkrypt z opisem obrazu potwierdzone; nie sprawdzono odtwarzania i napisów. Alternatywa PL i ćwiczenie wystarczą bez filmu."
+    },
+    {
+      "id": "UW-27-THRESHOLD-AUDIT",
+      "state": "READY_FOR_REVIEW",
+      "action": "Zszyto §§18.2, 45.1, 7.2–7.7 bez zmiany progów; rachunek 80,60 i dziewięć granic sprawdzone. Rozważ kolejny rzeczowy przegląd 27.1 (pozostałe klucze i ścieżka rozdzielonego arkusza uczestnika), bez ingerowania w ogłoszoną edycję i bez duplikacji."
+    },
+    {
+      "id": "UW-27-3-GIFT-HTML",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "HTML G01/G02 i 8 pytań szkoleniowych sprawdzone lokalnie. Podgląd i import tylko w autoryzowanym Moodle, nie zaliczać jako ukończone bez rzeczywistej próby."
+    },
+    {
+      "id": "UW-27-3-WAI",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "W3C Clear Layout and Design: sprawdzono stronę i angielski transkrypt z opisem obrazu, w kursie własna alternatywa PL; playback/CC/licencja niezweryfikowane."
+    },
+    {
+      "id": "UW-27-1-BANK-REVIEW",
+      "state": "READY_FOR_REVIEW",
+      "action": "Źródła 50/50; osobny arkusz ćwiczeniowy i pusta karta odpowiedzi zweryfikowane bez zmiany banku. Nie przedstawiać publicznego zestawu jako niejawnego. Następne: niezależna recenzja prawna i dydaktyczna, uprawnienia roli uczestnika w autoryzowanym Moodle, nie zmieniać ogłoszonej wersji."
+    },
+    {
+      "id": "UW-27-2-REHEARSAL",
+      "state": "READY_FOR_REVIEW",
+      "action": "Cztery dossier kalibracyjne plus pusta karta. Zachowano reguły i rozdzielenie pierwszych ocen od moderacji. Następne: niezależna próba dwóch prowadzących i ewentualny autoryzowany test Moodle."
+    },
+    {
+      "id": "UW-27-1-MOODLE-ROLE-PILOT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Cztery odrębne pytania syntetyczne, 12 informacji zwrotnych, zweryfikowane XML i obliczenie 3/4. Sprawdzić pięć prób z rzeczywistymi rolami tylko w autoryzowanym Moodle. Zachować bank 50 pytań i progi."
+    },
+    {
+      "id": "UW-27-1-QUIZ-VISIBILITY",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Karta R01–R08 z osobnym sprawdzeniem quizu i dziennika ocen ma status NIE_WYKONANO. Wypełnić tylko w autoryzowanym Moodle, kod nie uruchamia testu."
+    },
+    {
+      "id": "UW-27-3-POST-RESULT-REHEARSAL",
+      "state": "READY_FOR_REVIEW",
+      "action": "Cztery fikcyjne przypadki decyzji po wyniku: błąd sumowania, nowy dowód, niepełna kopia i niewłaściwa wersja rubryki. Następne: niezależna próba instrukcji; nie zmieniono progów ani wyników."
+    },
+    {
+      "id": "UW-27-1-KEY-CALIBRATION",
+      "state": "READY_FOR_REVIEW",
+      "action": "Osiem syntetycznych wierszy rozróżnia literę, tożsamość opcji oraz wersję arkusza. Zweryfikowano trzy odmienne usterki. Nie zmieniono banku; potrzebna niezależna recenzja i test ustawień w autoryzowanym Moodle."
+    }
+  ],
+  "blobs": {
+    "kurs uwolnienia/27_2_czesc_praktyczna_egzaminu_koncowego.md": "87774eb4ec0c2cc66e876ea71bc9a95a7ed82711",
+    "kurs uwolnienia/27_3_ocena_kompetencji.md": "a42387c908056898946c079762891756bd904c6b",
+    "kurs uwolnienia/materialy/27_3_bramki_oceny.svg": "c94bde8071650dc92b7854f84b5ae90a871a964f",
+    "kurs uwolnienia/materialy/27_3_probki_progow.csv": "c618e3d95eb2cd313c4ae56cb0c00ccd24519823",
+    "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
+    "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
+    "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "931d2e7b32e71cb58602c3d55b42b7abc9f3a761",
+    "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
+    "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
+    "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
+    "kurs uwolnienia/materialy/27_2_karta_zgodnosci_oceny.csv": "dec9ef44d6c9eb23d1dc728e945f2b758047b3f5",
+    "kurs uwolnienia/materialy/27_1_proba_rol_moodle.md": "744118ee97a60bd300b24c446fa071f3eb7ba070",
+    "kurs uwolnienia/materialy/27_1_fixture_moodle_role.gift": "5235bd05d8be540b02aeced68ad0799f8bb6fbd8",
+    "kurs uwolnienia/materialy/27_3_proba_po_wyniku.csv": "c56ae54072013ff02ebb089211b25d80e81c0b95",
+    "kurs uwolnienia/materialy/27_1_kalibracja_klucza.csv": "36bdedf6a075694a746e950516fc91f1ac13ba82",
+    "kurs uwolnienia/materialy/27_1_kalibracja_klucza.md": "1ca005a4789984a71f3128694195323aabb8fe5b"
+  },
+  "validation": {
+    "thresholdSamples": 9,
+    "theoryQuestionPairs": 50,
+    "theoryPrimarySourceChecks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "giftQuestions": 8,
+    "gift": "parser passed, unique keys, feedback all 24 answers",
+    "html": "Pandoc verified heading links and HTML semantic headers/caption validated locally; Moodle not run",
+    "svg": "Inkscape render and visual check",
+    "mermaid": "9 structural edges; actual rendering not run",
+    "grading": "No change to the inherited thresholds, weights or levels",
+    "participantSheet": {
+      "questions": 50,
+      "options": 200,
+      "answerKeyIncluded": false,
+      "emptyAnswerRows": 50,
+      "scope": "practice on public question bank; not secure examination; no Moodle test"
+    },
+    "practiceCalibration": {
+      "cases": 4,
+      "emptyRows": 4,
+      "sourceLinks": 2,
+      "scope": "local structure of Markdown and CSV; unchanged grades; no Moodle or live pilot"
+    },
+    "rolePilot": {
+      "syntheticQuestions": 4,
+      "reviewChecks": 5,
+      "expectedScore": "3/4",
+      "scope": "local GIFT-to-XML and HTML; no Moodle role check; numeric-only distractors avoided due to converter treating them as weights"
+    },
+    "quizVisibility": {
+      "checks": 8,
+      "csvColumns": 11,
+      "scope": "static acceptance matrix only; Moodle not run"
+    },
+    "postResultRehearsal": {
+      "cases": 4,
+      "csvColumns": 7,
+      "links": 4,
+      "html": "Pandoc GFM checked, no Moodle or live pilot"
+    },
+    "keyCalibration": {
+      "cases": 8,
+      "expectedValid": 5,
+      "expectedInvalid": 3,
+      "scope": "static CSV and rendered Markdown; no Moodle or live grading"
+    }
+  }
+}

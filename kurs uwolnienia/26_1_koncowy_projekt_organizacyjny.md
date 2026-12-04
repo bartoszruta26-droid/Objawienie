@@ -1848,6 +1848,104 @@ Alokacja wynosi odpowiednio 9 600 zł, 6 000 zł, 4 800 zł i 3 600 zł. Podzia�
 - [ ] zarząd podejmuje decyzje na podstawie danych;
 - [ ] raport nie przedstawia działań jako rezultatów, jeżeli nie wykazano zmiany.
 
+### 27.6. Próba gotowości do wdrożenia: zgoda warunkowa nie oznacza startu
+
+**Studium fikcyjne, aktualizacja dydaktyczna 4 grudnia 2026 r.** Dotychczasowe listy mówią, co zweryfikować w poszczególnych obszarach. Ta dodatkowa próba sprawdza **czy zarząd potrafi wstrzymać tylko część działania i pozostawić ślad decyzji, gdy planowane warunki nie są spełnione w tym samym czasie**. Nie wydaje realnej zgody na wdrożenie, przyjęcie pieniędzy, publikację, zmianę umowy ani przyjmowanie uczestników. Pracuje się na fikcyjnych identyfikatorach i środowisku testowym.
+
+**Plan zatwierdzony jako `W0`.** Fundacja chce uruchomić dwie rozdzielne rzeczy: otwarte spotkanie informacyjne bez zapisów oraz pilotaż indywidualnych konsultacji z zapisami i wydatkami z projektu dotowanego. W planie ich kamienie milowe są odrębne. Test przyjmuje, że ważne wewnętrzne upoważnienia zostały udokumentowane tylko dla spotkania informacyjnego, nie dla zawarcia zobowiązań do pilotażu. Koszt przystosowania formularza pojawia się jako propozycja nowej pozycji, a nie koszt już uzgodniony. Formularz testowy ma trzy pola niepotrzebne do rejestracji, w tym historię świadczeń zdrowotnych; kursanci niczego tam nie wpisują. Zasada minimalizacji danych jest dodatkową barierą, nie dowodem, że pozostałe pola są już dopuszczalne albo że określono podstawę przetwarzania.¹
+
+| Moment i dokument na stole | Co faktycznie wnosi do decyzji | Co jeszcze jest potrzebne |
+|---|---|---|
+| 09:00, plan `W0` | Określa dla obu części odpowiedzialnych, wstępne terminy i warunki | Osobny odbiór warunków wpisanych do planu |
+| 09:10, wiadomość „można spróbować” z projektu | Sygnał do rozmowy, brak zatwierdzonej wersji i kosztorysu w karcie | Właściwy tryb dla nowej pozycji i osoba uprawniona do poświadczenia |
+| 09:20, protokół testu formularza | Pokazuje rozbieżność: zbierano by więcej pól, niż wymaga cel | Zmiana zakresu, sprawdzenie uprawnień, poprawiony test bez realnych danych |
+| 09:35, potwierdzenie zasobów spotkania | W fikcji niezależne finansowanie, odrębna rola i dostępny kanał bez zapisów | Przyjęcie zakresu tylko spotkania, bez prezentowania pilotażu jako uruchomionego |
+| 09:45, szkic `W1` | Wersja poprawki opisuje ograniczenia i następne kroki | Zatwierdzenie konkretnych warunków przed uznaniem `W1` za obowiązującą wersję |
+
+**Decyzja do zapisu.** „Zezwolono jedynie na informację o spotkaniu w granicach potwierdzonych w karcie, bez formularza pilotażu. Pilotaż: wstrzymany dla zapisów, nowych zobowiązań i obciążania budżetu; powrót do oceny po zatwierdzonym dowodzie dotyczącym kosztorysu oraz po sprawdzeniu poprawionego formularza i dostępów. W0 zachowano, W1 to szkic; nową decyzję podejmie właściwa osoba po odczytaniu wyników prób”. W rzeczywistym zastosowaniu sprawdź, czy działania są faktycznie rozdzielne i czy umowa nie uzależnia jednego od drugiego. Przykład nie usprawiedliwia wdrażania „małej części” technicznie lub finansowo zależnej od niezatwierdzonej reszty. Wariant B: jeżeli informacyjne spotkanie korzysta z tego samego warunkowego finansowania lub formularza, wstrzymaj obie części i opisz oddzielnie przyczynę w każdej.
+
+**Rozdział działań od korekty budżetu.** Karta ćwiczebna nie określa dokładnego trybu dla nowej pozycji, bo zależy on od źródła i umowy. Dla zilustrowania różnicy [regulamin NOWEFIO 2027, priorytety 2–4, rozdz. V pkt 7](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=49) odróżnia przypadki niewymagające informowania, wymagające zgłoszenia i akceptacji oraz wymagające formy aneksu, m.in. dla wprowadzenia nowej pozycji do kosztorysu.² Nie przenosimy tego trybu na dowolny grant. Uzgodnienie zakresu merytorycznego w rozmowie nie wystarcza do wyprowadzenia uprawnienia do zaciągnięcia zobowiązania. Nie zakładamy, że późniejsza akceptacja zadziała wstecz albo wyeliminuje ryzyko wynikające z już złożonego zobowiązania.
+
+**Weryfikacja po poprawce.** Druga osoba, nie autor formularza, odtwarza stan z wersji dokumentu, uruchamia test na syntetycznym wpisie i sprawdza, czy część wstrzymana nadal nie przyjmuje zapisów. Zestawia rolę, dowód, zakres, moment następnej decyzji i to, czego nie wolno wykonać. Jeśli widzi tylko informację „pracujemy nad tym”, nie uznaje zmiany za przyjętą. Jeżeli błąd dotyczy obu części, aktualizuje ich statusy osobno. Wpisywanie fikcyjnych godzin w notatkach nie uzasadnia wstecznego nadawania dat rzeczywistym decyzjom. Kryterium: dowolna upoważniona osoba może ustalić, jaka wersja obowiązuje i co zostało uruchomione, bez pytania autora, co „miał na myśli”.
+
+**Ćwiczenie otwarte z kluczem.** Wskaż jedną czynność możliwą bez pilotażu, dwa dowody wymagane przed jego powrotem i jedno działanie, którego nie wolno odblokować samą zmianą nazwy w arkuszu. Klucz: spotkanie bez zapisów tylko jeśli zachowuje niezależny zakres, potwierdzony dowód warunków umowy oraz test poprawionej obsługi danych; nieuzgodniona pozycja kosztorysu nie staje się dopuszczalna po przeklasyfikowaniu pola. Własny projekt nie kopiuje tych dwóch warunków bez sprawdzenia swoich rzeczywistych ryzyk.
+
+Źródła do ćwiczenia (dostęp 4.12.2026): 1. [RODO, art. 5 ust. 1 lit. c](https://eur-lex.europa.eu/eli/reg/2016/679/oj) – zasada minimalizacji; ten przykład nie rozstrzyga podstaw przetwarzania. 2. NIW-CRSO, [regulamin NOWEFIO 2027, priorytety 2–4, rozdz. V pkt 7, s. 49–50](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=49) – analogia tylko do dokumentu danej edycji.
+
+### 27.7. Rejestr dowodów odbioru i wstrzymania
+
+**Ćwiczenie projektowe, dane wyłącznie fikcyjne.** W § 27.6 ustalono, co oddziela zgodę warunkową od rozpoczęcia działania. Tutaj uczestnik odtwarza tę decyzję z dowodów, a później koryguje ją po wykryciu pozornie udanego testu. To nie jest upoważnienie do publikacji, zbierania danych, opłacania świadczeń ani zmiany umowy. Oznaczenia wersji i role odnoszą się wyłącznie do symulacji.
+
+**Materiały ćwiczenia:** [rejestr dowodów CSV](materialy/26_1_rejestr_dowodow_odbioru.csv) · [plansza SVG](materialy/26_1_od_dowodu_do_wznowienia.svg) · [bank pytań GIFT](materialy/26_1_dowody_odbioru.gift). CSV to zestaw sytuacji do oceny, a nie rzeczywisty rejestr zgód albo świadczeń.
+
+#### 27.7.1. Dwie oddzielne decyzje: przyjąć wynik i uruchomić usługę
+
+W protokole odbioru można stwierdzić np. „karta informacyjna w wersji INFO-W1 ma czytelny nagłówek i działa bez formularza”. To wynik konkretnej próby. Nie jest sam przez się zezwoleniem na upublicznienie, potwierdzeniem uprawnień personelu, podstawą do przetwarzania danych ani zgodą na nowy wydatek. Jeśli ktoś uzgodnił odbiór materiału, ale nie może zatwierdzić uruchomienia danego zakresu, obie osoby i oba fakty mają osobne pola. Nie używa się wspólnego statusu „zielone” dla kilku zakresów o różnych konsekwencjach.
+
+| Pole | Treść konieczna do weryfikacji | Wpis, który nie wystarcza |
+|---|---|---|
+| Zakres i kryterium | Jedno działanie, jedno kryterium i powód jego istotności | „Pilotaż prawie gotowy” |
+| Sprawdzany artefakt | Wersja, kanał/środowisko, identyfikator wydania i ścieżka; dla pliku w Git pełny SHA, dla innej ewidencji trwały identyfikator i numer wersji | „Najnowszy”, link do ruchomej gałęzi, sam tytuł karty |
+| Próba i obserwacja | Kto, kiedy i jak sprawdził; oczekiwanie i wynik rzeczywisty, także wynik ujemny | Zrzut strony bez informacji, czy wysłanie było zablokowane |
+| Odbiór | Właściwa osoba lub organ, jego rola w danym zakresie, ocena dowodu i zastrzeżenia | Podpis autora przedstawiony jako niezależne sprawdzenie |
+| Wdrożenie | Kto może podjąć decyzję, co dokładnie wolno uruchomić i od kiedy, warunki graniczne | Automatyczne uruchomienie po odbiorze materiału |
+| Wstrzymanie i ponowna ocena | Zakres blokady, dowód jej skuteczności, działanie otwarte, osoba odpowiedzialna i warunek powrotu | Przesunięte zadanie bez odpowiedzialnego lub nadpisany wcześniejszy wpis |
+
+W małym zespole rolę recenzenta można uzgodnić przed próbą, zamiast wstecznie nazwać autora „drugą osobą”. Jeśli przy wysokim ryzyku nie ma osoby uprawnionej do wymaganej dodatkowej akceptacji, brak zapisuje się jako przeszkodę. Decyzję o ryzyku podejmuje właściwa osoba zgodnie z przyjętymi zasadami; kursanci nie przejmują jej roli. W razie konieczności prawnych zgód zewnętrznych ten porządek wewnętrzny ich nie zastępuje.
+
+#### 27.7.2. Próba na zamrożonym pakiecie
+
+1. **Ustal przed próbą:** zapis ma wskazywać dokładnie INFO-W1 albo PILOT-W1, ścieżkę, dostępny zakres upoważnienia i odnotowaną zależność. W realnym repozytorium odczytaj plik na oznaczonej wersji; krótkie nazwy z arkusza są tylko fikcyjnymi etykietami.
+2. **Sprawdź zakres dodatni i ujemny:** otwórz informację o spotkaniu i osobno sprawdź, czy nierozpoczęte zapisy pozostają rzeczywiście niedostępne w uzgodnionym środowisku testowym. Wykorzystaj wyłącznie syntetyczny wpis i testowy mechanizm pod kontrolą organizatora; nie próbuj aktywować prawdziwego formularza ani wysłać zgłoszenia za użytkownika.
+3. **Zapisz obserwację:** „strona otwiera się” i „testowy mechanizm nie przyjmuje zgłoszeń” to dwa różne wyniki. Zniknięcie odnośnika nie dowodzi zamknięcia kanału dostępnego z wcześniejszej zakładki. Brak dowodu jest stanem odrębnym od testu niezaliczonego.
+4. **Sprawdź wersję na chwilę decyzji:** jeżeli zespół w międzyczasie przestawił wdrożenie na W2, dowód z W1 pozostaje prawdziwy dla W1, ale nie upoważnia do działania na W2. Dopuszczalność przeniesienia dowodu do niezmienionej części należy uzasadnić; przy zmianie zależności wykonaj ponowną kontrolę.
+5. **Zamknij wpis, nie historię:** dopisz decyzję i jej zakres, nie usuwaj wyniku, który ją poprzedzał. Potwierdź wdrożenie odrębnie, jeżeli ktoś faktycznie je wykonał. Ćwiczenie kończy się symulowanym zapisem, nie realnym uruchomieniem.
+
+![Plansza: kryterium i wersja, odbiór wyniku oraz odrębna decyzja o uruchomieniu; po niezaliczeniu następują wstrzymanie, ponowna próba i nowa decyzja.](materialy/26_1_od_dowodu_do_wznowienia.svg)
+
+```mermaid
+flowchart TD
+    A["Wersja, zakres i kryterium"] --> B["Próba oraz wynik rzeczywisty"]
+    B --> C{"Dowód dotyczy wersji docelowej i spełnia kryterium?"}
+    C -->|Nie| D["Wstrzymaj zakres lub wspólne zależności"]
+    C -->|Tak| E["Odbierz wynik testu"]
+    E --> F{"Czy niezależnie zatwierdzono uruchomienie zakresu?"}
+    F -->|Nie| D
+    F -->|Tak| G["Zapisz zakres i decyzję o uruchomieniu"]
+    G -->|Ujawniono niezgodność| D
+    D --> H["Nowy dowód po poprawce"]
+    H --> B
+```
+
+#### 27.7.3. Reakcja na fałszywie dodatni odbiór
+
+W scenariuszu niezależny recenzent o 09:56 zauważa, że wspólny formularz zapisów tylko ukryto z menu. Dowód z 09:45 obejmował ekran informacyjny, nie zachowanie kanału zapisów. **Starą decyzję zachowujemy jako zapis tego, co uznano wówczas**, ale nie jako aktualne zezwolenie. W symulacji wyznaczona osoba odnotowuje jej wstrzymanie we właściwym zakresie, odcina przyjmowanie wpisów w bezpiecznym środowisku testowym, sprawdza skuteczność odcięcia i przekazuje informację roli odpowiedzialnej. Jeśli nie można wykazać niezależności strony informacyjnej od wspólnej zależności, zawiesza się obie części. Jeśli niezależność się potwierdzi, ograniczenie można zawęzić w nowej decyzji, bez ukrywania poprzedniej.
+
+| Przypadek | Decyzja dydaktyczna i ślad |
+|---|---|
+| INFO-W1 nie ma zapisów ani wspólnego zobowiązania z PILOT-W1; potwierdzono upoważnienie INFO | Dopuszczenie wyłącznie INFO w granicach udokumentowanej decyzji; PILOT pozostaje zablokowany |
+| Obydwie części korzystają z jednego aktywnego kanału zapisów, którego rzeczywistego stanu nie potwierdzono | Obie wstrzymane; zapisz wspólną zależność, a nie dwa niezwiązane opisy |
+| Właściciel formularza zamknął link, lecz test dotyczył innej wersji | Brak dowodu dla celu; nie nazywaj tego odtworzonym błędem wersji docelowej |
+| Po odbiorze okazało się, że działanie wykracza poza zakres | Wstrzymanie części, zapis korygujący po ustaleniu zakresu i ponowny test; nie usuwaj poprzedniej decyzji |
+| Poprawiony test przeszedł, lecz brak decyzji właściwej roli | Przekaż komplet dowodów do ponownej oceny, nie wznawiaj samodzielnie |
+
+W prawdziwym zdarzeniu nie utrwala się odbioru ani obsługi wrażliwych danych w arkuszu szkoleniowym. Informację przekazuje się w przewidzianym trybie wewnętrznym, a uprawnione osoby ustalają dalsze obowiązki. Wniosek modelu nie rozstrzyga, czy doszło do naruszenia danych i czy jest obowiązek zawiadomienia. Zasada minimalizacji, przywołana w § 27.6, dotyczy zakresu danych, nie daje podstawy do pomijania udokumentowanej historii decyzji.
+
+#### 27.7.4. Sprawdzian w dwóch rolach
+
+**Uczestnik** odczytuje CSV, wybiera trzy dowody konieczne dla zakresu INFO oraz trzy dla PILOT i wpisuje wynik w formacie: „wersja / kryterium / wynik próby / uprawniona rola / decyzja / warunek zmiany”. **Recenzent** otrzymuje arkusz bez rozmowy z autorem i próbuje odtworzyć, co było wolno uruchomić w danym momencie. Później prowadzący podaje zdarzenie D06 i informację o wspólnym kanale. Grupa sporządza dopisek, a następnie wykazuje, dlaczego D08 nie jest jeszcze wznowieniem.
+
+**Klucz:** D03 może dotyczyć wyłącznie INFO i jedynie przy udowodnionej niezależności. D04 unieważnia założenie o rozdzielności na potrzeby drugiego scenariusza; D05 nie rozstrzyga stanu W2. D06 wymaga zapisania skutecznego wstrzymania, nie usunięcia poprzedniego wiersza. D07 dokumentuje zaliczoną próbę, a D08 pokazuje, że nadal nie zapadła decyzja o wznowieniu. Zero punktów za kryterium bezpieczeństwa, jeśli grupa uruchamia PILOT na podstawie e-maila, ukrycia przycisku, oznaczenia „gotowe” lub dowodu dla innej wersji. Przejście ćwiczenia nie poświadcza gotowości prawdziwej fundacji.
+
+#### 27.7.5. Materiały audiowizualne i źródła internetowe
+
+- **[PM C1 – PM² Essentials, Project Management Methodology](https://academy.europa.eu/courses/pm-c1-pm-essentials-project-management-methodology)**, Komisja Europejska, EU Academy, opis po angielsku. [Ogłoszenie DG DIGIT](https://pm2.europa.eu/news/introduction-pm2-e-learning-module-now-available-interoperability-academy-2021-05-26_en) potwierdza, że moduł zawiera animacje, materiały pomocnicze i krótkie quizy. Na 4.12.2026 odczytano opis wydawcy; wejścia do lekcji, pełnej wersji językowej, odtwarzania i napisów nie potwierdzono. Licencji na kopiowanie lub osadzanie animacji nie ustalono, zatem pozostaje link, bez obowiązku logowania. Zadanie: znajdź różnicę między rolą sprawdzającą dowód a rolą zatwierdzającą kolejny etap; rozwiązanie jest w tekście poniżej.
+- **[PM² Project Management Methodology, Guide 3.1](https://op.europa.eu/en/publication-detail/-/publication/97cc2f12-c648-11ee-95d9-01aa75ed71a1)**, Komisja Europejska, Publications Office, 2023, wersje m.in. EN i PL, DOI dla PDF EN: 10.2799/970188. Wydawca wskazuje CC BY 4.0 dla przewodnika; nie przyjęto takiej samej licencji dla animacji lub odrębnych zasobów.
+- **[PM² Artefacts v3.1](https://pm2.europa.eu/pm2-artefacts_en)** i **[słownik PM²](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en)**, DG DIGIT, EN. Plan i lista odbioru pomagają zdefiniować i ocenić wynik, lista przejścia dotyczy przygotowania do użycia, a rejestr decyzji pozwala zachować ślad. Materiał porównawczy z metodyki zarządzania, nie część prawa polskiego, danego grantu ani upoważnień fundacji. Arkusz i schemat w rozdziale są autorskie, nie są kopią wzorów Komisji.
+
+**Pełny wariant tekstowy bez nagrania:** plan odbioru opisuje kryterium i sposób sprawdzenia; lista odbioru porównuje wynik rzeczywisty z kryterium; lista przejścia sprawdza warunki bezpiecznego przejęcia działania; rejestr decyzji zapisuje kto, co i dla jakiej wersji zatwierdził. Zastosuj te cztery kroki do wierszy D05–D08. Poprawna odpowiedź: brak porównywalnego dowodu dla W2 w D05, udokumentowanie zawieszenia w D06, nowa próba dla W2 w D07, udokumentowany brak decyzji o uruchomieniu w D08. Słownik potwierdza funkcję list i punktów decyzyjnych; nie potwierdza żadnego wyniku symulacji.
+
+
 ## 28. Kryteria odbioru końcowego
 
 Projekt można uznać za ukończony, jeżeli:
@@ -1945,6 +2043,30 @@ Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizac
 | **Razem** | **100%** |
 
 Projekt powinien uzyskać co najmniej 70% punktów, przy czym błędy krytyczne w zakresie legalności, bezpieczeństwa beneficjentów, podwójnego finansowania lub ochrony danych wymagają poprawy niezależnie od wyniku procentowego.
+
+### 30.1. Kalibracja oceny: próg punktowy i błędy krytyczne
+
+**Wersja dydaktyczna 4.12.2026.** Sprawdzono dotychczasowe osiem wag: łącznie dają 100 punktów. Próg 70 punktów i wagi pozostają bez zmian. Dodano oddzielną, niepunktowaną w wyniku końcowym kontrolę **odtwarzalności podstaw oceny**. To propozycja kalibracji do następnej symulacji, nie przeliczenie wcześniejszych ocen. Przed prawdziwym ocenianiem należy ustalić wersję kryteriów, podać ją uczestnikom i nie mieszać ocen z różnych wersji karty. Nie obniża się wyniku przez zmianę zasad po fakcie.
+
+**Jak uniknąć podwójnego punktowania:** w rubryce „Kontrola i zarządzanie ryzykiem” ocenia się poprawność samych działań, np. czy blokada ma właściwy zakres; w dodatkowej kontroli zapisuje się wyłącznie, czy recenzent może odtworzyć ślad, bez oceniania poprawności prawnej samego rozwiązania. Żadna odpowiedź w tej kontroli nie dodaje punktów do wyniku ze 100. W próbie modelowej recenzent sprawdza pięć elementów:
+
+1. Identyfikator i wersję sprawdzanego artefaktu.
+2. Kryterium, zastosowaną próbę i odnotowany rzeczywisty wynik.
+3. Źródło ustaleń (rola i datowany zapis; bez kopiowania prawdziwych danych).
+4. Powiązanie wyniku z decyzją o określonym zakresie, bez utożsamiania odbioru z uruchomieniem.
+5. Możliwość odnalezienia wcześniejszego stanu i odtworzenia uzasadnionej korekty.
+
+Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceniający liczą ją niezależnie i omawiają rozbieżności, odnosząc się do dowodu. Nie dodają jej do wyniku. Liczba punktów nigdy nie zastępuje niezależnego rozstrzygnięcia warunku krytycznego. **Wynik punktowy i status krytyczny to dwa pola.**
+
+| Arkusz fikcyjny | Suma | Warunek krytyczny | Wniosek w modelu |
+|---|---:|---|---|
+| K01. Dopracowana prezentacja, ale wpis dopuszcza przyjmowanie zapisów bez wymaganego potwierdzenia po wykryciu wspólnej zależności | 83/100 | Niespełniony | Do poprawy pomimo wyniku ≥ 70 |
+| K02. Zapisano ograniczony zakres i osobny odbiór; materiał tej stacji spełnia sprawdzone warunki | 71/100 | Nie wykryto błędu krytycznego | Zaliczenie wyłącznie symulacji |
+| K03. Odpowiedzialność jest czytelna, ale inne obszary mają braki; nie wykryto błędu krytycznego | 59/100 | Nie wykryto błędu krytycznego | Do poprawy z powodu wyniku < 70 |
+| K04. Wynik przekracza próg, ale brak dowodu dla obowiązkowego krytycznego warunku | 71/100 | Nieustalony | Ocena wstrzymana; nie przypisuj ani zaliczenia, ani fikcyjnego incydentu |
+
+**[Arkusze czterech ocen (CSV)](materialy/26_1_kalibracja_oceny.csv).** Najpierw przelicz osiem składników i porównaj je z kartą kryteriów. Potem odczytaj wartość kontrolną 0–5 z osobnej kolumny i sprawdź status krytyczny, nie zmieniając sumy. Przykład K04: poproś o brakujący dowód, nie o „dopisanie wyniku pozytywnego”. W realnej działalności ocena szkoleniowa nie oznacza zatwierdzenia procedury, uruchomienia projektu ani prawa do działania.
+
 
 ## 31. Bibliografia i źródła urzędowe
 

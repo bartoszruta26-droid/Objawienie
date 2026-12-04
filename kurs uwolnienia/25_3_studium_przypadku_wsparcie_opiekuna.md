@@ -517,6 +517,43 @@ Nie należy przekazywać pełnej dokumentacji medycznej, jeśli do wykonania uzg
 
 W przykładzie wolontariat nie zastępuje usługi opiekuńczej w zakresie czynności wymagających kwalifikacji. Godziny należy planować tak, aby nie rozliczać tego samego zadania jednocześnie jako usługi odpłatnej i wolontariatu.
 
+### 9.5. Warsztat: brak zmiennika to nie potwierdzenie przekazania
+
+**Uzupełnienie dydaktyczne, źródła sprawdzone 4 grudnia 2026 r.** Wszystkie zapisy są fikcyjne. W rzeczywistej usłudze decyzje zależą od potrzeb, możliwości i woli osoby korzystającej ze wsparcia, kwalifikacji wykonawcy, warunków programu oraz procedur organizatora. To ćwiczenie nie jest instrukcją wykonywania świadczeń zdrowotnych i nie rozstrzyga prawa konkretnej osoby do świadczenia.
+
+W grafiku Pani Anny widnieje osoba zastępująca na piątek od 15:00. O 14:40 wykonawczyni informuje, że nie może przyjść. W grupie wiadomości ktoś pisze, że „może wpaść” wolontariusz, a ktoś inny odznacza w arkuszu „obsada”. Na tym etapie organizator ma **informację o braku**, nie o przejęciu opieki. Wolontariusz do towarzyszenia nie przejmuje czynności, które wykraczają poza jego kompetencje lub ustalony zakres. Osoby potrzebującej wsparcia nie wolno zostawić bez koniecznej opieki na podstawie wpisu w grafiku lub wysłanej wiadomości. Organizator uruchamia wcześniej ustalony i bezpieczny sposób działania na wypadek luki; gdy nie ma obsady, zapisuje ten fakt, nie tworzy fikcyjnego odbioru.
+
+| Stan | Dowód, który wystarcza do tego stanu | Czego nie wolno z niego wnioskować |
+|---|---|---|
+| Zaplanowane | Grafik zawiera osobę, przedział i uzgodniony zakres | Że osoba dotarła lub podjęła czynności |
+| Wolne miejsce lub odwołanie | Wykonawca zgłosił brak albo nie odnotowano dotarcia | Że każda inna obecna osoba jest uprawnionym zastępcą |
+| Zastępstwo uzgodnione | Koordynator potwierdził adekwatną osobę, zakres, dostępność oraz uzgodnienie z osobą wspieraną | Że wizyta się rozpoczęła, jeśli brak potwierdzenia na miejscu |
+| Przekazanie potwierdzone | Odbiorca potwierdził przejęcie uzgodnionego, możliwego do wykonania zakresu | Że usługa przebiegła w pełnym pierwotnym wymiarze |
+| Czynność wykonana lub niewykonana | Odbiór dotyczy rzeczywistej pracy, czasu i ewentualnego odchylenia | Że wszelkie koszty, status lub rozliczenie są już zatwierdzone |
+
+**Rola osoby wspieranej:** pytaj, co jest dla niej przewidywalne i bezpieczne oraz jak woli przekazywać informacje i odmawiać. Wykorzystaj uzgodnione sposoby komunikacji, np. prosty opis czynności albo uzgodnioną pomoc w komunikacji; nie uznawaj, że brak płynnej wypowiedzi jest zgodą na zastępstwo. Jeżeli kwestia reprezentacji jest niejasna, organizator ją ustala zgodnie z prawem i procedurą, a nie na podstawie domysłu o uprawnieniach rodziny. [Konwencja o prawach osób niepełnosprawnych, art. 19 i 21](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=wdu20120001169), stanowi punkt odniesienia dla samodzielności i dostępnej komunikacji, nie jest samodzielną instrukcją rozstrzygania sytuacji prawnej konkretnej osoby.
+
+**Dwa osobne tory reagowania:** pozostała nieobsadzona wizyta bez nagłego zagrożenia wymaga działań organizatora i realnego zapewnienia ciągłości. Natomiast gdy pojawia się nagłe zagrożenie zdrowia lub życia, sprawy nie odkłada się do otwarcia biura fundacji, skompletowania dokumentacji ani odpowiedzi na grupie. W Polsce stosuje się właściwą ścieżkę pomocy, w razie nagłego zagrożenia 112 lub 999; postępuje się zgodnie ze wskazaniami dyspozytora. Zwykła luka w grafiku nie jest automatycznie stanem nagłego zagrożenia. Źródła: [Pacjent.gov.pl: kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) i [Rzecznik Praw Pacjenta: rozmowa z dyspozytorem](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne).
+
+~~~mermaid
+flowchart TD
+    A["Wykryto brak lub zmianę planowanej obsady"] --> B{"Nagłe zagrożenie zdrowia lub życia?"}
+    B -->|Tak| C["Uruchom właściwą pomoc; nie czekaj na formalności"]
+    B -->|Nie| D["Koordynator potwierdza bezpieczny dostępny wariant"]
+    D --> E{"Właściwa osoba, uzgodniony zakres i potwierdzony odbiór?"}
+    E -->|Nie| F["Wdroż plan ciągłości; nie zapisuj nieodbytej usługi"]
+    E -->|Tak| G["Zapisz zakres, czas i faktyczne przekazanie"]
+    G --> H["Po wizycie osobno potwierdź rzeczywiste wykonanie"]
+~~~
+
+**Opis schematu:** jeżeli nie ma potwierdzonego bezpiecznego przejęcia, zapis nie zmienia się na „wykonano”. Ścieżka ratunkowa ma pierwszeństwo, ale nie jest zastępczym mechanizmem organizacji każdej nieobecności.
+
+![Cztery stany: plan, uzgodnienie, potwierdzone przejęcie i wykonanie; brak przejęcia uruchamia plan ciągłości.](materialy/25_3_cztery_stany_zastepstwa.svg)
+
+**Opis planszy:** uzgodniony wykonawca może jeszcze nie dotrzeć, a rozpoczęcie wizyty nie dowodzi czasu jej zakończenia. Kolejne potwierdzenia mają odrębne znaczenie. Gdy występuje luka, zapisuje się uruchomienie właściwego rozwiązania, nie „wykonano”.
+
+**Ćwiczenie na danych:** [karta sześciu fikcyjnych rekordów CSV](materialy/25_3_przekazanie_i_odbior.csv). Przyjmij, że wcześniej ustalony i zaakceptowany wariant ciągłości zabezpiecza przedział przed dotarciem zastępstwa; nie zakładaj go w praktyce bez potwierdzenia. W arkuszu wypełnij trzy zdania: „zaplanowano…”, „przejęcie potwierdzono…”, „rzeczywiście wykonano…”. **Klucz:** plan 15:00–18:00, przejęcie o 16:00, rzeczywiste wykonanie 16:00–18:00, czyli 120 minut. Nie przypisuj okresu 15:00–16:00 wykonawcy. Jeśli odrębnie powstał wydatek związany z organizacją ciągłości, nie jest automatycznie rozliczeniem tej wizyty. Puste pole czasu usługi oznacza brak podstaw do wpisania minut dla danego zdarzenia.
+
 ## 10. Wolontariat – podstawa, zakres i bezpieczeństwo
 
 ### 10.1. Podstawa prawna
@@ -1055,6 +1092,27 @@ Jeżeli osoba chora może samodzielnie podejmować decyzje, należy respektować
 
 Wolontariusz powinien otrzymać wyłącznie informacje potrzebne do wykonania uzgodnionych zadań. Nie powinien mieć dostępu do dokumentów finansowych, pełnej historii choroby ani danych innych członków rodziny.
 
+### 17.5. Trzy odbiorniki danych: osoba na miejscu, koordynator i rozliczenie
+
+W przypadku zdrowia zbieranie i przesyłanie danych nie może być automatyczne. RODO rozdziela zasady przetwarzania (art. 5), jego podstawę (art. 6) oraz warunki odnoszące się do szczególnych kategorii danych (art. 9). Ustalenie zgody na wejście osoby zastępującej nie rozstrzyga samo przez się podstawy kopiowania dokumentacji medycznej lub późniejszego wykorzystywania danych do innych celów. W organizacji podstawy, odbiorców, zabezpieczenia i zakres ustala właściwy administrator dla rzeczywistej usługi; ten warsztat nie dobiera podstawy dla indywidualnych przypadków. [Polski tekst RODO, art. 5, 6 i 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL).
+
+| Odbiorca | Co wynika z jego zadania | Przykład nadmiernego ujawnienia |
+|---|---|---|
+| Potwierdzony wykonawca | Otrzymuje dane potrzebne do realizacji ustalonych czynności, zgodnie z uprawnieniami i procedurą | Przesłanie całej karty informacyjnej na grupę, zanim w ogóle ustalono odbiorcę |
+| Koordynator | Potrzebuje stanu obsady, odebrania zgłoszenia i informacji niezbędnych do organizacji ciągłości | Dopisywanie prywatnej historii rodziny do publicznego harmonogramu wolontariuszy |
+| Rozliczenie | Właściwe osoby otrzymują wymagane dowody wykonania i dokumenty związane z rozliczeniem | Wklejanie przebiegu choroby do arkusza zbiorczego bez celu i uzasadnienia |
+| Właściwa pomoc w nagłym przypadku | Dane potrzebne do skierowania pomocy i odpowiedzi na pytania dyspozytora | Opóźnianie zgłoszenia, żeby przesłać skany dokumentów lub uzyskać potwierdzenie od biura |
+
+**Uwaga:** pseudonim albo identyfikator nie oznacza sam z siebie anonimowości. Informacja może nadal dotyczyć osoby możliwej do zidentyfikowania. W ćwiczeniu nie wystarczy zastąpienie prawdziwego nazwiska inicjałami; używaj wyłącznie w pełni fikcyjnych danych. Nagłe zagrożenie rozpatruje się według właściwej procedury pomocy i nie opóźnia jej dla rutynowego obiegu dokumentów. Po zdarzeniu nie rozsyłaj do całej grupy zbędnych danych.
+
+### 17.6. Dwa dokumenty tej samej edycji: plan i wykonanie
+
+W urzędowym wykazie **„Opieka Wytchnieniowa” dla Organizacji Pozarządowych, edycja 2027** udostępniono osobne formularze. [Załącznik nr 3: indywidualny plan usług](https://www.gov.pl/attachment/131e6292-7e6b-46d8-bc4e-db4a1345eb16) odnosi się do oceny indywidualnej i opisuje okres, wymiar, miejsce i przyznany zakres. [Załącznik nr 4: karta realizacji usług](https://www.gov.pl/attachment/8963aba5-0e3f-47d0-bcaf-855c1f86bb1f) ma odrębną funkcję: wpisy o rzeczywiście świadczonych usługach, w tym dacie, formie, godzinach i wymaganych potwierdzeniach. 4 grudnia 2026 r. odczytano oba udostępnione pliki DOCX. Nie zastępują się nawzajem. Obydwa należy odczytywać z zasadami danej edycji, konkretną umową i bieżącymi wyjaśnieniami organu. Nie przedstawiamy ich jako wzorów dla każdej fundacji, programu JST ani innej edycji.
+
+**Do porównania:** wpis „przyznano 15:00–18:00 według grafiku” opisuje plan, a „przejęto o 16:00, zakończono o 18:00” opisuje odrębny rezultat, jeśli rzeczywiście nastąpił. Model ćwiczenia nie rozstrzyga, czy koszt powstał w wyniku odwołania, czy dana opłata jest kwalifikowalna, ani jaka dokumentacja finansowa będzie wymagana. Rozliczenie rzeczywistej usługi i rozliczanie ewentualnych innych kosztów są oddzielnymi pytaniami. Niedostępny podpis lub niepełny zapis nie uprawniają do wymyślenia potwierdzenia.
+
+**Zadanie:** ułóż dwa krótkie zdania. W pierwszym odnotuj, co zaplanowano i czego nie potwierdzono. W drugim zapisz, które informacje po niestandardowym przebiegu trafiłyby do rzeczywistego formularza na podstawie obowiązujących postanowień. Jeśli masz jedynie gazetkę ze starszej edycji, sprawdź rok, typ realizatora i właściwy załącznik przed użyciem. W [oficjalnym wykazie MRPiPS](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027) oba formularze mają wyraźnie różne funkcje. Z przykładów szkoleniowych nie należy wnioskować o naborze, przyznaniu wsparcia lub jego dostępności dla konkretnej placówki.
+
 ## 18. Zarządzanie ryzykiem
 
 | Ryzyko | Skutek | Działanie zapobiegawcze |
@@ -1194,6 +1252,8 @@ Rodzina otrzymuje wsparcie w czterech odrębnych kanałach. Fundacja nie zastęp
 
 ## 22. Pytania kontrolne
 
+**Warsztat zastępstwa:** [osiem pytań GIFT z informacją zwrotną](materialy/25_3_przekazanie_i_odbior.gift). Rozwiąż je po pracy na fikcyjnym rejestrze z § 9.5. Pytania sprawdzają decyzje organizacyjne i umiejętność dokumentowania, nie uprawnienia do świadczeń zdrowotnych.
+
 1. Czy opiekun nieformalny jest automatycznie wolontariuszem fundacji?
 2. Jaki jest cel urlopu opiekuńczego z art. 173¹ Kodeksu pracy?
 3. Czy urlop opiekuńczy jest płatny?
@@ -1291,6 +1351,17 @@ Przed przyznaniem pomocy zarząd powinien potwierdzić:
 9. Dobra procedura chroni zarówno beneficjenta, opiekuna, wolontariusza, fundację, jak i darczyńcę.
 10. Najważniejszym rezultatem programu jest bezpieczne i godne życie osoby wymagającej pomocy oraz możliwość zachowania przez opiekuna zdrowia, relacji rodzinnych i uczestnictwa społecznego.
 
+### Ćwiczenie końcowe: dwa podobne telefony, dwa różne cele
+
+- **Organizacyjny:** wiadomo, że planowany wykonawca nie przyjdzie. Nie ma informacji o nagłym zagrożeniu. Odbiorcą jest właściwy koordynator, który ma ustalić usunięcie luki. Zapisuje się, kto rzeczywiście odebrał zgłoszenie oraz kto przejął działanie, a nie sam fakt wysłania wiadomości.
+- **Alarmowy:** w drugim fikcyjnym scenariuszu świadek dostrzega nagłe zagrożenie zdrowia. Najpierw uruchamia pomoc, nie procedurę rozliczenia. W zakresie wskazanym przez dyspozytora podaje miejsce, to, co się stało, i dostępne informacje o stanie osoby. Po wezwanie nie sięga się tylko po to, aby rozwiązać rutynowy problem kadrowy. Źródłem do ćwiczenia jest polski [poradnik Rzecznika Praw Pacjenta](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne).
+
+**Zadanie dla pary:** odczytaj oba scenariusze. Nazwij, którą rozmowę rozpoczniesz i czego ta rozmowa ma doprowadzić. Zapisz dwa zdania bez informacji niepotrzebnych dla danego odbiorcy. Nie odgrywaj faktycznego telefonu na numer alarmowy i nie włączaj do ćwiczenia prawdziwych danych podopiecznego. **Klucz:** koordynator ma doprowadzić do potwierdzenia ciągłości; w drugim przykładzie właściwa służba ma otrzymać zgłoszenie niezależnie od obiegu fundacji. Żadne z tych zdarzeń samo przez się nie potwierdza wykonania zaplanowanej usługi.
+
+### Materiał audiowizualny i równoważny tekst
+
+**[Numer 112 i 999. Jak prawidłowo wezwać pomoc?](https://www.youtube.com/watch?v=0Vq0iqYXp3Q)**, Związek Przedsiębiorców i Pracodawców, kampania „Nie bójmy się ratować”, YouTube, 18.03.2024. Na 4 grudnia 2026 r. potwierdzono publikację, polski tytuł i kanał w metadanych. Nie potwierdzono odtwarzania, audio, napisów ani licencji; materiału nie wgrywano do repozytorium i nie analizowano go jako dokumentu medycznego. Jest ilustracją do powyższego ćwiczenia. Do ustalenia zasad alarmowych użyj [tekstu Rzecznika Praw Pacjenta](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne) oraz [Pacjent.gov.pl](https://pacjent.gov.pl/kiedy-wezwac-karetke). Oba źródła wystarczają do rozwiązania zadania bez odtwarzacza.
+
 ## 26. Bibliografia i źródła
 
 ### 26.1. Akty prawne
@@ -1331,6 +1402,8 @@ Przed przyznaniem pomocy zarząd powinien potwierdzić:
 2. Dyrektor KIS, interpretacja indywidualna z 9 lipca 2025 r., sygn. 0112-KDIL2-1.4011.544.2025.1.MKA – świadczenia pieniężne w ramach pomocy społecznej wypłacane przez fundację. https://eureka.mf.gov.pl/informacje/podglad/648029
 
 Interpretacje indywidualne chronią w granicach opisanego w nich stanu faktycznego i adresata. Nie są powszechnym zwolnieniem dla wszystkich fundacji ani wszystkich wypłat.
+
+**Źródła zweryfikowane do warsztatu o zastępstwie (4 grudnia 2026 r.):** [Konwencja, Dz.U. 2012 poz. 1169, art. 19 i 21](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=wdu20120001169), [RODO art. 5, 6 i 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), [wykaz załączników MRPiPS dla NGO, edycja 2027](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027), [Rzecznik Praw Pacjenta: rozmowa z dyspozytorem](https://www.gov.pl/web/rpp/pogotowie-ratunkowe-kiedy-wezwac-i-jak-rozmawiac-z-dyspozytorem-aby-nasze-zgloszenie-bylo-precyzyjne-i-skuteczne). To źródła do wskazanych twierdzeń w uzupełnieniu, nie ponowny audyt podatkowy całego rozdziału.
 
 ### 26.4. Materiały dydaktyczne i literatura pomocnicza
 

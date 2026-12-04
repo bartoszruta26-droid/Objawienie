@@ -1,0 +1,7 @@
+id;scenariusz;data;tor;dowod_zrodlowy;do_uzupelnienia;status_cwiczenia
+A1;Fikcyjny zakup;2026-11;odbior;Podrecznik KSeF 2.0 II § 6.2;Warunki odbioru oraz wyjatki;do analizy
+A2;Fikcyjna sprzedaz;2026-11;wystawienie;Zakres obowiazkowego KSeF;Rola stron oraz podstawa ewentualnego odroczenia;do analizy
+B1;Wplata bez potwierdzonego ekwiwalentu;2026-12;fakturowanie;Material rozdzialu 22.2 § 14.8;Umowa i rzeczywiste swiadczenia;wymaga danych
+C1;Porownanie miesieczne;2026-12;wystawienie;Zakres obowiazkowego KSeF;Miesiac oraz rodzaj branych pod uwage faktur;do analizy
+C2;Ocena zwolnienia;2026;VAT;Ustawa o VAT art. 113;Wartosc sprzedazy wedlug ustawowych kryteriow;do analizy
+D1;Ogłoszenie i projekt;2026-12;weryfikacja zrodla;Komunikat MF z 2026-11-16;Sprawdz aktualny tekst i date wejscia w zycie;do analizy

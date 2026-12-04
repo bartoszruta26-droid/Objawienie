@@ -1548,6 +1548,90 @@ Projekt może zostać uznany za kompletny, jeżeli:
 - bezpieczeństwo beneficjentów jest zabezpieczone;
 - wątpliwości prawne i podatkowe są oznaczone do dalszej weryfikacji.
 
+### 44.4. Próba praktyczna: zmiana zatwierdzonego planu bez utraty kontroli nad wersjami
+
+To ćwiczenie uzupełnia zadania 2, 5 i 6 o **reakcję na nowe zdarzenie po zatwierdzeniu dokumentów**. Nie zmienia skali 200 punktów ani warunków zaliczenia z §45. Może być próbą przed egzaminem lub źródłem dodatkowego dowodu z obrony; nie stanowi odrębnego punktowanego zadania. Wszystkie kwoty, dokumenty, role i postanowienia w scenariuszu są fikcyjne. W realnej sprawie procedurę wyznaczają faktyczna umowa, przepisy i uprawnienia, nie poniższy wzór.
+
+#### Pakiet wspólny dla obu wariantów
+
+Prowadzisz dokumentację programu „Most”. Plan P1 obejmuje cztery spotkania stacjonarne. Budżet B1 wynosi 12 000 zł. Grant G może finansować tylko pozycje i kwoty wskazane w zatwierdzonej wersji; darowizna D ma wyłączne przeznaczenie na dostępność. Nie można przesuwać kwot od G do D ani odwrotnie. Postanowienie G-4 w pakiecie przewiduje uprzednią pisemną decyzję grantodawcy zarówno przy przesunięciu pomiędzy pozycjami, jak i przy zmianie liczby lub trybu spotkań. Koordynator przygotowuje wniosek; umocowany przedstawiciel fundacji akceptuje go wewnętrznie i przesyła. Wiadomość potwierdzająca odbiór nie zastępuje decyzji grantodawcy. Zmiana obowiązuje tylko w podanym w decyzji zakresie i od podanej daty.
+
+| Pozycja B1 | Źródło | Limit (zł) | Wykonano (zł) | Nieopłacone zobowiązania (zł) | Dostępne w pozycji (zł) |
+|---|---|---:|---:|---:|---:|
+| Materiały drukowane | G | 2 000 | 400 | 500 | 1 100 |
+| Organizacja spotkań | G | 5 000 | 2 000 | 1 200 | 1 800 |
+| Koordynacja | G | 2 000 | 700 | 600 | 700 |
+| Dostępność | D | 3 000 | 800 | 500 | 1 700 |
+| Razem | — | 12 000 | 3 900 | 2 800 | 5 300 |
+
+W tym zadaniu „dostępne w pozycji” oznacza limit pomniejszony o wykonanie i otwarte zobowiązania ujęte **raz**. Nie jest to saldo konta ani dowód, że można natychmiast zamówić usługę. Oferta niewiążąca nie jest zobowiązaniem; zawartego zamówienia z odroczoną płatnością nie wolno pominąć. Nie przeliczaj podatków, których nie określono w pakiecie.
+
+#### Wariant A: dostępność bez zmiany trybu
+
+Do jednego spotkania potrzebna jest dodatkowa usługa tekstowego wsparcia na żywo; oferta opiewa na 2 500 zł. Z D można wykorzystać 1 700 zł zgodnie z jej przeznaczeniem. Wniosek ZA-A przewiduje przesunięcie 800 zł z materiałów drukowanych do nowej pozycji „Dostępność G”; program i liczba spotkań pozostają bez zmian. Koszt wolno rozbić w ćwiczeniu między źródła tylko jako **dwa odrębnie opisane składniki usługi**, odpowiednio 1 700 zł i 800 zł; oba źródła przypisują osobny składnik i żaden wydatek nie występuje dwa razy. Fikcyjne warunki D dopuszczają pierwszą część; warunki G dopuszczają drugą dopiero po zmianie.
+
+1. Na D+1 przychodzi wiadomość „wniosek odebrany”. Co pozostaje wersją obowiązującą i czego nie można zamówić?
+2. Na D+3 przychodzi decyzja podpisana przez grantodawcę: zgoda wyłącznie na przesunięcie 800 zł od D+4. Wyznacz wersję i zakres, pokaż zapis budżetowy i sposób kontroli, że dwa składniki się nie nakładają.
+3. Kontrwariant: przed decyzją pojawia się nowe zobowiązanie na druki za 450 zł. Przelicz dostępność. Czy wcześniejsza zgoda zewnętrzna nadal wystarcza do wdrożenia bez zmian? Nie składaj żadnego rzeczywistego zamówienia; wydaj decyzję wyłącznie na papierze.
+
+#### Wariant B: zmiana sposobu wykonania i częściowa zgoda
+
+Sala czwartego spotkania staje się niedostępna. Wniosek ZA-B obejmuje trzy spotkania stacjonarne i jedno zdalne, a także 1 200 zł z pozycji „Organizacja spotkań” na nową pozycję „Obsługa zdalna”. Decyzja grantodawcy zatwierdza zdalny tryb od D+4, ale przesunięcie ogranicza do **900 zł**. Oferta na obsługę wynosi 1 200 zł. W pakiecie D wyklucza wynajęcie platformy i zwykłą obsługę zdalną; D nie może pokryć brakujących 300 zł. Ta wersja sprawdza jednocześnie zmianę zakresu i limitu, których nie można zatwierdzać łącznie jednym ogólnym znacznikiem „tak”.
+
+1. Wskaż, co już zatwierdził grantodawca, a czego z decyzji nie wolno wyprowadzić.
+2. Przygotuj dwie bezpieczne odpowiedzi: zmianę zakresu oferty do maks. 900 zł bez obniżenia wymagań dla uczestników albo nowy wniosek, jeśli adekwatna usługa nie mieści się w limicie. Do uzgodnienia nie zamawiaj wariantu za 1 200 zł.
+3. Kontrwariant: dostawca usuwa wsparcie klawiaturą i tekstowy sposób udziału, ale mieści się w 900 zł. Nie uznawaj samej ceny za dowód wykonalności. Zapisz alternatywę i warunek jej weryfikacji.
+
+#### Pakiet oddawany przez uczestnika
+
+- Jedna karta zmiany: ID, przyczyna, wersja bazowa, dwa rozważone warianty, wpływ na uczestnika i warunek podjęcia decyzji.
+- Jedna tabela limitów: osobno G i D, wykonanie, zobowiązania, kwoty przed i po decyzji, osobno rezerwa dostępna. Pokaż zachowanie sumy 12 000 zł; nie ukrywaj lokalnego przekroczenia pod bilansem ogólnym.
+- Jeden wpis do rejestru: „zgłoszone”, „w analizie”, „rozstrzygnięte”, „wdrożone” albo „wstrzymane”; dopuszcza się kilka wierszy z tym samym ID. Podaj dowód, rolę decydenta i moment obowiązywania.
+- Jedno krótkie zawiadomienie wewnętrzne do fikcyjnego zespołu: co się zmieniło, czego jeszcze nie wykonywać, gdzie leży obowiązująca wersja, kto następny sprawdza wynik. Nie umieszczaj danych uczestników.
+- Dowód sprawdzenia po zmianie: uzgodnij harmonogram, budżet, rejestr oraz komunikat. Wskaż, z jakim dokumentem należy uzgodnić pierwsze zamówienie.
+
+[Arkusz zdarzeń do ćwiczenia (CSV, UTF-8)](materialy/27_2_zmiana_planu_zdarzenia.csv). Wszystkie dane wejściowe są także powyżej, więc ćwiczenie nie wymaga arkusza kalkulacyjnego ani grafiki.
+
+~~~mermaid
+flowchart TD
+    A["Zapisz wniosek i wersję bazową"] --> B["Sprawdź zakres, limity, zobowiązania i dostępność"]
+    B --> C{"Jest wymagana pisemna decyzja?"}
+    C -->|Nie| D["Wstrzymaj zmieniony zakres i zachowaj bazę"]
+    C -->|Tak| E["Odczytaj kwotę, datę i warunki decyzji"]
+    E --> F{"Czy rozwiązanie nadal mieści się w warunkach?"}
+    F -->|Nie| G["Zaproponuj zgodny wariant lub ponów wniosek"]
+    F -->|Tak| H["Zapisz nową wersję, uzgodnij dokumenty i wykonaj kontrolę"]
+~~~
+
+![Ścieżka decyzji: po wniosku sprawdź pisemną zgodę oraz wykonalność. Gdy któregoś warunku brakuje, wstrzymaj zmianę.](materialy/27_2_slady_zmiany.svg)
+
+**Wariant tekstowy grafiki:** wniosek i potwierdzenie wpływu są dowodami rejestracji, nie upoważnienia. Wersję produkcyjną zmień dopiero po odczytaniu zakresu i daty decyzji oraz sprawdzeniu wykonalności. Zachowaj wcześniejsze wersje, przekaż wyłącznie zatwierdzone zmiany do wykonania i sprawdź zgodność pierwszego zamówienia.
+
+#### Klucz dla prowadzącego
+
+| Zdarzenie | Prawidłowy wniosek | Dowód, który odróżnia odpowiedź od deklaracji |
+|---|---|---|
+| A: potwierdzenie wpływu | B1/P1 pozostają obowiązujące. Nie zamawiaj obu składników za 2 500 zł na warunkach wniosku. | Odrębne wpisy o wpływie i o decyzji; rejestr nie zrównuje zdarzeń. |
+| A: zgoda od D+4 | B2 od D+4: druki G 1 200 zł, dostępność G 800 zł. D nadal ma 3 000 zł limitu, w tym 1 700 zł wcześniej dostępne. P1 nadal obejmuje cztery spotkania stacjonarne. | Druki: 1 200 − 400 − 500 = 300 zł przed innymi zakupami; identyfikatory obu składników i niepokrywające się kwoty. |
+| A: zobowiązanie 450 zł | B1 miałoby 650 zł dostępnych w drukach; przesunięcie 800 zł daje w B2 niedobór 150 zł. Wstrzymaj wdrożenie i uzgodnij nowy wariant. | 1 200 − 400 − 500 − 450 = −150 zł, z datą aktualności. Nie kasuj zobowiązania. |
+| B: częściowa akceptacja | W B2 organizacja spotkań G ma 4 100 zł, obsługa zdalna G ma 900 zł. P2 dopuszcza trzy spotkania stacjonarne i jedno zdalne od D+4. Oferta 1 200 zł nie mieści się w zatwierdzonej pozycji. | Decyzja nie obejmuje 300 zł różnicy; zaznacz osobno wersję zatwierdzoną i status wykonania. |
+| B: tańsza oferta bez dostępności | Cena spełnia limit, ale wersja nie spełnia wymogów udziału. W tym wariancie ćwiczenia zmiana pozostaje niewykonalna. | Wymieniono równoważny sposób uczestnictwa, osobę sprawdzającą oraz wynik testu lub warunek ponownej decyzji. |
+
+Za rozwiązanie równoważne uznaj osobny aneks dla każdej pozycji lub jeden aneks, jeśli zachowuje identyfikatory i odrębne granice. Nie uznawaj jako dowodu tabeli z poprawną sumą, jeśli nie odróżnia ona decyzji częściowej od pełnej. Nie nagradzaj formy wypowiedzi kosztem poprawności. Do obserwacji obrony użyj [§13.4 rozdziału 27.3](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie). Po ćwiczeniu można wykonać [samokontrolę GIFT](materialy/27_2_zmiana_i_ocena.gift); nie zastępuje ona obrony dokumentów.
+
+#### Materiały audiowizualne i źródła internetowe
+
+**[Keyboard Compatibility](https://www.w3.org/WAI/perspective-videos/keyboard/)**, W3C WAI, seria *Web Accessibility Perspectives*. Pod linkiem wydawcy potwierdzono 4.12.2026 opis filmu, angielski transkrypt z opisem obrazu i widoczną opcję audiodeskrypcji. Nie potwierdzono odtwarzania ani włączenia i synchronizacji napisów. Odsyłacz prowadzi do wydawcy; pliku nie kopiowano, nie osadzono ani nie ustalano praw do ponownego użycia nagrania. Materiał objaśnia barierę, nie poświadcza, że jakakolwiek platforma projektowa jest dostępna.
+
+**Alternatywa tekstowa po polsku i zadanie do wariantu B.** Jeśli formularz zapisów pozwala wybrać termin wyłącznie wskaźnikiem myszy, samo wyświetlenie kalendarza nie daje wszystkim dotarcia do tej funkcji. Sprawdź na przykładowym, niefinansowym formularzu, czy da się przejść po polach klawiszem Tab, odnaleźć widoczny fokus, wybrać lub wpisać dostępny termin i potwierdzić go bez użycia myszy. Sprawdź też, czy da się opuścić otwarty element klawiaturą. Zanotuj: czynność, oczekiwany efekt, wynik i odpowiedzialną osobę. Brak danych z próby oznacz jako „nie sprawdzono”, nie jako „dostępne”. Powodzenie tej jednej ścieżki nie świadczy o pełnej dostępności spotkania: osobno sprawdza się tekstową alternatywę i przebieg udziału.
+
+#### Źródła i materiały do pracy
+
+1. European Commission, DG DIGIT. [PM² Guide 3.1, opis wydania w Urzędzie Publikacji UE](https://op.europa.eu/en/publication-detail/-/publication/97cc2f12-c648-11ee-95d9-01aa75ed71a1). Zweryfikowano 4.12.2026. Metodyka zarządzania projektem, nie przepis ani wzór umowy.
+2. European Commission. [PM² Project Artefacts v3.1, „Project Change Management Plan”](https://pm2.europa.eu/document/download/8e06613a-5a57-4424-b7ab-c8a92e36cb80_en?filename=PM2-Project-Artefacts-v3.1.v1.pdf#page=120). Sprawdzono stronę 120 PDF: rejestracja i decyzja właściwych osób poprzedzają ujęcie zmiany w planie i dokumentach. Karta i kwoty z ćwiczenia są autorskie; szablonu KE nie skopiowano.
+3. W3C WAI. [Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/). Sprawdzono podstawowe zalecenie odróżniania nagłówków od danych. W materiale wszystkie rozstrzygnięcia są opisane tekstem, nie samym kolorem; nie jest to deklaracja zgodności pliku z całym WCAG.
+
+
 ---
 
 ## 45. Arkusz oceny egzaminatora
@@ -1583,7 +1667,7 @@ Projekt może zostać uznany za kompletny, jeżeli:
 | 120–139 | Dostateczna warunkowa – do decyzji prowadzącego i po poprawie |
 | 0–119 | Niezaliczony |
 
-Próg zaliczenia określono na 140 punktów, przy zachowaniu warunków minimalnych dla każdego zadania i warunku bezpieczeństwa. Tabela ocen jest propozycją organizacyjną kursu, a nie ustawową skalą egzaminacyjną.
+Próg zaliczenia określono na 140 punktów, przy zachowaniu warunków minimalnych dla każdego zadania i obowiązującego w danej edycji warunku bezpieczeństwa. Wynik 120–139 sam nie zalicza praktyki. Jeżeli regulamin przewiduje poprawę, zapisz odrębnie wynik przed nią i wynik uzyskany po weryfikacji nowego dowodu. Do modelu 27.3 przelicz wynik surowy przez podzielenie przez 2, nie zastępując punktacji nazwą oceny. Zob. [27.3 §7.6, od ocen części do decyzji](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej). Tabela ocen jest propozycją organizacyjną kursu, a nie ustawową skalą egzaminacyjną.
 
 ---
 

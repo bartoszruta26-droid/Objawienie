@@ -760,7 +760,7 @@ B. Wpłata jest całkowicie dobrowolna i nie warunkuje dostępu do świadczenia.
 C. Wpłata jest warunkiem otrzymania konkretnej usługi lub korzyści.  
 D. Darowizna została udokumentowana przelewem.
 
-**3. Kto co do zasady rozlicza podatek od spadków i darowizn przy darowiźnie otrzymanej przez osobę fizyczną?**
+**3. Na kim co do zasady ciąży obowiązek podatkowy przy nabyciu darowizny przez osobę fizyczną, niezależnie od tego, kto może pełnić funkcję płatnika?**
 
 A. Wyłącznie darczyńca.  
 B. Obdarowany, z uwzględnieniem ustawowych zwolnień i obowiązków.  
@@ -774,27 +774,27 @@ B. Tak, jeśli przelew jest bankowy.
 C. Nie, decyduje rzeczywista treść i okoliczności czynności.  
 D. Tak, jeśli odbiorcą jest fundacja.
 
-**5. Które stwierdzenie o zbiórce publicznej jest prawidłowe?**
+**5. Co może stanowić zbiórkę publiczną w rozumieniu ustawy, jeśli nie zachodzi żadne ustawowe wyłączenie?**
 
 A. Każdy przelew na rachunek fundacji jest zbiórką publiczną.  
 B. Zbiórka publiczna jest zawsze grantem.  
-C. Zbiórka publiczna jest odrębnym pojęciem ustawowym, którego zakres trzeba ustalić według ustawy.  
+C. Zbieranie ofiar w gotówce lub w naturze w miejscu publicznym na określony zgodny z prawem cel objęty ustawą.  
 D. Zbiórka publiczna jest tym samym co sponsoring.
 
 ### Blok II. Finansowanie kultu religijnego
 
-**6. Który przepis Konstytucji ma zasadnicze znaczenie dla wolności sumienia i religii?**
+**6. Który artykuł Konstytucji RP wprost gwarantuje każdemu wolność sumienia i religii?**
 
 A. Art. 53.  
 B. Art. 2.  
 C. Art. 10.  
 D. Art. 90.
 
-**7. Czy sama deklaracja „darowizna na kult religijny” gwarantuje prawo do odliczenia podatkowego?**
+**7. Czy sam opis przelewu „darowizna na kult religijny” wystarcza do odliczenia tej wpłaty w PIT?**
 
 A. Tak, niezależnie od odbiorcy.  
 B. Tak, jeżeli wpłata przekracza 100 zł.  
-C. Nie, trzeba zbadać cel, status odbiorcy i warunki ustawy podatkowej.  
+C. Nie, trzeba zbadać rzeczywisty cel, okoliczności przekazania i warunki odliczenia, w tym dokumentację.  
 D. Tak, jeśli odbiorca prowadzi stronę internetową.
 
 **8. Jaki limit jest zasadniczo związany z określonymi odliczeniami darowizn w PIT, w tym na cele kultu religijnego?**
@@ -807,7 +807,7 @@ D. Brak jakiegokolwiek limitu.
 **9. Które stwierdzenie o 1,5% podatku jest prawidłowe?**
 
 A. Jest to zawsze darowizna prywatna zawierana umową.  
-B. Jest to mechanizm ustawowego przekazania części podatku na rzecz uprawnionej OPP.  
+B. Jest to ustawowe przekazanie części podatku należnego na rzecz uprawnionej OPP z wykazu.  
 C. Jest to dotacja z budżetu gminy.  
 D. Jest to wynagrodzenie fundacji za usługę.
 
@@ -827,24 +827,24 @@ B. Wyłącznie kraj pochodzenia środków.
 C. Treść umowy, regulamin, status stron i rzeczywisty charakter świadczeń.  
 D. Wyłącznie waluta.
 
-**12. Który dokument zwykle określa koszty kwalifikowalne i zasady raportowania projektu?**
+**12. Gdzie w pierwszej kolejności sprawdzić, jaki model rozliczeń, kwalifikowalność i raportowanie dotyczą konkretnego grantu?**
 
 A. Wyłącznie statut fundacji.  
-B. Umowa grantowa i dokumenty konkursowe.  
+B. W podpisanej umowie grantowej z załącznikami oraz właściwych dla niej dokumentach naboru.  
 C. Dowolna notatka koordynatora.  
 D. Wyłącznie wyciąg bankowy.
 
-**13. Czy otrzymanie finansowania z zagranicy automatycznie oznacza opodatkowanie VAT?**
+**13. Czy sam zagraniczny przelew środków nazwanych grantem przesądza o ich rozliczeniu w VAT?**
 
 A. Tak, zawsze.  
 B. Nie, zawsze jest poza VAT.  
-C. Nie, konieczna jest analiza charakteru finansowania, świadczeń i przesłanek VAT.  
+C. Nie, trzeba ustalić charakter czynności i powiązanie płatności ze świadczeniem, w tym ewentualny bezpośredni wpływ dopłaty na cenę.  
 D. Tak, jeżeli kwota jest wyrażona w euro.
 
-**14. Dlaczego przy grancie zagranicznym trzeba analizować kurs waluty i różnice kursowe?**
+**14. Dlaczego przy operacjach grantowych w walucie obcej rozróżnia się kurs do sprawozdania, ujęcie księgowe i konsekwencje podatkowe?**
 
 A. Ponieważ każda płatność zagraniczna jest darowizną.  
-B. Ponieważ operacje w walucie obcej mogą powodować skutki rachunkowe i podatkowe.  
+B. Ponieważ umowa, przepisy rachunkowe i przepisy podatkowe mogą określać inne zasady dla różnych celów.  
 C. Ponieważ fundacja nie może posiadać rachunku walutowego.  
 D. Ponieważ kurs ustala grantodawca na cały okres bez wyjątków.
 
@@ -852,12 +852,12 @@ D. Ponieważ kurs ustala grantodawca na cały okres bez wyjątków.
 
 A. Sama nazwa organizacji i jej logo.  
 B. Tylko liczba obserwujących w mediach społecznościowych.  
-C. Status prawny, reprezentacja, beneficjent rzeczywisty, źródło środków i ryzyka sankcyjne – w zakresie właściwym dla sprawy.  
+C. Status i umocowanie reprezentanta oraz, odpowiednio do podstawy i ryzyka sprawy, informacje o beneficjencie rzeczywistym, środkach i ograniczeniach sankcyjnych.  
 D. Wyłącznie numer rachunku.
 
 ### Blok IV. Status organizacji pozarządowych
 
-**16. Czym jest fundacja w polskim prawie?**
+**16. Czym jest fundacja ustanowiona według ogólnej ustawy o fundacjach po wpisaniu do KRS?**
 
 A. Zawsze spółką handlową.  
 B. Osobą prawną utworzoną zgodnie z ustawą o fundacjach.  
@@ -868,13 +868,13 @@ D. Każdorazowo kościelną osobą prawną.
 
 A. Tak, z chwilą wpisu do KRS.  
 B. Tak, jeżeli nie prowadzi działalności gospodarczej.  
-C. Nie, status OPP wymaga spełnienia warunków ustawowych i odpowiedniego wpisu.  
+C. Nie. Oprócz spełnienia warunków ustawowych potrzebny jest odrębny wpis informacji o statusie OPP do KRS.  
 D. Tak, jeżeli otrzymuje darowizny.
 
 **18. Czy organizacja posiadająca status OPP ma obowiązki sprawozdawcze także wtedy, gdy nie otrzymała 1,5% podatku?**
 
 A. Nie.  
-B. Tak, obowiązki wynikają ze statusu i ustawy, a nie tylko z otrzymania środków.  
+B. Tak. Brak wpływu środków z 1,5% nie znosi obowiązków raportowania wynikających ze statusu OPP.  
 C. Tylko wtedy, gdy ma pracowników.  
 D. Tylko wtedy, gdy prowadzi działalność gospodarczą.
 
@@ -957,14 +957,14 @@ D. Rekompensata zawsze jest darowizną.
 **29. Które określenie najlepiej opisuje wolontariat ustawowy?**
 
 A. Każda nieodpłatna praca dla dowolnej osoby.  
-B. Ochotnicze i nieodpłatne świadczenie osoby fizycznej na rzecz uprawnionego korzystającego na zasadach ustawy.  
+B. Dobrowolne świadczenie osoby fizycznej bez wynagrodzenia, na rzecz korzystającego i w zakresie dopuszczonym przez ustawę.  
 C. Zatrudnienie bez umowy.  
 D. Umowa o dzieło bez wynagrodzenia.
 
 **30. Czy wolontariusz może otrzymać zwrot uzasadnionych kosztów?**
 
 A. Nie, ponieważ wolontariat oznacza, że ponosi wszystkie koszty sam.  
-B. Tak, na zasadach wynikających z ustawy i porozumienia.  
+B. Tak. Ustawa odróżnia obowiązek pokrycia kosztów podróży służbowej i diet, z możliwością określonej prawem rezygnacji, od możliwości pokrycia innych niezbędnych kosztów.  
 C. Tak, ale wyłącznie jako wynagrodzenie.  
 D. Nie, chyba że ma status OPP.
 
@@ -982,12 +982,12 @@ B. Tak, jeśli beneficjent wyrazi zgodę.
 C. Nie, wolontariat nie zastępuje wymaganych kwalifikacji i uprawnień.  
 D. Tak, jeśli nie otrzymuje wynagrodzenia.
 
-**33. Które stwierdzenie o wolontariacie jest prawidłowe?**
+**33. Co należy do obowiązków polskiej fundacji korzystającej ze świadczeń wolontariusza w zakresie bezpieczeństwa?**
 
-A. Może być wykorzystywany do obejścia prawa pracy.  
-B. Nie wymaga żadnych zasad bezpieczeństwa.  
-C. Wymaga respektowania ustawy, porozumienia, bezpieczeństwa i praw beneficjenta.  
-D. Zawsze wyłącza odpowiedzialność korzystającego.
+A. Zastąpić uzgodnienia z wolontariuszem jednostronnym poleceniem.  
+B. Pominąć zasady bezpieczeństwa, jeśli świadczenie jest nieodpłatne.  
+C. Poinformować o zagrożeniach i zasadach ochrony oraz zapewnić bezpieczne i higieniczne warunki odpowiednie do rodzaju świadczeń.  
+D. Założyć, że korzystający nie ma obowiązków, jeśli wolontariusz podpisał porozumienie.
 
 ### Blok VIII. Działalność statutowa fundacji
 
@@ -1001,14 +1001,14 @@ D. Umowa z wolontariuszem.
 **35. Czy każda działalność statutowa jest automatycznie działalnością pożytku publicznego?**
 
 A. Tak.  
-B. Nie, trzeba zbadać przesłanki ustawy o działalności pożytku publicznego.  
+B. Nie. Sam zapis w statucie nie wystarcza: trzeba sprawdzić, czy działanie jest społecznie użyteczne i mieści się w ustawowej sferze zadań publicznych.  
 C. Tak, jeśli fundacja jest wpisana do KRS.  
 D. Tak, jeśli nie pobiera opłat.
 
 **36. Czy działalność nieodpłatna oznacza brak kosztów?**
 
 A. Tak.  
-B. Nie, oznacza brak pobierania wynagrodzenia za świadczenie w tej formie, ale działalność może mieć koszty i źródła finansowania.  
+B. Nie. Organizacja nie pobiera wynagrodzenia za tę działalność, ale może ponosić koszty jej realizacji.  
 C. Tak, jeżeli zadanie jest społeczne.  
 D. Tak, jeśli pracują wolontariusze.
 
@@ -1021,7 +1021,7 @@ D. Uzależnienie pomocy od obowiązkowego uczestnictwa religijnego.
 
 ### Blok IX. Działalność odpłatna
 
-**38. Czy pobieranie opłat automatycznie oznacza działalność gospodarczą?**
+**38. Czy samo pobieranie opłaty przez polską fundację za działanie w ustawowej sferze zadań publicznych przesądza, że jest to działalność gospodarcza?**
 
 A. Tak.  
 B. Nie, istnieje odrębna forma odpłatnej działalności pożytku publicznego, jeżeli spełnione są warunki ustawowe.  
@@ -1031,23 +1031,23 @@ D. Nie, każda opłata jest darowizną.
 **39. Co należy sprawdzić przy kwalifikacji działalności odpłatnej?**
 
 A. Wyłącznie nazwę programu.  
-B. Przesłanki ustawowe, relację wynagrodzenia do kosztów, limity wynagrodzeń i rozdzielenie form działalności.  
+B. Podstawę z art. 8, opłaty i koszty danego rodzaju działalności, przeciętne wynagrodzenie osób wykonujących tę działalność oraz wymagane wyodrębnienie rachunkowe.  
 C. Wyłącznie wysokość darowizn.  
 D. Tylko liczbę wolontariuszy.
 
-**40. Czy ten sam przedmiot działalności może być dowolnie prowadzony równocześnie jako odpłatna działalność pożytku publicznego i działalność gospodarcza?**
+**40. Czy polska fundacja może równocześnie prowadzić odpłatną działalność pożytku publicznego i działalność gospodarczą w odniesieniu do tego samego przedmiotu działalności?**
 
 A. Tak, bez żadnych ograniczeń.  
-B. Nie, ustawa przewiduje ograniczenia dotyczące łączenia tych form dla tego samego przedmiotu działalności.  
+B. Nie, ustawowy zakaz dotyczy łączenia tych dwóch form dla tego samego przedmiotu działalności.  
 C. Tak, jeżeli prowadzi go inny pracownik.  
 D. Tak, jeżeli przychód jest niski.
 
 ### Blok X. Działalność gospodarcza
 
-**41. Który zestaw cech jest typowy dla działalności gospodarczej?**
+**41. Który zestaw cech odpowiada definicji działalności gospodarczej z art. 3 Prawa przedsiębiorców?**
 
 A. Wyłącznie dobroczynność i brak przychodów.  
-B. Zarobkowy charakter, zorganizowanie i ciągłość, oceniane według właściwych przepisów.  
+B. Zorganizowanie, zarobkowy charakter, wykonywanie we własnym imieniu i ciągłość.  
 C. Każda czynność religijna.  
 D. Każda darowizna.
 
@@ -1074,14 +1074,14 @@ D. Tak, jeśli nie wypłaca dywidendy.
 
 ### Blok XI. Obowiązki księgowe i podatkowe
 
-**45. Co określa zasady prowadzenia rachunkowości w jednostce?**
+**45. Co określa zasady rachunkowości fundacji, która prowadzi księgi rachunkowe na podstawie ustawy o rachunkowości?**
 
 A. Wyłącznie umowa darowizny.  
 B. Ustawa o rachunkowości oraz przyjęta zgodnie z nią polityka rachunkowości.  
 C. Wyłącznie regulamin wolontariatu.  
 D. Wyłącznie decyzja koordynatora projektu.
 
-**46. Dlaczego środki celowe wymagają wyodrębnionej analityki?**
+**46. Dlaczego w ewidencji należy wyodrębnić środki otrzymane w ramach umowy o realizację zadania publicznego objętej art. 16 ust. 1 ustawy o działalności pożytku publicznego?**
 
 A. Aby można było je dowolnie przenosić między projektami.  
 B. Aby wykazać źródło, przeznaczenie, wykorzystanie i saldo zgodnie z umową oraz przepisami.  
@@ -1095,11 +1095,11 @@ B. Nie, zwolnienie wymaga spełnienia warunków ustawowych.
 C. Tak, jeżeli ma statut.  
 D. Tak, jeśli nie wypłaca wynagrodzeń.
 
-**48. Kiedy dotacja może mieć znaczenie dla podstawy opodatkowania VAT?**
+**48. Co trzeba sprawdzić, oceniając dotację pod kątem podstawy opodatkowania według art. 29a ust. 1 ustawy o VAT?**
 
 A. Zawsze, niezależnie od celu.  
 B. Nigdy.  
-C. Gdy spełnia ustawowe przesłanki, w szczególności ma bezpośredni wpływ na cenę lub jest związana z konkretną czynnością opodatkowaną.  
+C. Czy dotacja bezpośrednio wpływa na cenę określonych towarów lub usług; samo przypisanie środków do projektu tego nie przesądza.  
 D. Wyłącznie wtedy, gdy pochodzi z zagranicy.
 
 **49. Które stwierdzenie o KSeF jest prawidłowe na 28 listopada 2026 r.?**
@@ -1124,22 +1124,22 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 
 | Nr | Odpowiedź | Uzasadnienie |
 |---:|:---:|---|
-| 1 | B | Darowizna jest bezpłatnym świadczeniem kosztem majątku darczyńcy. |
-| 2 | C | Warunek uzyskania usługi może wskazywać na świadczenie wzajemne. |
+| 1 | B | Art. 888 § 1 KC wskazuje nieodpłatny charakter świadczenia kosztem majątku darczyńcy; nie jest to zapłata za reklamę ani pożyczka. |
+| 2 | C | Uzależnienie konkretnej usługi od wpłaty jest wskazówką odpłatności. Ustal treść relacji i ewentualny bezpośredni związek wpłaty z usługą; nie przesądzaj rozliczenia VAT na podstawie jednej wskazówki. |
 | 3 | B | Podatnikiem podatku od spadków i darowizn jest co do zasady nabywca, z uwzględnieniem zwolnień. |
-| 4 | C | O kwalifikacji decyduje treść czynności, a nie sama nazwa. |
-| 5 | C | Zbiórka publiczna ma ustawową definicję i zakres. |
-| 6 | A | Art. 53 Konstytucji reguluje wolność sumienia i religii. |
-| 7 | C | Konieczna jest weryfikacja celu, odbiorcy i warunków odliczenia. |
+| 4 | C | Przy wykładni umowy bada się m.in. zgodny zamiar stron i jej cel (art. 65 § 2 KC); opis przelewu jest jednym z dowodów, a nie samodzielną kwalifikacją. |
+| 5 | C | Art. 1 ustawy wymaga m.in. ofiar w gotówce lub w naturze i miejsca publicznego. Art. 2 przewiduje wyłączenia; sam przelew na rachunek nie spełnia tej definicji. |
+| 6 | A | Gwarancja wynika z art. 53 ust. 1 Konstytucji RP. Nie ustanawia on prawa do konkretnej preferencji podatkowej. |
+| 7 | C | Art. 26 ustawy o PIT przewiduje odrębne warunki odliczenia. Tytuł przelewu nie dowodzi sam rzeczywistego celu, nie zastępuje wymaganego dowodu wpłaty i nie rozstrzyga pozostałych przesłanek. |
 | 8 | B | W PIT limit wynosi zasadniczo 6% dochodu lub przychodu dla wskazanych ustawą kategorii. |
-| 9 | B | 1,5% to ustawowy mechanizm przekazania części podatku na rzecz uprawnionej OPP. |
-| 10 | C | Fundacja i kościelna osoba prawna to odrębne kategorie. |
-| 11 | C | O kwalifikacji decyduje treść stosunku prawnego i okoliczności. |
-| 12 | B | Umowa i dokumenty konkursowe określają warunki finansowania. |
-| 13 | C | VAT wymaga analizy przesłanek i charakteru czynności. |
-| 14 | B | Operacje walutowe mogą powodować różnice kursowe i skutki podatkowe oraz rachunkowe. |
-| 15 | C | Weryfikacja obejmuje status, reprezentację i ryzyka adekwatne do transakcji. |
-| 16 | B | Fundacja jest osobą prawną utworzoną na zasadach ustawy o fundacjach. |
+| 9 | B | Na zasadach art. 45c ustawy o PIT przekazującym środki jest naczelnik urzędu skarbowego, na wniosek podatnika, a beneficjentem jest OPP z wykazu. To nie prywatna darowizna. |
+| 10 | C | Wydarzenie religijne ani status OPP nie nadają cywilnoprawnej osobowości kościelnej. Sprawdź podstawę osobowości danego podmiotu, nie temat jego działań ani nazwę. |
+| 11 | C | Nazwa grantu jest wskazówką. Trzeba zestawić przepisy właściwe dla instrumentu, umowę i dokumenty naboru z obowiązkami stron i rzeczywistym przepływem świadczeń. |
+| 12 | B | Najpierw odczytaj wiążącą umowę i jej załączniki oraz właściwą dokumentację naboru. Kwalifikowalność kosztów rzeczywistych i warunki rozliczenia ryczałtu nie są tym samym; nie przenoś kryteriów jednego modelu na drugi. |
+| 13 | C | Sam kraj płatnika i waluta nie rozstrzygają VAT. Sprawdza się czynność i rolę podmiotu, a przy dopłacie m.in. ewentualny bezpośredni związek z ceną. To nie jest twierdzenie, że każdy grant jest poza VAT. |
+| 14 | B | Rozdziel cel umowny, ujęcie zdarzenia w księgach i właściwą metodę podatkową. Instrukcja raportowa nie jest sama w sobie dowodem zastosowania identycznego kursu w ewidencji lub w CIT. |
+| 15 | C | Zakres weryfikacji zależy od roli, podstawy i ryzyka. Rozróżnij ogólną kontrolę tożsamości i reprezentacji od ustawowych środków AML, gdy podmiot i czynność im podlegają. |
+| 16 | B | Na gruncie ogólnej ustawy fundacja nabywa osobowość prawną przy wpisie do KRS. Akt fundacyjny i statut to nie wpis. Pytanie nie obejmuje fundacji rodzinnej. |
 | 17 | C | Status OPP wymaga odrębnego spełnienia warunków i wpisu. |
 | 18 | B | Obowiązek sprawozdawczy wynika ze statusu OPP, nie tylko z otrzymania 1,5%. |
 | 19 | C | Majątek należy do fundacji jako odrębnej osoby prawnej. |
@@ -1152,28 +1152,28 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 | 26 | B | Refundacja dotyczy rzeczywistego, uzasadnionego wydatku. |
 | 27 | B | Zwolnienie podatkowe wymaga konkretnej podstawy i spełnienia warunków. |
 | 28 | A | Refundacja wyrównuje koszt, a rekompensata dotyczy utraty dochodu. |
-| 29 | B | Wolontariat jest ochotniczy i nieodpłatny, a korzystający musi być uprawniony. |
-| 30 | B | Ustawa dopuszcza pokrywanie kosztów wolontariusza na określonych zasadach. |
+| 29 | B | Brak wynagrodzenia nie wystarcza: trzeba sprawdzić, kto korzysta i czy dany obszar świadczeń mieści się w ustawowym zakresie. |
+| 30 | B | Art. 45 rozróżnia podróże służbowe i diety od fakultatywnego pokrycia innych niezbędnych kosztów. Zwolnienie korzystającego z pierwszego obowiązku wymaga formy pisemnej pod rygorem nieważności. Pokrycie kosztów nie jest wynagrodzeniem. |
 | 31 | B | Przy świadczeniach dłuższych niż 30 dni ustawa wymaga formy pisemnej. |
-| 32 | C | Wolontariat nie zastępuje wymaganych kwalifikacji i uprawnień. |
-| 33 | C | Korzystający ma obowiązki prawne, organizacyjne i bezpieczeństwa. |
-| 34 | B | Statut jest podstawowym dokumentem ustrojowym fundacji. |
-| 35 | B | Działalność pożytku publicznego ma odrębne przesłanki ustawowe. |
-| 36 | B | Brak opłaty nie oznacza braku kosztów ani finansowania. |
-| 37 | B | Kryteria muszą być jasne, zgodne ze statutem i prawem. |
+| 32 | C | Jeżeli kwalifikacje lub uprawnienia wynikają z odrębnych przepisów, art. 43 wymaga ich także od wolontariusza; ani nieodpłatność, ani zgoda beneficjenta ich nie zastępują. |
+| 33 | C | Poinformowanie o ryzyku i zapewnienie bezpiecznych warunków to odrębne obowiązki. Samo podpisanie porozumienia ich nie realizuje. |
+| 34 | B | Statut określa m.in. cele, zakres działań i organizację zarządu. Regulamin wydarzenia może doprecyzować organizację, ale nie zastępuje statutu ani ustawy. |
+| 35 | B | Porównaj konkretną działalność z przesłankami art. 3 i sferą zadań z art. 4. Status OPP i wpis do KRS to inne kwestie niż kwalifikacja działania. |
+| 36 | B | Kwalifikacja dotyczy pobierania wynagrodzenia za daną działalność, nie tego, czy realizacja wymaga materiałów, lokalu albo pracy. Dotacje i darowizny analizuje się odrębnie według ich warunków. |
+| 37 | B | Zapisz jawne kryteria i ślad uzasadnienia. Podstawa statutowa działania nie zastępuje odrębnej podstawy przetwarzania danych; przetwarzaj tylko dane niezbędne. |
 | 38 | B | Odpłatna działalność pożytku publicznego jest odrębną formą działalności. |
 | 39 | B | Kwalifikacja wymaga zastosowania testów i limitów ustawowych. |
 | 40 | B | Ustawa przewiduje ograniczenia łączenia form dla tego samego przedmiotu. |
-| 41 | B | Typowe cechy to zarobkowość, zorganizowanie i ciągłość. |
-| 42 | B | Działalność wymaga spełnienia warunków statutowych, ustawowych i rejestrowych. |
-| 43 | D | Majątek jest własnością fundacji, nie osób pełniących funkcje. |
-| 44 | B | Zwolnienia podatkowe są odrębne i warunkowe. |
+| 41 | B | Fragment „we własnym imieniu” jest częścią definicji obok zorganizowania, zarobkowości i ciągłości; nie wystarcza sam wpływ pieniędzy. |
+| 42 | B | Sprawdź zgodność z celami i statutem, wyodrębnienie środków przeznaczonych na działalność gospodarczą i obowiązek wpisu także do rejestru przedsiębiorców. |
+| 43 | D | Fundacja jest odrębną osobą prawną. Funkcja w organie ani status fundatora nie dają prawa do podziału majątku między siebie. Pytanie nie obejmuje prawnie należnych świadczeń ani likwidacji. |
+| 44 | B | Przeznaczenie wyniku na cele statutowe nie uchyla automatycznie obowiązków podatkowych ani rejestrowych. W CIT i VAT ocenia się odrębne przepisy, a status OPP nie zastępuje ich testów. |
 | 45 | B | Rachunkowość opiera się na ustawie i prawidłowo przyjętej polityce. |
-| 46 | B | Analityka umożliwia kontrolę przeznaczenia i rozliczenie środków. |
-| 47 | B | Cele społeczne nie tworzą automatycznego zwolnienia z CIT. |
-| 48 | C | Dotacja może wpływać na podstawę VAT, jeżeli spełnia ustawowe przesłanki. |
+| 46 | B | Art. 16 ust. 5 wymaga wyodrębnienia środków w ewidencji dla wskazanej umowy. Sposób śledzenia uzgadnia się z przepisami i umową; nie zakładaj obowiązku oddzielnego rachunku bankowego tylko z tego artykułu. |
+| 47 | B | Dla podstawy wskazanej w art. 17 ust. 1 pkt 4 sprawdź ustawowy rodzaj celu, zakres dochodu, przeznaczenie, wydatkowanie i wyłączenia. Nie myl zwolnienia dochodu ze zwolnieniem podmiotu ze wszystkich obowiązków. |
+| 48 | C | Art. 29a ust. 1 wskazuje na bezpośredni wpływ dotacji na cenę. Sam związek z finansowanym projektem nie zastępuje tej przesłanki. |
 | 49 | B | KSeF ma harmonogram etapowy, wyjątki i tryby szczególne. |
-| 50 | B | Sprawozdanie finansowe i raport grantowy mają różne podstawy oraz cele. |
+| 50 | B | Sprawozdanie finansowe przedstawia jednostkę objętą przepisami rachunkowymi. Raport z zadania dotyczy wykonania określonego projektu, a jego treść może wynikać zarówno z umowy, jak i z prawa właściwego dla dotacji. |
 
 ### 17.1. Analiza błędów
 
@@ -1187,6 +1187,68 @@ Prowadzący powinien grupować błędy według rodzaju:
 - **błąd etyczny:** pominięcie dobrowolności, konfliktu interesów, godności i ochrony beneficjenta.
 
 Wynik liczbowy należy uzupełnić krótką informacją o obszarach wymagających powtórzenia.
+
+### 17.2. Jak sprawdzać klucz przed użyciem w nowej edycji
+
+Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzamin udostępnij wyłącznie wersję uczestnika bez §17, rozwiązań i notatek egzaminatora; podlinkowany plik roboczy nie jest arkuszem uczestnika. Jeżeli mieszasz odpowiedzi w zatwierdzonej wersji lub importujesz pytania do systemu, przypisz poprawność do treści odpowiedzi, nie do historycznej litery. Przed egzaminem porównaj identyfikator pytania, treść kluczowanej odpowiedzi i wynik dwóch prób z pojedynczym wyborem, a po zatwierdzeniu zachowaj identyfikator wersji. Nie podmieniaj klucza po ocenieniu bez formalnej weryfikacji i śladu.
+
+
+**Rozdziel pliki przed udostępnieniem.** [Arkusz ćwiczeniowy uczestnika](materialy/27_1_arkusz_cwiczeniowy_uczestnika.md) zawiera pytania i cztery opcje, bez klucza. [Pusta karta odpowiedzi](materialy/27_1_pusta_karta_odpowiedzi.csv) zawiera tylko numery. Prześlij uczestnikom osobny plik, nie link do niniejszego rozdziału. Przed każdą edycją porównaj 50 pytań i treść opcji oraz sprawdź pakiet w roli uczestnika. Nawet rozdzielone pliki nie dają poufności, jeśli źródła z odpowiedziami są osiągalne w repozytorium lub w materiałach kursu. Dla egzaminu o rzeczywistych konsekwencjach przygotuj i zatwierdź odrębny zestaw, z dostępem zgodnym z zasadami organizatora.
+
+[Próba kalibracji klucza po zmianie kolejności](materialy/27_1_kalibracja_klucza.md) pozwala sprawdzić przesuniętą literę, powieloną opcję i brak kluczowanej opcji na sztucznych danych. Nie modyfikuje zestawu 50 pytań i nie zastępuje niezależnej kontroli wersji przed wydaniem arkusza.
+
+| Pytanie | Podstawa sprawdzona 04.12.2026 | Zasadniczy test treści |
+|---|---|---|
+| 1 | [Kodeks cywilny, art. 888 § 1, Dz.U. 2026 poz. 795](https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf#page=97). | Przedmiotem pytania jest bezpłatność świadczenia darczyńcy kosztem jego majątku, nie rodzaj przedmiotu ani przesłanki ważności konkretnej umowy. |
+| 2 | [Kodeks cywilny, art. 65 § 2](https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf#page=10) i [ustawa o VAT, art. 5 ust. 1 pkt 1 oraz art. 8](https://eli.gov.pl/api/acts/DU/2026/1263/text/U/D20261263Lj.pdf). | Oddziel przesłankę wzajemności od końcowej oceny VAT: pytanie mówi, co może wskazywać na zapłatę, a nie że podatek zawsze występuje. |
+| 3 | [Ustawa o podatku od spadków i darowizn, art. 5 i 18](https://eli.gov.pl/eli/DU/2026/478/ogl); [nowelizacja epizodyczna, Dz.U. 2026 poz. 775](https://eli.gov.pl/eli/DU/2026/775/ogl). | Podatnikiem jest obdarowany. Funkcja płatnika przy niektórych czynnościach notarialnych nie zmienia tego, kto jest podatnikiem; warunkowe zwolnienia są inną kwestią. |
+| 4 | [Kodeks cywilny, art. 65 § 1–2, Dz.U. 2026 poz. 795](https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf#page=10). | Treść, cel, zamiar i okoliczności czynności są istotne; z samego tytułu przelewu nie wynika rodzaj umowy. |
+| 5 | [Ustawa o zasadach prowadzenia zbiórek publicznych, art. 1–2, Dz.U. 2020 poz. 1672](https://eli.gov.pl/api/acts/DU/2020/1672/text.html). | Sprawdź gotówkę lub naturę, ogólnodostępne miejsce i właściwy cel. Nie rozszerzaj zgłoszenia na zwykły przelew i nie pomijaj ustawowych wyłączeń, w tym określonych zbiórek religijnych. |
+| 6 | [Konstytucja RP, art. 53 ust. 1, Dz.U. 1997 nr 78 poz. 483](https://eli.gov.pl/api/acts/DU/1997/483/text/U/D19970483Lj.pdf#page=10). | Gwarancja wolności sumienia i religii nie odpowiada na pytanie o warunki podatkowe konkretnej wpłaty. |
+| 7 | [Ustawa o PIT, art. 26 ust. 1 pkt 9 lit. b oraz ust. 7, Dz.U. 2026 poz. 592](https://eli.gov.pl/eli/DU/2026/592/ogl); [MF, darowizny na cele kultu religijnego](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit). | W ćwiczeniu sprawdź różnicę między rzeczywistą darowizną a nazwą przelewu. Dla wpłaty pieniężnej ustawowa dokumentacja ma wykazać wpłatę na rachunek obdarowanego; nie wystarczy argument o wysokości kwoty. |
+| 8 | [Ministerstwo Finansów: PIT/O, s. 5, broszura dla rozliczeń za 2025 r.](https://www.podatki.gov.pl/media/z5abnlba/pit-o-broszura-za-2025-r.pdf#page=5) i [publiczny opis odliczenia na cele kultu religijnego](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit). | 6% dotyczy wskazanych kategorii i ustawowego wspólnego limitu; nie przenoś tej liczby na każdy tytuł ani każdą organizację. |
+| 9 | [Ustawa o PIT, art. 45c, Dz.U. 2026 poz. 592](https://eli.gov.pl/api/acts/DU/2026/592/text.pdf#page=190); [MF, jak przekazać 1,5% na rzecz OPP](https://podatki.gov.pl/poradniki-i-informatory/jak-przekazac-1-5-podatku-na-rzecz-opp-pit). | Środki przekazuje organ na podstawie wniosku i przepisów; nie dokumentuje się tego jak prywatnej darowizny. OPP musi być uprawniona, a sam status fundacji tego nie dowodzi. |
+| 10 | [Konkordat, art. 4, Dz.U. 1998 nr 51 poz. 318](https://eli.gov.pl/api/acts/DU/1998/318/text.pdf#page=3); [ustawa o stosunku Państwa do Kościoła Katolickiego, art. 7](https://eli.gov.pl/api/acts/DU/2023/1966/text/T/D20231966L.pdf#page=3) oraz [ustawa o fundacjach, art. 7 ust. 2](https://eli.gov.pl/api/acts/DU/2023/166/text.html). | Przykład dotyczy rozróżnienia dwóch podstaw osobowości. Dla innych kościołów i związków sprawdź właściwe odrębne przepisy; sam cel religijny nie zastępuje podstawy prawnej. |
+| 11 | [Kodeks cywilny, art. 65 § 2](https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf#page=10); [Komisja Europejska: realizacja projektu na podstawie umowy grantowej](https://commission.europa.eu/funding-and-tenders/managing-your-project/managing-your-project-under-grant-agreement_en). | Art. 65 służy wykładni w zakresie właściwym dla umowy cywilnej podlegającej prawu polskiemu. W przypadku finansowania UE lub prawa obcego ustal właściwy reżim; nazwa przelewu nie zastępuje tej kontroli. |
+| 12 | [Komisja Europejska: AGA, art. 6 i odesłanie do art. 21](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_v2.0_en.pdf#page=40); [informacja o raportowaniu na podstawie umowy](https://commission.europa.eu/funding-and-tenders/managing-your-project/managing-your-project-under-grant-agreement_en). | Źródła pokazują przykład programu UE, nie jedną regułę dla wszystkich grantów. Dla egzekwowania warunków odczytaj wiążącą wersję umowy dla danego grantu, łącznie z załącznikami i właściwym modelem płatności. |
+| 13 | [Ustawa o VAT, art. 5, 8, 15 i 29a ust. 1, tekst ujednolicony](https://eli.gov.pl/api/acts/DU/2026/1263/text/U/D20261263Lj.pdf#page=71). | Bezpośredni wpływ określonej dopłaty na cenę jest kryterium przewidzianym w art. 29a ust. 1. Nie zastępuje oceny, czy w ogóle występuje odpowiednia czynność i czy podmiot działa jako podatnik w tym przypadku. |
+| 14 | [Ustawa o rachunkowości, art. 30, Dz.U. 2026 poz. 522](https://eli.gov.pl/api/acts/DU/2026/522/text/T/D20260522L.pdf#page=28); [ustawa o CIT, art. 9b i 15a, Dz.U. 2026 poz. 554](https://eli.gov.pl/eli/DU/2026/554/ogl). | Dla operacji zagranicznej odrębnie sprawdź przepis i ewentualny wyjątek w księgach, przyjętą dopuszczalną metodę podatkową oraz umowny sposób raportowania. Pytanie nie wskazuje kursu dla konkretnego dnia. |
+| 15 | [Ustawa AML, art. 2 ust. 1 i art. 34, Dz.U. 2025 poz. 644](https://eli.gov.pl/eli/DU/2025/644/ogl); [Komisja Europejska: obszar wsparcia zgodności z sankcjami](https://finance.ec.europa.eu/news/sanctions-implementation-2025-06-11_en). | Zapisuj tylko informacje potrzebne do ustalonego celu. Ogólna kontrola partnera i ustawowe środki instytucji obowiązanej to nie to samo; dokument KE jest pomocą objaśniającą i nie zastępuje właściwego aktu sankcyjnego. |
+| 16 | [Ustawa o fundacjach, art. 3, 5 i 7, Dz.U. 2023 poz. 166](https://eli.gov.pl/api/acts/DU/2023/166/text.html); [zmiana z 2026 r., Dz.U. poz. 316](https://eli.gov.pl/eli/DU/2026/316/ogl). | Pytanie dotyczy fundacji działającej na podstawie ogólnej ustawy i odrębnego skutku wpisu do KRS. Nie utożsamiaj wpisu ze statusem OPP ani z rozstrzygnięciem o prowadzeniu działalności gospodarczej. |
+| 17 | [Działalność pożytku publicznego i wolontariat, art. 20 i 22 ust. 2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=17). | Wpis fundacji jako podmiotu nie jest wpisem informacji o spełnieniu wymagań OPP. |
+| 18 | [Art. 23 ust. 1–2c](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=18), [instrukcja NIW z marca 2026 r.](https://niw.gov.pl/wp-content/uploads/2026/03/instrukcja-zamieszczania-sprawozdan-w-bazie-sprawozdan-organizacji-pozytku-publicznego_03_2026.pdf#page=4), [Dz.U. 2026 poz. 1040, art. 1 pkt 10](https://eli.gov.pl/eli/DU/2026/1040/ogl). | Ustawowy obowiązek i prawo do otrzymania środków z 1,5% to odrębne kwestie. Zmiana progu z ust. 6c dotyczy formy sprawozdania merytorycznego, a nie zniesienia obowiązku. |
+| 19 | [Ustawa o fundacjach, art. 3, 5 i 7](https://eli.gov.pl/api/acts/DU/2023/166/text.html); [Kodeks cywilny, art. 33 i 44, Dz.U. 2026 poz. 795](https://eli.gov.pl/eli/DU/2026/795/ogl). | Mienie należące do fundacji nie staje się majątkiem fundatora ani członków zarządu. Sama umowa użyczenia rzeczy fundacji nie przenosi jej własności. |
+| 20 | [Ustawa o działalności pożytku publicznego i o wolontariacie, art. 20 i 22](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=17); [ustawa o KRS, art. 49–50](https://eli.gov.pl/api/acts/DU/2026/1505/text/T/D20261505L.pdf#page=34). | Dla fundacji podlegającej wpisowi do KRS status OPP wynika z wpisu informacji o spełnieniu wymagań ustawowych. Wpis do rejestru przedsiębiorców nie zastępuje tej informacji. |
+| 21 | [Ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne, art. 1–2 i 4](https://eli.gov.pl/eli/DU/2025/499/ogl), [nowelizacja Dz.U. 2026 poz. 177](https://eli.gov.pl/eli/DU/2026/177/ogl); [rozporządzenie finansowe UE 2024/2509, art. 61](https://eur-lex.europa.eu/eli/reg/2024/2509/oj?locale=pl). | Najpierw ustal funkcję i właściwy reżim; potem źródło środków, rolę w decyzji i warunki programu. Nie zastępuj tej analizy uniwersalnym zakazem ani domniemaniem pełnej swobody. |
+| 22 | [Rozporządzenie finansowe UE 2024/2509, art. 61 ust. 3](https://eur-lex.europa.eu/eli/reg/2024/2509/oj?locale=pl). | W zakresie tego przepisu ryzyko dla bezstronności może wynikać m.in. z interesu rodzinnego lub gospodarczego. Nie trzeba dowodu przestępstwa ani ostatecznej szkody. Poza zakresem przepisu szukaj właściwej podstawy. |
+| 23 | [Rozporządzenie finansowe UE 2024/2509, art. 61 ust. 1–2](https://eur-lex.europa.eu/eli/reg/2024/2509/oj?locale=pl). | Ujawnienie pozwala uruchomić procedurę, ale samo nie usuwa konfliktu. Przepis w swoim zakresie przewiduje m.in. zgłoszenie ryzyka oraz zaprzestanie czynności w sprawie po stwierdzeniu konfliktu. Nie przedstawiaj wyłączenia jako nakazu o identycznym zakresie w każdej fundacji. |
+| 24 | [Ustawa o wykonywaniu mandatu posła i senatora, art. 23 ust. 3 i 10, Dz.U. 2026 poz. 1282](https://eli.gov.pl/eli/DU/2026/1282/ogl); [Sejm: biura poselskie](https://www.sejm.gov.pl/sejm10.nsf/komunikat.xsp?documentId=27DD7CDD95F76F51C1258A62004E1706&symbol=FAQ_KOMUNIKAT). | Ryczałt na funkcjonowanie biura posła lub senatora jest przykładem środków o określonym celu i regułach rozliczenia. Nie przenoś tych przepisów na rolę społeczną, stanowisko w fundacji czy osobę bez takiego mandatu ustawowego. |
+| 25 | [Rozporządzenie w sprawie pracowniczych podróży służbowych, § 2 i § 7 ust. 1, Dz.U. 2023 poz. 2190](https://eli.gov.pl/api/acts/DU/2023/2190/text.pdf#page=4). | Dieta w podróży krajowej służy pokryciu zwiększonych kosztów wyżywienia. Nie utożsamiaj jej z godzinowym wynagrodzeniem ani nie stosuj stawek podróży służbowej do każdej wypłaty nazwanej dietą. |
+| 26 | [Rozporządzenie UE 2021/1060, art. 53 ust. 1 lit. a–d, tekst skonsolidowany](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02021R1060-20251025#page=67). | Przykład zwrotu faktycznie poniesionego i kwalifikowalnego kosztu odróżnij od stawek jednostkowych, ryczałtu lub rozliczenia według stawki procentowej. Decyduje forma przewidziana dla danej operacji; rzeczywisty wydatek nie jest sam przez się kwalifikowalny. |
+| 27 | [Ustawa o PIT, art. 21 ust. 1 pkt 3b lit. b, Dz.U. 2026 poz. 592](https://eli.gov.pl/api/acts/DU/2026/592/text.pdf#page=33). | Jedno z ustawowych zwolnień dla oznaczonych odszkodowań wyłącza utracone korzyści. Nie wynika z tego, że każda rekompensata jest opodatkowana; z tytułu i warunków konkretnej wypłaty ustal właściwą normę. |
+| 28 | [Rozporządzenie UE 2021/1060, art. 53 ust. 1 lit. a](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02021R1060-20251025#page=67); [Kodeks cywilny, art. 361 § 2](https://eli.gov.pl/eli/DU/2026/795/ogl). | Rachunek za koszt i wykazanie utraconego dochodu odpowiadają na różne pytania. Kodeksowe rozróżnienie straty i utraconych korzyści służy porównaniu, nie stanowi samo w sobie podstawy wypłaty w projekcie. |
+| 29 | [Ustawa o działalności pożytku publicznego i o wolontariacie, art. 2 pkt 3 i art. 42](https://eli.gov.pl/eli/DU/2025/1338/ogl). | Nie każda praca za darmo odpowiada modelowi ustawowemu; należy sprawdzić uprawnionego korzystającego i zakres, zwłaszcza w organizacji prowadzącej też działalność gospodarczą. |
+| 30 | [Art. 45 ust. 1 pkt 3 oraz ust. 2 i 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=34). | Rozróżnij obowiązek, możliwość oraz pisemne zwolnienie z opisanego obowiązku. Nie pytaj o konkretną stawkę bez odrębnego sprawdzenia. |
+| 31 | [Tekst jednolity ustawy o działalności pożytku publicznego i o wolontariacie, art. 44 ust. 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | „Dłuższy niż 30 dni”, a nie „od 30 dni włącznie”. Pytanie dotyczy wyłącznie warunku czasu, nie wszystkich możliwych wymagań dokumentacyjnych. |
+| 32–33 | [Art. 43 i 45 ust. 1 pkt 1–2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | Odrębnie weryfikuj kwalifikacje dla danego świadczenia i obowiązki bezpieczeństwa. Porozumienie nie zastępuje ani kompetencji, ani wdrożenia środków ochrony. |
+| 34 | [Ustawa o fundacjach, art. 4–5, tekst ujednolicony uwzględniający Dz.U. 2026 poz. 316](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf#page=1). | Statut określa cele i ustrój; karta projektu nie jest aktem zmieniającym statut. |
+| 35–36 | [Ustawa o działalności pożytku publicznego, art. 3–4 i 7](https://eli.gov.pl/eli/DU/2025/1338/ogl). | Dwa testy są odrębne: czy działanie należy do ustawowej sfery i czy organizacja pobiera za nie wynagrodzenie. Brak wynagrodzenia nie oznacza braku kosztów, ale też sam nie dowodzi pożytku publicznego. |
+| 37 | [RODO, art. 5 ust. 1 lit. b–c, art. 6 i 9](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A32016R0679) oraz [ustawa o fundacjach, art. 5](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf#page=1). | Cel wsparcia i podstawa prawna danych to odrębne sprawy. Ogranicz pola i dostęp; dla danych szczególnych kategorii sprawdź także właściwy wyjątek z art. 9 ust. 2. Kontrolowalność decyzji nie oznacza ujawniania danych innym osobom. |
+| 38–40 | [Działalność pożytku publicznego, art. 8–10](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=7). | Sama opłata nie przesądza o działalności gospodarczej, ale art. 9 ust. 1 wskazuje warunki zmiany kwalifikacji. Wyodrębnienie rachunkowe nie uchyla zakazu z art. 9 ust. 3 dotyczącego tego samego przedmiotu działalności. |
+| 41 | [Prawo przedsiębiorców, art. 3–4, Dz.U. 2026 poz. 1484](https://eli.gov.pl/api/acts/DU/2026/1484/text.pdf#page=2). | Art. 3 definiuje działalność, a art. 4 ust. 1 dotyczy statusu przedsiębiorcy. Ocena dokonanej czynności wymaga także sprawdzenia przepisu szczególnego, gdy ma zastosowanie. |
+| 42 | [Ustawa o fundacjach, art. 5, 7 i 11](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf); [ustawa o KRS, art. 49–50, Dz.U. 2026 poz. 1505](https://eli.gov.pl/api/acts/DU/2026/1505/text/T/D20261505L.pdf#page=34). | Wpis fundacji i wpis do rejestru przedsiębiorców mają inne funkcje. Art. 5 ust. 5 dotyczy środków majątkowych przeznaczonych na działalność gospodarczą fundacji, a nie wysokości przychodu lub opłaty rejestrowej. |
+| 43 | [Ustawa o fundacjach, art. 3 ust. 3, art. 7 ust. 2 i art. 10](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf); [Kodeks cywilny, art. 33 i 38, Dz.U. 2026 poz. 795](https://eli.gov.pl/api/acts/DU/2026/795/text.pdf#page=6). | Rozróżnij własność, kompetencję do reprezentacji i ewentualne świadczenie należne z innego tytułu. Nie chodzi o fundację rodzinną ani o podział majątku po likwidacji. |
+| 44 | [Ustawa o CIT, art. 17 i 27](https://eli.gov.pl/eli/DU/2026/554/ogl), [ustawa o VAT, art. 5 i 15](https://eli.gov.pl/eli/DU/2026/1263/ogl), [MF: Fundacja](https://podatki.gov.pl/poradniki-i-informatory/fundacja). | Oddziel zwolnienie dochodu od kwalifikacji konkretnej czynności w VAT i obowiązku składania deklaracji. Nie wyprowadzaj z celu statutowego zwolnienia obejmującego wszystkie podatki. |
+| 45 | [Ustawa o rachunkowości, art. 10](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=18), [ustawa o działalności pożytku publicznego, art. 10a](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=8) oraz [rozporządzenie dotyczące UEPiK](https://eli.gov.pl/eli/DU/2025/1880/ogl). | Pytanie dotyczy podmiotu prowadzącego księgi. Uproszczona ewidencja ma odrębną podstawę i warunki; z odpowiedzi nie wynika obowiązek prowadzenia pełnych ksiąg przez każdą organizację. |
+| 46 | [Ustawa o działalności pożytku publicznego, art. 16 ust. 1 i 5](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=14). | Nie rozszerzaj tego ustępu na każdy rodzaj środków celowych. W innych programach sprawdź przesłankę umowną i przepisy właściwe dla finansowania. |
+| 47 | [Ustawa o CIT, art. 17 ust. 1 pkt 4, ust. 1a–1c](https://eli.gov.pl/api/acts/DU/2026/554/text.pdf#page=90) (ust. 1b [s. 98](https://eli.gov.pl/api/acts/DU/2026/554/text.pdf#page=98)), [wyjaśnienie MF](https://podatki.gov.pl/poradniki-i-informatory/fundacja). | Podstawa dla OPP z pkt 6c to inny test niż pkt 4. Sam wpis celu w statucie nie dowodzi spełnienia warunków żadnego z tych zwolnień. |
+| 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
+| 49 | [Ministerstwo Finansów: etapy KSeF 2.0](https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/) i [zakres obowiązkowego KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). | Zachowaj datę sceny w pytaniu. Etap uruchomienia nie dowodzi obowiązku dla każdej czynności i każdego podmiotu. |
+| 50 | [Ustawa o rachunkowości, art. 45](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=40); jako przykład grantowy [art. 18 ustawy o działalności pożytku publicznego](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=14), z uwzględnieniem [Dz.U. 2026 poz. 1040, zmiany art. 18 ust. 4 pkt 3](https://eli.gov.pl/api/acts/DU/2026/1040/text.pdf#page=3). | Rozróżnij jednostkę i projekt, dzień bilansowy i okres projektu, standard rachunkowy i dokumentację wykonania. Nie zakładaj, że jeden dokument zastępuje drugi. |
+
+W wersji roboczej pozycje poprawnych odpowiedzi rozkładają się nierównomiernie (A: 2, B: 33, C: 14, D: 1). To sygnał do zrównoważenia wersji przed wydaniem uczestnikom, nie podstawa do podmienienia prawidłowych odpowiedzi. Przy mieszaniu opcji przetestuj klucz na ostatecznej wersji; sam rozkład liter nie zastępuje walidacji pytań.
+
+Wersja robocza zawiera udokumentowaną kontrolę źródeł dla wszystkich 50 pytań według stanu sprawdzanego do 4 grudnia 2026 r. To nie jest niezależna recenzja prawna ani potwierdzenie, że źródła pozostaną aktualne w dniu kolejnej edycji. Nie zmieniono pytań, liter klucza ani progów. Zob. [27.3 §7.6](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej) w sprawie przekazania wyniku T i warunków jakościowych.
 
 ---
 
@@ -1353,7 +1415,7 @@ Poniższy wykaz wskazuje podstawowe źródła. Przed egzaminem i każdą rzeczyw
     [ELI – nowelizacja z 9 stycznia 2026 r., Dz.U. 2026 poz. 177](https://eli.gov.pl/eli/DU/2026/177/ogl)
 
 14. **Ustawa z 9 maja 1996 r. o wykonywaniu mandatu posła i senatora** – należy korzystać z aktualnego tekstu i późniejszych zmian, nie z nieaktualnego obwieszczenia jako samodzielnego źródła stanu prawnego.  
-    [ELI – akt i historia legislacyjna](https://eli.gov.pl/eli/DU/1996/350/ogl)
+    [ELI – tekst jednolity, Dz.U. 2026 poz. 1282](https://eli.gov.pl/eli/DU/2026/1282/ogl) · [akt i historia legislacyjna](https://eli.gov.pl/eli/DU/1996/350/ogl)
 
 15. **Ustawa z 12 marca 2004 r. o pomocy społecznej.**  
     [ELI – tekst jednolity, Dz.U. 2026 poz. 639](https://eli.gov.pl/eli/DU/2026/639/ogl)

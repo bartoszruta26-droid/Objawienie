@@ -1,0 +1,7 @@
+id,sprawa,obserwacja,stan,dalsza_kontrola
+A1,sprawozdanie fundacji,roboczy formularz bez podpisu,roboczy,ustal właściwy organ i wersję do podpisu
+A2,sprawozdanie fundacji,plik podpisany i potwierdzenie przekazania,przekazano,ustal czy udostępniono zgodnie z art 12 ust 3
+B1,para sprawozdań OPP,widać tylko sprawozdanie merytoryczne,brak potwierdzenia pary,sprawdź drugi dokument i rok w bazie
+B2,para sprawozdań OPP,widoczne dwa pliki ale różne lata,brak potwierdzenia pary,połącz dokumenty według okresu i właściwej organizacji
+C1,zmiana statutu,uchwała i potwierdzenie wysłania wniosku,złożono wniosek,nie oznaczaj wpisu bez odczytu stanu KRS
+C2,rozliczenie dotacji,umowa i potwierdzenie złożenia rozliczenia,złożono rozliczenie,nie utożsamiaj z rocznym sprawozdaniem lub zmianą statutu

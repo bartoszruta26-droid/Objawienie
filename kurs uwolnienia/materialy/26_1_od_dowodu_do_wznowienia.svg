@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="tit desc">
+  <title id="tit">Odbiór wyniku i uruchomienie to oddzielne decyzje</title>
+  <desc id="desc">Sprawdź zakres i wersję, odbierz wynik, dopiero potem sprawdź odrębną zgodę na uruchomienie. Niezgodność oznacza wstrzymanie i nową próbę, a nie wymazanie poprzedniej decyzji.</desc>
+  <rect width="1000" height="420" fill="#ffffff"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 3.5 L0 7 z" fill="#26384a"/></marker></defs>
+  <g font-family="DejaVu Sans,sans-serif" fill="#192b3a">
+    <text x="30" y="46" font-size="29" font-weight="700">Dowód odbioru to nie pozwolenie na start</text>
+    <text x="30" y="81" font-size="18">Ćwiczenie na fikcyjnych danych i w oznaczonym środowisku testowym</text>
+    <g fill="#f1f5f8" stroke="#526677" stroke-width="2">
+      <rect x="30" y="119" width="280" height="126" rx="8"/>
+      <rect x="360" y="119" width="280" height="126" rx="8"/>
+      <rect x="690" y="119" width="280" height="126" rx="8"/>
+    </g>
+    <g font-size="20" font-weight="700">
+      <text x="49" y="150">1. Próba</text>
+      <text x="380" y="150">2. Odbiór dowodu</text>
+      <text x="710" y="150">3. Osobna decyzja</text>
+    </g>
+    <g font-size="16">
+      <text x="49" y="182">Zakres, kryterium i wersja</text><text x="49" y="207">Warunki oraz wynik rzeczywisty</text>
+      <text x="380" y="182">Zgodność wyniku z kryterium</text><text x="380" y="207">Kto sprawdził i kiedy?</text>
+      <text x="710" y="182">Kto może dopuścić start?</text><text x="710" y="207">Jaki zakres i od kiedy?</text>
+    </g>
+    <g stroke="#26384a" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M312 181 H356"/><path d="M642 181 H686"/>
+    </g>
+    <rect x="30" y="285" width="940" height="97" rx="8" fill="#fff3de" stroke="#78633e" stroke-width="2"/>
+    <text x="50" y="321" font-size="21" font-weight="700">Niezgodność: wstrzymaj właściwy zakres i potwierdź blokadę.</text>
+    <text x="50" y="353" font-size="17">Zachowaj ślad poprzedniej decyzji. Po poprawce sprawdź nową wersję i uzyskaj nową decyzję.</text>
+  </g>
+</svg>

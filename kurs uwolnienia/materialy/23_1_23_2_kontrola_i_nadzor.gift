@@ -1,0 +1,49 @@
+// MODUŁ 23 | Kontrola wewnętrzna i nadzór zewnętrzny | dane fikcyjne, UTF-8
+
+::UW23_01 Ta sama pozycja::Dwa projekty wykazują tę samą usługę po 600 zł. Pozycja kosztuje 600 zł łącznie. Pierwszy krok? {
+=Wstrzymać drugie zatwierdzenie i uzgodnić oba ślady na tej samej pozycji.#Niezgodność dotyczy tej samej pozycji i kwoty. Zachowaj ścieżkę dowodową.
+~Zaliczyć obydwa wpisy, bo projekty mają inne nazwy.
+~Usunąć starszą operację bez zachowania śladu.
+}
+
+::UW23_02 Wspólny numer::Dwie pozycje tego samego dokumentu pokrywają różne usługi, a każda ma własny dowód wykonania. Co oznacza wspólny numer? {
+~Zawsze nakazuje odrzucić obie pozycje.
+=Wskazuje na potrzebę uzgodnienia pozycji, a nie dowodzi podwójnego finansowania.#Porównuje się faktycznie przypisane pozycje i ich dowody.
+~Pozwala pominąć warunki obu umów.
+}
+
+::UW23_03 Brak dowodu::Jest dowód płatności, ale brak dowodu wykonania w zestawie kontrolnym. Co wpisujesz? {
+~Usługa na pewno nie została wykonana.
+~Zrealizowano i zaakceptowano całe zadanie.
+=Brakuje dowodu wykonania w zestawie, stan należy wyjaśnić.#Nieobecność dowodu w zestawie nie jest ustaleniem o rzeczywistym wykonaniu.
+}
+
+::UW23_04 Dwa źródła::Suma udziałów programu i środków własnych równa się wartości pozycji. Co to przesądza? {
+=Tylko zgodność arytmetyczną, nie dopuszczalność podziału w danym programie.#Warunki rozliczenia i źródła wkładu sprawdza się osobno.
+~Że każda umowa dopuszcza ten podział.
+~Że nie trzeba sprawdzać podstawy i płatności.
+}
+
+::UW23_05 Niezweryfikowany nadawca::Niepotwierdzony nadawca prosi o pełną bazę uczestników. Co robi zespół? {
+~Wysyła bazę, żeby nie urazić nadawcy.
+=Potwierdza niezależnie tożsamość i podstawę bez pochopnego ujawnienia danych.#Zakres i odbiorca wymagają weryfikacji. Nie jest to zalecenie ignorowania prawdziwej kontroli.
+~Uzyskuje zgodę od dowolnego członka zespołu zamiast zweryfikować adresata.
+}
+
+::UW23_06 Potwierdzenie odbioru::Portal potwierdził przyjęcie przesłanego pliku. Co można odnotować? {
+~Ostateczną akceptację kosztu.
+~Zamknięcie kontroli bez zaleceń.
+=Doręczenie dokumentu w zakresie potwierdzonym przez portal.#Doręczenie i końcowy wynik to dwa odrębne etapy.
+}
+
+::UW23_07 Wpływ regulaminu::Czy wyciąg PROO 2027, priorytet 1a, zastępuje postanowienia wszystkich umów grantowych? {
+=Nie, to przykład dla oznaczonego programu, edycji i priorytetu.#Przy konkretnym grancie trzeba zweryfikować właściwe dokumenty.
+~Tak, ponieważ pochodzi z polskiej instytucji.
+~Tak, jeżeli temat dotyczy rozliczeń NGO.
+}
+
+::UW23_08 Ślad poprawki::W toku próby ujawniono błędne podwójne przypisanie. Jak udokumentować jego usunięcie? {
+~Usunąć pierwotny zapis, aby nie było nieporozumień.
+=Zachować pierwotny i skorygowany zapis oraz ponowić uzgodnienie pozycji i kwoty.#Sprawdzalna korekta wymaga odtwarzalnego śladu i ponownej weryfikacji.
+~Uaktualnić tylko prezentację szkoleniową.
+}

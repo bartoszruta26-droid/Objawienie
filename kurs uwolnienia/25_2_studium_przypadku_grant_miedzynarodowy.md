@@ -1197,6 +1197,65 @@ Jeżeli grantodawca stosuje uproszczone rozliczenie ryczałtowe lub kwotę rycza
 
 **Działanie:** złożyć wniosek o przesunięcie środków, jeżeli wymagany, albo wykazać saldo do zwrotu zgodnie z umową.
 
+### 15.4. Warsztat: ta sama faktura, dwa różne pytania kontrolne
+
+**Uzupełnienie dydaktyczne, źródła sprawdzone 4 grudnia 2026 r.** Modele poniżej są rozłączne i całkowicie fikcyjne. Służą porównaniu śladu dowodowego, nie ustaleniu prawa do pieniędzy w konkretnej umowie. Najpierw odczytaj rodzaj finansowania w podpisanej wersji umowy, a potem odpowiadający mu opis prac, budżet i warunki rozliczenia. Nazwa „grant z zagranicy”, waluta przelewu i słowo „ryczałt” w korespondencji nie rozstrzygają żadnego z tych pytań.
+
+**Wariant K: rzeczywiste wydatki.** Fikcyjna fundacja rozlicza pracę wykonaną w swoim projekcie według umowy odwołującej się do kosztów rzeczywiście poniesionych. Wykonawca wystawił fakturę na 1 800 EUR, a fundacja zapisała i opłaciła operację. Nie oznacza to automatycznie, że 1 800 EUR można zadeklarować. W segregatorze szkoleniowym mają się spotkać: podpisana umowa grantowa i reguły kwalifikowalności danej kategorii, zamówienie lub umowa z wykonawcą, rezultat i dowód odbioru, zapis w księgach, dokument źródłowy, ewentualny dowód zapłaty oraz wyjaśnienie sposobu przeliczenia lub przypisania. W modelu unijnej AGA dla kosztów rzeczywistych dokumentacja ma pozwolić przejść od zadeklarowanej kwoty do ksiąg i dowodów, a nie tylko od faktury do przelewu. [AGA, art. 6 i 20](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf).
+
+**Wariant P: kwota ryczałtowa przypisana do pakietu.** W alternatywnym modelu ta sama fikcyjna usługa wchodzi w zakres pakietu prac. Fundacja nadal ma własną operację do ujęcia i udokumentowania odpowiednio do polskich reguł. Ale dla rozliczenia tej kwoty ryczałtowej sama faktura i kwota przelewu nie dowodzą wykonania warunków z załącznika opisującego działanie. Pokaż, jakie zadania z umowy wykonano, przez kogo, w której wersji, jaki materiał powstał i jak przebiegł odbiór. Nie twórz dodatkowej listy faktur dla grantodawcy tylko po to, aby naśladowała raport kosztowy. Równocześnie nie usuwaj dowodów wymaganych przez prawo krajowe, inne umowy lub procedury fundacji. Przewodnik KE opisuje odrębnie obowiązki umowne i krajowe; polski [tekst ustawy o rachunkowości](https://eli.gov.pl/eli/DU/2026/522/ogl) jest źródłem do weryfikacji obowiązków jednostki, nie zamiennikiem umowy grantowej.
+
+| Rzecz do sprawdzenia | Wariant K: rzeczywiste koszty | Wariant P: kwota ryczałtowa za pakiet | Błąd w warsztacie |
+|---|---|---|---|
+| Początek weryfikacji | Właściwa kategoria i reguła kwalifikowalności | Pakiet, zadania i zakres w aktualnym opisie działania | Wybór metody na podstawie waluty faktury |
+| Dowód prac | Potwierdza związek wydatku z zadaniem | Wykazuje, co i przez kogo wykonano w pakiecie | Ten sam ogólnik „projekt zrealizowano” dla wszystkiego |
+| Dowód finansowy | Uzgadnia kwotę deklarowaną z zapisem i dokumentami | Może być potrzebny we własnej dokumentacji, nie zastępuje dowodu wykonania | Brak rozróżnienia między obowiązkiem rachunkowym a raportem dla grantodawcy |
+| Rozbieżność | Wyjaśnij różnicę między fakturą, księgą i deklaracją | Wyjaśnij różnicę między wykonaną pracą a wersją załącznika | Samowolne przenoszenie kwot lub podmienianie zakresu po fakcie |
+| Zakończenie | Zatwierdzenie deklaracji kosztowej według umowy | Ocena pakietu według modelu umowy i oficjalnej decyzji | „Zrobione” w wewnętrznym arkuszu przedstawione jako przyjęcie przez instytucję |
+
+**Kontrola logiczna:** uzgodnienie faktury bez dowodu realizacji nie naprawia brakującej pracy. Weryfikacja wykonania bez rejestru finansowego nie naprawia braku dokumentu tam, gdzie jest wymagany. Jeżeli umowa ma kilka form finansowania, opisz osobno właściwą ścieżkę dla każdej pozycji. Nie zakładaj, że dotacja niepowiązana z kosztami, koszt jednostkowy, stawka ryczałtowa i kwota ryczałtowa są synonimami. Tło normatywne dla modeli finansowania w budżecie ogólnym UE wyjaśnia [rozporządzenie (UE, Euratom) 2024/2509, zwłaszcza art. 125 i 184](https://eur-lex.europa.eu/eli/reg/2024/2509/oj/pol). Teksty UE nie przesądzają skutków polskiego CIT, VAT ani obowiązków przysługujących danemu grantowi od prywatnego darczyńcy.
+
+
+### 15.5. Warsztat: pakiet jest złożony, ale czy został przyjęty?
+
+W przykładzie Horizon Europe przewodnik Komisji **How to manage your lump sum grants**, wyd. 1.5 z 1 czerwca 2026 r., opisuje osobno deklarowanie pakietów, wypłaty i dokumentację (rozdz. 6, 7 i 9). Źródło stosuj w granicach właściwego modelu i podpisanej umowy. Dla pakietu wspólnego nie wystarcza, że **nasza** część jest ukończona: trzeba udokumentować również wykonanie odpowiednich prac partnerów, zanim koordynator zgłosi pakiet jako zakończony. Publikacja pliku w repozytorium lub uzyskanie numeru zgłoszenia nadal nie jest decyzją grantodawcy.
+
+| Stan | Wystarczający opis w ćwiczeniu | Co trzeba jeszcze ustalić |
+|---|---|---|
+| Dowód roboczy | Zespół zapisał protokół albo wersję produktu i opisał, którego zadania dotyczy | Czy ślad odpowiada aktualnej wersji załącznika i obejmuje całą pracę |
+| Weryfikacja wewnętrzna | Odpowiedzialne osoby porównały dowody zakresem, stylem i datą | Czy partner potwierdził swoją część oraz czy raport zawiera odchylenia |
+| Złożono do oceny | Istnieje potwierdzony zapis wysłania odpowiedniej wersji i właściwego okresu | Jakiej decyzji jeszcze nie wydano i kto odpowie na uwagi |
+| Przyjęto lub odrzucono | Właściwy system lub instytucja pozostawiły decyzję co do tego pakietu | Czy decyzja dotyczy materiału, pakietu, kwoty czy tylko uzupełnienia |
+| Rozliczono | Potwierdzono operację i jej podstawę, o ile nastąpiła | Czy saldo, księgi i dalsze obowiązki są nadal otwarte |
+
+~~~mermaid
+flowchart TD
+    A["Ustal umowę i aktualny opis działania"] --> B["Przypisz zadania, wykonawców i dowody"]
+    B --> C{"Czy na dziś da się wykazać pracę wszystkich?"}
+    C -->|Nie| D["Oznacz brak lub odchylenie i ustal właściwą ścieżkę"]
+    C -->|Tak| E["Koordynator składa właściwą wersję raportu"]
+    E --> F{"Czy istnieje decyzja dotycząca tego pakietu?"}
+    F -->|Nie| G["Złożono: nie deklaruj akceptacji ani płatności"]
+    F -->|Tak| H["Zapisz zakres decyzji i sprawdź odrębnie wypłatę"]
+~~~
+
+**Opis schematu:** jeśli wykonanie nie zostało wykazane, nie ma przejścia od zapisu dokumentu wprost do „przyjęto”. Jeśli został złożony raport, oczekuje on na rozpatrzenie. Częściowy albo późniejszy efekt trzeba przedstawić we właściwej procedurze, bez uzupełniania fikcyjnego stanu.
+
+W modelu opisanym w przewodniku KE nie zakładaj częściowej płatności pakietu w rozliczeniu okresowym. Niepełny pakiet może zostać ukończony i przedstawiony później, a ewentualne częściowe przyjęcie przy rozliczeniu końcowym zależy od warunków, przyczyn i oceny przewidzianej w tym modelu. Równie ważne jest rozróżnienie między niewykonaniem zaplanowanej pracy a wynikiem badawczym, który po prawidłowym przeprowadzeniu pracy nie potwierdził oczekiwań. Nie przenoś tej zasady automatycznie na umowy wymagające określonego rezultatu lub innej przesłanki. [Przewodnik KE, rozdziały 6–7](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/how-to-manage-your-lump-sum-grants_en.pdf).
+
+**Scenariusz do pracy w parach.** Pakiet P-02 obejmuje polski warsztat i uzgodnioną walidację po stronie partnera. Na dzień przygotowania raportu warsztat przeprowadzono i odebrano wewnętrznie. Partner załączył szkic porównania, ale nie zakończył walidacji. Zapłacono fakturę za salę. Koordynator pyta, czy można wpisać, że cały pakiet został przyjęty, skoro wydano większość budżetu. Kursant pełni jedną z dwóch ról: osoba kompletująca dowody albo odbiorca odpowiedzialny za raport.
+
+**Odpowiedź wzorcowa:** oddziel fakt poniesienia kosztu od gotowości pakietu. Wskaż zweryfikowaną część wraz z wersją, datą i dowodem, a brak opisz jako pracę partnera w toku. Nie podawaj procentu budżetu jako dowodu procentu prawidłowego wykonania ani nie przedstawiaj wewnętrznego odbioru warsztatu jako decyzji grantodawcy. Ustal, czy właściwy krok to dokończenie pakietu w kolejnym okresie, przedstawienie odchylenia lub sprawdzenie trybu zmiany umowy. Przy rozliczeniu końcowym nie obiecuj konkretnej części płatności.
+
+![Porównanie ścieżki kosztu rzeczywistego i pakietu ryczałtowego; złożenie raportu nie jest przyjęciem ani zapłatą.](materialy/25_2_dwa_tory_dowodowe.svg)
+
+**Opis planszy:** po lewej uzgadnia się deklarację kosztu z dokumentami, księgami i wykonaną pracą; po prawej dowodzi się wykonania uzgodnionego pakietu i rejestruje decyzję. Obydwie ścieżki zaczynają się od umowy. Każdy etap złożenia i akceptacji ma odrębne potwierdzenie.
+
+**Karta ćwiczeń:** użyj [sześciu fikcyjnych rekordów CSV](materialy/25_2_dowod_i_stan.csv). Przy kwocie z faktury nie dopisuj akceptacji. W wariancie P celowo nie wpisano kwot rzeczywistych, ponieważ arkusz sprawdza dowód wykonania, a nie odtwarza ksiąg. Puste pole nie oznacza zera. Odszukaj zadanie, które powstrzymuje zadeklarowanie pakietu, oraz wybierz dowód do uzupełnienia. Odpowiedź: P-02 czeka na zakończenie walidacji partnera i zapis właściwej ścieżki raportowej. Kwotę zaakceptowaną przez grantodawcę można podać dopiero wtedy, gdy jest ona rzeczywiście potwierdzona.
+
+**Karta przekazania:** wpisz (1) wersję załącznika, (2) konkretne zadanie i wykonawcę, (3) rodzaj i wersję dowodu, (4) datę i źródło potwierdzenia, (5) stan weryfikacji, złożenia i decyzji, (6) własną odpowiedzialność i następną czynność. Jako ślady stosuj dane i pliki potrzebne do udowodnienia realizacji; nie zamieszczaj w raporcie warsztatowym prawdziwych nazwisk, kart zdrowia, danych uczestników ani pełnych dokumentów podwykonawcy. W środowisku roboczym używaj fikcyjnych identyfikatorów i wskazuj, gdzie w organizacji pozostaje wersja dostępna uprawnionym osobom.
+
+
 ---
 
 ## 16. Raport końcowy – struktura i wzór
@@ -1606,15 +1665,17 @@ Fundacja organizuje spotkanie społeczne, na którym osoba publiczna promuje swo
 
 ### Ćwiczenie 8. Raport końcowy wykazuje saldo
 
-Fundacja otrzymała 100 000 EUR i poniosła 94 800 EUR kosztów.
+W tym ćwiczeniu przyjmij umowę rozliczaną według rzeczywistych kosztów. Fundacja otrzymała 100 000 EUR i wstępnie wykazała 94 800 EUR kosztów. Różnica arytmetyczna nie przesądza zatwierdzonego salda.
 
 **Zadanie:** co zrobić z pozostałymi 5 200 EUR?
 
-**Odpowiedź modelowa:** zastosować umowę: zwrot, pomniejszenie płatności końcowej lub inną dopuszczoną procedurę. Nie wolno samodzielnie zmienić celu ani zatrzymać salda bez podstawy.
+**Odpowiedź modelowa:** najpierw uzgodnić kwotę zaakceptowaną i zasady umowy; następnie zastosować przewidzianą procedurę salda. Nie wolno samodzielnie zmienić celu ani zatrzymać kwoty bez podstawy. Do pakietu rozliczanego kwotą ryczałtową nie przenosi się tej arytmetyki jako jedynego warunku płatności.
 
 ---
 
 ## 22. Pytania kontrolne z odpowiedziami
+
+Warianty K i P: [osiem pytań GIFT z informacją zwrotną](materialy/25_2_dowod_i_stan.gift). Użyj ich po wykonaniu arkusza; nie zastępują odczytu podpisanej umowy.
 
 1. **Czy każdy grant zagraniczny korzysta ze zwolnienia z art. 17 ust. 1 pkt 23 CIT?**  
    Nie. Przepis dotyczy określonych źródeł bezzwrotnej pomocy i określonych podmiotów. Prywatna fundacja zagraniczna nie spełnia automatycznie tego warunku.
@@ -1737,6 +1798,12 @@ Osoba publiczna może wspierać inicjatywy społeczne w granicach prawa, ale urz
 
 ---
 
+### Materiał audiowizualny do warsztatu 15.4–15.5
+
+**[Lump Sum Funding in Horizon Europe: How does it work? How to write a proposal?](https://www.youtube.com/watch?v=XtmFlPBLV54)**, nagranie Komisji Europejskiej (DG RTD) z 11 lutego 2026 r., kanał **EU Science & Innovation** (YouTube). [Strona wydarzenia u wydawcy](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/other/events/20260211/event260211.htm) potwierdza materiał i zapowiada wprowadzenie do kwot ryczałtowych oraz rozmowę o doświadczeniach. 4 grudnia 2026 r. sprawdzono wskazanie nagrania na stronie KE i metadane tytułu oraz kanału w YouTube oEmbed. Tytuł i program są po angielsku; odtwarzania, ścieżki audio, napisów ani licencji nie potwierdzono. Nagranie podano jako odnośnik, nie kopię ani podstawę decyzji o przyznaniu wsparcia.
+
+**Równoważne zadanie bez odtwarzacza:** [przewodnik KE, wydanie 1.5, rozdziały 6, 7 i 9](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/how-to-manage-your-lump-sum-grants_en.pdf). Wypisz zweryfikowany zakres pakietu, stan zgłoszenia i obowiązki archiwizacji poza umową. Następnie uzasadnij, dlaczego potwierdzenie złożenia raportu i potwierdzenie wykonania pakietu nie są akceptacją płatności. Przewodnik i webinar objaśniają model, ale przed zastosowaniem zasad w rzeczywistej fundacji przeczytaj własną umowę oraz warunki programu.
+
 ## 25. Bibliografia i źródła
 
 ### 25.1. Akty prawne Rzeczypospolitej Polskiej
@@ -1757,9 +1824,11 @@ Osoba publiczna może wspierać inicjatywy społeczne w granicach prawa, ale urz
 
 11. Rozporządzenie Parlamentu Europejskiego i Rady (UE, Euratom) 2024/2509 z dnia 23 września 2024 r. w sprawie zasad finansowych mających zastosowanie do budżetu ogólnego Unii – [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2509).
 12. Rozporządzenie (WE) nr 593/2008 w sprawie prawa właściwego dla zobowiązań umownych (Rzym I) – [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2008/593/oj/eng).
-13. European Commission, EU Grants: AGA – Annotated Grant Agreement, Version 2.0, 1 April 2025 – [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf).
+13. European Commission, EU Grants: AGA – Annotated Grant Agreement, Version 3.0, 1 November 2026 (art. 20, s. 205–209 w aktualnym PDF) – [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf).
 14. European Commission, EU Funding & Tenders Portal Online Manual, Version 1.2, 1 November 2025 – [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/om_en.pdf).
 15. European Commission, EU Financial Sanctions – consolidated resources – [Komisja Europejska](https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/overview-sanctions-and-related-resources_en).
+
+**Źródło do warsztatu 15.4–15.5:** European Commission. EU Grants: How to manage your lump sum grants. Version 1.5, 1 June 2026. [PDF](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/how-to-manage-your-lump-sum-grants_en.pdf) [dostęp 4 grudnia 2026].
 
 ### 25.3. Źródła urzędowe i interpretacje
 

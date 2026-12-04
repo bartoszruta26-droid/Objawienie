@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title description">
+  <title id="title">Cztery odrębne stany w zastępstwie opiekuna</title>
+  <desc id="description">Zaplanowano, uzgodniono bezpiecznego wykonawcę, potwierdzono przejęcie, potwierdzono rzeczywiste wykonanie. Gdy nie ma bezpiecznego przejęcia, potrzebny jest plan ciągłości. Nagłe zagrożenie ma osobną ścieżkę.</desc>
+  <rect x="1" y="1" width="998" height="418" rx="22" fill="#f3f6fa" stroke="#a9bfce" stroke-width="2"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#14283f">
+    <text x="44" y="58" font-size="31" font-weight="700">Wpis w grafiku nie jest wykonaną usługą</text>
+    <text x="44" y="96" font-size="18">Zastępstwo opiekuńcze: od planu do potwierdzonego wykonania.</text>
+    <g fill="#fff" stroke="#284a6c" stroke-width="2">
+      <rect x="44" y="135" width="208" height="148" rx="15"/>
+      <rect x="278" y="135" width="208" height="148" rx="15"/>
+      <rect x="512" y="135" width="208" height="148" rx="15"/>
+      <rect x="746" y="135" width="208" height="148" rx="15"/>
+    </g>
+    <g font-size="20" font-weight="700">
+      <text x="59" y="176">1. Zaplanowano</text>
+      <text x="293" y="176">2. Uzgodniono</text>
+      <text x="527" y="176">3. Przejęto</text>
+      <text x="761" y="176">4. Wykonano</text>
+    </g>
+    <g font-size="17">
+      <text x="59" y="218">Grafik i zakres</text><text x="59" y="246">to dopiero zamiar.</text>
+      <text x="293" y="218">Właściwa osoba,</text><text x="293" y="246">zakres i dostępność.</text>
+      <text x="527" y="218">Potwierdzenie</text><text x="527" y="246">faktycznego odbioru.</text>
+      <text x="761" y="218">Rzeczywisty czas</text><text x="761" y="246">i zakres świadczenia.</text>
+    </g>
+    <rect x="44" y="311" width="910" height="75" rx="14" fill="#fff2dc" stroke="#815204" stroke-width="2"/>
+    <text x="65" y="341" font-size="19" font-weight="700" fill="#563300">Brak bezpiecznego przejęcia? Uruchom plan ciągłości.</text>
+    <text x="65" y="369" font-size="17" fill="#402600">Nagłe zagrożenie to osobna ścieżka; nie czekaj na formalności.</text>
+  </g>
+</svg>

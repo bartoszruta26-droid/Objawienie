@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="n d">
+<title id="n">Trzy ślady jednej operacji</title>
+<desc id="d">Dowód księgowy i ujęcie operacji, ślad wykonania i przypisanie kwoty muszą odnosić się do tej samej pozycji. Brak lub nadmiar przypisania wymaga wyjaśnienia.</desc>
+<rect width="1040" height="340" rx="18" fill="#f3f6fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#192d40">
+<text x="35" y="52" font-size="29" font-weight="700">Kontrola jednej pozycji: sprawdź trzy ślady</text>
+<text x="35" y="84" font-size="18">Zacznij od identyfikatora pozycji usługi, nie tylko od numeru faktury.</text>
+<rect x="34" y="112" width="307" height="122" rx="14" fill="#e1eff5" stroke="#28617e"/>
+<rect x="363" y="112" width="308" height="122" rx="14" fill="#edf3ee" stroke="#326148"/>
+<rect x="693" y="112" width="312" height="122" rx="14" fill="#fff0d6" stroke="#9e6124"/>
+<text x="52" y="146" font-size="20" font-weight="700">1. Dowód księgowy</text>
+<text x="52" y="176" font-size="17">Jaka pozycja i jaki zapis?</text>
+<text x="52" y="205" font-size="17">Nie zastępuje śladu wykonania.</text>
+<text x="381" y="146" font-size="20" font-weight="700">2. Wykonanie</text>
+<text x="381" y="176" font-size="17">Jaka usługa lub rezultat?</text>
+<text x="381" y="205" font-size="17">Nie zastępuje dowodu płatności.</text>
+<text x="712" y="146" font-size="20" font-weight="700">3. Płatność i alokacja</text>
+<text x="712" y="176" font-size="17">Ile i z którego źródła?</text>
+<text x="712" y="205" font-size="17">To nie decyzja o kwalifikacji.</text>
+<path d="M189 237V255H855V237 M514 235V255" stroke="#49657a" stroke-width="2.5" fill="none"/>
+<text x="35" y="307" font-size="19" font-weight="700">Jeśli ślady się nie zgadzają, odnotuj brak i uzgodnij pozycję przed zatwierdzeniem.</text>
+</g>
+</svg>

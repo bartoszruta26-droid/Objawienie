@@ -1,0 +1,37 @@
+// Studium 25.1, sprawdzenie przypisania dowodów. Przykłady fikcyjne. UTF-8.
+
+::UW_25_01_01 Rachunek mieszany::Faktura obejmuje dwa zdarzenia. W fikcyjnym zadaniu klucz wspólny nie jest potwierdzony. Jak postąpić? {
+=Wstrzymać przypisanie do źródła i wyjaśnić warunki oraz dowody.#Dowód zapłaty nie zastępuje udokumentowanej podstawy rozliczenia.
+~Rozdzielić po połowie bez podstawy.
+~Wykazać całość w obu ścieżkach.
+}
+
+::UW_25_01_02 Wiersz B1::Rachunek 1800 zł ma rozpisanie 0 do dotacji i 0 do darowizny. Pozostałe 1800 zł wymaga wyjaśnienia. Jak odczytać wiersz? {
+~Wydano bez ograniczeń wszystkie środki.
+=Suma arytmetyczna jest zgodna, ale nie potwierdza przypisania źródła.#Stan do wyjaśnienia nie jest decyzją o zwrocie ani rozliczeniu.
+~Nieudokumentowane środki zawsze oznaczają ulgę darczyńcy.
+}
+
+::UW_25_01_03 Faktura zakupu fundacji::Darczyńca wpłacił pieniądze, a fundacja kupiła przedmiot. Jak rozróżnić dowody? {
+~Faktura fundacji pokazuje darowiznę przedmiotu w naturze przez darczyńcę.
+~Wyciąg rachunku zastępuje każdą dokumentację kosztu.
+=Wpłata dotyczy przekazania pieniędzy, a faktura dokumentuje późniejszy zakup fundacji.#Nie łącz różnych czynności w jeden dokument podatkowy.
+}
+
+::UW_25_01_04 Przekazanie w naturze::Jaki typ dokumentacji wymienia MF przy niepieniężnej darowiźnie na cele kultu religijnego? {
+=Dowód danych identyfikujących darczyńcę i wartości, wraz z oświadczeniem obdarowanego o przyjęciu.#Dokumentacja jest jednym z warunków; nie gwarantuje automatycznego odliczenia.
+~Sam tytuł przelewu na dowolny rachunek.
+~Sam stary paragon zakupu, bez związku z przyjęciem rzeczy.
+}
+
+::UW_25_01_05 Opis nie zmienia zdarzenia::Czy można nazwać nabożeństwo warsztatem, by dopasować wydatek do zakresu fikcyjnej umowy? {
+~Tak, jeżeli oba zdarzenia odbyły się w tym samym budynku.
+=Nie. Opis powinien odpowiadać rzeczywistym czynnościom i warunkom danego źródła.#Dokumentacja ma odtwarzać zdarzenie, nie je przekwalifikować bez podstawy.
+~Tak, jeśli dotyczy jednej faktury.
+}
+
+::UW_25_01_06 FAQ a umowa::Co potwierdza oficjalne FAQ programu o związku kosztu z zadaniem? {
+~Zatwierdzenie każdego przykładowego wydatku.
+~Uprawnienie do wykazania całego wydatku w dwóch źródłach.
+=Ogólne wyjaśnienie dla tej edycji i priorytetu, nie decyzję w konkretnej sprawie.#Warunki konkretnego wydatku ustala się odrębnie z dokumentami dotyczącymi sprawy.
+}

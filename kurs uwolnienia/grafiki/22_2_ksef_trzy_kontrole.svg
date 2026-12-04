@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="255" viewBox="0 0 900 255" role="img" aria-labelledby="tit des">
+<title id="tit">KSeF: trzy odrębne pytania kontrolne</title>
+<desc id="des">Karta szkoleniowa rozdziela pytanie o obowiązek faktury, tryb jej wystawienia i obieg odbioru. Żaden etap nie zastępuje kolejnego.</desc>
+<rect width="900" height="255" fill="#fffdf8"/>
+<g fill="#eaf4fb" stroke="#1b4c6c" stroke-width="2">
+<rect x="15" y="52" width="275" height="140" rx="8"/><rect x="312" y="52" width="275" height="140" rx="8"/><rect x="609" y="52" width="275" height="140" rx="8"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" fill="#102c3e">
+<text x="450" y="30" font-size="21">Nie utożsamiaj tych trzech kontroli</text>
+<text x="152" y="83" font-size="18">1. Czy potrzebna jest faktura?</text><text x="152" y="132" font-size="15">Czynność, strony, dowody</text>
+<text x="449" y="83" font-size="18">2. Jak wystawić?</text><text x="449" y="132" font-size="15">Zakres, data, tryb i wyjątki</text>
+<text x="746" y="83" font-size="18">3. Jak odebrać?</text><text x="746" y="132" font-size="15">Dostęp, obieg i potwierdzenie</text>
+<text x="450" y="221" font-size="16">W każdym kroku zapisz źródło, datę i ograniczenie</text>
+</g></svg>

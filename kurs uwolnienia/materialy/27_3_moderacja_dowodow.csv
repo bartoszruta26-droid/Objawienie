@@ -1,0 +1,5 @@
+kod,kompetencja,ocena_a,ocena_b,porownywalna,ryzyko_sporne,akcja
+M01,K4,2,3,tak,nie,uzgodnij_wersje_i_obrone
+M02,K7,2,0,tak,tak,wstrzymaj_i_przejrzyj
+M03,K5,1,3,nie,nie,uzupelnij_pakiet_i_ocen_ponownie
+M04,K4,2,3,tak,nie,sprawdz_rownowaznosc_dowodu

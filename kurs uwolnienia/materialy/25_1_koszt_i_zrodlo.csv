@@ -1,0 +1,7 @@
+id,pozycja,kwota_calkowita_pln,dotacja_przypisanie_pln,darowizna_przypisanie_pln,reszta_do_wyjasnienia_pln,podstawa_w_cwiczeniu
+A1,sala z dopuszczonym podziałem,1800,1200,600,0,udokumentowane 4 i 2 godziny w tej samej stawce
+A2,materiały tylko do warsztatu,320,320,0,0,odrębna pozycja zgodna z umową fikcyjną
+A3,zakup wyłącznie na nabożeństwo,240,0,240,0,oddzielny zakup objęty celem darowizny
+B1,sala bez potwierdzonych warunków podziału,1800,0,0,1800,do wyjaśnienia bez przypisywania
+B2,rachunek bez potwierdzenia związku z wydarzeniem,160,0,0,160,brak danych do przypisania
+B3,ta sama pozycja już wykorzystana w innym rozliczeniu,260,0,0,260,wstrzymano i sprawdza się pierwotny zapis

@@ -1,0 +1,36 @@
+// Ćwiczenie do rozdziału 24.4. Przykłady fikcyjne. UTF-8.
+::UW_24_04_01 OPP i dowody::Który zestaw daje podstawę do sprawdzenia warunku z art. 12 ust. 2a ustawy o fundacjach? {
+=Status OPP i potwierdzona publikacja obu wymaganych sprawozdań za właściwy okres.#Sam status ani jeden plik nie wystarczy do uznania warunku za spełniony.
+~Sam numer KRS oraz uchwała o przyjęciu budżetu.
+~Zapisany w edytorze projekt jednego sprawozdania.
+}
+
+::UW_24_04_02 Inny rok w bazie::Finansowe i merytoryczne w bazie są widoczne, lecz odnoszą się do innych okresów. Jak zapisać ten stan? {
+~Zaliczyć komplet, ponieważ widać dwa pliki.
+=Sparowanie dokumentów dla danego okresu nadal wymaga potwierdzenia.#Dla kontroli liczy się zarówno rodzaj dokumentu, jak i właściwy okres i organizacja.
+~Zmienić rok w kopii pliku, aby zestaw wyglądał spójnie.
+}
+
+::UW_24_04_03 Rozliczenie nie zastępuje raportu::Wysłano rozliczenie jednej dotacji. Czego to dowodzi bez dalszych informacji? {
+=Złożenia tego konkretnego rozliczenia, jeśli potwierdzenie można powiązać z jego wersją.#Nie zamyka odrębnych obowiązków wobec właściwego ministra lub NIW.
+~Złożenia wszystkich rocznych sprawozdań.
+~Dokonania wpisu zmiany statutu do KRS.
+}
+
+::UW_24_04_04 Tekst jednolity a uchwała::Tekst jednolity dodaje fragment, którego nie ma w przyjętej uchwale. Co zrobić na etapie kontroli dokumentów? {
+~Uznać tekst jednolity za odrębną uchwałę.
+~Wysłać plik, bo porządkuje brzmienie.
+=Wstrzymać użycie tej wersji jako zgodnego tekstu jednolitego i wyjaśnić rozbieżność.#Zestawienie ma uwzględniać wprowadzone zmiany, nie tworzyć nowych zmian.
+}
+
+::UW_24_04_05 Wniosek nie jest wpisem::Osoba zbierająca dokumenty ma uchwałę i potwierdzenie wysłania wniosku. Co wpisuje w wewnętrznym rejestrze? {
+=„Wniosek złożony”, a stan wpisu sprawdza osobno.#Złożenie i wpis to różne zdarzenia.
+~„Wpisano zmianę” na podstawie samego potwierdzenia wysłania.
+~Datę zaakceptowania statutu przez organ nadzoru, mimo braku informacji.
+}
+
+::UW_24_04_06 Przyszłe brzmienie przepisu::W tekście jednolitym widnieją dwie wersje art. 19. Jak ustalić drogę dla konkretnej sprawy? {
+~Wybrać najnowszy wyróżniony typograficznie akapit.
+=Sprawdzić datę obowiązywania i przepisy przejściowe, a następnie instrukcję dla rodzaju wpisu.#Samo ogłoszenie tekstu jednolitego nie przyspiesza wejścia w życie nowego brzmienia.
+~Skorzystać z dowolnego formularza znalezionego przy innym typie podmiotu.
+}

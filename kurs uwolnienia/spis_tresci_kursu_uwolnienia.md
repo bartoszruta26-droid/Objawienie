@@ -1077,6 +1077,8 @@
 
 ### 22.2. Podatek VAT
 
+[Otwórz rozdział 22.2](22_2_podatek_vat.md) · [Karta ćwiczeń KSeF (CSV)](materialy/22_2_ksef_karta_kontroli.csv)
+
 1. Fundacja jako podatnik VAT.
 2. Działalność gospodarcza w rozumieniu VAT.
 3. Odpłatne świadczenie usług.
@@ -1089,6 +1091,8 @@
 10. Faktury i dokumenty sprzedaży.
 
 ### 22.3. Podatki dotyczące osób współpracujących
+
+[Otwórz rozdział 22.3](22_3_podatki_dotyczace_osob_wspolpracujacych.md) · [Sprawdzenie wiedzy z 22.2 i 22.3 (GIFT)](materialy/22_2_22_3_ksef_rud_pit.gift)
 
 1. Umowa o pracę.
 2. Umowa zlecenia.
@@ -1105,6 +1109,8 @@
 
 ### 23.1. Kontrola wewnętrzna
 
+- [Rozdział i ćwiczenie 17.7](23_1_kontrola_wewnetrzna.md) · [Fikcyjna karta CSV](materialy/23_1_kontrola_powtorzenia_kosztu.csv) · [Schemat trzech śladów](materialy/23_1_trzy_slady_kosztu.svg)
+
 1. Kontrola finansowa.
 2. Kontrola dokumentacji.
 3. Kontrola projektów.
@@ -1117,6 +1123,8 @@
 10. System raportowania.
 
 ### 23.2. Nadzór zewnętrzny
+
+- [Rozdział i ćwiczenie 13.9](23_2_nadzor_zewnetrzny.md) · [Bank 8 pytań GIFT modułu 23](materialy/23_1_23_2_kontrola_i_nadzor.gift)
 
 1. Nadzór właściwego ministra.
 2. Nadzór sądowy.
@@ -1160,6 +1168,8 @@
 
 ### 24.3. Dokumentacja opiekuńcza
 
+[Warsztat: jak odróżnić dokumenty opieki wytchnieniowej NGO z edycji 2026 i 2027](24_3_dokumentacja_opiekuncza.md) · [Karta ćwiczeń CSV (dane fikcyjne)](materialy/24_3_karta_weryfikacji_edycji.csv)
+
 1. Regulamin pomocy opiekunom.
 2. Regulamin przyznawania świadczeń.
 3. Wniosek o pomoc.
@@ -1172,6 +1182,8 @@
 10. Protokół kontroli wykorzystania pomocy.
 
 ### 24.4. Dokumentacja fundacji
+
+[Warsztaty: sprawozdania fundacji, OPP i wpis do KRS](24_4_dokumentacja_fundacji.md) · [Karta ćwiczeń CSV](materialy/24_4_cztery_slady.csv) · [6 pytań GIFT](materialy/24_4_slady_dokumentacji.gift)
 
 1. Statut.
 2. Regulamin zarządu.
@@ -1188,6 +1200,8 @@
 
 ### 25.1. Studium przypadku – finansowanie kultu religijnego
 
+[Studia: rozdzielenie źródeł i dowody darowizny](25_1_studium_przypadku_finansowanie_kultu_religijnego.md) · [Karta ćwiczeń CSV](materialy/25_1_koszt_i_zrodlo.csv) · [6 pytań GIFT](materialy/25_1_koszt_i_zrodlo.gift)
+
 1. Darczyńca przekazuje fundacji środki na organizację nabożeństw.
 2. Fundacja finansuje wynajem pomieszczenia.
 3. Fundacja finansuje zakup przedmiotów liturgicznych.
@@ -1198,6 +1212,8 @@
 8. Analiza konsekwencji podatkowych.
 
 ### 25.2. Studium przypadku – grant międzynarodowy
+
+[Warsztat: dowody kosztu i wykonania pakietu](25_2_studium_przypadku_grant_miedzynarodowy.md) · [plansza SVG](materialy/25_2_dwa_tory_dowodowe.svg) · [karta CSV](materialy/25_2_dowod_i_stan.csv) · [8 pytań GIFT](materialy/25_2_dowod_i_stan.gift). Warianty fikcyjne; webinar KE ma sprawdzone metadane, a przewodnik KE umożliwia ćwiczenie bez odtwarzacza.
 
 1. Zagraniczna organizacja przekazuje fundacji środki na projekt społeczny.
 2. Fundacja zawiera umowę finansowania.
@@ -1210,6 +1226,8 @@
 
 ### 25.3. Studium przypadku – wsparcie opiekuna
 
+[Warsztat: ciągłość zastępstwa, dane i odbiór usługi](25_3_studium_przypadku_wsparcie_opiekuna.md) · [plansza SVG](materialy/25_3_cztery_stany_zastepstwa.svg) · [karta CSV](materialy/25_3_przekazanie_i_odbior.csv) · [8 pytań GIFT](materialy/25_3_przekazanie_i_odbior.gift). Warianty fikcyjne, dwa odczytane formularze OW NGO 2027, opis metadanych filmu i równoważny tekst urzędowy.
+
 1. Osoba ogranicza zatrudnienie, aby opiekować się przewlekle chorym członkiem rodziny.
 2. Fundacja udziela pomocy finansowej.
 3. Fundacja pokrywa koszty zastępstwa opiekuńczego.
@@ -1219,6 +1237,8 @@
 7. Przygotowanie regulaminu pomocy.
 
 ### 25.4. Studium przypadku – wieloobszarowa działalność fundacji
+
+- [Rozdział 25.4: laboratorium od ewidencji do dwóch rozliczeń](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#126-laboratorium-jedna-faktura-cztery-części-i-dwa-różne-tryby-rozliczenia) · [CSV](materialy/25_4_rozliczenie_czesci_kosztu.csv) · [10 pytań GIFT](materialy/25_4_rozliczenie_czesci_kosztu.gift)
 
 1. Fundacja otrzymuje darowizny.
 2. Fundacja realizuje bezpłatne programy społeczne.
@@ -1232,6 +1252,10 @@
 10. Przygotowanie sprawozdania finansowego.
 
 ## MODUŁ 26. Końcowy projekt organizacyjny
+
+- [26.1: próba gotowości do wdrożenia i zapis zgody warunkowej](26_1_koncowy_projekt_organizacyjny.md#276-próba-gotowości-do-wdrożenia-zgoda-warunkowa-nie-oznacza-startu)
+- [26.1: rejestr dowodów odbioru i wstrzymania](26_1_koncowy_projekt_organizacyjny.md#277-rejestr-dowodów-odbioru-i-wstrzymania) · [10 pytań GIFT](materialy/26_1_dowody_odbioru.gift)
+- [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
 
@@ -1268,6 +1292,8 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.1. Część teoretyczna
 
+[Rozdział 27.1. Kompendium i Bank 50 pytań](27_1_czesc_teoretyczna_egzaminu_koncowego.md) · [Karta odbioru widoczności quizu](materialy/27_1_karta_widocznosci_quizu.md) · [Kalibracja wersji klucza](materialy/27_1_kalibracja_klucza.md)
+
 1. Podstawy prawne darowizn.
 2. Finansowanie kultu religijnego.
 3. Międzynarodowe granty.
@@ -1282,6 +1308,8 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.2. Część praktyczna
 
+[Rozdział 27.2. Arkusz praktyczny](27_2_czesc_praktyczna_egzaminu_koncowego.md) · [Próba zmiany planu](27_2_czesc_praktyczna_egzaminu_koncowego.md#444-próba-praktyczna-zmiana-zatwierdzonego-planu-bez-utraty-kontroli-nad-wersjami) · [Próba zgodności oceny dla prowadzących](materialy/27_2_proba_zgodnosci_oceny.md)
+
 1. Przygotowanie umowy darowizny.
 2. Przygotowanie projektu umowy grantowej.
 3. Sporządzenie regulaminu pomocy opiekunom.
@@ -1291,6 +1319,8 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 7. Zaprojektowanie struktury działalności fundacji.
 
 ### 27.3. Ocena kompetencji
+
+[Rozdział 27.3. Model oceny](27_3_ocena_kompetencji.md) · [Próba zgodności ocen](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie) · [Próby graniczne wyniku](27_3_ocena_kompetencji.md#77-dziewięć-prób-granicznych-dla-egzaminatora) · [Próba decyzji po ogłoszeniu wyniku](27_3_ocena_kompetencji.md#125-próba-decyzji-po-ogłoszeniu-wyniku)
 
 1. Znajomość podstaw prawnych.
 2. Umiejętność rozróżniania instrumentów finansowania.

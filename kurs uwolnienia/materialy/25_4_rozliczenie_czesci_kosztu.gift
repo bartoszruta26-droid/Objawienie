@@ -1,0 +1,69 @@
+::UW_25_4_alokacja::Faktura na 8000 zł dotyczy czterech rozłącznych zakresów. Co potwierdza suma analityczna? {
+~Automatyczne zatwierdzenie wszystkich roszczeń przez dwa źródła
+~Prawo do refundacji całego wydatku z A
+=Wewnętrzne przypisanie całego kosztu do zakresów na podstawie odbioru#Alokacja kosztu i prawo do jego zgłoszenia wymagają innych dowodów.
+~Możliwość dowolnego wybrania kategorii w B
+}
+
+::UW_25_4_nadwyzka::A zgłosił 3200 zł za A1, a B 5200 zł za A1 i B1. Gdy dokument wynosi 8000 zł, jaki jest rozmiar nakładania A1? {
+~400 zł
+~5200 zł
+~8400 zł
+=3200 zł#400 zł to nadwyżka sumy roszczeń nad wartością dokumentu, a nie wspólna część A1.
+}
+
+::UW_25_4_pozorna::Jeśli A i B razem wpisali dokładnie 8000 zł, lecz oba zawierają 2800 zł za tę samą część A1, co prawidłowo zauważa kontrola? {
+=Arytmetyczny limit jest spełniony, ale 2800 zł nakłada się zakresowo#Porównaj części i podstawy finansowania, nie tylko wynik dodawania.
+~Różnica wynosi zero, czyli roszczenia są rozłączne
+~Kwota rozliczenia musi być zawsze równa całej fakturze
+~Fundacja powinna zgłosić oba zestawienia przed sprawdzeniem
+}
+
+::UW_25_4_kat::Część A1 dotyczy zarządzania projektem A objętym kategorią II rozliczaną ryczałtowo. Gdzie nie należy jej ujmować jako osobnej refundacji? {
+~W analityce wewnętrznej związanej z obsługą
+=W kategorii I projektu A#Ryczałt nie zamienia obsługi w koszt merytoryczny i nie znosi ewidencji.
+~W zachowanym dokumencie odbioru
+~W rejestrze wyodrębnionej dokumentacji służącym kontroli
+}
+
+::UW_25_4_ryczalt::Co można wywnioskować z limitu do 25 procent opisanego w regulaminie NOWEFIO 2027, priorytety 2–4? {
+~Można przypisać 25 procent bez podstawy do dowolnego grantu
+~Sama faktura pozwala obliczyć należny ryczałt
+=To reguła tej edycji i kategorii, a nie automatyczna stawka każdej umowy#Stawkę i podstawę rozliczenia w konkretnej sprawie czyta się wraz z warunkami umowy.
+~Limit usuwa wymóg zachowania dowodów
+}
+
+::UW_25_4_kandydat::Po usunięciu A1 z błędnego szkicu B pozostaje B1 za 2000 zł. Co oznacza ten wynik? {
+~Automatycznie zatwierdzoną należność od B
+~Wartość obowiązkowego zwrotu na A
+~Wartość należnego ryczałtu kategorii II A
+=Pozycję kandydującą, którą B jeszcze sprawdza według warunków i dowodów#Dopiero kwalifikowalność i stan rozliczenia decydują o dalszym działaniu.
+}
+
+::UW_25_4_wyslane::Kontrola wykryła wspólną część w dwóch rozliczeniach. Nie ustalono, czy któreś wypłacono. Jaki jest właściwy krok? {
+=Ustalić wersje i status, zabezpieczyć dowody oraz sprawdzić właściwą ścieżkę korekty#Szkic, raport złożony i wypłata to różne stany wymagające odmiennych decyzji.
+~Natychmiast zwrócić kwotę wspólnej części niezależnie od wypłaty
+~Nadpisać stary dokument bez zachowania wersji
+~Dodać kwotę do jeszcze jednego źródła jako nowy wkład
+}
+
+::UW_25_4_rozne::Kiedy dwie udokumentowane części jednej faktury mogą być analizowane odrębnie? {
+~Tylko dlatego, że programy mają inne nazwy
+=Gdy zakresy są rozłączne, dowody pozwalają je odróżnić i umowy to dopuszczają#Wspólny numer sam w sobie nie jest błędem, a limit sam w sobie nie nadaje uprawnień.
+~Jeśli podział pozwoli wygodniej wykorzystać wolne środki
+~Zawsze, gdy suma kwot nie przekracza faktury
+}
+
+::UW_25_4_dowod::Fundacja chce przeklasyfikować A1 z obsługi na merytorykę, bo zamyka sprawozdanie. Co trzeba rozróżnić? {
+~Jedynie kolory w arkuszu
+~Tylko numery kont bez umowy i czynności
+=Sprostowanie faktów i wersji dokumentu od zmiany kosztorysu lub warunków umowy#Niektóre zmiany wymagają wcześniejszego trybu zgłoszenia lub aneksu, a sprostowanie zapisuje podstawę faktyczną.
+~Samo przepisanie kategorii jest zmianą warunków
+}
+
+::UW_25_4_nierozlaczne::W dwóch rejestrach nie podano zakresu godzin, a zgłoszono różne kwoty z tego samego dowodu. Co zrobić przed ich oceną? {
+~Założyć rozłączność, bo liczby są różne
+~Uśrednić obie kwoty i zaakceptować obie
+~Sprawdzić wyłącznie czy opłacono fakturę
+=Uzyskać ślad odbioru i możliwość porównania jednostek lub wstrzymać zgłoszenie wymagające danych#Numery, przelew i suma nie mówią, czy finansowano ten sam zakres.
+}

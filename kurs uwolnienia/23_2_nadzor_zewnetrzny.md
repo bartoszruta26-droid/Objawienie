@@ -1628,6 +1628,63 @@ Załączniki:
 
 ---
 
+## 13.9. Warsztat: ustal zakres żądania, a potem przygotuj właściwy dowód
+
+**Scena fikcyjna:** Fundacja prowadzi projekt, w którym niektóre dokumenty dotyczą osób korzystających z pomocy. W jednym tygodniu otrzymuje pismo w sprawie kontroli OPP, wiadomość grantodawcy o dowodach do konkretnego rezultatu i prośbę nieznanego nadawcy o cały eksport ewidencji. Dokumenty częściowo pokrywają się tematycznie, lecz nie należy odpowiadać na trzy sprawy jednym plikiem ani utożsamiać trybu urzędowego z umową dotacyjną.
+
+| Krok | Co sprawdza zespół | Co zapisuje do wewnętrznego rejestru |
+|---|---|---|
+| Ustalenie sprawy i nadawcy | Niezależnie potwierdź nadawcę, podstawę, przedmiot, właściwy kanał i treść terminu | Sygnaturę, źródło potwierdzenia, zakres, termin i osobę odpowiedzialną |
+| Rozdzielenie roszczeń o dokumenty | Powiąż każdy element wykazu z właściwą sprawą. Nie przenoś obowiązków z jednej procedury do drugiej bez podstawy. | Listę pozycji z odrębnymi właścicielami, odpowiedziami i stanem |
+| Ocena kompletności i zakresu danych | Zestaw to, o co poproszono, z faktycznym dowodem; brak lub niejasność zaznacz. Z osobą uprawnioną ustal, co można i trzeba ujawnić. | Czy będzie kopia, wgląd, wyjaśnienie, inny dowód lub uzgodnienie zakresu |
+| Ochrona i rozliczalność | Nie używaj prywatnych skrzynek i publicznych odsyłaczy jako trybu domyślnego. Wyślij właściwym bezpiecznym kanałem, z uprawnienia i według uzgodnionego zakresu. | Wersję pakietu, adresata, datę, podstawę i dostępny dowód doręczenia |
+| Stan wyniku | Potwierdzenie odbioru nie oznacza zbadania, złożenia uwag w odrębnym trybie ani akceptacji rozliczenia. | Oddzielnie etap doręczenia, stan odpowiedzi, zalecenia i dalszy termin |
+
+**Wynik D1, kontrola OPP:** wykaz żądań należy czytać wraz z rzeczywistym zakresem kontroli i właściwą podstawą. Publiczna [informacja o nadzorze i kontroli OPP](https://www.gov.pl/web/pozytek/4-nadzor-i-kontrola-nad-organizacjami-pozytku-publicznego) opisuje mechanizm właściwy temu statusowi, w tym odrębne wystąpienie i informację o realizacji zaleceń. Podanych tam terminów między instytucjami nie należy automatycznie wpisywać jako terminu dla fundacji. Zadanie dla uczestnika: przyporządkuj „wezwanie o konkretny dokument”, „wystąpienie z zaleceniami” i „informację o wykonaniu zaleceń” do trzech etapów; nie wyprowadzaj terminu z analogii.
+
+**Wynik D2, kontrola grantodawcy:** najpierw ustal właściwą edycję, umowę i podstawę zakresu. [Wyciąg z regulaminu PROO 2027, priorytet 1a](https://niw.gov.pl/wp-content/uploads/2026/11/Wyciagu-z-Regulaminu-PROO-2027-1a.pdf#page=46) jest szkołą rozróżniania sprawozdania o rezultatach i dokumentacji wydatków, nie uniwersalną instrukcją dla wszystkich programów. Jeśli umowa i żądanie odnoszą się do jednego rezultatu, sprawdź, jaki pakiet rzeczywiście go dokumentuje i co jest zbędne. Nie oznaczaj otrzymania maila lub wysłania dokumentu jako „dotacja rozliczona”.
+
+**Wynik D3, niezweryfikowane żądanie:** rejestrujesz zdarzenie, niezależnie weryfikujesz tożsamość i uprawnienie nadawcy, nie wysyłasz danych na niepotwierdzony adres. Jeśli sprawa okaże się prawdziwa, nie traktuj wcześniejszej ostrożności jako zgody na przekroczenie właściwego terminu. W razie wątpliwości członek zespołu odpowiedzialny za procedurę uzgadnia zakres, format i terminy; nie zakłada, że zapytanie automatycznie zatrzymuje bieg terminu. Ochrona danych powinna być dostosowana do ryzyka i podstawy udostępnienia, zgodnie m.in. z [art. 5 i 32 RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/pol). Nie zasłaniaj informacji, które organ ma prawo otrzymać, wyłącznie dlatego, że są niewygodne; rozdziel niezbędną ochronę danych od blokowania kontroli.
+
+```mermaid
+flowchart TD
+    A["Żądanie weryfikacji lub dokumentów"] --> B{"Nadawca, podstawa i zakres potwierdzone?"}
+    B -->|Nie| C["Zweryfikuj niezależnie; nie ujawniaj danych pochopnie"]
+    B -->|Tak| D["Rozdziel sprawy i przygotuj właściwe dowody"]
+    D --> E{"Jest brak lub wątpliwość dotycząca zakresu?"}
+    E -->|Tak| F["Wyjaśnij we właściwym trybie i kontroluj termin"]
+    E -->|Nie| G["Przekaż potwierdzonym kanałem i zachowaj dowód"]
+    G --> H["Śledź odbiór i rozstrzygnięcie jako odrębne etapy"]
+    F --> H
+```
+
+**Opis schematu:** Etap weryfikacji uprawnienia jest niezależny od etapu przygotowania dowodów. Prawo uzyskania określonej informacji nie jest uprawnieniem nieznanego odbiorcy do całej bazy. Przekazania dokumentu nie wolno utożsamiać z zamknięciem sprawy. Do ćwiczenia wystarczą fikcyjne identyfikatory i opisy załączników; nie dołączaj rzeczywistych dokumentów kogokolwiek.
+
+**Dalszy materiał do porównania:** [Przykłady nieprawidłowości i uchybień w kontrolach OPP](https://www.gov.pl/web/pozytek/5-nieprawidlowosci-i-uchybienia-stwierdzone-w-czasie-kontroli), Komitet do Spraw Pożytku Publicznego, tekst po polsku, odczytano rozróżnienie i wybrane przykłady 4 grudnia 2026 r. To opis przypadku i kryteriów kontroli administracji, nie przepis nadający każdej instytucji te same uprawnienia. Istotna praktyczna różnica: brak formalny bez ustalonego skutku nie jest równoznaczny z podwójnym rozliczeniem kosztu. Rozpoznanie właściwej kategorii w konkretnej sprawie pozostaw podmiotowi uprawnionemu według właściwej procedury.
+
+## 13.10. Zanim udostępnisz zestawienie: regranting, role i trzy poziomy materiału
+
+**Ćwiczenie fikcyjne.** Fundacja obsługuje program, w którym operator przekazuje środki mniejszym organizacjom (regranting). Operator otrzymuje zbiorcze sprawozdanie, organizacja realizująca działania prowadzi własną ewidencję, a dostawca narzędzia utrzymuje aplikację. W kontrolowanym projekcie pytanie dotyczy jednego rezultatu, lecz roboczy eksport zawiera również inne zadania, dane kontaktowe i opis potrzeb uczestników. Co trzeba sprawdzić, zanim plik zostanie przekazany?
+
+1. **Cel i podstawa przed plikiem.** Rozdziel rekrutację, wykonanie usługi, rozliczenie, kontrolę i publikację. To, że dane były potrzebne do świadczenia wsparcia, nie oznacza, że są potrzebne w pełnym zakresie do informacji publicznej. Z kolei ślad rozliczenia nie może zostać pozbawiony dowodów, których kontrolujący ma prawo żądać. Dla każdej operacji dopasuj podstawę, zakres, odbiorcę, kanał i okres dostępu.
+2. **Rola według rzeczywistej czynności.** Sama nazwa „operator”, „grantodawca” lub „wykonawca” nie rozstrzyga, kto określa cele i sposoby przetwarzania danego zbioru. Jeżeli podmiot wykonuje operację w imieniu administratora, zbadaj warunki art. 28 RODO. Jeżeli osoby prawne wspólnie ustalają cele i sposoby danej operacji, przeanalizuj art. 26. Nie wyprowadzaj roli dla całej współpracy z pojedynczego zdania umowy. W tym ćwiczeniu nie ma danych pozwalających przypisać wszystkie role z góry.
+3. **Zabezpieczenie kopii a kompletność oryginału.** Przygotuj zestaw odpowiadający potwierdzonej podstawie i wymaganiu. Oryginał zachowaj w prawidłowym obiegu; nie ingeruj w niego, aby zamaskować brak dowodu. Jeśli dopuszczona jest zredagowana kopia, usuń faktycznie zbędne dane z eksportu, a nie tylko przykryj warstwę wizualnie. Sprawdź również komentarze, metadane, załączniki oraz możliwość cofnięcia edycji. Nie usuwaj informacji, których uprawniony organ rzeczywiście potrzebuje w określonym trybie.
+4. **Sprawdzenie drugiej osoby.** Przed rzeczywistym przekazaniem osoba uprawniona powinna móc odpowiedzieć, które pola są wymagane i dlaczego. Jeżeli uprawnienia, zakres lub podstawa są niejasne, zapisz to i uzgodnij właściwy sposób bez zakładania, że termin przestał biec.
+
+| Wersja danych | Dydaktyczny przykład | Granica wniosku |
+|---|---|---|
+| Oryginał wewnętrzny | Pełny dokument źródłowy w ograniczonym obiegu | Istnienie oryginału nie daje wszystkim odbiorcom dostępu do całego zbioru. |
+| Pakiet dla uprawnionego odbiorcy | Zestaw ograniczony do potwierdzonej kontroli, uzupełniony wymaganymi dowodami | Nie utożsamiaj zgodności z wymaganiem z publikacją dokumentu w internecie. |
+| Materiał publiczny lub szkoleniowy | Łączne wartości, fikcyjne karty lub inne dane niewskazujące realnych osób | Kod identyfikatora nie jest automatycznie anonimizacją, zwłaszcza w małej grupie. |
+
+**Klucz:** Pierwszy wybór to rejestr żądania i decyzji dotyczącej zakresu, nie wybór całej bazy. Przy danych szczególnej kategorii, np. danych o zdrowiu, trzeba niezależnie uwzględnić warunki art. 9 RODO; nie przyjmuj, że jedna uniwersalna zgoda obejmuje każde przekazanie. Współpraca oraz podstawa ujawnienia pozostają odrębnymi zagadnieniami. W sytuacji faktycznej korzystaj z uprawnionej osoby, miejscowej procedury i aktualnych dokumentów projektu.
+
+### Materiał audiowizualny i wariant tekstowy
+
+[„Szkolenie dotyczące stosowania przepisów RODO w projektach regrantingowych”](https://www.youtube.com/watch?v=xRgoHuLvEJg), Narodowy Instytut Wolności, Akademia NIW, YouTube. Opis wydawcy wskazuje szkolenie z 20 czerwca 2024 r. Tytuł i kanał potwierdzono w usłudze metadanych w dniu 4 grudnia 2026 r. (HTTP 200); nie odtworzono materiału, nie sprawdzono napisów, ścieżki audio ani licencji ponownego użycia. Zastosowanie: wstęp do rozmowy o relacji operatora i wykonawcy. Nie traktuj opisu seminarium jako indywidualnej oceny prawnej, źródła zasad konkretnego naboru ani dowodu, że umowa powierzenia jest potrzebna w każdym regrantingu.
+
+**Wariant PL bez odtwarzacza:** [RODO w EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), zwłaszcza art. 4 pkt 7–8, art. 5, 9, 26, 28 i 32, oraz [materiał UODO dla wolontariatów](https://www.uodo.gov.pl/pl/701/4473). W pierwszym odszukaj definicje, w drugim wskazówkę ograniczającą nieuprawniony dostęp osób wykonujących zadania. Na podstawie fikcyjnego scenariusza oznacz w tabeli „cel”, „odbiorcę” i „pole do decyzji”, a następnie wskaż, w którym miejscu potrzeba dokumentu umownego lub analizy roli. Nie wpisuj rzeczywistych danych uczestników i nie tłumacz w tym ćwiczeniu żadnego prywatnego dokumentu.
+
 # 14. Studia przypadków
 
 ## 14.1. Studium przypadku A – sprawozdanie do właściwego ministra
@@ -1858,6 +1915,8 @@ Uczestnik tworzy roczny kalendarz sprawozdawczości fundacji, OPP, KRS i projekt
 20. Nie. Trzeba ustalić znamiona czynu zabronionego i winę.
 
 ---
+
+**Bank szkoleniowy:** [8 pytań GIFT z przypadków kontroli i nadzoru](materialy/23_1_23_2_kontrola_i_nadzor.gift). Praca wyłącznie na danych fikcyjnych. To bank ćwiczeń, nie wykładnia prawna ani potwierdzenie importu do konkretnej instancji Moodle.
 
 # 17. Słownik pojęć
 
