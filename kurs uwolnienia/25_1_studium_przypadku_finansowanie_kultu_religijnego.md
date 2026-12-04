@@ -1384,6 +1384,8 @@ Członek zarządu fundacji jest jednocześnie osobą prowadzącą spotkania i ch
 
 ---
 
+[Sprawdź sześć pytań GIFT z informacją zwrotną do nowych studiów](materialy/25_1_koszt_i_zrodlo.gift).
+
 ## 20. Pytania kontrolne z odpowiedziami
 
 **1. Czy fundacja staje się kościelną osobą prawną, jeżeli w statucie wpisze kult religijny?**
