@@ -1001,14 +1001,14 @@ D. Umowa z wolontariuszem.
 **35. Czy każda działalność statutowa jest automatycznie działalnością pożytku publicznego?**
 
 A. Tak.  
-B. Nie, trzeba zbadać przesłanki ustawy o działalności pożytku publicznego.  
+B. Nie. Sam zapis w statucie nie wystarcza: trzeba sprawdzić, czy działanie jest społecznie użyteczne i mieści się w ustawowej sferze zadań publicznych.  
 C. Tak, jeśli fundacja jest wpisana do KRS.  
 D. Tak, jeśli nie pobiera opłat.
 
 **36. Czy działalność nieodpłatna oznacza brak kosztów?**
 
 A. Tak.  
-B. Nie, oznacza brak pobierania wynagrodzenia za świadczenie w tej formie, ale działalność może mieć koszty i źródła finansowania.  
+B. Nie. Organizacja nie pobiera wynagrodzenia za tę działalność, ale może ponosić koszty jej realizacji.  
 C. Tak, jeżeli zadanie jest społeczne.  
 D. Tak, jeśli pracują wolontariusze.
 
@@ -1157,9 +1157,9 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 | 31 | B | Przy świadczeniach dłuższych niż 30 dni ustawa wymaga formy pisemnej. |
 | 32 | C | Jeżeli kwalifikacje lub uprawnienia wynikają z odrębnych przepisów, art. 43 wymaga ich także od wolontariusza; ani nieodpłatność, ani zgoda beneficjenta ich nie zastępują. |
 | 33 | C | Poinformowanie o ryzyku i zapewnienie bezpiecznych warunków to odrębne obowiązki. Samo podpisanie porozumienia ich nie realizuje. |
-| 34 | B | Statut jest podstawowym dokumentem ustrojowym fundacji. |
-| 35 | B | Działalność pożytku publicznego ma odrębne przesłanki ustawowe. |
-| 36 | B | Brak opłaty nie oznacza braku kosztów ani finansowania. |
+| 34 | B | Statut określa m.in. cele, zakres działań i organizację zarządu. Regulamin wydarzenia może doprecyzować organizację, ale nie zastępuje statutu ani ustawy. |
+| 35 | B | Porównaj konkretną działalność z przesłankami art. 3 i sferą zadań z art. 4. Status OPP i wpis do KRS to inne kwestie niż kwalifikacja działania. |
+| 36 | B | Kwalifikacja dotyczy pobierania wynagrodzenia za daną działalność, nie tego, czy realizacja wymaga materiałów, lokalu albo pracy. Dotacje i darowizny analizuje się odrębnie według ich warunków. |
 | 37 | B | Kryteria muszą być jasne, zgodne ze statutem i prawem. |
 | 38 | B | Odpłatna działalność pożytku publicznego jest odrębną formą działalności. |
 | 39 | B | Kwalifikacja wymaga zastosowania testów i limitów ustawowych. |
@@ -1202,6 +1202,8 @@ Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzam
 | 30 | [Art. 45 ust. 1 pkt 3 oraz ust. 2 i 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=34). | Rozróżnij obowiązek, możliwość oraz pisemne zwolnienie z opisanego obowiązku. Nie pytaj o konkretną stawkę bez odrębnego sprawdzenia. |
 | 31 | [Tekst jednolity ustawy o działalności pożytku publicznego i o wolontariacie, art. 44 ust. 4](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | „Dłuższy niż 30 dni”, a nie „od 30 dni włącznie”. Pytanie dotyczy wyłącznie warunku czasu, nie wszystkich możliwych wymagań dokumentacyjnych. |
 | 32–33 | [Art. 43 i 45 ust. 1 pkt 1–2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | Odrębnie weryfikuj kwalifikacje dla danego świadczenia i obowiązki bezpieczeństwa. Porozumienie nie zastępuje ani kompetencji, ani wdrożenia środków ochrony. |
+| 34 | [Ustawa o fundacjach, art. 4–5, tekst ujednolicony uwzględniający Dz.U. 2026 poz. 316](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf#page=1). | Statut określa cele i ustrój; karta projektu nie jest aktem zmieniającym statut. |
+| 35–36 | [Ustawa o działalności pożytku publicznego, art. 3–4 i 7](https://eli.gov.pl/eli/DU/2025/1338/ogl). | Dwa testy są odrębne: czy działanie należy do ustawowej sfery i czy organizacja pobiera za nie wynagrodzenie. Brak wynagrodzenia nie oznacza braku kosztów, ale też sam nie dowodzi pożytku publicznego. |
 | 38–40 | [Działalność pożytku publicznego, art. 8–10](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=7). | Sama opłata nie przesądza o działalności gospodarczej, ale art. 9 ust. 1 wskazuje warunki zmiany kwalifikacji. Wyodrębnienie rachunkowe nie uchyla zakazu z art. 9 ust. 3 dotyczącego tego samego przedmiotu działalności. |
 | 45 | [Ustawa o rachunkowości, art. 10](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=18), [ustawa o działalności pożytku publicznego, art. 10a](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=8) oraz [rozporządzenie dotyczące UEPiK](https://eli.gov.pl/eli/DU/2025/1880/ogl). | Pytanie dotyczy podmiotu prowadzącego księgi. Uproszczona ewidencja ma odrębną podstawę i warunki; z odpowiedzi nie wynika obowiązek prowadzenia pełnych ksiąg przez każdą organizację. |
 | 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
