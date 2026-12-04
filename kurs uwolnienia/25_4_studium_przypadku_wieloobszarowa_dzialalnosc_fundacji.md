@@ -874,11 +874,46 @@ Przed zamknięciem miesiąca osoba odpowiedzialna sprawdza dowód i odbiór dost
 
 #### Granica analogii do NOWEFIO 2027
 
-W regulaminie **edycji 2027, priorytety 2–4**, rozdz. III pkt 6, s. 24–25, kategoria I obejmuje koszty bezpośrednio związane z realizacją zadania, a kategoria II obsługę administracyjno-księgową. Dla kategorii II określono limit do 25% przyznanej dotacji, z zasadą liczenia od kwoty przekazanej na zadanie i odniesieniem do każdego roku. Kategoria II jest planowana i rozliczana ryczałtowo na podstawie procentu ustalonego w ofercie; nadal trzeba prowadzić wyodrębnioną dokumentację umożliwiającą identyfikację operacji.³⁻⁴ To nie jest zasada, że każda fundacja ma taki ryczałt ani że kwota 3 200 zł sama w sobie stanowi rozliczenie ryczałtu lub że obowiązuje 25% w umowie A. Procent zapisany w fikcyjnej umowie i podstawa ryczałtu nie zostały podane, więc ich nie obliczamy.
+W regulaminie **edycji 2027, priorytety 2–4**, rozdz. II pkt 6, s. 24–25, kategoria I obejmuje koszty bezpośrednio związane z realizacją zadania, a kategoria II obsługę administracyjno-księgową. Dla kategorii II określono limit do 25% przyznanej dotacji, z zasadą liczenia od kwoty przekazanej na zadanie i odniesieniem do każdego roku. Kategoria II jest planowana i rozliczana ryczałtowo na podstawie procentu ustalonego w ofercie; nadal trzeba prowadzić wyodrębnioną dokumentację umożliwiającą identyfikację operacji.³⁻⁴ To nie jest zasada, że każda fundacja ma taki ryczałt ani że kwota 3 200 zł sama w sobie stanowi rozliczenie ryczałtu lub że obowiązuje 25% w umowie A. Procent zapisany w fikcyjnej umowie i podstawa ryczałtu nie zostały podane, więc ich nie obliczamy.
 
 Dla dwóch dokumentów edycji nie podmieniaj metody wbrew podpisanej umowie. Katalog obsługi, reguły zmiany kosztorysu oraz konkretna treść umowy to różne miejsca rozstrzygnięcia. Wybrany ruch w ramach istniejących pozycji może być dozwolony bez powiadomienia, lecz inny wymaga zgłoszenia, akceptacji albo uprzedniego aneksu; regulamin edycji w rozdz. V pkt 7 przewiduje, że zmiany wymagające aneksu nie są wprowadzane na etapie przygotowania sprawozdania po zakończeniu zadania.³ Zmiana kategorii w arkuszu nie jest zmianą umowy. Dodatkowe pytanie dla zarządu brzmi: czy dokumentujemy fakty, czy proponujemy zmianę warunków? Te czynności muszą mieć odrębny ślad.
 
-**Źródła tej sekcji:** 1. [Ustawa o działalności pożytku publicznego i o wolontariacie, art. 10 ust. 1–2 i art. 16 ust. 5, tekst jednolity](https://eli.gov.pl/eli/DU/2025/1338/ogl), z uwzględnieniem [nowelizacji Dz.U. 2026 poz. 1040](https://eli.gov.pl/eli/DU/2026/1040/ogl) i jej dat stosowania. 2. [Ustawa o rachunkowości, art. 20–25, Dz.U. 2026 poz. 522](https://eli.gov.pl/eli/DU/2026/522/ogl), z późniejszymi zmianami. 3. NIW-CRSO, [regulamin NOWEFIO 2027, priorytety 2–4, rozdz. III pkt 6](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=24) i [rozdz. V pkt 7](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=49). 4. NIW-CRSO, [podręcznik dla wnioskodawców edycji 2027, s. 33](https://niw.gov.pl/wp-content/uploads/2026/11/Podrecznik-dla-Wnioskodawcow-NOWEFIO-edycja-2027.pdf#page=33). Źródła urzędowe odczytano dla przywołanych zasad, nie sprawdzano indywidualnej umowy. Stan dostępu: 4 grudnia 2026 r.
+**Źródła tej sekcji:** 1. [Ustawa o działalności pożytku publicznego i o wolontariacie, art. 10 ust. 1–2 i art. 16 ust. 5, tekst jednolity](https://eli.gov.pl/eli/DU/2025/1338/ogl), z uwzględnieniem [nowelizacji Dz.U. 2026 poz. 1040](https://eli.gov.pl/eli/DU/2026/1040/ogl) i jej dat stosowania. 2. [Ustawa o rachunkowości, art. 20–25, Dz.U. 2026 poz. 522](https://eli.gov.pl/eli/DU/2026/522/ogl), z późniejszymi zmianami. 3. NIW-CRSO, [regulamin NOWEFIO 2027, priorytety 2–4, rozdz. III pkt 6](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=24) oraz [rozdz. II pkt 5](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=23) i [rozdz. V pkt 7](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=49). 4. NIW-CRSO, [podręcznik dla wnioskodawców edycji 2027, s. 33](https://niw.gov.pl/wp-content/uploads/2026/11/Podrecznik-dla-Wnioskodawcow-NOWEFIO-edycja-2027.pdf#page=33). Źródła urzędowe odczytano dla przywołanych zasad, nie sprawdzano indywidualnej umowy. Stan dostępu: 4 grudnia 2026 r.
+
+### 12.7. Laboratorium: rekoncyliacja wysłanych i niewysłanych pozycji
+
+Koordynator A wpisał **3 200 zł** za A1 do projektowanego zestawienia kategorii I, choć ta część dotyczy obsługi. Koordynator B wpisał **5 200 zł** kosztów rzeczywistych, składające się z B1 za 2 000 zł i A1 za 3 200 zł. Pole A1 jest powielone, lecz cała faktura nie została powielona. Kategoria II ma w ćwiczeniu odrębne rozliczenie ryczałtowe i nie ma w tabeli „trzeciego roszczenia” na 3 200 zł. NIW w rozdz. II pkt 5 wymienia wydatki sfinansowane z innych źródeł wśród niedopuszczalnych do sfinansowania z dotacji; równocześnie ocena potencjalnego naruszenia zależy od tego, co zostało faktycznie przypisane, zgłoszone, wypłacone i zatwierdzone.³ Kwota mechanicznego powielenia w szkicach **nie jest** automatyczną kwotą do zwrotu.
+
+![Jeden dowód 8 000 zł ma cztery odrębne części A1 3 200 zł, B1 2 000 zł, C1 1 200 zł i Z1 1 600 zł. Na poziomie roszczeń A1 pojawił się w nieprawidłowej kategorii A i w cudzym zakresie B, choć pozostała część dokumentu nie została przez nie objęta.](materialy/25_4_jeden_dowod_dwa_rozliczenia.svg)
+
+| Sprawdzenie | Wynik liczbowy | Właściwe odczytanie |
+|---|---:|---|
+| Suma poprawnie przypisanych części faktury | 8 000 zł | Ewidencja wartości dokumentu według odbioru; nie suma refundacji |
+| Suma dwóch wadliwych roszczeń w szkicach | 8 400 zł | Żadna suma sama nie stwierdza, która część się nakłada lub jaka jest ostatecznie dopuszczalna |
+| Część zgłoszona w dwóch miejscach | **3 200 zł** | A1 na obu listach; identyfikacja z pozostawionego śladu |
+| Nadwyżka całej sumy roszczeń nad wartością dokumentu | 400 zł | To inne wyliczenie, zaniża miarę faktycznego nakładania A1 |
+| Pozycja, którą B może dalej oceniać | 2 000 zł | B1, tylko po sprawdzeniu warunków B, dowodów i braku drugiego finansowania |
+| Kwota A1 w osobnym żądaniu kosztu rzeczywistego A po korekcie szkicu | 0 zł | Obsługa A nadal ma dokumentację i nie znika z wewnętrznego przypisania kosztu |
+
+**Kontrprzykład, którego prosta kontrola limitu nie wychwyci.** Gdyby B wpisał 4 800 zł, z tego 2 800 zł z A1 i 2 000 zł B1, suma A i B wyniosłaby dokładnie 8 000 zł, ale wciąż **2 800 zł** A1 byłoby przypisane dwa razy. Sama kontrola „A + B nie przekracza faktury” daje w tej odmianie fałszywy wynik pozytywny. Porównaj części, okresy, zakres i dowód odbioru. Przy nakładających się częściach zapisz jawnie dokładnie, które godziny lub jednostki są wspólne. Nie traktuj jednego numeru faktury jako dowodu naruszenia, kiedy dwa rozłączne zakresy są dopuszczone oraz udokumentowane. Nie uznawaj też rozłącznych liczb za zgodę umów.
+
+```mermaid
+flowchart TD
+    A["Dowód 8000 zł i dokumenty odbioru"] --> B["Przypisz rozłączne części A1 B1 C1 Z1"]
+    B --> C["Porównaj każdą część z tytułem finansowania i metodą"]
+    C --> D{"Czy ta sama część pojawia się w dwóch roszczeniach?"}
+    D -->|Tak| E["Zablokuj wysyłkę lub zanotuj wersję już złożoną"]
+    E --> F["Rozdziel korektę ewidencji od korekty rozliczeń"]
+    D -->|Nie| G["Zbadaj pozostałe warunki każdej umowy"]
+    F --> G
+    G --> H["Udokumentuj decyzję i ponownie uzgodnij wszystkie kwoty"]
+```
+
+Trzy osobne statusy: **robocze, wysłane, wypłacone**. W roboczym rozliczeniu zachowaj rachunek, starą wersję i powód korekty; zablokuj nadanie do czasu sprawdzenia. Przy wysłanym rozliczeniu ustal, co przyjęto i przez kogo; osoba upoważniona sprawdza tryb i zakres sprostowania u właściwego finansującego, bez przypisywania sobie uprawnień do zmiany umowy. Po wypłacie sprawdź, czy istnieje wymóg korekty, zwrotu, terminu lub innego uzgodnionego rozliczenia. Nie wykonuj automatycznego zwrotu z kwoty wyliczonego nakładania przed ustaleniem czynności i zobowiązań. W księgach nie wymazuj pierwotnego źródła ani nie „naprawiaj” treści faktury we własnym pliku. Odnosimy się do zasad dowodów, dokumentowania zapisów i trybu korekty z art. 20–25 ustawy o rachunkowości.² Wewnętrzny zapis, dokument kontrahenta oraz raport do fundatora to inne dokumenty i mogą wymagać odmiennych ścieżek.
+
+**Ćwiczenie w parach.** W [pliku CSV z czterema częściami i dwoma roszczeniami](materialy/25_4_rozliczenie_czesci_kosztu.csv) każda część ma własny identyfikator. Pracuj na UTF-8 i separatorze przecinku; wszystkie pola finansowe w PLN są liczbami całkowitymi. Jedna osoba tworzy plan korekty, druga ma wskazać trzy dowody, które go potwierdzają: odbiór rozłącznych zakresów, właściwy fragment warunków A i B oraz wersję każdego zestawienia z datą. Nie wykorzystuj arkusza jako gotowego wydruku księgowego. Spróbuj podmienić liczby zgodnie z kontrprzykładem; zarówno wysoka, jak i pozornie prawidłowa suma roszczeń nie zmienia potrzeby sprawdzenia części A1.
+
+**Przegląd zarządczy, maksymalnie sześć pytań:** Czy podział odpowiada odbiorowi? Do jakiej formy przypisano pracę? Czy udział finansuje właściwe źródło? Czy nie wykazujemy tej samej części dwukrotnie, także jako nazwanego inaczej wkładu? Czy sposób pomiaru odpowiada umowie? Czy odrębna osoba potwierdziła sumy, wersję, status i dalsze kroki? Jeżeli dwie odpowiedzi są nieznane, nie kompensuj ich przekonaniem o merytorycznej wartości usługi. Raportuj fakt i odpowiedzialność, a nie deklarację, że „wszystkie pliki są już w systemie”.
 
 ## 13. Przykładowa struktura odpowiedzialności
 
