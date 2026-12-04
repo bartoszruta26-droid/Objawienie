@@ -26,3 +26,24 @@ Oś 4 + 4: chrzest 0→4; bierzmowanie 4→8→12; Eucharystia 8→12→16; pos�
 ### Kandydaci do kontroli
 
 - **04_ksiega_IV_prawo_liturgiczne.md**: duplikaty brak; linki brak; stara oś 2154, 2156, 2158, 2160, 2223, 2225, 2227, 2229; nagłówki brak; nieparzyste ogrodzenia 0.
+
+## B. Skan 2/4 — pliki 13–24
+
+| Plik | Znaki | Wiersze | ID kanonów | Powtórzone ID | Brak celu linku | Wzmianki starej osi | Nieparzyste ogrodzenia | Nagłówki z jedną gwiazdką |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 06a_ksiega_VIa_subdiecezja_i_patriarchat.md | 33289 | 330 | 33 | 0 | 0 | 0 | 0 | 0 |
+| 07_ksiega_VII_przyjecie_i_oddalenie.md | 39522 | 540 | 35 | 0 | 0 | 0 | 0 | 0 |
+| 07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md | 28860 | 323 | 35 | 0 | 0 | 0 | 0 | 0 |
+| 08_ksiega_VIII_przekazanie_hierarchi.md | 41627 | 749 | 54 | 0 | 0 | 0 | 0 | 0 |
+| 08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md | 39023 | 547 | 54 | 0 | 0 | 0 | 0 | 0 |
+| 09_ksiega_IX_rozmnazanie_dobr.md | 29131 | 574 | 29 | 0 | 0 | 0 | 0 | 0 |
+| 09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md | 35758 | 427 | 29 | 0 | 0 | 0 | 0 | 0 |
+| 10_ksiega_X_nieruchomosci.md | 28979 | 709 | 29 | 0 | 0 | 0 | 0 | 0 |
+| 10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md | 32543 | 429 | 29 | 0 | 0 | 0 | 0 | 0 |
+| 11_ksiega_XI_odrebnosci_obrzadku.md | 32905 | 427 | 27 | 0 | 0 | 0 | 0 | 1 |
+| 12_ksiega_XII_objawienia.md | 91803 | 1126 | 94 | 0 | 0 | 0 | 0 | 0 |
+| 13_ksiega_XIII_sakramenty.md | 82062 | 779 | 142 | 0 | 0 | 0 | 0 | 0 |
+
+### Kandydaci do kontroli
+
+- **11_ksiega_XI_odrebnosci_obrzadku.md**: duplikaty brak; linki brak; stara oś brak; nagłówki 360; nieparzyste ogrodzenia 0.
