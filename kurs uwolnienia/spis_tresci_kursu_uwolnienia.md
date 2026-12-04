@@ -1226,6 +1226,8 @@
 
 ### 25.3. Studium przypadku – wsparcie opiekuna
 
+[Warsztat: ciągłość zastępstwa, dane i odbiór usługi](25_3_studium_przypadku_wsparcie_opiekuna.md) · [plansza SVG](materialy/25_3_cztery_stany_zastepstwa.svg) · [karta CSV](materialy/25_3_przekazanie_i_odbior.csv) · [8 pytań GIFT](materialy/25_3_przekazanie_i_odbior.gift). Warianty fikcyjne, dwa odczytane formularze OW NGO 2027, opis metadanych filmu i równoważny tekst urzędowy.
+
 1. Osoba ogranicza zatrudnienie, aby opiekować się przewlekle chorym członkiem rodziny.
 2. Fundacja udziela pomocy finansowej.
 3. Fundacja pokrywa koszty zastępstwa opiekuńczego.
