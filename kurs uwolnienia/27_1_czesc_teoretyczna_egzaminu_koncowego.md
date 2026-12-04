@@ -827,24 +827,24 @@ B. Wyłącznie kraj pochodzenia środków.
 C. Treść umowy, regulamin, status stron i rzeczywisty charakter świadczeń.  
 D. Wyłącznie waluta.
 
-**12. Który dokument zwykle określa koszty kwalifikowalne i zasady raportowania projektu?**
+**12. Gdzie w pierwszej kolejności sprawdzić, jaki model rozliczeń, kwalifikowalność i raportowanie dotyczą konkretnego grantu?**
 
 A. Wyłącznie statut fundacji.  
-B. Umowa grantowa i dokumenty konkursowe.  
+B. W podpisanej umowie grantowej z załącznikami oraz właściwych dla niej dokumentach naboru.  
 C. Dowolna notatka koordynatora.  
 D. Wyłącznie wyciąg bankowy.
 
-**13. Czy otrzymanie finansowania z zagranicy automatycznie oznacza opodatkowanie VAT?**
+**13. Czy sam zagraniczny przelew środków nazwanych grantem przesądza o ich rozliczeniu w VAT?**
 
 A. Tak, zawsze.  
 B. Nie, zawsze jest poza VAT.  
-C. Nie, konieczna jest analiza charakteru finansowania, świadczeń i przesłanek VAT.  
+C. Nie, trzeba ustalić charakter czynności i powiązanie płatności ze świadczeniem, w tym ewentualny bezpośredni wpływ dopłaty na cenę.  
 D. Tak, jeżeli kwota jest wyrażona w euro.
 
-**14. Dlaczego przy grancie zagranicznym trzeba analizować kurs waluty i różnice kursowe?**
+**14. Dlaczego przy operacjach grantowych w walucie obcej rozróżnia się kurs do sprawozdania, ujęcie księgowe i konsekwencje podatkowe?**
 
 A. Ponieważ każda płatność zagraniczna jest darowizną.  
-B. Ponieważ operacje w walucie obcej mogą powodować skutki rachunkowe i podatkowe.  
+B. Ponieważ umowa, przepisy rachunkowe i przepisy podatkowe mogą określać inne zasady dla różnych celów.  
 C. Ponieważ fundacja nie może posiadać rachunku walutowego.  
 D. Ponieważ kurs ustala grantodawca na cały okres bez wyjątków.
 
@@ -852,12 +852,12 @@ D. Ponieważ kurs ustala grantodawca na cały okres bez wyjątków.
 
 A. Sama nazwa organizacji i jej logo.  
 B. Tylko liczba obserwujących w mediach społecznościowych.  
-C. Status prawny, reprezentacja, beneficjent rzeczywisty, źródło środków i ryzyka sankcyjne – w zakresie właściwym dla sprawy.  
+C. Status i umocowanie reprezentanta oraz, odpowiednio do podstawy i ryzyka sprawy, informacje o beneficjencie rzeczywistym, środkach i ograniczeniach sankcyjnych.  
 D. Wyłącznie numer rachunku.
 
 ### Blok IV. Status organizacji pozarządowych
 
-**16. Czym jest fundacja w polskim prawie?**
+**16. Czym jest fundacja ustanowiona według ogólnej ustawy o fundacjach po wpisaniu do KRS?**
 
 A. Zawsze spółką handlową.  
 B. Osobą prawną utworzoną zgodnie z ustawą o fundacjach.  
@@ -1133,13 +1133,13 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 | 7 | C | Art. 26 ustawy o PIT przewiduje odrębne warunki odliczenia. Tytuł przelewu nie dowodzi sam rzeczywistego celu, nie zastępuje wymaganego dowodu wpłaty i nie rozstrzyga pozostałych przesłanek. |
 | 8 | B | W PIT limit wynosi zasadniczo 6% dochodu lub przychodu dla wskazanych ustawą kategorii. |
 | 9 | B | Na zasadach art. 45c ustawy o PIT przekazującym środki jest naczelnik urzędu skarbowego, na wniosek podatnika, a beneficjentem jest OPP z wykazu. To nie prywatna darowizna. |
-| 10 | C | Fundacja i kościelna osoba prawna to odrębne kategorie. |
-| 11 | C | O kwalifikacji decyduje treść stosunku prawnego i okoliczności. |
-| 12 | B | Umowa i dokumenty konkursowe określają warunki finansowania. |
-| 13 | C | VAT wymaga analizy przesłanek i charakteru czynności. |
-| 14 | B | Operacje walutowe mogą powodować różnice kursowe i skutki podatkowe oraz rachunkowe. |
-| 15 | C | Weryfikacja obejmuje status, reprezentację i ryzyka adekwatne do transakcji. |
-| 16 | B | Fundacja jest osobą prawną utworzoną na zasadach ustawy o fundacjach. |
+| 10 | C | Wydarzenie religijne ani status OPP nie nadają cywilnoprawnej osobowości kościelnej. Sprawdź podstawę osobowości danego podmiotu, nie temat jego działań ani nazwę. |
+| 11 | C | Nazwa grantu jest wskazówką. Trzeba zestawić przepisy właściwe dla instrumentu, umowę i dokumenty naboru z obowiązkami stron i rzeczywistym przepływem świadczeń. |
+| 12 | B | Najpierw odczytaj wiążącą umowę i jej załączniki oraz właściwą dokumentację naboru. Kwalifikowalność kosztów rzeczywistych i warunki rozliczenia ryczałtu nie są tym samym; nie przenoś kryteriów jednego modelu na drugi. |
+| 13 | C | Sam kraj płatnika i waluta nie rozstrzygają VAT. Sprawdza się czynność i rolę podmiotu, a przy dopłacie m.in. ewentualny bezpośredni związek z ceną. To nie jest twierdzenie, że każdy grant jest poza VAT. |
+| 14 | B | Rozdziel cel umowny, ujęcie zdarzenia w księgach i właściwą metodę podatkową. Instrukcja raportowa nie jest sama w sobie dowodem zastosowania identycznego kursu w ewidencji lub w CIT. |
+| 15 | C | Zakres weryfikacji zależy od roli, podstawy i ryzyka. Rozróżnij ogólną kontrolę tożsamości i reprezentacji od ustawowych środków AML, gdy podmiot i czynność im podlegają. |
+| 16 | B | Na gruncie ogólnej ustawy fundacja nabywa osobowość prawną przy wpisie do KRS. Akt fundacyjny i statut to nie wpis. Pytanie nie obejmuje fundacji rodzinnej. |
 | 17 | C | Status OPP wymaga odrębnego spełnienia warunków i wpisu. |
 | 18 | B | Obowiązek sprawozdawczy wynika ze statusu OPP, nie tylko z otrzymania 1,5%. |
 | 19 | C | Majątek należy do fundacji jako odrębnej osoby prawnej. |
