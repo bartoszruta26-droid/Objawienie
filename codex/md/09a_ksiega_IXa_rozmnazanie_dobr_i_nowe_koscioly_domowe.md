@@ -336,6 +336,71 @@ Najwyższą miarą stosowania Księgi są miłość Boga i bliźniego, prawda, p
 
 ---
 
+# ANEKS HARMONIZACYJNY IXa–XIII–XCIII — ROZMNAŻANIE DÓBR PRZEZ FORMACJĘ I POSŁUGĘ
+
+## 1. Dar nie jest własnością szafarza
+
+Rozmnażanie dóbr duchowych oznacza rozszerzanie dostępności wiedzy, modlitwy, świadectwa i dozwolonej służby. Łaska nie jest przedmiotem obrotu, dziedziczenia ani administracyjnej dystrybucji. Udzielanie sakramentu różni się od przygotowania człowieka do jego przyjęcia oraz od przekazywania jego owoców. Kan. 434–438 należy stosować łącznie z Księgą XIII i XCIII. Wiek, doświadczenie i świadectwo formacji nie ustanawiają samodzielnie urzędu, święceń, jurysdykcji ani upoważnienia.
+
+## 2. Macierz przekazywania dóbr
+
+| Droga | Przygotowanie | Przyjęcie / wejście w praktykę | Biegłość | Dobro przekazywane w praktyce |
+|---|---|---|---|---|
+| Chrzest | Rodzice przed narodzinami | 0 lat | 4 lata | Podstawy modlitwy, więź, znak wody i przykład |
+| Bierzmowanie | 4–8 | 8 | 12 | Świadectwo, ćwiczenie darów, katecheza odpowiednia do wieku |
+| Eucharystia | 8–12 | 12 | 16 | Wdzięczność, pomoc liturgiczna, wspólnota |
+| Posługa chorym | 12–16 | 16 | 20 | Troska, modlitwa na życzenie, bezpieczna pomoc |
+| Kapłaństwo | 16–20 | 20 | 24 | Formacja pastoralna, nauczanie i mentoring |
+| Małżeństwo | 20–24 | 24 | 28 | Wzajemność i doświadczenie rodzinne, gdy małżeństwo zawarte |
+| Pokuta | Od rozwoju sumienia | Według gotowości | Permanentnie | Przeproszenie, naprawa, pojednanie |
+
+Namaszczenie sakramentalne przyjmuje się według potrzeby; wiek 16 lat dotyczy wejścia w dozwoloną posługę. Chrzest ma wyjątek przygotowawczy, gdyż przygotowują się rodzice. Biegłość dziecka pozostaje elementarna; nie ustanawia szafarstwa. Punkt 20 lat dotyczy wewnętrznego projektu kapłaństwa i praktyki pastoralnej; nie znosi odrębnych wymagań katolickich. Małżeństwo pozostaje dobrowolne. Od 28 lat rozwija się formację permanentną, niezależnie od stanu cywilnego.
+
+## 3. Przekazywanie wiedzy: od odbiorcy do mentora
+
+Pierwszy rok praktyki po przyjęciu służy obserwacji, prostym zadaniom i informacji zwrotnej. Drugi rozwija powtarzalność. Trzeci rozwija samodzielność w bezpiecznym zakresie. Czwarty obejmuje syntezę, korektę i przygotowanie prostego materiału dla innych. Mentor musi posiadać kompetencje odpowiednie do zadania i być zdolny do przyjęcia korekty. Nie ustanawia się relacji zależności duchowej, w której dostęp do wiedzy jest uwarunkowany lojalnością osobistą, pracą bez zgody lub korzyścią materialną.
+
+```mermaid
+flowchart TD
+  A["Otrzymanie daru"] --> B["Praktyka stosowna do wieku"]
+  B --> C["Obserwacja i korekta"]
+  C --> D["Ocena biegłości po czterech latach"]
+  D --> E["Przekazywanie wiedzy i doświadczenia"]
+  E --> F["Przygotowanie kolejnych osób"]
+  D --> G{"Odrębne wymagania szafarstwa?"}
+  G -->|Spełnione| H["Posługa w potwierdzonym zakresie"]
+  G -->|Niespełnione| I["Katecheza i pomoc"]
+```
+
+## 4. Powstawanie nowych wspólnot
+
+Wewnętrzne powstanie wspólnoty nie jest skutkiem ukończenia cyklu ani nadania certyfikatu biegłości. Wymaga dobrowolnej decyzji osób, określenia celu, zasad odpowiedzialności, ochrony uczestników, transparentności finansów, bezpiecznej dokumentacji i rozdzielenia statusu wewnętrznego od cywilnego i kanonicznego. Młodsze osoby mogą uczyć się współpracy i pomagać, lecz nie odpowiadają za zobowiązania prawne dorosłych. Wspólnota nie może odmawiać pomocy z powodu rezygnacji z uczestnictwa.
+
+| Obszar | Dowód przygotowania | Warunek dalszej pracy |
+|---|---|---|
+| Duchowy | Program modlitwy i katechezy | Dobrowolność, właściwe nazewnictwo |
+| Pedagogiczny | Plan zajęć i mentorzy | Ochrona dzieci i dostępność |
+| Organizacyjny | Zakres zadań i sposób odwołania | Rozliczalność i prawo do odmowy |
+| Majątkowy | Tytuły prawne i zgody właścicieli | Bez przymusowego transferu dóbr |
+| Sakramentalny | Potwierdzony status i zakres szafarza | Brak domniemania z wieku lub tytułu |
+| Zewnętrzny | Rzeczywiste dokumenty uznania, jeśli istnieją | Nie przedstawiać deklaracji jako decyzji organu |
+
+## 5. Ciągłość i dokumentacja
+
+Dokumentacja formacyjna opisuje zadania, wyniki, ograniczenia i następny krok. Nie zawiera oceny łaski, treści spowiedzi ani zbędnych danych wrażliwych. Po śmierci mentora lub rodzica można przekazywać pamięć, materiały i doświadczenie, ale nie dochodzi automatycznie do przejęcia urzędu, święceń, praw osobistych czy majątku. Kan. 457 i następne zachowują zastosowanie. Materiały intelektualne udostępnia się z poszanowaniem praw autorskich i zgód. W razie wątpliwości o statusie zewnętrznym podaje się rzeczywiście potwierdzone fakty.
+
+## 6. Próby praktyczne
+
+1. Biegły katecheta bez uprawnień do bierzmowania przygotowuje kandydatów i kieruje ich do właściwego szafarza.
+2. Szesnastolatek pomaga w wolontariacie pod nadzorem; nie tworzy własnej placówki opiekuńczej.
+3. Dorosły mentor chce przekazać program nowej wspólnocie: udostępnia materiały, sprawdza kompetencje i nie nadaje samowolnie uznania zewnętrznego.
+4. Osoba po 28. roku życia chce wspierać rodziny mimo stanu wolnego: może to czynić w zakresie kompetencji.
+5. Spadkobierca materiałów formacyjnych nie uzyskuje automatycznie urzędu ich autora.
+
+**Konkordancja:** [Va](./05a_ksiega_Va_posluga_domowa_i_triarchia.md), [XI](./11_ksiega_XI_odrebnosci_obrzadku.md), [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), kan. 93.3–93.12, 93.53–93.72. Zasady majątku i statusu prawnego z IXa nie zostają zmienione przez harmonogram.
+
+---
+
 ## ANEKS — TABELA KORESPONDENCJI Z KSIĘGĄ IX
 
 Niniejszy aneks wskazuje, gdzie zachowano zasadnicze zagadnienia dawnego tekstu. Nie oznacza, że każde dawne sformułowanie zostało przejęte dosłownie. Twierdzenia łączące wewnętrzne tytuły z sakramentem święceń, jurysdykcją w KPK, automatyczną osobowością prawną lub prawem do cudzej własności zostały zastąpione rozróżnieniem właściwych porządków.
