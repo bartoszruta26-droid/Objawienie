@@ -14,9 +14,9 @@ Człowiek przychodzi na świat jako osoba godna miłości, a nie jako narzędzie
 
 Dar nie zostaje pomniejszony przez to, że jego owoce służą bliźniemu. Wiedza wzrasta przez uczciwe nauczanie, miłość przez jej praktykowanie, pojednanie przez naprawę krzywd, a wspólnota przez troskę o najsłabszych. Rozdysponowywanie dobra duchowego nie oznacza rozporządzania Bogiem ani posiadania łaski na własność. Oznacza służbę: przygotowywanie, świadectwo, towarzyszenie, posługę i — tam, gdzie istnieje właściwe szafarstwo — rzeczywiste udzielanie sakramentu.
 
-Księga rozwija intuicję, według której każdy cykl formacji obejmuje trzy granice: rozpoczęcie przygotowania, przyjęcie daru i rozpoczęcie praktyki oraz osiągnięcie biegłości. Przyjęcie nie kończy nauki. Jest jej przełomem: to, czego człowiek dotąd się uczył, zaczyna świadomie stosować, stopniowo nabywając samodzielności i ucząc się pomagać kolejnym osobom. Kolejne cztery lata ma być okresem rzeczywistego dojrzewania, a nie biernego oczekiwania na następny jubileusz.
+Księga rozwija intuicję, według której każdy cykl formacji obejmuje trzy granice: rozpoczęcie przygotowania, przyjęcie daru i rozpoczęcie praktyki oraz osiągnięcie biegłości. Przyjęcie nie kończy nauki. Jest jej przełomem: to, czego człowiek dotąd się uczył, zaczyna świadomie stosować, stopniowo nabywając samodzielności i ucząc się pomagać kolejnym osobom. Kolejne cztery lata mają być okresem rzeczywistego dojrzewania, a nie biernego oczekiwania na następny jubileusz.
 
-Przyjęte punkty orientacyjne to narodziny, 4, 8, 12, 16, 20, 24 i 28 lat życia. Chrzest, bierzmowanie, Eucharystia, posługa chorym związana z namaszczeniem, kapłaństwo i małżeństwo pozostają w tej kolejności. Pokuta i pojednanie stanowią równoległą drogę całego życia. Namaszczenia nie wymaga się od zdrowych; wiek 16 lat oznacza przede wszystkim etap formacji do posługi, a nie obowiązek przyjęcia sakramentu.
+Przyjęte punkty orientacyjne to narodziny, 4, 8, 12, 16, 20, 24 i 28 lat życia. Chrzest, bierzmowanie, Eucharystia, posługa chorym związana z namaszczeniem, kapłaństwo i małżeństwo pozostają w tej kolejności. Pokuta i pojednanie stanowią równoległą drogę całego życia. Namaszczenia nie wymaga się od zdrowych; wiek 16 lat oznacza przede wszystkim wejście w dozwoloną posługę, a nie obowiązek przyjęcia sakramentu.
 
 Księga jest projektem pedagogiczno-teologicznym prawa własnego. Rozwija wewnętrzną terminologię Ksiąg IVa, Va, IXa, XI i XIII. Nie jest aktem promulgacji prawa Kościoła katolickiego, nie potwierdza uznania jakiejkolwiek osoby za duchownego, biskupa lub szafarza w jego porządku, nie zmienia warunków ważności sakramentów ani przepisów państwowych. Rozróżnienie porządków jest warunkiem prawdomówności wobec wiernych i wspólnot.
 
@@ -37,6 +37,30 @@ Księga jest projektem pedagogiczno-teologicznym prawa własnego. Rozwija wewnę
 13. Aneksy: programy praktyczne, przypadki, dokumentacja, źródła.
 14. Aneks F: program roczny od narodzin do 28 lat.
 15. Aneks G: wspólna wykładnia Ksiąg XIII i XCIII.
+
+---
+
+### Wspólna wykładnia Ksiąg XIII i XCIII — model 4 + 4
+
+Księga XIII określa naturę, znak, przyjęcie, owoce, szafarstwo i odpowiedzialność sakramentalną; Księga XCIII określa ich chronologię formacyjną, dydaktykę, praktykę i ocenę kompetencji. Obie księgi należy czytać łącznie. Nie ustanawia się dwóch konkurencyjnych systemów sakramentów. Zachowuje się siedem sakramentów, sześć głównych dróg czasowych oraz pokutę i pojednanie jako drogę równoległą.
+
+| Droga sakramentalna | Przygotowanie | Przyjęcie lub wejście w praktykę | Biegłość formacyjna |
+|---|---|---|---|
+| Chrzest | Przed narodzinami: rodzice | Tuż po narodzinach (0 lat) | 4 lata |
+| Bierzmowanie | 4–8 lat | 8 lat | 12 lat |
+| Najświętszy Sakrament | 8–12 lat | 12 lat | 16 lat |
+| Namaszczenie i posługa chorym | 12–16 lat | 16 lat: wejście w posługę; przyjęcie namaszczenia według potrzeby | 20 lat |
+| Kapłaństwo | 16–20 lat | 20 lat: punkt modelu i rozeznanie powołania | 24 lata |
+| Małżeństwo | 20–24 lata | 24 lata: wolna zgoda | 28 lat |
+| Pokuta i pojednanie | Od rozwoju sumienia | Według gotowości i potrzeby | Formacja permanentna |
+
+W modelu przyjęcie daru jest początkiem praktyki, a nie jej zakończeniem. Wierny od razu żyje jego owocami i zaczyna przekazywać je w dostępnym mu zakresie. Biegłość po czterech latach jest celem formacyjnym, który wymaga oceny rzeczywistych kompetencji, nie automatycznym nadaniem szafarstwa. Trzy wymiary rozdysponowywania — świadectwo i nauczanie, posługa pomocnicza, rzeczywiste udzielanie sakramentu — pozostają odrębne. Właściwe udzielanie jest możliwe tylko przy spełnieniu wymagań konkretnego porządku religijnego.
+
+Szczególny charakter ma chrzest: niemowlę przyjmuje dar, lecz nie może świadomie sprawować posługi. W wieku czterech lat celem jest biegłość elementarna adekwatna do rozwoju, nie regularne szafarstwo. Namaszczenie chorych przyjmuje się według stanu zdrowia; wiek szesnastu lat jest progiem wejścia w dozwoloną posługę, nie obowiązkowym terminem otrzymania sakramentu. Wiek dwudziestu lat wyznacza modelowy punkt kapłaństwa i formacji pastoralnej; nie ustanawia katolickich święceń ani nie znosi przesłanek wieku, przygotowania i uznania. Małżeństwo pozostaje ostatnim głównym punktem, dobrowolnym, a wcześniejsze związki nieformalne są dopuszczone w projekcie w granicach prawa i odpowiedzialności. Nie jest ono warunkowane wcześniejszym podjęciem posługi kapłańskiej.
+
+W katolickim zastosowaniu porównawczym nie odracza się należnego sakramentu z powodu wieku modelowego; przyjęcie Eucharystii może nastąpić wcześniej zgodnie z kan. 913–914 KPK. Kan. 1031 KPK przewiduje co do zasady ukończone 25 lat do prezbiteratu oraz 23 lata do diakonatu przejściowego. Kan. 1087 KPK ustanawia przeszkodę święceń do ważnego zawarcia małżeństwa. Wewnętrzny projekt dopuszczający małżeństwo po kapłaństwie nie jest zmianą tej normy. Wewnętrzne stanowisko dotyczące Bożego nadania kapłaństwa nie stanowi dowodu zewnętrznego uznania urzędu lub święceń. Wolność sumienia, ochrona małoletnich, zgoda, bezpieczeństwo oraz niezbywalna godność człowieka mają pierwszeństwo przed mechanicznym stosowaniem harmonogramu.
+
+Zob. [Księga XIII — Sakramenty Święte](./13_ksiega_XIII_sakramenty.md), w szczególności uzupełnienia formacyjne przy tytułach I–XI.
 
 ---
 
@@ -145,9 +169,9 @@ flowchart TD
 |---|---|---|
 | 0–1 | Doświadczanie bezpieczeństwa i bliskości | Spontaniczna więź, wspólna modlitwa rodzinna |
 | 1–2 | Proste gesty wdzięczności i modlitwy | Dzielenie się, pomoc w drobnych czynnościach |
-| 2–3 | Poznawanie opowieści biblijnych | Opowiadanie, współpraca, troska o rodzeństwo |
 | 2–3 | Poznawanie prostych opowieści | Zabawa, dzielenie się, współpraca z dorosłym |
 | 3–4 | Rozpoznawanie symbolu wody, dobra i krzywdy | Prosta modlitwa, opowiadanie i zabawa pod opieką |
+
 ## Rozdział III — Biegłość około czwartego roku życia
 
 **Kan. 93.17.** Docelowa biegłość chrzcielna w wieku czterech lat oznacza elementarną znajomość znaku wody, prostą modlitwę, naśladowanie dobra, rozpoznawanie wspólnoty i zwracanie się do dorosłego po pomoc. Nie jest dorosłą zdolnością rozeznania ani samodzielnym szafarstwem. Zasady chrztu w konieczności poznaje się dalej odpowiednio do rozwoju; dziecku nie powierza się odpowiedzialności za akcję ratunkową.
@@ -216,7 +240,8 @@ flowchart TD
 ## Rozdział III — Biegłość około szesnastego roku życia
 
 **Kan. 93.29.** Biegłość eucharystyczna oznacza rzetelną wiedzę, godną posługę w powierzonym zakresie, troskę o osoby potrzebujące, rozeznawanie sytuacji nietypowych i gotowość przekazywania wiedzy. W razie braku upoważnienia człowiek pozostaje kompetentnym pomocnikiem, nie nazywając się szafarzem katolickim.
- U szesnastolatka oznacza to przede wszystkim kompetencje odpowiednie do wieku: pomoc liturgiczną i katechezę, nie automatyczne dopuszczenie do rozdzielania Komunii.
+
+U szesnastolatka oznacza to przede wszystkim kompetencje odpowiednie do wieku: pomoc liturgiczną i katechezę, nie automatyczne dopuszczenie do rozdzielania Komunii.
 **Kan. 93.30.** Posługa eucharystyczna wobec chorych wymaga uzgodnienia z właściwym duszpasterzem, zgody chorego, respektowania reguł liturgicznych i medycznych. Trudności w połykaniu, ograniczenia izolacyjne lub stan nagły wymagają konsultacji z personelem i odpowiedniego postępowania, nie przymuszania chorego.
 
 **Maksyma:** otrzymuję pokarm duchowy i uczę się służyć wspólnocie.
@@ -251,7 +276,8 @@ flowchart TD
 **§ 2.** W autorskim modelu posługę tę powiązano z sakramentem namaszczenia. Nie oznacza to uznania każdego wiernego za szafarza namaszczenia w porządku katolickim. Modlitwa o zdrowie i czynności opiekuńcze muszą być nazywane zgodnie z ich rzeczywistym charakterem.
 
 **Kan. 93.34.** Praktyka stopniowo obejmuje wizyty pod nadzorem, współpracę interdyscyplinarną, rozpoznawanie potrzeb, planowanie pomocy, dokumentowanie dozwolonych czynności, pracę w zespole i wspieranie nowych wolontariuszy. W stanie zagrożenia życia pierwszeństwo ma odpowiednia pomoc ratunkowa; modlitwa może jej towarzyszyć, ale jej nie zastępuje.
- Przed ukończeniem 18 lat dopuszcza się wyłącznie zadania odpowiednie do wieku, w ramach zasad ochrony małoletnich i pod odpowiedzialnością dorosłych.
+
+Przed ukończeniem 18 lat dopuszcza się wyłącznie zadania odpowiednie do wieku, w ramach zasad ochrony małoletnich i pod odpowiedzialnością dorosłych.
 ## Rozdział III — Biegłość około dwudziestego roku życia
 
 **Kan. 93.35.** Człowiek biegły w posłudze potrafi uzyskać zgodę, słuchać, rozpoznać konieczność skierowania, zachować poufność, organizować ciągłość opieki i współpracować z rodziną oraz personelem. Biegłość nie jest utożsamiana z uzdrawianiem ani obietnicą skutku nadprzyrodzonego.
@@ -280,7 +306,8 @@ flowchart TD
 ## Rozdział II — Przyjęcie i praktyka 20–24 lata
 
 **Kan. 93.39.** W wieku 20 lat model przewiduje podjęcie rozeznanej posługi kapłańskiej. W teologii wewnętrznej Kodeksu Kościoła Domowego rozróżnia się Boże powołanie, natchnienie, konsekrację, obrzęd święceń, urząd i jurysdykcję, zgodnie z Księgą XIII. Opis ten nie jest definicją katolickiego sakramentu święceń; w nauce katolickiej sakrament ten jest sakramentem święceń (KKK 1536 i nast.).
- Wiek 20 lat jest punktem wewnętrznego modelu pastoralnego, nie zwyczajnym wiekiem święceń katolickich. Kan. 1031 § 1 KPK wymaga ukończonych 25 lat do prezbiteratu i 23 lat do diakonatu przejściowego oraz co najmniej sześciu miesięcy między nimi; dyspensa od wieku przekraczająca rok należy do Stolicy Apostolskiej (§ 4). W wieku 24 lat ocenia się biegłość w rzeczywiście wykonywanej posłudze, nie zakłada odbytych święceń.
+
+Wiek 20 lat jest punktem wewnętrznego modelu pastoralnego, nie zwyczajnym wiekiem święceń katolickich. Kan. 1031 § 1 KPK wymaga ukończonych 25 lat do prezbiteratu i 23 lat do diakonatu przejściowego oraz co najmniej sześciu miesięcy między nimi; dyspensa od wieku przekraczająca rok należy do Stolicy Apostolskiej (§ 4). W wieku 24 lat ocenia się biegłość w rzeczywiście wykonywanej posłudze, nie zakłada odbytych święceń.
 **Kan. 93.40.** Praktyka zaczyna się od chwili podjęcia posługi, nie dopiero po uzyskaniu biegłości. Dotyczy nauczania, opieki pastoralnej, modlitwy, organizacji wspólnoty, a w zakresie właściwych, niezależnie potwierdzonych uprawnień także posługi sakramentalnej. Początkujący korzysta z mentoringu i zna procedurę kierowania spraw przekraczających jego kompetencje.
 
 | Obszar | Początkujący | Biegły |
@@ -573,6 +600,289 @@ Mt 28,19–20 (chrzest i nauczanie); Dz 2,42 (wspólnota i łamanie chleba); Dz 
 7. Kościół katolicki. [Katechizm, kto może przyjąć bierzmowanie](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/iv_who_can_receive_this_sacrament.html).
 
 **Nota metodologiczna:** przedziały 4 + 4 są autorskim założeniem dydaktycznym rozwijanym w rozmowie projektowej; źródła katolickie służą zestawieniu pojęć i norm, a nie dowodzeniu tego harmonogramu. Nie przedstawia się modelu jako zweryfikowanej klinicznie teorii rozwoju człowieka. Wdrożenie wymaga osobnego przeglądu pedagogicznego, kanonicznego, prawnego i ochrony uczestników.
+
+---
+
+# ANEKS F — DWADZIEŚCIA OSIEM ROCZNYCH PROGRAMÓW FORMACJI
+
+Każdy rok łączy praktykę poprzedniego daru i przygotowanie do następnego. Przy dzieciach ocenia się przede wszystkim jakość środowiska, a nie stopień religijności. Przy dorosłych ocenie podlegają rzeczywiste zadania, nie deklaracje o stanie łaski. W programie można uwzględnić przerwy i alternatywne ścieżki powołania.
+
+## F.1. Wiek 0–1 lat
+
+**Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Wychowanie ogólne.
+
+**Treść i zadanie:** Bezpieczeństwo, więź i troska; przykład rodziców. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; rodzice zapewniają przykład, więź i bezpieczeństwo, a dziecko uczestniczy według możliwości.
+
+**Dowód i przegląd:** Obserwacja jakości środowiska, nie egzamin dziecka. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.2. Wiek 1–2 lat
+
+**Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Wychowanie ogólne.
+
+**Treść i zadanie:** Prosta wdzięczność i dzielenie się. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; rodzice zapewniają przykład, więź i bezpieczeństwo, a dziecko uczestniczy według możliwości.
+
+**Dowód i przegląd:** Dobrowolny gest, bez wymogu reakcji. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.3. Wiek 2–3 lat
+
+**Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Wychowanie ogólne.
+
+**Treść i zadanie:** Opowieści, zabawa i rozpoznawanie potrzeb. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; rodzice zapewniają przykład, więź i bezpieczeństwo, a dziecko uczestniczy według możliwości.
+
+**Dowód i przegląd:** Prośba o pomoc lub naśladowanie dobra. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.4. Wiek 3–4 lat
+
+**Praktykowany obszar:** Życie chrzcielne. **Przygotowanie:** Gotowość do przygotowania.
+
+**Treść i zadanie:** Woda jako znak, imię, modlitwa i bezpieczeństwo. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; rodzice zapewniają przykład, więź i bezpieczeństwo, a dziecko uczestniczy według możliwości.
+
+**Dowód i przegląd:** Biegłość elementarna; bez samodzielnych obrzędów. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.5. Wiek 4–5 lat
+
+**Praktykowany obszar:** Utrwalanie chrztu. **Przygotowanie:** Bierzmowanie.
+
+**Treść i zadanie:** Duch Święty i emocje; rozpoznawanie wartości. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Wskazuje prosty dobry uczynek. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.6. Wiek 5–6 lat
+
+**Praktykowany obszar:** Utrwalanie chrztu. **Przygotowanie:** Bierzmowanie.
+
+**Treść i zadanie:** Dary Ducha Świętego w opowieściach. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Odróżnia pomoc od zmuszania. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.7. Wiek 6–7 lat
+
+**Praktykowany obszar:** Utrwalanie chrztu. **Przygotowanie:** Bierzmowanie.
+
+**Treść i zadanie:** Sumienie, intencje, przepraszanie, przyjaźń. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Wyjaśnia sens prawdomówności. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.8. Wiek 7–8 lat
+
+**Praktykowany obszar:** Utrwalanie chrztu. **Przygotowanie:** Bierzmowanie.
+
+**Treść i zadanie:** Znaki, modlitwa, wiara i dobrowolność. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Rozumie sens bierzmowania adekwatnie do wieku. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.9. Wiek 8–9 lat
+
+**Praktykowany obszar:** Bierzmowanie. **Przygotowanie:** Eucharystia.
+
+**Treść i zadanie:** Dary w codziennym życiu; dziękczynienie. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Przykład zastosowania daru. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.10. Wiek 9–10 lat
+
+**Praktykowany obszar:** Bierzmowanie. **Przygotowanie:** Eucharystia.
+
+**Treść i zadanie:** Sprawiedliwość, paschalne opowieści i wspólnota. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Prosta katecheza pod kierunkiem. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.11. Wiek 10–11 lat
+
+**Praktykowany obszar:** Bierzmowanie. **Przygotowanie:** Eucharystia.
+
+**Treść i zadanie:** Presja grupy, ofiara, komunia i pojednanie. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Rozpoznaje, kiedy potrzebuje pomocy. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.12. Wiek 11–12 lat
+
+**Praktykowany obszar:** Bierzmowanie. **Przygotowanie:** Eucharystia.
+
+**Treść i zadanie:** Synteza darów i życia eucharystycznego. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; opiekun prowadzi rozmowę, opowieść i ćwiczenia grupowe, bez powierzania dziecku zadań dorosłych.
+
+**Dowód i przegląd:** Przegląd biegłości i gotowości; nie odraczać należnej Komunii. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.13. Wiek 12–13 lat
+
+**Praktykowany obszar:** Eucharystia. **Przygotowanie:** Posługa chorym.
+
+**Treść i zadanie:** Liturgia, zdrowie, wezwanie pomocy. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się bezpieczną demonstrację, symulację lub praktykę pod nadzorem dorosłych; nie powierza się czynności zastrzeżonych.
+
+**Dowód i przegląd:** Odróżnia liturgię od ratownictwa. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.14. Wiek 13–14 lat
+
+**Praktykowany obszar:** Eucharystia. **Przygotowanie:** Posługa chorym.
+
+**Treść i zadanie:** Higiena, zgoda, komunikacja i granice. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się bezpieczną demonstrację, symulację lub praktykę pod nadzorem dorosłych; nie powierza się czynności zastrzeżonych.
+
+**Dowód i przegląd:** Szanuje odmowę i wskazuje opiekuna. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.15. Wiek 14–15 lat
+
+**Praktykowany obszar:** Eucharystia. **Przygotowanie:** Posługa chorym.
+
+**Treść i zadanie:** Pierwsza pomoc na szkoleniu, empatia i poufność. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się bezpieczną demonstrację, symulację lub praktykę pod nadzorem dorosłych; nie powierza się czynności zastrzeżonych.
+
+**Dowód i przegląd:** Plan bezpiecznej pomocy pod nadzorem. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.16. Wiek 15–16 lat
+
+**Praktykowany obszar:** Eucharystia. **Przygotowanie:** Posługa chorym.
+
+**Treść i zadanie:** Synteza liturgiki i bezpieczeństwa opieki. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się bezpieczną demonstrację, symulację lub praktykę pod nadzorem dorosłych; nie powierza się czynności zastrzeżonych.
+
+**Dowód i przegląd:** Biegłość w pomocy liturgicznej, nie automatyczne szafarstwo. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.17. Wiek 16–17 lat
+
+**Praktykowany obszar:** Posługa chorym. **Przygotowanie:** Kapłaństwo.
+
+**Treść i zadanie:** Nadzorowany wolontariat i podstawy teologii. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się bezpieczną demonstrację, symulację lub praktykę pod nadzorem dorosłych; nie powierza się czynności zastrzeżonych.
+
+**Dowód i przegląd:** Bezpieczne zadanie pod odpowiedzialnością dorosłego. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.18. Wiek 17–18 lat
+
+**Praktykowany obszar:** Posługa chorym. **Przygotowanie:** Kapłaństwo.
+
+**Treść i zadanie:** Etyka opieki, katecheza, krytyczne czytanie. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się bezpieczną demonstrację, symulację lub praktykę pod nadzorem dorosłych; nie powierza się czynności zastrzeżonych.
+
+**Dowód i przegląd:** Rozpoznaje granice i procedurę skierowania. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.19. Wiek 18–19 lat
+
+**Praktykowany obszar:** Posługa chorym. **Przygotowanie:** Kapłaństwo.
+
+**Treść i zadanie:** Pastoralna, psychologia, współpraca zespołowa. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Uzasadnia plan pomocy w zakresie kwalifikacji. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.20. Wiek 19–20 lat
+
+**Praktykowany obszar:** Posługa chorym. **Przygotowanie:** Kapłaństwo.
+
+**Treść i zadanie:** Integracja doświadczenia i rozeznanie powołania. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Przegląd biegłości opiekuńczej i gotowości pastoralnej. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.21. Wiek 20–21 lat
+
+**Praktykowany obszar:** Posługa pastoralna. **Przygotowanie:** Małżeństwo.
+
+**Treść i zadanie:** Wolne rozeznanie, dialog i granice kompetencji. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Odróżnia charyzmat, tytuł i urząd. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.22. Wiek 21–22 lat
+
+**Praktykowany obszar:** Posługa pastoralna. **Przygotowanie:** Małżeństwo.
+
+**Treść i zadanie:** Katecheza, odpowiedzialność, zdrowie prokreacyjne. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Odpowiedzialne zadanie i szacunek zgody. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.23. Wiek 22–23 lat
+
+**Praktykowany obszar:** Posługa pastoralna. **Przygotowanie:** Małżeństwo.
+
+**Treść i zadanie:** Organizacja wspólnoty i prawa dziecka. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Rozpoznaje konflikt interesów i potrzebę pomocy. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.24. Wiek 23–24 lat
+
+**Praktykowany obszar:** Posługa pastoralna. **Przygotowanie:** Małżeństwo.
+
+**Treść i zadanie:** Mentoring, dobrowolność i gotowość relacyjna. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Biegłość pastoralna, osobna kontrola uprawnień. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.25. Wiek 24–25 lat
+
+**Praktykowany obszar:** Małżeństwo, jeśli zawarte. **Przygotowanie:** Formacja międzypokoleniowa.
+
+**Treść i zadanie:** Wzajemność, obowiązki, finanse i odpoczynek. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Dobrowolny przegląd współpracy. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.26. Wiek 25–26 lat
+
+**Praktykowany obszar:** Małżeństwo, jeśli zawarte. **Przygotowanie:** Formacja międzypokoleniowa.
+
+**Treść i zadanie:** Opieka, konflikty i troska o dzieci, jeżeli są. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Rozwiązuje spór bez przemocy. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.27. Wiek 26–27 lat
+
+**Praktykowany obszar:** Małżeństwo, jeśli zawarte. **Przygotowanie:** Formacja międzypokoleniowa.
+
+**Treść i zadanie:** Kryzysy, trwałość i bezpieczeństwo. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Rozpoznaje potrzebę specjalistycznej pomocy. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+## F.28. Wiek 27–28 lat
+
+**Praktykowany obszar:** Małżeństwo, jeśli zawarte. **Przygotowanie:** Formacja międzypokoleniowa.
+
+**Treść i zadanie:** Synteza praktyki i dobrowolne wspieranie rodzin. Wykonanie zadania ma charakter dobrowolny i jest dostosowane do uczestnika; stosuje się refleksję, analizę przypadku i praktykę w rzeczywiście posiadanym zakresie, z dostępem do konsultacji.
+
+**Dowód i przegląd:** Przegląd biegłości, bez prawa do ingerencji w cudze relacje. W razie braku dowodu uzgadnia się kolejne ćwiczenie lub dostosowanie planu, nie przypisuje się uczestnikowi winy moralnej.
+
+# ANEKS G — WSPÓLNA WYKŁADNIA KSIĄG XIII I XCIII
+
+## G.1. Macierz zgodności
+
+| Dziedzina | Księga XIII — kanony | Księga XCIII — kanony | Rozdział odpowiedzialności |
+|---|---|---|---|
+| Fundament | 640–650 | 93.1–93.12 | Natura łaski i model czasu |
+| Chrzest | 651–663 | 93.13–93.18 | Przyjęcie, świadectwo i elementarna biegłość |
+| Bierzmowanie | 664–672 | 93.19–93.24 | Dary, świadectwo i właściwy szafarz |
+| Eucharystia | 673–687 | 93.25–93.30 | Komunia, rozdzielanie i konsekracja |
+| Pokuta | 688–699 | 93.49–93.52 | Przebaczenie, naprawa i rozgrzeszenie |
+| Namaszczenie | 700–711 i uzupełnienia | 93.31–93.36 | Wskazania zdrowotne, opieka, szafarstwo |
+| Kapłaństwo | 712–726 | 93.37–93.42 | Powołanie, urząd, formacja pastoralna i granice uznania |
+| Małżeństwo | 727–740 | 93.43–93.48 | Zgoda, wzajemność, rodzina i biegłość |
+| Formacja | 741–773 | 93.53–93.72 | Ochrona, nadzór, rejestry, mentoring |
+
+## G.2. Pięć wymiarów jakości
+
+| Wymiar | Kryterium | Sygnał koniecznej korekty |
+|---|---|---|
+| Prawda | Informacja o rzeczywistym zakresie posługi i kwalifikacji | Niepotwierdzone uprawnienie przedstawiane jako fakt |
+| Piękno | Godność, dostępność, zrozumiałość i prostota celebracji | Widowiskowość kosztem zdrowia lub bezpieczeństwa |
+| Sprawiedliwość | Zgoda, ochrona, naprawa krzywd, właściwy podział odpowiedzialności | Przymus religijny lub dyskryminacja |
+| Pokój | Rozwiązywanie konfliktów bez przemocy | Wymuszanie pojednania z osobą krzywdzącą |
+| Miłość Boża | Troska o człowieka niezależnie od jego udziału w obrzędzie | Uzależnianie opieki od posłuszeństwa |
+
+## G.3. Rozstrzyganie niezgodności
+
+Nie stosuje się chronologii jako zastępstwa warunków ważności ani uprawnień. Księga XIII odpowiada na pytania „czym jest sakrament, kto go przyjmuje, kto i na jakich warunkach udziela”; Księga XCIII odpowiada „jak się przygotowuje, co wolno praktykować od chwili przyjęcia, jak rozpoznaje się biegłość i jak formuje się następne osoby”. W razie rozbieżności ujawnia się obie normy, ich zakres i właściwy porządek; nie wyprowadza się uprawnienia z samej harmonizacji tekstu.
+
+```mermaid
+flowchart TD
+  A["Zamiar posługi"] --> B{"Zgoda i bezpieczeństwo?"}
+  B -->|Nie| C["Nie podejmuj czynności; zapewnij odpowiednią pomoc"]
+  B -->|Tak| D{"Czynność zastrzeżona?"}
+  D -->|Tak| E{"Potwierdzone wymagane uprawnienie?"}
+  E -->|Nie| F["Skieruj do kompetentnego szafarza lub specjalisty"]
+  E -->|Tak| G{"Kompetencja odpowiednia do sytuacji?"}
+  D -->|Nie| G
+  G -->|Nie| F
+  G -->|Tak| H["Wykonaj dozwoloną posługę"]
+  H --> I["Refleksja, korekta i dalsza formacja"]
+```
+
+## G.4. Źródła porównawcze
+
+- [Katechizm Kościoła Katolickiego — siedem sakramentów](https://www.vatican.va/content/catechism/en/part_two/section_two.html): nr 1210–1212, klasyfikacja inicjacji, uzdrowienia i służby komunii.
+- [Kodeks Prawa Kanonicznego — Liber IV](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html): kan. 861, 867, 882–891, 900, 910, 913–914, 965–966, 1003–1004, 1012, 1031, 1087.
+- [Katechizm — bierzmowanie, przygotowanie](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/iv_who_can_receive_this_sacrament.html): jedność inicjacji i formacja.
+- [Katechizm — Eucharystia](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3.html): zwieńczenie inicjacji chrześcijańskiej.
+
+Źródła uzasadniają rozróżnienia sakramentalne, nie stanowią dowodu, że cztery lata to uniwersalny czas dojrzewania. Model jest propozycją formacyjną i wymaga indywidualnej oceny.
 
 ---
 
