@@ -1662,6 +1662,29 @@ flowchart TD
 
 **Dalszy materiał do porównania:** [Przykłady nieprawidłowości i uchybień w kontrolach OPP](https://www.gov.pl/web/pozytek/5-nieprawidlowosci-i-uchybienia-stwierdzone-w-czasie-kontroli), Komitet do Spraw Pożytku Publicznego, tekst po polsku, odczytano rozróżnienie i wybrane przykłady 4 grudnia 2026 r. To opis przypadku i kryteriów kontroli administracji, nie przepis nadający każdej instytucji te same uprawnienia. Istotna praktyczna różnica: brak formalny bez ustalonego skutku nie jest równoznaczny z podwójnym rozliczeniem kosztu. Rozpoznanie właściwej kategorii w konkretnej sprawie pozostaw podmiotowi uprawnionemu według właściwej procedury.
 
+## 13.10. Zanim udostępnisz zestawienie: regranting, role i trzy poziomy materiału
+
+**Ćwiczenie fikcyjne.** Fundacja obsługuje program, w którym operator przekazuje środki mniejszym organizacjom (regranting). Operator otrzymuje zbiorcze sprawozdanie, organizacja realizująca działania prowadzi własną ewidencję, a dostawca narzędzia utrzymuje aplikację. W kontrolowanym projekcie pytanie dotyczy jednego rezultatu, lecz roboczy eksport zawiera również inne zadania, dane kontaktowe i opis potrzeb uczestników. Co trzeba sprawdzić, zanim plik zostanie przekazany?
+
+1. **Cel i podstawa przed plikiem.** Rozdziel rekrutację, wykonanie usługi, rozliczenie, kontrolę i publikację. To, że dane były potrzebne do świadczenia wsparcia, nie oznacza, że są potrzebne w pełnym zakresie do informacji publicznej. Z kolei ślad rozliczenia nie może zostać pozbawiony dowodów, których kontrolujący ma prawo żądać. Dla każdej operacji dopasuj podstawę, zakres, odbiorcę, kanał i okres dostępu.
+2. **Rola według rzeczywistej czynności.** Sama nazwa „operator”, „grantodawca” lub „wykonawca” nie rozstrzyga, kto określa cele i sposoby przetwarzania danego zbioru. Jeżeli podmiot wykonuje operację w imieniu administratora, zbadaj warunki art. 28 RODO. Jeżeli osoby prawne wspólnie ustalają cele i sposoby danej operacji, przeanalizuj art. 26. Nie wyprowadzaj roli dla całej współpracy z pojedynczego zdania umowy. W tym ćwiczeniu nie ma danych pozwalających przypisać wszystkie role z góry.
+3. **Zabezpieczenie kopii a kompletność oryginału.** Przygotuj zestaw odpowiadający potwierdzonej podstawie i wymaganiu. Oryginał zachowaj w prawidłowym obiegu; nie ingeruj w niego, aby zamaskować brak dowodu. Jeśli dopuszczona jest zredagowana kopia, usuń faktycznie zbędne dane z eksportu, a nie tylko przykryj warstwę wizualnie. Sprawdź również komentarze, metadane, załączniki oraz możliwość cofnięcia edycji. Nie usuwaj informacji, których uprawniony organ rzeczywiście potrzebuje w określonym trybie.
+4. **Sprawdzenie drugiej osoby.** Przed rzeczywistym przekazaniem osoba uprawniona powinna móc odpowiedzieć, które pola są wymagane i dlaczego. Jeżeli uprawnienia, zakres lub podstawa są niejasne, zapisz to i uzgodnij właściwy sposób bez zakładania, że termin przestał biec.
+
+| Wersja danych | Dydaktyczny przykład | Granica wniosku |
+|---|---|---|
+| Oryginał wewnętrzny | Pełny dokument źródłowy w ograniczonym obiegu | Istnienie oryginału nie daje wszystkim odbiorcom dostępu do całego zbioru. |
+| Pakiet dla uprawnionego odbiorcy | Zestaw ograniczony do potwierdzonej kontroli, uzupełniony wymaganymi dowodami | Nie utożsamiaj zgodności z wymaganiem z publikacją dokumentu w internecie. |
+| Materiał publiczny lub szkoleniowy | Łączne wartości, fikcyjne karty lub inne dane niewskazujące realnych osób | Kod identyfikatora nie jest automatycznie anonimizacją, zwłaszcza w małej grupie. |
+
+**Klucz:** Pierwszy wybór to rejestr żądania i decyzji dotyczącej zakresu, nie wybór całej bazy. Przy danych szczególnej kategorii, np. danych o zdrowiu, trzeba niezależnie uwzględnić warunki art. 9 RODO; nie przyjmuj, że jedna uniwersalna zgoda obejmuje każde przekazanie. Współpraca oraz podstawa ujawnienia pozostają odrębnymi zagadnieniami. W sytuacji faktycznej korzystaj z uprawnionej osoby, miejscowej procedury i aktualnych dokumentów projektu.
+
+### Materiał audiowizualny i wariant tekstowy
+
+[„Szkolenie dotyczące stosowania przepisów RODO w projektach regrantingowych”](https://www.youtube.com/watch?v=xRgoHuLvEJg), Narodowy Instytut Wolności, Akademia NIW, YouTube. Opis wydawcy wskazuje szkolenie z 20 czerwca 2024 r. Tytuł i kanał potwierdzono w usłudze metadanych w dniu 4 grudnia 2026 r. (HTTP 200); nie odtworzono materiału, nie sprawdzono napisów, ścieżki audio ani licencji ponownego użycia. Zastosowanie: wstęp do rozmowy o relacji operatora i wykonawcy. Nie traktuj opisu seminarium jako indywidualnej oceny prawnej, źródła zasad konkretnego naboru ani dowodu, że umowa powierzenia jest potrzebna w każdym regrantingu.
+
+**Wariant PL bez odtwarzacza:** [RODO w EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), zwłaszcza art. 4 pkt 7–8, art. 5, 9, 26, 28 i 32, oraz [materiał UODO dla wolontariatów](https://www.uodo.gov.pl/pl/701/4473). W pierwszym odszukaj definicje, w drugim wskazówkę ograniczającą nieuprawniony dostęp osób wykonujących zadania. Na podstawie fikcyjnego scenariusza oznacz w tabeli „cel”, „odbiorcę” i „pole do decyzji”, a następnie wskaż, w którym miejscu potrzeba dokumentu umownego lub analizy roli. Nie wpisuj rzeczywistych danych uczestników i nie tłumacz w tym ćwiczeniu żadnego prywatnego dokumentu.
+
 # 14. Studia przypadków
 
 ## 14.1. Studium przypadku A – sprawozdanie do właściwego ministra
