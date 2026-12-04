@@ -3,14 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "3553fec4f7c08290bdcbb9643cb2387ddf6aadd4",
-  "cycleUtc": "2026-12-04T07:24:00Z",
+  "verifiedContentHead": "05a45d1bea80416616d8bb703641f428ced7b95a",
+  "cycleUtc": "2026-12-04T08:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.9-6",
   "verifiedCommits": [
-    "a99613336c5a0a6598e6a5b708d2b540a61b8de9",
-    "f0c06f20050168f5179d3a8257ca85ff956ef0f7",
-    "3553fec4f7c08290bdcbb9643cb2387ddf6aadd4"
+    "30d133006bf8f52b87d9181f966e7dda21456571",
+    "05a45d1bea80416616d8bb703641f428ced7b95a"
   ],
   "resume": [
     {
@@ -89,11 +88,6 @@
       "action": "EU Academy PM C1: oficjalny opis KE potwierdza animacje; brak potwierdzenia odtwarzania i napisów. Wariant tekstowy wystarcza do ćwiczenia i nie wymaga logowania."
     },
     {
-      "id": "UW-27-2-3-PRACTICE",
-      "state": "READY_FOR_REVIEW",
-      "action": "§44.4 i §13.4 zweryfikowane; kolejny krok: audyt rzeczywistej zgodności warunków zaliczenia 27.1–27.3 i sprawdzenie przejścia między modułami. Nie zmieniaj progów ani nie powielaj kalibracji bez dowodu niespójności."
-    },
-    {
       "id": "UW-27-QUIZ-IMPORT",
       "state": "WAITING_FOR_TEST_INSTANCE",
       "action": "Bank samokontroli 10 pytań przeszedł parser; autoryzowany test Moodle nadal otwarty."
@@ -102,33 +96,47 @@
       "id": "UW-27-2-WAI",
       "state": "TEXT_ALTERNATIVE_VERIFIED",
       "action": "W3C: strona wydawcy i transkrypt z opisem obrazu potwierdzone; nie sprawdzono odtwarzania i napisów. Alternatywa PL i ćwiczenie wystarczą bez filmu."
+    },
+    {
+      "id": "UW-27-THRESHOLD-AUDIT",
+      "state": "READY_FOR_REVIEW",
+      "action": "Zszyto §§18.2, 45.1, 7.2–7.7 bez zmiany progów; rachunek 80,60 i dziewięć granic sprawdzone. Rozważ kolejny rzeczowy przegląd 27.1 (pozostałe klucze i ścieżka rozdzielonego arkusza uczestnika), bez ingerowania w ogłoszoną edycję i bez duplikacji."
+    },
+    {
+      "id": "UW-27-3-GIFT-HTML",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "HTML G01/G02 i 8 pytań szkoleniowych sprawdzone lokalnie. Podgląd i import tylko w autoryzowanym Moodle, nie zaliczać jako ukończone bez rzeczywistej próby."
+    },
+    {
+      "id": "UW-27-3-WAI",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "W3C Clear Layout and Design: sprawdzono stronę i angielski transkrypt z opisem obrazu, w kursie własna alternatywa PL; playback/CC/licencja niezweryfikowane."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/27_2_czesc_praktyczna_egzaminu_koncowego.md": "0a37b5b37f4b7ff47cc3538175a7eefc66b99bc4",
-    "kurs uwolnienia/materialy/27_2_zmiana_planu_zdarzenia.csv": "1c3d37c174dca758b4d40a9e7e96df213a61b4e4",
-    "kurs uwolnienia/materialy/27_2_slady_zmiany.svg": "bfbcc58d7ed4d276cf16f4810dca862894b76fdb",
-    "kurs uwolnienia/27_3_ocena_kompetencji.md": "493001a10fedbec3652fd9cffb2eb725bdc8f9a2",
-    "kurs uwolnienia/materialy/27_3_moderacja_dowodow.csv": "b49da67d483fa7cc0393ce9a434ade5b182f5ff0",
-    "kurs uwolnienia/materialy/27_2_zmiana_i_ocena.gift": "88dd43c49dd3c38a6c68cad4ef1450bc1235e8df",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "ad3d322121a5ca21a94fb13e72a2571a6c42e661"
+    "kurs uwolnienia/27_2_czesc_praktyczna_egzaminu_koncowego.md": "87774eb4ec0c2cc66e876ea71bc9a95a7ed82711",
+    "kurs uwolnienia/27_3_ocena_kompetencji.md": "f7f5831de826941a686417a86d84ad566673cf36",
+    "kurs uwolnienia/materialy/27_3_bramki_oceny.svg": "c94bde8071650dc92b7854f84b5ae90a871a964f",
+    "kurs uwolnienia/materialy/27_3_probki_progow.csv": "c618e3d95eb2cd313c4ae56cb0c00ccd24519823",
+    "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "f3e24d78431d97014fd63d00d3c949df900e2675",
+    "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
+    "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "a9d8825e766c3920e938ce1ad9ffca4d56cae760"
   },
   "validation": {
-    "practicalCharacters": 102042,
-    "competencyCharacters": 76318,
-    "variants": 2,
-    "moderationSamples": 4,
-    "practicalCSVRows": 8,
-    "moderationCSVRows": 4,
-    "grading": "No change to the inherited 200-point scale or 0–4 levels",
-    "giftQuestions": 10,
-    "gift": "parser passed, unique keys, 1 keyed answer with feedback for each choice",
-    "svg": "XML, aria title/description, Inkscape export and visual check",
-    "mermaid": "7 edges checked structurally, render not run",
-    "html": "Pandoc heading IDs and publisher link verified",
-    "moodle": "not run",
-    "media": {
-      "wai": "Official W3C WAI page and English transcript with description confirmed; playback, captions and reuse not confirmed"
-    }
+    "thresholdSamples": 9,
+    "theoryQuestionPairs": 50,
+    "theoryPrimarySourceChecks": [
+      8,
+      31,
+      48,
+      49
+    ],
+    "giftQuestions": 8,
+    "gift": "parser passed, unique keys, feedback all 24 answers",
+    "html": "Pandoc verified heading links and HTML semantic headers/caption validated locally; Moodle not run",
+    "svg": "Inkscape render and visual check",
+    "mermaid": "9 structural edges; actual rendering not run",
+    "grading": "No change to the inherited thresholds, weights or levels"
   }
 }
