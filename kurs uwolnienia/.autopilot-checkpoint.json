@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "05a45d1bea80416616d8bb703641f428ced7b95a",
-  "cycleUtc": "2026-12-04T08:24:00Z",
+  "verifiedContentHead": "5cc1e2847ffe9fe39d4bf7056e16c2b967d967e6",
+  "cycleUtc": "2026-12-04T09:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.9-6",
   "verifiedCommits": [
-    "30d133006bf8f52b87d9181f966e7dda21456571",
-    "05a45d1bea80416616d8bb703641f428ced7b95a"
+    "15e0e60ed9d5669669482592a6eacb648d249fc4",
+    "5cc1e2847ffe9fe39d4bf7056e16c2b967d967e6"
   ],
   "resume": [
     {
@@ -111,6 +111,11 @@
       "id": "UW-27-3-WAI",
       "state": "TEXT_ALTERNATIVE_VERIFIED",
       "action": "W3C Clear Layout and Design: sprawdzono stronę i angielski transkrypt z opisem obrazu, w kursie własna alternatywa PL; playback/CC/licencja niezweryfikowane."
+    },
+    {
+      "id": "UW-27-1-BANK-REVIEW",
+      "state": "PARTIAL_REVIEW",
+      "action": "Sprawdzono pytania 3, 8, 17, 18, 31, 38–40, 45, 48 i 49 w źródłach urzędowych; 39 pozostałych nie poddano tej kontroli. Struktura 50 pytań × 4 odpowiedzi, 50 kluczy; A2 B33 C14 D1 bez zmian. Kolejno zweryfikować np. pytania o prawa wolontariuszy i granice delegowania oraz przygotować próbę procedury mieszania wyłącznie w edycji roboczej. Nie publikować klucza ani nie nadpisywać edycji ogłoszonej."
     }
   ],
   "blobs": {
