@@ -849,6 +849,37 @@ Klucz nie może być wybrany wyłącznie dlatego, że daje korzystny wynik dla b
 - przenosić kosztów działalności gospodarczej do programu nieodpłatnego bez podstawy;
 - wykazywać jako wkładu własnego kosztu, który nie został poniesiony albo nie jest dopuszczony przez umowę.
 
+### 12.6. Laboratorium: jedna faktura, cztery części i dwa różne tryby rozliczenia
+
+**Aktualizacja zakresowa na 4 grudnia 2026 r.** Ta sekcja rozszerza ćwiczenia z alokacji, nie aktualizuje całego stanu prawnego rozdziału. To przykład edukacyjny, nie opinia podatkowa, ocena oferty ani podstawa żądania zwrotu. Fundacja, dokumenty, godziny, wartości i reguły umowy B są fikcyjne. W rzeczywistej sprawie wymagana jest weryfikacja statutu, przyjętej polityki rachunkowości, warunków konkretnych źródeł i osób uprawnionych do decyzji.
+
+W rozdziale 12.3 wybieraliśmy klucz. Tutaj przyjmujemy udokumentowany podział i stawiamy trudniejsze pytanie: kiedy **poprawne przypisanie kosztu w ewidencji wewnętrznej nie daje prawa do wykazania go w roszczeniu lub rozliczeniu drugiego finansującego?** Rozdziel trzy osie:
+1. **Rzeczywiste użycie zasobu i forma działalności.** Kto, jak długo i w jakim celu korzystał z usługi? Ile przypada na formę nieodpłatną, odpłatną lub, jeżeli występuje, gospodarczą? Wyniki ewidencji mają pozwalać na określenie przychodów, kosztów i wyniku danej formy.¹
+2. **Tytuł finansowania danej części kosztu.** Który dokument lub warunek programu umożliwia przeznaczenie środków na tę konkretną część? Kod projektu wpisany obok numeru faktury nie jest dowodem.
+3. **Metoda rozliczenia z fundatorem.** Czy wydatek jest wykazywany indywidualnie, czy dana kategoria rozlicza się według innej reguły, wobec której szczegółowy podział jest dokumentacją wewnętrzną? Nie zamieniaj opisu rzeczywistej pracy na żądanie zwrotu konkretnej kwoty, jeśli metoda go nie przewiduje.
+
+#### Karta scenariusza 25.4-A: wspólna obsługa przez cztery zespoły
+
+Fundacja otrzymała ćwiczebną fakturę `FV-07` na **8 000 zł** za 40 godzin jednej usługi rozliczanej według tej samej stawki 200 zł za godzinę. Zatwierdzony wykaz zleceń umownych i protokoły odbioru pozwalają podzielić dokument na cztery jednoznaczne części, które identyfikujemy parami „dowód + zakres”. Nie ustalamy podatku, rozrachunków ani wartości netto lub brutto; 8 000 zł jest zadaną podstawą obliczeń. Umowa A w fikcyjnym przykładzie odsyła do modelu kategorii II NOWEFIO. Umowa B w scenariuszu pozwala badać odpowiednio udokumentowane koszty rzeczywiste z danego okresu, ale nie pozwala obciążać jej cudzym zakresem. Dwa pozostałe działania nie mają w tej fakturze tytułu do rozliczenia z A ani B.
+
+| Część | Co potwierdzają dowody w ćwiczeniu | Godziny | Kwota alokowana w analityce | Droga w rozliczeniu |
+|---|---|---:|---:|---|
+| A1 | Obsługa administracyjna projektu A | 16 | 3 200 zł | Ewidencja i powiązanie z obsługą A; nie odrębna refundacja w kategorii I |
+| B1 | Usługa merytoryczna dotycząca wyłącznie projektu B | 10 | 2 000 zł | Kandydat do kosztu rzeczywistego B pod warunkiem sprawdzenia umowy i dowodów |
+| C1 | Obsługa odrębnej odpłatnej działalności pożytku publicznego w scenariuszu | 6 | 1 200 zł | Część właściwej formy, bez podstaw do zgłaszania jej w A i B |
+| Z1 | Praca ogólna nieudokumentowana jako obsługa A, B ani C | 8 | 1 600 zł | Zaplecze ogólne do sfinansowania tylko z uprawnionego źródła; bez zgłoszenia w A i B |
+| Razem | Jedna usługa z rozłącznymi zakresami | 40 | **8 000 zł** | Suma analityczna, nie suma roszczeń |
+
+Przed zamknięciem miesiąca osoba odpowiedzialna sprawdza dowód i odbiór dostępny dla każdej części, liczbę godzin, stawkę i sumę po zaokrągleniu. Nie dzieli dokumentu procentowo dopiero wtedy, kiedy program prosi o zestawienie kosztów. Jeśli umowa z wykonawcą nie pozwala wyprowadzić jednakowej stawki dla wszystkich czynności, stawkę z przykładu trzeba zastąpić dowodem właściwym dla danej usługi albo odłożyć zatwierdzenie podziału wymagającego danych. W opisanym ćwiczeniu nie występuje wolontariat ani wkład własny rzeczowy; nie dodajemy punktów za klasyfikację któregoś z nich „dla wyrównania”.
+
+#### Granica analogii do NOWEFIO 2027
+
+W regulaminie **edycji 2027, priorytety 2–4**, rozdz. III pkt 6, s. 24–25, kategoria I obejmuje koszty bezpośrednio związane z realizacją zadania, a kategoria II obsługę administracyjno-księgową. Dla kategorii II określono limit do 25% przyznanej dotacji, z zasadą liczenia od kwoty przekazanej na zadanie i odniesieniem do każdego roku. Kategoria II jest planowana i rozliczana ryczałtowo na podstawie procentu ustalonego w ofercie; nadal trzeba prowadzić wyodrębnioną dokumentację umożliwiającą identyfikację operacji.³⁻⁴ To nie jest zasada, że każda fundacja ma taki ryczałt ani że kwota 3 200 zł sama w sobie stanowi rozliczenie ryczałtu lub że obowiązuje 25% w umowie A. Procent zapisany w fikcyjnej umowie i podstawa ryczałtu nie zostały podane, więc ich nie obliczamy.
+
+Dla dwóch dokumentów edycji nie podmieniaj metody wbrew podpisanej umowie. Katalog obsługi, reguły zmiany kosztorysu oraz konkretna treść umowy to różne miejsca rozstrzygnięcia. Wybrany ruch w ramach istniejących pozycji może być dozwolony bez powiadomienia, lecz inny wymaga zgłoszenia, akceptacji albo uprzedniego aneksu; regulamin edycji w rozdz. V pkt 7 przewiduje, że zmiany wymagające aneksu nie są wprowadzane na etapie przygotowania sprawozdania po zakończeniu zadania.³ Zmiana kategorii w arkuszu nie jest zmianą umowy. Dodatkowe pytanie dla zarządu brzmi: czy dokumentujemy fakty, czy proponujemy zmianę warunków? Te czynności muszą mieć odrębny ślad.
+
+**Źródła tej sekcji:** 1. [Ustawa o działalności pożytku publicznego i o wolontariacie, art. 10 ust. 1–2 i art. 16 ust. 5, tekst jednolity](https://eli.gov.pl/eli/DU/2025/1338/ogl), z uwzględnieniem [nowelizacji Dz.U. 2026 poz. 1040](https://eli.gov.pl/eli/DU/2026/1040/ogl) i jej dat stosowania. 2. [Ustawa o rachunkowości, art. 20–25, Dz.U. 2026 poz. 522](https://eli.gov.pl/eli/DU/2026/522/ogl), z późniejszymi zmianami. 3. NIW-CRSO, [regulamin NOWEFIO 2027, priorytety 2–4, rozdz. III pkt 6](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=24) i [rozdz. V pkt 7](https://niw.gov.pl/wp-content/uploads/2026/11/Regulamin-NOWEFIO-2027-Priorytety-2-4.pdf#page=49). 4. NIW-CRSO, [podręcznik dla wnioskodawców edycji 2027, s. 33](https://niw.gov.pl/wp-content/uploads/2026/11/Podrecznik-dla-Wnioskodawcow-NOWEFIO-edycja-2027.pdf#page=33). Źródła urzędowe odczytano dla przywołanych zasad, nie sprawdzano indywidualnej umowy. Stan dostępu: 4 grudnia 2026 r.
+
 ## 13. Przykładowa struktura odpowiedzialności
 
 ### 13.1. Role
