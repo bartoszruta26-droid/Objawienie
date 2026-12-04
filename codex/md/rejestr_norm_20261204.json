@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "source_commit": "9ade83191c2b318c34efce247a61b05eae77f2eb",
+ "source_commit": "ba26455c2d9bd6f0eabdea2491c510ea90b9ecb9",
  "state": "COMPLETE_SCAN",
  "scope": "31 numbered manuscripts; preamble included; study 98, index and audit reports excluded",
  "classification": "Candidate headings only; not a legal register or decision of validity. Book prefix is a source namespace, not legal precedence. Historical copies or quotations require review.",
@@ -7982,8 +7982,8 @@
   {
    "path": "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
    "book": "XCIV",
-   "blob": "6dc4133f97c4f81ce5b9c7ae166dfe70efc54df6",
-   "method": "reused-identical-blob",
+   "blob": "326737f931bb04f803cb4bc5a2fb27ce15f39e57",
+   "method": "fresh-read",
    "entries": [
     {
      "id": "1",
@@ -8160,8 +8160,8 @@
   {
    "path": "codex/md/95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md",
    "book": "XCV",
-   "blob": "acb1f9932d2de317c143b31ae1e7966f875d2d2e",
-   "method": "reused-identical-blob",
+   "blob": "6ccc10e7d813e822ff4d0f077596fe1e956cee54",
+   "method": "fresh-read",
    "entries": [
     {
      "id": "549²⁵",
@@ -8443,8 +8443,8 @@
   {
    "path": "codex/md/96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md",
    "book": "XCVI",
-   "blob": "9db9974e03fe9ec2ce4647931d30ce7cd85581f1",
-   "method": "reused-identical-blob",
+   "blob": "3f9b919b2150723eb66269762f25f27699b20294",
+   "method": "fresh-read",
    "entries": [
     {
      "id": "550",
@@ -10057,7 +10057,12 @@
   "occurrences": 1959,
   "qualified_keys": 1959,
   "duplicate_qualified_keys": 0,
-  "fresh_reads": 13,
-  "reused_identical_blobs": 18
+  "fresh_reads": 16,
+  "reused_identical_blobs": 15
+ },
+ "previous_source_commit": "9ade83191c2b318c34efce247a61b05eae77f2eb",
+ "refresh": {
+  "fresh_reads": 3,
+  "unchanged_blobs": 28
  }
 }
