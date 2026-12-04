@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "709cd1479f6526ea1c4d01b6ff15c783f8d0b584",
-  "cycleUtc": "2026-12-04T16:24:00Z",
+  "verifiedContentHead": "09ff58e74bdf748e74664b3ff774b51b3ab82460",
+  "cycleUtc": "2026-12-04T17:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.39.9-9",
+  "autopilot": "0.41.2-1",
   "verifiedCommits": [
-    "709cd1479f6526ea1c4d01b6ff15c783f8d0b584"
+    "09ff58e74bdf748e74664b3ff774b51b3ab82460"
   ],
   "resume": [
     {
@@ -120,6 +120,11 @@
       "id": "UW-27-2-REHEARSAL",
       "state": "READY_FOR_REVIEW",
       "action": "Cztery dossier kalibracyjne plus pusta karta. Zachowano reguły i rozdzielenie pierwszych ocen od moderacji. Następne: niezależna próba dwóch prowadzących i ewentualny autoryzowany test Moodle."
+    },
+    {
+      "id": "UW-27-1-MOODLE-ROLE-PILOT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Cztery odrębne pytania syntetyczne, 12 informacji zwrotnych, zweryfikowane XML i obliczenie 3/4. Sprawdzić pięć prób z rzeczywistymi rolami tylko w autoryzowanym Moodle. Zachować bank 50 pytań i progi."
     }
   ],
   "blobs": {
@@ -134,7 +139,9 @@
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
-    "kurs uwolnienia/materialy/27_2_karta_zgodnosci_oceny.csv": "dec9ef44d6c9eb23d1dc728e945f2b758047b3f5"
+    "kurs uwolnienia/materialy/27_2_karta_zgodnosci_oceny.csv": "dec9ef44d6c9eb23d1dc728e945f2b758047b3f5",
+    "kurs uwolnienia/materialy/27_1_proba_rol_moodle.md": "744118ee97a60bd300b24c446fa071f3eb7ba070",
+    "kurs uwolnienia/materialy/27_1_fixture_moodle_role.gift": "5235bd05d8be540b02aeced68ad0799f8bb6fbd8"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -209,6 +216,12 @@
       "emptyRows": 4,
       "sourceLinks": 2,
       "scope": "local structure of Markdown and CSV; unchanged grades; no Moodle or live pilot"
+    },
+    "rolePilot": {
+      "syntheticQuestions": 4,
+      "reviewChecks": 5,
+      "expectedScore": "3/4",
+      "scope": "local GIFT-to-XML and HTML; no Moodle role check; numeric-only distractors avoided due to converter treating them as weights"
     }
   }
 }
