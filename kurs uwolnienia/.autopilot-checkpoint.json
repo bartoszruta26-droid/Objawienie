@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "09ff58e74bdf748e74664b3ff774b51b3ab82460",
-  "cycleUtc": "2026-12-04T17:24:00Z",
+  "verifiedContentHead": "40dbf3b0c83a173066f04a5805f2c3be4c2164b3",
+  "cycleUtc": "2026-12-04T18:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.41.2-1",
   "verifiedCommits": [
-    "09ff58e74bdf748e74664b3ff774b51b3ab82460"
+    "40dbf3b0c83a173066f04a5805f2c3be4c2164b3"
   ],
   "resume": [
     {
@@ -125,6 +125,11 @@
       "id": "UW-27-1-MOODLE-ROLE-PILOT",
       "state": "WAITING_FOR_TEST_INSTANCE",
       "action": "Cztery odrębne pytania syntetyczne, 12 informacji zwrotnych, zweryfikowane XML i obliczenie 3/4. Sprawdzić pięć prób z rzeczywistymi rolami tylko w autoryzowanym Moodle. Zachować bank 50 pytań i progi."
+    },
+    {
+      "id": "UW-27-1-QUIZ-VISIBILITY",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Karta R01–R08 z osobnym sprawdzeniem quizu i dziennika ocen ma status NIE_WYKONANO. Wypełnić tylko w autoryzowanym Moodle, kod nie uruchamia testu."
     }
   ],
   "blobs": {
@@ -222,6 +227,11 @@
       "reviewChecks": 5,
       "expectedScore": "3/4",
       "scope": "local GIFT-to-XML and HTML; no Moodle role check; numeric-only distractors avoided due to converter treating them as weights"
+    },
+    "quizVisibility": {
+      "checks": 8,
+      "csvColumns": 11,
+      "scope": "static acceptance matrix only; Moodle not run"
     }
   }
 }
