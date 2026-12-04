@@ -1291,6 +1291,21 @@ W fikcyjnym przykładzie instytucja organizuje przed południem ogólnodostępny
 
 **Karta źródeł:** w podręczniku i FAQ [PROO 2027, priorytet 1a](https://niw.gov.pl/nasze-programy/proo/edycja-2027/priorytet-1a/nabor-wnioskow/) wybierz fragment odnoszący koszty do zadania i programu. Wyjaśnij różnicę między ogólną informacją o związku kosztu z zadaniem a wiążącym ustaleniem w konkretnej sprawie. Dokumenty NIW służą wyłącznie do porównania sposobu czytania warunków programu; nie potwierdzają finansowania żadnej z czynności opisanych w fikcyjnym przykładzie.
 
+### Studium 10. Darowizna rzeczowa, pieniężna i faktura, której nie wystawił darczyńca
+
+Są trzy różne drogi do tej samej rzeczy. W pierwszej fikcyjny darczyńca przekazuje pieniądze na rachunek fundacji, a fundacja kupuje przedmiot na własny rachunek. W drugiej darczyńca przekazuje fundacji istniejącą rzecz. W trzeciej osoby opisują płatność jako darowiznę, ale środki wpłacono bezpośrednio na osobisty rachunek osoby trzeciej. Wspólny motyw działania nie sprawia, że dokumenty tych trzech spraw można stosować zamiennie. Sprawdza się, co faktycznie przekazano, kto przyjął, w czyim imieniu oraz jaki dowód dotyczy właśnie tego zdarzenia.
+
+Ministerstwo Finansów rozróżnia przy odliczeniach dowód wpłaty na rachunek obdarowanego przy darowiźnie pieniężnej oraz dowód identyfikujący darczyńcę i wartość świadczenia wraz z oświadczeniem obdarowanego o jego przyjęciu przy darowiźnie niepieniężnej. To część sprawdzania prawa do ulgi, nie obietnica ulgi przy każdym przekazaniu. [Ministerstwo Finansów: PIT](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-pit), [Ministerstwo Finansów: CIT](https://podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-kultu-religijnego-cit). Sprawdzono 4 grudnia 2026 r.; w konkretnej sytuacji trzeba zastosować właściwą podstawę i warunki dla roku i podatnika.
+
+| Fikcyjna sytuacja | Co dokumentuje konkretny krok | Czego nie potwierdza |
+|---|---|---|
+| Darczyńca wpłaca pieniądze na rachunek wskazanego obdarowanego, fundacja kupuje rzecz | Dowód wpłaty dotyczy przekazania pieniędzy; faktura fundacji dokumentuje jej zakup | Nie wykazuje, że darczyńca darował rzecz w naturze albo że każdy wydatek jest kwalifikowalny z dotacji |
+| Darczyńca przekazuje rzecz w naturze, fundacja ją przyjmuje | Dokument identyfikuje darczyńcę i wartość świadczenia, a obdarowany potwierdza przyjęcie | Sam dawny paragon zakupu darczyńcy nie wykazuje jeszcze przyjęcia przez obdarowanego |
+| Pieniądze trafiają na prywatny rachunek, a dokument roboczy nazywa odbiorcę fundacją | Potwierdzenie bankowe pokazuje rzeczywisty kierunek przelewu; status reprezentacji wymaga udowodnienia | Nie zastąpi dowodu wpłaty na rachunek obdarowanego ani nie daje podstaw do automatycznej zmiany opisu zdarzenia |
+| Rzecz służy później innemu podmiotowi na podstawie odrębnej umowy | Umowa lub protokół pokazuje dalsze wykorzystanie i podmiot uprawniony w konkretnym okresie | Nie zmienia wstecz rodzaju wcześniej otrzymanego świadczenia |
+
+**Zadanie:** opisz wcześnie zauważoną rozbieżność między fakturą a potwierdzeniem przekazania, nie dopisując danych do cudzych dokumentów. Najpierw wskaż, w którym miejscu łamie się powiązanie między stroną i zdarzeniem. Następnie zaproponuj właściwy typ dodatkowego dokumentu albo pozostaw sprawę do weryfikacji, jeśli nie można jej uzupełnić wiarygodnie. **Klucz:** dowód chronologii nie naprawia braku podstawy. Nie obiecuj darczyńcy wysokości odliczenia; podaj rodzaj i zakres potwierdzenia, który fundacja może stwierdzić, i oddziel go od rozliczenia podatku darczyńcy.
+
 ## 19. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1 – identyfikacja odbiorcy
