@@ -3,18 +3,14 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "6e3dbda1d8bbafa607a55d31d359ad7f03d982b6",
-  "cycleUtc": "2026-12-04T05:24:00Z",
+  "verifiedContentHead": "da6b09201a755ef659cd0abccae9bb24b6822e7c",
+  "cycleUtc": "2026-12-04T06:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.39.9-1",
+  "autopilot": "0.39.9-2",
   "verifiedCommits": [
-    "2a70975224e2e617e10eb5a1a657b07f7a6aca24",
-    "443f201ab499653cd95278b9264146cd116d7820",
-    "558439cf532da4ea99c3038854eff895b72d2889",
-    "c8ba431046f95539b9216e777ff6d31ea8822801",
-    "09c8742abee73e1e12baeed30b4dbfda9ac11c19",
-    "40ed2a6ae287311fbaac1ddf01546b0ffd591f67",
-    "6e3dbda1d8bbafa607a55d31d359ad7f03d982b6"
+    "a86ebc5c8fb7a5aa79a469bf45c558d87c997e7c",
+    "5bb9d12ae79bae0c969966fa6f0f862af0ff7976",
+    "da6b09201a755ef659cd0abccae9bb24b6822e7c"
   ],
   "resume": [
     {
@@ -80,36 +76,44 @@
     {
       "id": "UW-26-1",
       "state": "READY",
-      "action": "Opracowano próbę warunkowego startu projektu. Następny krok: ćwiczenie z arkuszem dowodów akceptacyjnych i wstrzymania, przetestować scenariusze wspólnej zależności oraz dołączyć GIFT i adekwatne źródło edukacyjne. Nie dublować 25.4 i nie uznawać pilotażu w fundacji za wykonany."
+      "action": "§27.7 rejestr odbioru i §30.1 kalibracja zapisane. Kolejny krok: projekt próbnej części praktycznej modułu 27 zgodnej ze spisem treści, poza już pokrytymi zgodami uruchomienia; zachować oryginalną kartę, oddzielić recenzję, import i prawdziwe wdrożenie."
+    },
+    {
+      "id": "UW-26-1-QUIZ-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "10 pytań GIFT sprawdzonych parserem; potrzebny próbny import na autoryzowanej instancji Moodle."
+    },
+    {
+      "id": "UW-26-1-PM2-MEDIA",
+      "state": "TEXT_ALTERNATIVE_VERIFIED",
+      "action": "EU Academy PM C1: oficjalny opis KE potwierdza animacje; brak potwierdzenia odtwarzania i napisów. Wariant tekstowy wystarcza do ćwiczenia i nie wymaga logowania."
     }
   ],
   "blobs": {
-    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "6e39ff3654a83d23685567486285081f42a5cbfa",
-    "kurs uwolnienia/materialy/25_4_rozliczenie_czesci_kosztu.csv": "80fb15aed9086148e5498a99f99c12085c401ddd",
-    "kurs uwolnienia/materialy/25_4_jeden_dowod_dwa_rozliczenia.svg": "57e6e9adafa40c5e44d4d51d940b1bd47a4cea39",
-    "kurs uwolnienia/materialy/25_4_rozliczenie_czesci_kosztu.gift": "f3346b4c83fb4995fa49db6ba2bffa4ffed9fb01",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "e279575521080099651c36234d67a6c706d9a7ab",
-    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "5ade21504282f8b979bd04ef4d9df1ab31386fd1",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "075782fe75398e94c753395bcda2aa8de1a1274d"
+    "kurs uwolnienia/materialy/26_1_rejestr_dowodow_odbioru.csv": "09866f70bc5f8abea75fdc3d83b5997e24588c8a",
+    "kurs uwolnienia/materialy/26_1_od_dowodu_do_wznowienia.svg": "8cbd598e509e0fe38bbffd83e8c28cfc28b51d87",
+    "kurs uwolnienia/materialy/26_1_dowody_odbioru.gift": "5912468f9f2bc66fac2971717fd7407c85b1ed52",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "dc21b17afac4c575345912d7db9bd9d58b7e6401",
+    "kurs uwolnienia/materialy/26_1_kalibracja_oceny.csv": "6714ddeb3a6c0066e578895d81fc17019844b2ef",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "0ec8548e6afd9ec0d30c9e34c111118882389fdc",
+    "kurs uwolnienia/.rejestr_materialow_multimedialnych.md": "cbb166430e6777e58c450081e76d1f31eab01f38"
   },
   "validation": {
-    "lessonCharacters": 112369,
-    "capstoneCharacters": 94181,
-    "csvRows": 4,
-    "csv": "8000 allocated, 8400 claims, 3200 overlap; alternative 8000 claims with 2800 overlap; B1 candidate 2000",
+    "capstoneCharacters": 107570,
+    "acceptanceCSVRows": 8,
+    "gradingCSVRows": 4,
+    "grading": "existing eight weights sum to 100; four scenario outcomes and non-scoring trace checks independently recomputed",
     "giftQuestions": 10,
-    "gift": "parser passed",
-    "svg": "XML and Inkscape render",
-    "mermaid": "structural check, 8 nodes, 8 edges",
-    "html": "Pandoc for 25.4 and 26.1, section anchors checked",
+    "gift": "parser passed, unique keys and feedback",
+    "svg": "XML and Inkscape render, visual check",
+    "mermaid": "10 edges structured, no render",
+    "html": "Pandoc for 26.1, both section anchors checked",
     "moodle": "not run",
     "media": {
-      "niw": "YouTube oEmbed title and channel only; text equivalent uses official NIW regulations and applicant manual"
+      "pm2Essentials": "Commission publisher announcement and course metadata, player/captions/reuse not verified; Polish text exercise complete"
     },
     "sources": {
-      "nowefio": "NIW 2027 priorities 2–4 official PDF text, pp. 23–25 and 49–50; applicant manual p. 33",
-      "gdpr": "official EUR-Lex Polish art. 5(1)(c)",
-      "laws": "references to accounting act arts. 20–25 and public benefit act arts. 10 and 16"
+      "pm2": "Guide 3.1 publication metadata EN/PL; official catalogue and glossary: acceptance, transition, decision log; use as a methodology only"
     }
   }
 }
