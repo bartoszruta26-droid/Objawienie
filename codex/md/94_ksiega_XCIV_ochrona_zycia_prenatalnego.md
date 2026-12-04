@@ -454,3 +454,24 @@ Poniższe siedem wymiarów stanowi teologiczne uporządkowanie zasad tej księgi
 - ACOG, *Periviable Birth* — stanowisko dotyczące opieki nad dziećmi urodzonymi na granicy zdolności do przeżycia.
 
 *Charakter dokumentu: wewnętrzny projekt normatywny Kościoła Domowego. Przed promulgacją wymaga przeglądu lekarza perinatologa/neonatologa oraz prawnika specjalizującego się w prawie medycznym.*
+
+
+---
+
+## Uzupełnienie audytowe — rozgraniczenie przesłanek klinicznych, prawa i formacji
+
+Kan. 5–8 określają troskę o matkę i dziecko, lecz masa 600 g nie jest progiem kwalifikacji do leczenia ani nakazem oczekiwania na określoną masę. Rokowanie okołoporodowe zależy od wielu czynników, m.in. wieku ciążowego, masy, stanu klinicznego i możliwości ośrodka. Decyzję podejmuje właściwy zespół kliniczny z poszanowaniem praw pacjentki; nie zastępuje jej rozstrzygnięcie wspólnoty. W szczególności nie opóźnia się pilnej pomocy w celu uzyskania opinii duchowej albo wypełnienia wewnętrznego formularza.
+
+| Przedmiot oceny | Podstawa | Granica |
+|---|---|---|
+| Rokowanie matki i dziecka | Ocena specjalistyczna, aktualne standardy | Brak sztywnej granicy 600 g |
+| Dopuszczalność procedury | Aktualne przepisy, orzecznictwo, kompetentna porada | Własny kanon nie jest ustawą państwową |
+| Wybór metody i czasu | Wskazania kliniczne i prawa pacjentki | Nie wymuszać opóźnienia |
+| Wsparcie duchowe | Dobrowolna modlitwa i pomoc | Nie jest leczeniem ani gwarancją uzdrowienia |
+| Formacja | XCIII 12–16–20, pomoc stosowna do wieku | Nie nadaje kwalifikacji medycznych |
+
+**Nota legislacyjna z 4 grudnia 2026 r.:** ustawa uchwalona przez Sejm 20 października 2026 r. (druk 223) była przedmiotem wniosku Prezydenta RP o ponowne rozpatrzenie (druk 3421). Nie wolno przedstawiać samego tekstu uchwalonego jako automatycznie obowiązującego prawa. W konkretnym przypadku weryfikuje się promulgację i wejście w życie, a także późniejsze zmiany. Niniejsza nota nie zastępuje aktualnej analizy prawnej.
+
+Kan. 19–20 odczytuje się łącznie z redakcją ochronną 97*, kan. 633–639²¹: modlitwa nie obejmuje intymnych czynności dokonywanych pod pozorem leczenia. Można zawsze wybrać modlitwę bez dotyku. Namaszczenie sakramentalne w Kościele katolickim wymaga właściwego szafarza; nie jest to posługa medyczna.
+
+**Źródła:** [SMFM/ACOG — Periviable Birth](https://publications.smfm.org/publications/272-acog-smfm-obstetric-care-consensus-6-periviable-birth/); [MZ — wytyczne z 30.08.2024](https://www.gov.pl/web/zdrowie/wytyczne-w-sprawie-obowiazujacych-przepisow-prawnych-dotyczacych-dostepu-do-procedury-przerwania-ciazy); [Sejm — druk 223](https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=223), [druk 3421](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3421); [RPP — intymność i godność](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych). [XIII](./13_ksiega_XIII_sakramenty.md), [XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md), [97*](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md).
