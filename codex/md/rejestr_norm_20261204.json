@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source_commit": "9ade83191c2b318c34efce247a61b05eae77f2eb",
- "state": "PARTIAL",
+ "state": "COMPLETE_SCAN",
  "scope": "31 numbered manuscripts; preamble included; study 98, index and audit reports excluded",
  "classification": "Candidate headings only; not a legal register or decision of validity. Book prefix is a source namespace, not legal precedence. Historical copies or quotations require review.",
  "expected_files": 31,
@@ -5737,6 +5737,302 @@
    ]
   },
   {
+   "path": "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+   "book": "Xa",
+   "blob": "a2d18806c07540bf2fb810bae6c6ef21c2457cec",
+   "method": "fresh-read",
+   "entries": [
+    {
+     "id": "463",
+     "key": "CODEX:Xa:463",
+     "line": 22
+    },
+    {
+     "id": "464",
+     "key": "CODEX:Xa:464",
+     "line": 33
+    },
+    {
+     "id": "465",
+     "key": "CODEX:Xa:465",
+     "line": 41
+    },
+    {
+     "id": "466",
+     "key": "CODEX:Xa:466",
+     "line": 59
+    },
+    {
+     "id": "467",
+     "key": "CODEX:Xa:467",
+     "line": 72
+    },
+    {
+     "id": "468",
+     "key": "CODEX:Xa:468",
+     "line": 80
+    },
+    {
+     "id": "469",
+     "key": "CODEX:Xa:469",
+     "line": 94
+    },
+    {
+     "id": "470",
+     "key": "CODEX:Xa:470",
+     "line": 102
+    },
+    {
+     "id": "471",
+     "key": "CODEX:Xa:471",
+     "line": 108
+    },
+    {
+     "id": "472",
+     "key": "CODEX:Xa:472",
+     "line": 120
+    },
+    {
+     "id": "473",
+     "key": "CODEX:Xa:473",
+     "line": 130
+    },
+    {
+     "id": "474",
+     "key": "CODEX:Xa:474",
+     "line": 149
+    },
+    {
+     "id": "475",
+     "key": "CODEX:Xa:475",
+     "line": 163
+    },
+    {
+     "id": "476",
+     "key": "CODEX:Xa:476",
+     "line": 182
+    },
+    {
+     "id": "477",
+     "key": "CODEX:Xa:477",
+     "line": 196
+    },
+    {
+     "id": "478",
+     "key": "CODEX:Xa:478",
+     "line": 209
+    },
+    {
+     "id": "479",
+     "key": "CODEX:Xa:479",
+     "line": 225
+    },
+    {
+     "id": "480",
+     "key": "CODEX:Xa:480",
+     "line": 233
+    },
+    {
+     "id": "481",
+     "key": "CODEX:Xa:481",
+     "line": 253
+    },
+    {
+     "id": "482",
+     "key": "CODEX:Xa:482",
+     "line": 266
+    },
+    {
+     "id": "483",
+     "key": "CODEX:Xa:483",
+     "line": 279
+    },
+    {
+     "id": "484",
+     "key": "CODEX:Xa:484",
+     "line": 296
+    },
+    {
+     "id": "485",
+     "key": "CODEX:Xa:485",
+     "line": 308
+    },
+    {
+     "id": "486",
+     "key": "CODEX:Xa:486",
+     "line": 323
+    },
+    {
+     "id": "487",
+     "key": "CODEX:Xa:487",
+     "line": 331
+    },
+    {
+     "id": "488",
+     "key": "CODEX:Xa:488",
+     "line": 346
+    },
+    {
+     "id": "489",
+     "key": "CODEX:Xa:489",
+     "line": 358
+    },
+    {
+     "id": "490",
+     "key": "CODEX:Xa:490",
+     "line": 371
+    },
+    {
+     "id": "491",
+     "key": "CODEX:Xa:491",
+     "line": 385
+    }
+   ]
+  },
+  {
+   "path": "codex/md/11_ksiega_XI_odrebnosci_obrzadku.md",
+   "book": "XI",
+   "blob": "96e86b2bbd207a001eb12c99c4470448aa199c6f",
+   "method": "fresh-read",
+   "entries": [
+    {
+     "id": "492",
+     "key": "CODEX:XI:492",
+     "line": 27
+    },
+    {
+     "id": "493",
+     "key": "CODEX:XI:493",
+     "line": 43
+    },
+    {
+     "id": "494",
+     "key": "CODEX:XI:494",
+     "line": 49
+    },
+    {
+     "id": "495",
+     "key": "CODEX:XI:495",
+     "line": 61
+    },
+    {
+     "id": "496",
+     "key": "CODEX:XI:496",
+     "line": 79
+    },
+    {
+     "id": "497",
+     "key": "CODEX:XI:497",
+     "line": 99
+    },
+    {
+     "id": "498",
+     "key": "CODEX:XI:498",
+     "line": 117
+    },
+    {
+     "id": "499",
+     "key": "CODEX:XI:499",
+     "line": 149
+    },
+    {
+     "id": "500",
+     "key": "CODEX:XI:500",
+     "line": 171
+    },
+    {
+     "id": "501",
+     "key": "CODEX:XI:501",
+     "line": 219
+    },
+    {
+     "id": "502",
+     "key": "CODEX:XI:502",
+     "line": 225
+    },
+    {
+     "id": "503",
+     "key": "CODEX:XI:503",
+     "line": 239
+    },
+    {
+     "id": "504",
+     "key": "CODEX:XI:504",
+     "line": 241
+    },
+    {
+     "id": "505",
+     "key": "CODEX:XI:505",
+     "line": 249
+    },
+    {
+     "id": "506",
+     "key": "CODEX:XI:506",
+     "line": 257
+    },
+    {
+     "id": "507",
+     "key": "CODEX:XI:507",
+     "line": 265
+    },
+    {
+     "id": "508",
+     "key": "CODEX:XI:508",
+     "line": 279
+    },
+    {
+     "id": "509",
+     "key": "CODEX:XI:509",
+     "line": 287
+    },
+    {
+     "id": "510",
+     "key": "CODEX:XI:510",
+     "line": 295
+    },
+    {
+     "id": "511",
+     "key": "CODEX:XI:511",
+     "line": 305
+    },
+    {
+     "id": "512",
+     "key": "CODEX:XI:512",
+     "line": 313
+    },
+    {
+     "id": "513¹",
+     "key": "CODEX:XI:513^1",
+     "line": 326
+    },
+    {
+     "id": "513",
+     "key": "CODEX:XI:513",
+     "line": 335
+    },
+    {
+     "id": "514",
+     "key": "CODEX:XI:514",
+     "line": 347
+    },
+    {
+     "id": "515",
+     "key": "CODEX:XI:515",
+     "line": 352
+    },
+    {
+     "id": "516",
+     "key": "CODEX:XI:516",
+     "line": 356
+    },
+    {
+     "id": "517",
+     "key": "CODEX:XI:517",
+     "line": 360
+    }
+   ]
+  },
+  {
    "path": "codex/md/12_ksiega_XII_objawienia.md",
    "book": "XII",
    "blob": "8e76083f1148ec49063229f5768bc66df7658e42",
@@ -6211,6 +6507,1475 @@
      "id": "899",
      "key": "CODEX:XII:899",
      "line": 1038
+    }
+   ]
+  },
+  {
+   "path": "codex/md/13_ksiega_XIII_sakramenty.md",
+   "book": "XIII",
+   "blob": "e465a8c3f6fc106b53feb51bc5984d21e9cbb273",
+   "method": "fresh-read",
+   "entries": [
+    {
+     "id": "640",
+     "key": "CODEX:XIII:640",
+     "line": 62
+    },
+    {
+     "id": "641",
+     "key": "CODEX:XIII:641",
+     "line": 68
+    },
+    {
+     "id": "642",
+     "key": "CODEX:XIII:642",
+     "line": 70
+    },
+    {
+     "id": "643",
+     "key": "CODEX:XIII:643",
+     "line": 81
+    },
+    {
+     "id": "644",
+     "key": "CODEX:XIII:644",
+     "line": 96
+    },
+    {
+     "id": "645",
+     "key": "CODEX:XIII:645",
+     "line": 98
+    },
+    {
+     "id": "646",
+     "key": "CODEX:XIII:646",
+     "line": 108
+    },
+    {
+     "id": "647",
+     "key": "CODEX:XIII:647",
+     "line": 110
+    },
+    {
+     "id": "648",
+     "key": "CODEX:XIII:648",
+     "line": 112
+    },
+    {
+     "id": "649",
+     "key": "CODEX:XIII:649",
+     "line": 114
+    },
+    {
+     "id": "650",
+     "key": "CODEX:XIII:650",
+     "line": 116
+    },
+    {
+     "id": "651",
+     "key": "CODEX:XIII:651",
+     "line": 124
+    },
+    {
+     "id": "652",
+     "key": "CODEX:XIII:652",
+     "line": 126
+    },
+    {
+     "id": "653",
+     "key": "CODEX:XIII:653",
+     "line": 128
+    },
+    {
+     "id": "654",
+     "key": "CODEX:XIII:654",
+     "line": 132
+    },
+    {
+     "id": "655",
+     "key": "CODEX:XIII:655",
+     "line": 136
+    },
+    {
+     "id": "656",
+     "key": "CODEX:XIII:656",
+     "line": 138
+    },
+    {
+     "id": "657",
+     "key": "CODEX:XIII:657",
+     "line": 142
+    },
+    {
+     "id": "658",
+     "key": "CODEX:XIII:658",
+     "line": 144
+    },
+    {
+     "id": "659",
+     "key": "CODEX:XIII:659",
+     "line": 151
+    },
+    {
+     "id": "660",
+     "key": "CODEX:XIII:660",
+     "line": 153
+    },
+    {
+     "id": "661",
+     "key": "CODEX:XIII:661",
+     "line": 157
+    },
+    {
+     "id": "662",
+     "key": "CODEX:XIII:662",
+     "line": 165
+    },
+    {
+     "id": "663",
+     "key": "CODEX:XIII:663",
+     "line": 167
+    },
+    {
+     "id": "664",
+     "key": "CODEX:XIII:664",
+     "line": 183
+    },
+    {
+     "id": "665",
+     "key": "CODEX:XIII:665",
+     "line": 185
+    },
+    {
+     "id": "666",
+     "key": "CODEX:XIII:666",
+     "line": 187
+    },
+    {
+     "id": "667",
+     "key": "CODEX:XIII:667",
+     "line": 191
+    },
+    {
+     "id": "668",
+     "key": "CODEX:XIII:668",
+     "line": 193
+    },
+    {
+     "id": "669",
+     "key": "CODEX:XIII:669",
+     "line": 195
+    },
+    {
+     "id": "670",
+     "key": "CODEX:XIII:670",
+     "line": 199
+    },
+    {
+     "id": "671",
+     "key": "CODEX:XIII:671",
+     "line": 207
+    },
+    {
+     "id": "672",
+     "key": "CODEX:XIII:672",
+     "line": 209
+    },
+    {
+     "id": "673",
+     "key": "CODEX:XIII:673",
+     "line": 241
+    },
+    {
+     "id": "674",
+     "key": "CODEX:XIII:674",
+     "line": 243
+    },
+    {
+     "id": "675",
+     "key": "CODEX:XIII:675",
+     "line": 245
+    },
+    {
+     "id": "676",
+     "key": "CODEX:XIII:676",
+     "line": 249
+    },
+    {
+     "id": "677",
+     "key": "CODEX:XIII:677",
+     "line": 251
+    },
+    {
+     "id": "678",
+     "key": "CODEX:XIII:678",
+     "line": 253
+    },
+    {
+     "id": "679",
+     "key": "CODEX:XIII:679",
+     "line": 257
+    },
+    {
+     "id": "680",
+     "key": "CODEX:XIII:680",
+     "line": 259
+    },
+    {
+     "id": "681",
+     "key": "CODEX:XIII:681",
+     "line": 261
+    },
+    {
+     "id": "682",
+     "key": "CODEX:XIII:682",
+     "line": 268
+    },
+    {
+     "id": "683",
+     "key": "CODEX:XIII:683",
+     "line": 272
+    },
+    {
+     "id": "684",
+     "key": "CODEX:XIII:684",
+     "line": 274
+    },
+    {
+     "id": "685",
+     "key": "CODEX:XIII:685",
+     "line": 276
+    },
+    {
+     "id": "686",
+     "key": "CODEX:XIII:686",
+     "line": 280
+    },
+    {
+     "id": "687",
+     "key": "CODEX:XIII:687",
+     "line": 282
+    },
+    {
+     "id": "688",
+     "key": "CODEX:XIII:688",
+     "line": 298
+    },
+    {
+     "id": "689",
+     "key": "CODEX:XIII:689",
+     "line": 300
+    },
+    {
+     "id": "690",
+     "key": "CODEX:XIII:690",
+     "line": 302
+    },
+    {
+     "id": "691",
+     "key": "CODEX:XIII:691",
+     "line": 312
+    },
+    {
+     "id": "692",
+     "key": "CODEX:XIII:692",
+     "line": 314
+    },
+    {
+     "id": "693",
+     "key": "CODEX:XIII:693",
+     "line": 316
+    },
+    {
+     "id": "694",
+     "key": "CODEX:XIII:694",
+     "line": 318
+    },
+    {
+     "id": "695",
+     "key": "CODEX:XIII:695",
+     "line": 320
+    },
+    {
+     "id": "696",
+     "key": "CODEX:XIII:696",
+     "line": 324
+    },
+    {
+     "id": "697",
+     "key": "CODEX:XIII:697",
+     "line": 326
+    },
+    {
+     "id": "698",
+     "key": "CODEX:XIII:698",
+     "line": 328
+    },
+    {
+     "id": "699",
+     "key": "CODEX:XIII:699",
+     "line": 330
+    },
+    {
+     "id": "700",
+     "key": "CODEX:XIII:700",
+     "line": 346
+    },
+    {
+     "id": "701",
+     "key": "CODEX:XIII:701",
+     "line": 348
+    },
+    {
+     "id": "702",
+     "key": "CODEX:XIII:702",
+     "line": 350
+    },
+    {
+     "id": "703",
+     "key": "CODEX:XIII:703",
+     "line": 354
+    },
+    {
+     "id": "704",
+     "key": "CODEX:XIII:704",
+     "line": 356
+    },
+    {
+     "id": "705",
+     "key": "CODEX:XIII:705",
+     "line": 358
+    },
+    {
+     "id": "706",
+     "key": "CODEX:XIII:706",
+     "line": 362
+    },
+    {
+     "id": "707",
+     "key": "CODEX:XIII:707",
+     "line": 364
+    },
+    {
+     "id": "708",
+     "key": "CODEX:XIII:708",
+     "line": 366
+    },
+    {
+     "id": "709",
+     "key": "CODEX:XIII:709",
+     "line": 368
+    },
+    {
+     "id": "710",
+     "key": "CODEX:XIII:710",
+     "line": 377
+    },
+    {
+     "id": "711",
+     "key": "CODEX:XIII:711",
+     "line": 379
+    },
+    {
+     "id": "711¹",
+     "key": "CODEX:XIII:711^1",
+     "line": 383
+    },
+    {
+     "id": "711²",
+     "key": "CODEX:XIII:711^2",
+     "line": 400
+    },
+    {
+     "id": "711³",
+     "key": "CODEX:XIII:711^3",
+     "line": 402
+    },
+    {
+     "id": "711⁴",
+     "key": "CODEX:XIII:711^4",
+     "line": 404
+    },
+    {
+     "id": "712",
+     "key": "CODEX:XIII:712",
+     "line": 420
+    },
+    {
+     "id": "713",
+     "key": "CODEX:XIII:713",
+     "line": 422
+    },
+    {
+     "id": "714",
+     "key": "CODEX:XIII:714",
+     "line": 424
+    },
+    {
+     "id": "715",
+     "key": "CODEX:XIII:715",
+     "line": 442
+    },
+    {
+     "id": "716",
+     "key": "CODEX:XIII:716",
+     "line": 446
+    },
+    {
+     "id": "717",
+     "key": "CODEX:XIII:717",
+     "line": 448
+    },
+    {
+     "id": "718",
+     "key": "CODEX:XIII:718",
+     "line": 450
+    },
+    {
+     "id": "719",
+     "key": "CODEX:XIII:719",
+     "line": 452
+    },
+    {
+     "id": "720",
+     "key": "CODEX:XIII:720",
+     "line": 456
+    },
+    {
+     "id": "721",
+     "key": "CODEX:XIII:721",
+     "line": 458
+    },
+    {
+     "id": "722",
+     "key": "CODEX:XIII:722",
+     "line": 468
+    },
+    {
+     "id": "723",
+     "key": "CODEX:XIII:723",
+     "line": 470
+    },
+    {
+     "id": "724",
+     "key": "CODEX:XIII:724",
+     "line": 474
+    },
+    {
+     "id": "725",
+     "key": "CODEX:XIII:725",
+     "line": 484
+    },
+    {
+     "id": "726",
+     "key": "CODEX:XIII:726",
+     "line": 486
+    },
+    {
+     "id": "727",
+     "key": "CODEX:XIII:727",
+     "line": 500
+    },
+    {
+     "id": "728",
+     "key": "CODEX:XIII:728",
+     "line": 502
+    },
+    {
+     "id": "729",
+     "key": "CODEX:XIII:729",
+     "line": 504
+    },
+    {
+     "id": "730",
+     "key": "CODEX:XIII:730",
+     "line": 513
+    },
+    {
+     "id": "731",
+     "key": "CODEX:XIII:731",
+     "line": 515
+    },
+    {
+     "id": "732",
+     "key": "CODEX:XIII:732",
+     "line": 517
+    },
+    {
+     "id": "733",
+     "key": "CODEX:XIII:733",
+     "line": 519
+    },
+    {
+     "id": "734",
+     "key": "CODEX:XIII:734",
+     "line": 523
+    },
+    {
+     "id": "735",
+     "key": "CODEX:XIII:735",
+     "line": 525
+    },
+    {
+     "id": "736",
+     "key": "CODEX:XIII:736",
+     "line": 527
+    },
+    {
+     "id": "736¹",
+     "key": "CODEX:XIII:736^1",
+     "line": 529
+    },
+    {
+     "id": "736²",
+     "key": "CODEX:XIII:736^2",
+     "line": 534
+    },
+    {
+     "id": "736³",
+     "key": "CODEX:XIII:736^3",
+     "line": 541
+    },
+    {
+     "id": "737",
+     "key": "CODEX:XIII:737",
+     "line": 547
+    },
+    {
+     "id": "738",
+     "key": "CODEX:XIII:738",
+     "line": 549
+    },
+    {
+     "id": "739",
+     "key": "CODEX:XIII:739",
+     "line": 551
+    },
+    {
+     "id": "740",
+     "key": "CODEX:XIII:740",
+     "line": 553
+    },
+    {
+     "id": "741",
+     "key": "CODEX:XIII:741",
+     "line": 569
+    },
+    {
+     "id": "742",
+     "key": "CODEX:XIII:742",
+     "line": 571
+    },
+    {
+     "id": "743",
+     "key": "CODEX:XIII:743",
+     "line": 573
+    },
+    {
+     "id": "744",
+     "key": "CODEX:XIII:744",
+     "line": 577
+    },
+    {
+     "id": "745",
+     "key": "CODEX:XIII:745",
+     "line": 579
+    },
+    {
+     "id": "746",
+     "key": "CODEX:XIII:746",
+     "line": 581
+    },
+    {
+     "id": "747",
+     "key": "CODEX:XIII:747",
+     "line": 585
+    },
+    {
+     "id": "748",
+     "key": "CODEX:XIII:748",
+     "line": 587
+    },
+    {
+     "id": "749",
+     "key": "CODEX:XIII:749",
+     "line": 589
+    },
+    {
+     "id": "750",
+     "key": "CODEX:XIII:750",
+     "line": 591
+    },
+    {
+     "id": "751",
+     "key": "CODEX:XIII:751",
+     "line": 599
+    },
+    {
+     "id": "752",
+     "key": "CODEX:XIII:752",
+     "line": 601
+    },
+    {
+     "id": "753",
+     "key": "CODEX:XIII:753",
+     "line": 611
+    },
+    {
+     "id": "754",
+     "key": "CODEX:XIII:754",
+     "line": 615
+    },
+    {
+     "id": "755",
+     "key": "CODEX:XIII:755",
+     "line": 617
+    },
+    {
+     "id": "756",
+     "key": "CODEX:XIII:756",
+     "line": 623
+    },
+    {
+     "id": "757",
+     "key": "CODEX:XIII:757",
+     "line": 625
+    },
+    {
+     "id": "758",
+     "key": "CODEX:XIII:758",
+     "line": 629
+    },
+    {
+     "id": "759",
+     "key": "CODEX:XIII:759",
+     "line": 631
+    },
+    {
+     "id": "760",
+     "key": "CODEX:XIII:760",
+     "line": 640
+    },
+    {
+     "id": "761",
+     "key": "CODEX:XIII:761",
+     "line": 656
+    },
+    {
+     "id": "762",
+     "key": "CODEX:XIII:762",
+     "line": 658
+    },
+    {
+     "id": "763",
+     "key": "CODEX:XIII:763",
+     "line": 660
+    },
+    {
+     "id": "764",
+     "key": "CODEX:XIII:764",
+     "line": 664
+    },
+    {
+     "id": "765",
+     "key": "CODEX:XIII:765",
+     "line": 666
+    },
+    {
+     "id": "766",
+     "key": "CODEX:XIII:766",
+     "line": 668
+    },
+    {
+     "id": "767",
+     "key": "CODEX:XIII:767",
+     "line": 672
+    },
+    {
+     "id": "768",
+     "key": "CODEX:XIII:768",
+     "line": 674
+    },
+    {
+     "id": "769",
+     "key": "CODEX:XIII:769",
+     "line": 688
+    },
+    {
+     "id": "769¹",
+     "key": "CODEX:XIII:769^1",
+     "line": 690
+    },
+    {
+     "id": "770",
+     "key": "CODEX:XIII:770",
+     "line": 692
+    },
+    {
+     "id": "771",
+     "key": "CODEX:XIII:771",
+     "line": 694
+    },
+    {
+     "id": "772",
+     "key": "CODEX:XIII:772",
+     "line": 696
+    },
+    {
+     "id": "773",
+     "key": "CODEX:XIII:773",
+     "line": 698
+    }
+   ]
+  },
+  {
+   "path": "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+   "book": "XIV",
+   "blob": "aaf7313bc78119be8caec38929f2e1aa5057d98b",
+   "method": "fresh-read",
+   "entries": [
+    {
+     "id": "1",
+     "key": "CODEX:XIV:1",
+     "line": 39
+    },
+    {
+     "id": "2",
+     "key": "CODEX:XIV:2",
+     "line": 41
+    },
+    {
+     "id": "3",
+     "key": "CODEX:XIV:3",
+     "line": 49
+    },
+    {
+     "id": "4",
+     "key": "CODEX:XIV:4",
+     "line": 53
+    },
+    {
+     "id": "5",
+     "key": "CODEX:XIV:5",
+     "line": 55
+    },
+    {
+     "id": "6",
+     "key": "CODEX:XIV:6",
+     "line": 64
+    },
+    {
+     "id": "7",
+     "key": "CODEX:XIV:7",
+     "line": 68
+    },
+    {
+     "id": "8",
+     "key": "CODEX:XIV:8",
+     "line": 80
+    },
+    {
+     "id": "9",
+     "key": "CODEX:XIV:9",
+     "line": 82
+    },
+    {
+     "id": "10",
+     "key": "CODEX:XIV:10",
+     "line": 90
+    },
+    {
+     "id": "11",
+     "key": "CODEX:XIV:11",
+     "line": 104
+    },
+    {
+     "id": "12",
+     "key": "CODEX:XIV:12",
+     "line": 108
+    },
+    {
+     "id": "13",
+     "key": "CODEX:XIV:13",
+     "line": 115
+    },
+    {
+     "id": "14",
+     "key": "CODEX:XIV:14",
+     "line": 124
+    },
+    {
+     "id": "15",
+     "key": "CODEX:XIV:15",
+     "line": 126
+    },
+    {
+     "id": "16",
+     "key": "CODEX:XIV:16",
+     "line": 133
+    },
+    {
+     "id": "17",
+     "key": "CODEX:XIV:17",
+     "line": 135
+    },
+    {
+     "id": "18",
+     "key": "CODEX:XIV:18",
+     "line": 164
+    },
+    {
+     "id": "19",
+     "key": "CODEX:XIV:19",
+     "line": 166
+    },
+    {
+     "id": "20",
+     "key": "CODEX:XIV:20",
+     "line": 173
+    },
+    {
+     "id": "21",
+     "key": "CODEX:XIV:21",
+     "line": 175
+    },
+    {
+     "id": "22",
+     "key": "CODEX:XIV:22",
+     "line": 204
+    },
+    {
+     "id": "23",
+     "key": "CODEX:XIV:23",
+     "line": 206
+    },
+    {
+     "id": "24",
+     "key": "CODEX:XIV:24",
+     "line": 213
+    },
+    {
+     "id": "25",
+     "key": "CODEX:XIV:25",
+     "line": 215
+    },
+    {
+     "id": "26",
+     "key": "CODEX:XIV:26",
+     "line": 244
+    },
+    {
+     "id": "27",
+     "key": "CODEX:XIV:27",
+     "line": 246
+    },
+    {
+     "id": "28",
+     "key": "CODEX:XIV:28",
+     "line": 253
+    },
+    {
+     "id": "29",
+     "key": "CODEX:XIV:29",
+     "line": 255
+    },
+    {
+     "id": "30",
+     "key": "CODEX:XIV:30",
+     "line": 284
+    },
+    {
+     "id": "31",
+     "key": "CODEX:XIV:31",
+     "line": 286
+    },
+    {
+     "id": "32",
+     "key": "CODEX:XIV:32",
+     "line": 293
+    },
+    {
+     "id": "33",
+     "key": "CODEX:XIV:33",
+     "line": 295
+    },
+    {
+     "id": "34",
+     "key": "CODEX:XIV:34",
+     "line": 324
+    },
+    {
+     "id": "35",
+     "key": "CODEX:XIV:35",
+     "line": 326
+    },
+    {
+     "id": "36",
+     "key": "CODEX:XIV:36",
+     "line": 333
+    },
+    {
+     "id": "37",
+     "key": "CODEX:XIV:37",
+     "line": 335
+    },
+    {
+     "id": "38",
+     "key": "CODEX:XIV:38",
+     "line": 364
+    },
+    {
+     "id": "39",
+     "key": "CODEX:XIV:39",
+     "line": 366
+    },
+    {
+     "id": "40",
+     "key": "CODEX:XIV:40",
+     "line": 373
+    },
+    {
+     "id": "41",
+     "key": "CODEX:XIV:41",
+     "line": 375
+    },
+    {
+     "id": "42",
+     "key": "CODEX:XIV:42",
+     "line": 407
+    },
+    {
+     "id": "43",
+     "key": "CODEX:XIV:43",
+     "line": 409
+    },
+    {
+     "id": "44",
+     "key": "CODEX:XIV:44",
+     "line": 411
+    },
+    {
+     "id": "45",
+     "key": "CODEX:XIV:45",
+     "line": 420
+    },
+    {
+     "id": "46",
+     "key": "CODEX:XIV:46",
+     "line": 422
+    },
+    {
+     "id": "47",
+     "key": "CODEX:XIV:47",
+     "line": 428
+    },
+    {
+     "id": "48",
+     "key": "CODEX:XIV:48",
+     "line": 438
+    },
+    {
+     "id": "49",
+     "key": "CODEX:XIV:49",
+     "line": 446
+    },
+    {
+     "id": "50",
+     "key": "CODEX:XIV:50",
+     "line": 454
+    },
+    {
+     "id": "51",
+     "key": "CODEX:XIV:51",
+     "line": 462
+    },
+    {
+     "id": "52",
+     "key": "CODEX:XIV:52",
+     "line": 470
+    },
+    {
+     "id": "53",
+     "key": "CODEX:XIV:53",
+     "line": 480
+    },
+    {
+     "id": "54",
+     "key": "CODEX:XIV:54",
+     "line": 484
+    },
+    {
+     "id": "55",
+     "key": "CODEX:XIV:55",
+     "line": 490
+    },
+    {
+     "id": "56",
+     "key": "CODEX:XIV:56",
+     "line": 496
+    },
+    {
+     "id": "57",
+     "key": "CODEX:XIV:57",
+     "line": 498
+    },
+    {
+     "id": "58",
+     "key": "CODEX:XIV:58",
+     "line": 500
+    },
+    {
+     "id": "59",
+     "key": "CODEX:XIV:59",
+     "line": 502
+    },
+    {
+     "id": "60",
+     "key": "CODEX:XIV:60",
+     "line": 504
+    },
+    {
+     "id": "61",
+     "key": "CODEX:XIV:61",
+     "line": 506
+    },
+    {
+     "id": "62",
+     "key": "CODEX:XIV:62",
+     "line": 508
+    },
+    {
+     "id": "63",
+     "key": "CODEX:XIV:63",
+     "line": 512
+    },
+    {
+     "id": "64",
+     "key": "CODEX:XIV:64",
+     "line": 514
+    },
+    {
+     "id": "65",
+     "key": "CODEX:XIV:65",
+     "line": 516
+    },
+    {
+     "id": "66",
+     "key": "CODEX:XIV:66",
+     "line": 524
+    },
+    {
+     "id": "67",
+     "key": "CODEX:XIV:67",
+     "line": 532
+    },
+    {
+     "id": "68",
+     "key": "CODEX:XIV:68",
+     "line": 536
+    },
+    {
+     "id": "69",
+     "key": "CODEX:XIV:69",
+     "line": 538
+    },
+    {
+     "id": "70",
+     "key": "CODEX:XIV:70",
+     "line": 542
+    },
+    {
+     "id": "71",
+     "key": "CODEX:XIV:71",
+     "line": 544
+    },
+    {
+     "id": "72",
+     "key": "CODEX:XIV:72",
+     "line": 550
+    },
+    {
+     "id": "73",
+     "key": "CODEX:XIV:73",
+     "line": 562
+    },
+    {
+     "id": "74",
+     "key": "CODEX:XIV:74",
+     "line": 564
+    },
+    {
+     "id": "75",
+     "key": "CODEX:XIV:75",
+     "line": 566
+    }
+   ]
+  },
+  {
+   "path": "codex/md/93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md",
+   "book": "XCIII",
+   "blob": "45e0476277d3868429e31f71ee52e35013bde2de",
+   "method": "fresh-read",
+   "entries": [
+    {
+     "id": "93.1",
+     "key": "CODEX:XCIII:93.1",
+     "line": 86
+    },
+    {
+     "id": "93.2",
+     "key": "CODEX:XCIII:93.2",
+     "line": 90
+    },
+    {
+     "id": "93.3",
+     "key": "CODEX:XCIII:93.3",
+     "line": 94
+    },
+    {
+     "id": "93.4",
+     "key": "CODEX:XCIII:93.4",
+     "line": 100
+    },
+    {
+     "id": "93.5",
+     "key": "CODEX:XCIII:93.5",
+     "line": 102
+    },
+    {
+     "id": "93.6",
+     "key": "CODEX:XCIII:93.6",
+     "line": 104
+    },
+    {
+     "id": "93.7",
+     "key": "CODEX:XCIII:93.7",
+     "line": 112
+    },
+    {
+     "id": "93.8",
+     "key": "CODEX:XCIII:93.8",
+     "line": 124
+    },
+    {
+     "id": "93.9",
+     "key": "CODEX:XCIII:93.9",
+     "line": 151
+    },
+    {
+     "id": "93.10",
+     "key": "CODEX:XCIII:93.10",
+     "line": 161
+    },
+    {
+     "id": "93.11",
+     "key": "CODEX:XCIII:93.11",
+     "line": 163
+    },
+    {
+     "id": "93.12",
+     "key": "CODEX:XCIII:93.12",
+     "line": 165
+    },
+    {
+     "id": "93.13",
+     "key": "CODEX:XCIII:93.13",
+     "line": 175
+    },
+    {
+     "id": "93.14",
+     "key": "CODEX:XCIII:93.14",
+     "line": 177
+    },
+    {
+     "id": "93.15",
+     "key": "CODEX:XCIII:93.15",
+     "line": 181
+    },
+    {
+     "id": "93.16",
+     "key": "CODEX:XCIII:93.16",
+     "line": 183
+    },
+    {
+     "id": "93.17",
+     "key": "CODEX:XCIII:93.17",
+     "line": 194
+    },
+    {
+     "id": "93.18",
+     "key": "CODEX:XCIII:93.18",
+     "line": 196
+    },
+    {
+     "id": "93.19",
+     "key": "CODEX:XCIII:93.19",
+     "line": 208
+    },
+    {
+     "id": "93.20",
+     "key": "CODEX:XCIII:93.20",
+     "line": 210
+    },
+    {
+     "id": "93.21",
+     "key": "CODEX:XCIII:93.21",
+     "line": 214
+    },
+    {
+     "id": "93.22",
+     "key": "CODEX:XCIII:93.22",
+     "line": 244
+    },
+    {
+     "id": "93.23",
+     "key": "CODEX:XCIII:93.23",
+     "line": 248
+    },
+    {
+     "id": "93.24",
+     "key": "CODEX:XCIII:93.24",
+     "line": 250
+    },
+    {
+     "id": "93.25",
+     "key": "CODEX:XCIII:93.25",
+     "line": 262
+    },
+    {
+     "id": "93.26",
+     "key": "CODEX:XCIII:93.26",
+     "line": 264
+    },
+    {
+     "id": "93.27",
+     "key": "CODEX:XCIII:93.27",
+     "line": 268
+    },
+    {
+     "id": "93.28",
+     "key": "CODEX:XCIII:93.28",
+     "line": 277
+    },
+    {
+     "id": "93.29",
+     "key": "CODEX:XCIII:93.29",
+     "line": 281
+    },
+    {
+     "id": "93.30",
+     "key": "CODEX:XCIII:93.30",
+     "line": 284
+    },
+    {
+     "id": "93.31",
+     "key": "CODEX:XCIII:93.31",
+     "line": 296
+    },
+    {
+     "id": "93.32",
+     "key": "CODEX:XCIII:93.32",
+     "line": 311
+    },
+    {
+     "id": "93.33",
+     "key": "CODEX:XCIII:93.33",
+     "line": 315
+    },
+    {
+     "id": "93.34",
+     "key": "CODEX:XCIII:93.34",
+     "line": 319
+    },
+    {
+     "id": "93.35",
+     "key": "CODEX:XCIII:93.35",
+     "line": 324
+    },
+    {
+     "id": "93.36",
+     "key": "CODEX:XCIII:93.36",
+     "line": 326
+    },
+    {
+     "id": "93.37",
+     "key": "CODEX:XCIII:93.37",
+     "line": 338
+    },
+    {
+     "id": "93.38",
+     "key": "CODEX:XCIII:93.38",
+     "line": 340
+    },
+    {
+     "id": "93.39",
+     "key": "CODEX:XCIII:93.39",
+     "line": 351
+    },
+    {
+     "id": "93.40",
+     "key": "CODEX:XCIII:93.40",
+     "line": 354
+    },
+    {
+     "id": "93.41",
+     "key": "CODEX:XCIII:93.41",
+     "line": 367
+    },
+    {
+     "id": "93.42",
+     "key": "CODEX:XCIII:93.42",
+     "line": 369
+    },
+    {
+     "id": "93.43",
+     "key": "CODEX:XCIII:93.43",
+     "line": 381
+    },
+    {
+     "id": "93.44",
+     "key": "CODEX:XCIII:93.44",
+     "line": 383
+    },
+    {
+     "id": "93.45",
+     "key": "CODEX:XCIII:93.45",
+     "line": 387
+    },
+    {
+     "id": "93.46",
+     "key": "CODEX:XCIII:93.46",
+     "line": 389
+    },
+    {
+     "id": "93.47",
+     "key": "CODEX:XCIII:93.47",
+     "line": 400
+    },
+    {
+     "id": "93.48",
+     "key": "CODEX:XCIII:93.48",
+     "line": 402
+    },
+    {
+     "id": "93.49",
+     "key": "CODEX:XCIII:93.49",
+     "line": 412
+    },
+    {
+     "id": "93.50",
+     "key": "CODEX:XCIII:93.50",
+     "line": 414
+    },
+    {
+     "id": "93.51",
+     "key": "CODEX:XCIII:93.51",
+     "line": 416
+    },
+    {
+     "id": "93.52",
+     "key": "CODEX:XCIII:93.52",
+     "line": 418
+    },
+    {
+     "id": "93.53",
+     "key": "CODEX:XCIII:93.53",
+     "line": 426
+    },
+    {
+     "id": "93.54",
+     "key": "CODEX:XCIII:93.54",
+     "line": 428
+    },
+    {
+     "id": "93.55",
+     "key": "CODEX:XCIII:93.55",
+     "line": 430
+    },
+    {
+     "id": "93.56",
+     "key": "CODEX:XCIII:93.56",
+     "line": 434
+    },
+    {
+     "id": "93.57",
+     "key": "CODEX:XCIII:93.57",
+     "line": 445
+    },
+    {
+     "id": "93.58",
+     "key": "CODEX:XCIII:93.58",
+     "line": 447
+    },
+    {
+     "id": "93.59",
+     "key": "CODEX:XCIII:93.59",
+     "line": 451
+    },
+    {
+     "id": "93.60",
+     "key": "CODEX:XCIII:93.60",
+     "line": 453
+    },
+    {
+     "id": "93.61",
+     "key": "CODEX:XCIII:93.61",
+     "line": 459
+    },
+    {
+     "id": "93.62",
+     "key": "CODEX:XCIII:93.62",
+     "line": 461
+    },
+    {
+     "id": "93.63",
+     "key": "CODEX:XCIII:93.63",
+     "line": 463
+    },
+    {
+     "id": "93.64",
+     "key": "CODEX:XCIII:93.64",
+     "line": 465
+    },
+    {
+     "id": "93.65",
+     "key": "CODEX:XCIII:93.65",
+     "line": 467
+    },
+    {
+     "id": "93.66",
+     "key": "CODEX:XCIII:93.66",
+     "line": 469
+    },
+    {
+     "id": "93.67",
+     "key": "CODEX:XCIII:93.67",
+     "line": 475
+    },
+    {
+     "id": "93.68",
+     "key": "CODEX:XCIII:93.68",
+     "line": 487
+    },
+    {
+     "id": "93.69",
+     "key": "CODEX:XCIII:93.69",
+     "line": 489
+    },
+    {
+     "id": "93.70",
+     "key": "CODEX:XCIII:93.70",
+     "line": 491
+    },
+    {
+     "id": "93.71",
+     "key": "CODEX:XCIII:93.71",
+     "line": 493
+    },
+    {
+     "id": "93.72",
+     "key": "CODEX:XCIII:93.72",
+     "line": 495
     }
    ]
   },
@@ -6965,6 +8730,319 @@
      "id": "599⁷",
      "key": "CODEX:XCVI:599^7",
      "line": 329
+    }
+   ]
+  },
+  {
+   "path": "codex/md/97_ksiega_97x_samotna_matka_przekazanie_rodu.md",
+   "book": "97*",
+   "blob": "b3371d4e8694b188e54ada4b7a1899960cbb3206",
+   "method": "fresh-read",
+   "entries": [
+    {
+     "id": "600",
+     "key": "CODEX:97*:600",
+     "line": 48
+    },
+    {
+     "id": "601",
+     "key": "CODEX:97*:601",
+     "line": 70
+    },
+    {
+     "id": "602",
+     "key": "CODEX:97*:602",
+     "line": 86
+    },
+    {
+     "id": "603",
+     "key": "CODEX:97*:603",
+     "line": 102
+    },
+    {
+     "id": "604",
+     "key": "CODEX:97*:604",
+     "line": 116
+    },
+    {
+     "id": "605",
+     "key": "CODEX:97*:605",
+     "line": 132
+    },
+    {
+     "id": "606",
+     "key": "CODEX:97*:606",
+     "line": 138
+    },
+    {
+     "id": "607",
+     "key": "CODEX:97*:607",
+     "line": 154
+    },
+    {
+     "id": "608",
+     "key": "CODEX:97*:608",
+     "line": 162
+    },
+    {
+     "id": "609",
+     "key": "CODEX:97*:609",
+     "line": 172
+    },
+    {
+     "id": "610",
+     "key": "CODEX:97*:610",
+     "line": 178
+    },
+    {
+     "id": "611",
+     "key": "CODEX:97*:611",
+     "line": 198
+    },
+    {
+     "id": "612",
+     "key": "CODEX:97*:612",
+     "line": 206
+    },
+    {
+     "id": "613",
+     "key": "CODEX:97*:613",
+     "line": 222
+    },
+    {
+     "id": "614",
+     "key": "CODEX:97*:614",
+     "line": 248
+    },
+    {
+     "id": "615",
+     "key": "CODEX:97*:615",
+     "line": 256
+    },
+    {
+     "id": "616",
+     "key": "CODEX:97*:616",
+     "line": 272
+    },
+    {
+     "id": "617",
+     "key": "CODEX:97*:617",
+     "line": 286
+    },
+    {
+     "id": "618",
+     "key": "CODEX:97*:618",
+     "line": 302
+    },
+    {
+     "id": "619",
+     "key": "CODEX:97*:619",
+     "line": 312
+    },
+    {
+     "id": "620",
+     "key": "CODEX:97*:620",
+     "line": 322
+    },
+    {
+     "id": "621",
+     "key": "CODEX:97*:621",
+     "line": 324
+    },
+    {
+     "id": "622",
+     "key": "CODEX:97*:622",
+     "line": 340
+    },
+    {
+     "id": "623",
+     "key": "CODEX:97*:623",
+     "line": 348
+    },
+    {
+     "id": "624",
+     "key": "CODEX:97*:624",
+     "line": 352
+    },
+    {
+     "id": "625",
+     "key": "CODEX:97*:625",
+     "line": 358
+    },
+    {
+     "id": "626",
+     "key": "CODEX:97*:626",
+     "line": 374
+    },
+    {
+     "id": "627",
+     "key": "CODEX:97*:627",
+     "line": 382
+    },
+    {
+     "id": "628",
+     "key": "CODEX:97*:628",
+     "line": 388
+    },
+    {
+     "id": "629",
+     "key": "CODEX:97*:629",
+     "line": 407
+    },
+    {
+     "id": "630",
+     "key": "CODEX:97*:630",
+     "line": 409
+    },
+    {
+     "id": "631",
+     "key": "CODEX:97*:631",
+     "line": 415
+    },
+    {
+     "id": "632",
+     "key": "CODEX:97*:632",
+     "line": 423
+    },
+    {
+     "id": "633",
+     "key": "CODEX:97*:633",
+     "line": 434
+    },
+    {
+     "id": "634",
+     "key": "CODEX:97*:634",
+     "line": 440
+    },
+    {
+     "id": "635",
+     "key": "CODEX:97*:635",
+     "line": 446
+    },
+    {
+     "id": "636",
+     "key": "CODEX:97*:636",
+     "line": 452
+    },
+    {
+     "id": "637",
+     "key": "CODEX:97*:637",
+     "line": 458
+    },
+    {
+     "id": "638",
+     "key": "CODEX:97*:638",
+     "line": 464
+    },
+    {
+     "id": "639",
+     "key": "CODEX:97*:639",
+     "line": 470
+    },
+    {
+     "id": "639¹",
+     "key": "CODEX:97*:639^1",
+     "line": 480
+    },
+    {
+     "id": "639²",
+     "key": "CODEX:97*:639^2",
+     "line": 484
+    },
+    {
+     "id": "639³",
+     "key": "CODEX:97*:639^3",
+     "line": 488
+    },
+    {
+     "id": "639⁴",
+     "key": "CODEX:97*:639^4",
+     "line": 492
+    },
+    {
+     "id": "639⁵",
+     "key": "CODEX:97*:639^5",
+     "line": 496
+    },
+    {
+     "id": "639⁶",
+     "key": "CODEX:97*:639^6",
+     "line": 500
+    },
+    {
+     "id": "639⁷",
+     "key": "CODEX:97*:639^7",
+     "line": 504
+    },
+    {
+     "id": "639⁸",
+     "key": "CODEX:97*:639^8",
+     "line": 512
+    },
+    {
+     "id": "639⁹",
+     "key": "CODEX:97*:639^9",
+     "line": 516
+    },
+    {
+     "id": "639¹⁰",
+     "key": "CODEX:97*:639^10",
+     "line": 520
+    },
+    {
+     "id": "639¹¹",
+     "key": "CODEX:97*:639^11",
+     "line": 524
+    },
+    {
+     "id": "639¹²",
+     "key": "CODEX:97*:639^12",
+     "line": 528
+    },
+    {
+     "id": "639¹³",
+     "key": "CODEX:97*:639^13",
+     "line": 532
+    },
+    {
+     "id": "639¹⁴",
+     "key": "CODEX:97*:639^14",
+     "line": 536
+    },
+    {
+     "id": "639¹⁵",
+     "key": "CODEX:97*:639^15",
+     "line": 544
+    },
+    {
+     "id": "639¹⁶",
+     "key": "CODEX:97*:639^16",
+     "line": 548
+    },
+    {
+     "id": "639¹⁷",
+     "key": "CODEX:97*:639^17",
+     "line": 552
+    },
+    {
+     "id": "639¹⁸",
+     "key": "CODEX:97*:639^18",
+     "line": 556
+    },
+    {
+     "id": "639¹⁹",
+     "key": "CODEX:97*:639^19",
+     "line": 560
+    },
+    {
+     "id": "639²⁰",
+     "key": "CODEX:97*:639^20",
+     "line": 564
+    },
+    {
+     "id": "639²¹",
+     "key": "CODEX:97*:639^21",
+     "line": 568
     }
    ]
   },
@@ -7972,12 +10050,14 @@
    ]
   }
  ],
- "pending": [
-  "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
-  "codex/md/11_ksiega_XI_odrebnosci_obrzadku.md",
-  "codex/md/13_ksiega_XIII_sakramenty.md",
-  "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
-  "codex/md/93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md",
-  "codex/md/97_ksiega_97x_samotna_matka_przekazanie_rodu.md"
- ]
+ "pending": [],
+ "duplicates": [],
+ "summary": {
+  "files": 31,
+  "occurrences": 1959,
+  "qualified_keys": 1959,
+  "duplicate_qualified_keys": 0,
+  "fresh_reads": 13,
+  "reused_identical_blobs": 18
+ }
 }
