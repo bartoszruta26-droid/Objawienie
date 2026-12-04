@@ -1253,6 +1253,8 @@
 
 ## MODUŁ 26. Końcowy projekt organizacyjny
 
+- [26.1: próba gotowości do wdrożenia i zapis zgody warunkowej](26_1_koncowy_projekt_organizacyjny.md#276-próba-gotowości-do-wdrożenia-zgoda-warunkowa-nie-oznacza-startu)
+
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
 
 1. Konstrukcję prawną podmiotu.
