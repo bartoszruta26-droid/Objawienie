@@ -1044,10 +1044,10 @@ D. Tak, jeżeli przychód jest niski.
 
 ### Blok X. Działalność gospodarcza
 
-**41. Który zestaw cech jest typowy dla działalności gospodarczej?**
+**41. Który zestaw cech odpowiada definicji działalności gospodarczej z art. 3 Prawa przedsiębiorców?**
 
 A. Wyłącznie dobroczynność i brak przychodów.  
-B. Zarobkowy charakter, zorganizowanie i ciągłość, oceniane według właściwych przepisów.  
+B. Zorganizowanie, zarobkowy charakter, wykonywanie we własnym imieniu i ciągłość.  
 C. Każda czynność religijna.  
 D. Każda darowizna.
 
@@ -1160,14 +1160,14 @@ Klucz służy do oceny i omówienia egzaminu. Uczestnik powinien umieć uzasadni
 | 34 | B | Statut określa m.in. cele, zakres działań i organizację zarządu. Regulamin wydarzenia może doprecyzować organizację, ale nie zastępuje statutu ani ustawy. |
 | 35 | B | Porównaj konkretną działalność z przesłankami art. 3 i sferą zadań z art. 4. Status OPP i wpis do KRS to inne kwestie niż kwalifikacja działania. |
 | 36 | B | Kwalifikacja dotyczy pobierania wynagrodzenia za daną działalność, nie tego, czy realizacja wymaga materiałów, lokalu albo pracy. Dotacje i darowizny analizuje się odrębnie według ich warunków. |
-| 37 | B | Kryteria muszą być jasne, zgodne ze statutem i prawem. |
+| 37 | B | Zapisz jawne kryteria i ślad uzasadnienia. Podstawa statutowa działania nie zastępuje odrębnej podstawy przetwarzania danych; przetwarzaj tylko dane niezbędne. |
 | 38 | B | Odpłatna działalność pożytku publicznego jest odrębną formą działalności. |
 | 39 | B | Kwalifikacja wymaga zastosowania testów i limitów ustawowych. |
 | 40 | B | Ustawa przewiduje ograniczenia łączenia form dla tego samego przedmiotu. |
-| 41 | B | Typowe cechy to zarobkowość, zorganizowanie i ciągłość. |
-| 42 | B | Działalność wymaga spełnienia warunków statutowych, ustawowych i rejestrowych. |
-| 43 | D | Majątek jest własnością fundacji, nie osób pełniących funkcje. |
-| 44 | B | Zwolnienia podatkowe są odrębne i warunkowe. |
+| 41 | B | Fragment „we własnym imieniu” jest częścią definicji obok zorganizowania, zarobkowości i ciągłości; nie wystarcza sam wpływ pieniędzy. |
+| 42 | B | Sprawdź zgodność z celami i statutem, wyodrębnienie środków przeznaczonych na działalność gospodarczą i obowiązek wpisu także do rejestru przedsiębiorców. |
+| 43 | D | Fundacja jest odrębną osobą prawną. Funkcja w organie ani status fundatora nie dają prawa do podziału majątku między siebie. Pytanie nie obejmuje prawnie należnych świadczeń ani likwidacji. |
+| 44 | B | Przeznaczenie wyniku na cele statutowe nie uchyla automatycznie obowiązków podatkowych ani rejestrowych. W CIT i VAT ocenia się odrębne przepisy, a status OPP nie zastępuje ich testów. |
 | 45 | B | Rachunkowość opiera się na ustawie i prawidłowo przyjętej polityce. |
 | 46 | B | Analityka umożliwia kontrolę przeznaczenia i rozliczenie środków. |
 | 47 | B | Cele społeczne nie tworzą automatycznego zwolnienia z CIT. |
@@ -1204,14 +1204,19 @@ Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzam
 | 32–33 | [Art. 43 i 45 ust. 1 pkt 1–2](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=33). | Odrębnie weryfikuj kwalifikacje dla danego świadczenia i obowiązki bezpieczeństwa. Porozumienie nie zastępuje ani kompetencji, ani wdrożenia środków ochrony. |
 | 34 | [Ustawa o fundacjach, art. 4–5, tekst ujednolicony uwzględniający Dz.U. 2026 poz. 316](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf#page=1). | Statut określa cele i ustrój; karta projektu nie jest aktem zmieniającym statut. |
 | 35–36 | [Ustawa o działalności pożytku publicznego, art. 3–4 i 7](https://eli.gov.pl/eli/DU/2025/1338/ogl). | Dwa testy są odrębne: czy działanie należy do ustawowej sfery i czy organizacja pobiera za nie wynagrodzenie. Brak wynagrodzenia nie oznacza braku kosztów, ale też sam nie dowodzi pożytku publicznego. |
+| 37 | [RODO, art. 5 ust. 1 lit. b–c, art. 6 i 9](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A32016R0679) oraz [ustawa o fundacjach, art. 5](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf#page=1). | Cel wsparcia i podstawa prawna danych to odrębne sprawy. Ogranicz pola i dostęp; dla danych szczególnych kategorii sprawdź także właściwy wyjątek z art. 9 ust. 2. Kontrolowalność decyzji nie oznacza ujawniania danych innym osobom. |
 | 38–40 | [Działalność pożytku publicznego, art. 8–10](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=7). | Sama opłata nie przesądza o działalności gospodarczej, ale art. 9 ust. 1 wskazuje warunki zmiany kwalifikacji. Wyodrębnienie rachunkowe nie uchyla zakazu z art. 9 ust. 3 dotyczącego tego samego przedmiotu działalności. |
+| 41 | [Prawo przedsiębiorców, art. 3–4, Dz.U. 2026 poz. 1484](https://eli.gov.pl/api/acts/DU/2026/1484/text.pdf#page=2). | Art. 3 definiuje działalność, a art. 4 ust. 1 dotyczy statusu przedsiębiorcy. Ocena dokonanej czynności wymaga także sprawdzenia przepisu szczególnego, gdy ma zastosowanie. |
+| 42 | [Ustawa o fundacjach, art. 5, 7 i 11](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf); [ustawa o KRS, art. 49–50, Dz.U. 2026 poz. 1505](https://eli.gov.pl/api/acts/DU/2026/1505/text/T/D20261505L.pdf#page=34). | Wpis fundacji i wpis do rejestru przedsiębiorców mają inne funkcje. Art. 5 ust. 5 dotyczy środków majątkowych przeznaczonych na działalność gospodarczą fundacji, a nie wysokości przychodu lub opłaty rejestrowej. |
+| 43 | [Ustawa o fundacjach, art. 3 ust. 3, art. 7 ust. 2 i art. 10](https://eli.gov.pl/api/acts/DU/2023/166/text/U/D20230166Lj.pdf); [Kodeks cywilny, art. 33 i 38, Dz.U. 2026 poz. 795](https://eli.gov.pl/api/acts/DU/2026/795/text.pdf#page=6). | Rozróżnij własność, kompetencję do reprezentacji i ewentualne świadczenie należne z innego tytułu. Nie chodzi o fundację rodzinną ani o podział majątku po likwidacji. |
+| 44 | [Ustawa o CIT, art. 17 i 27](https://eli.gov.pl/eli/DU/2026/554/ogl), [ustawa o VAT, art. 5 i 15](https://eli.gov.pl/eli/DU/2026/1263/ogl), [MF: Fundacja](https://podatki.gov.pl/poradniki-i-informatory/fundacja). | Oddziel zwolnienie dochodu od kwalifikacji konkretnej czynności w VAT i obowiązku składania deklaracji. Nie wyprowadzaj z celu statutowego zwolnienia obejmującego wszystkie podatki. |
 | 45 | [Ustawa o rachunkowości, art. 10](https://eli.gov.pl/api/acts/DU/2026/522/text.pdf#page=18), [ustawa o działalności pożytku publicznego, art. 10a](https://eli.gov.pl/api/acts/DU/2025/1338/text.pdf#page=8) oraz [rozporządzenie dotyczące UEPiK](https://eli.gov.pl/eli/DU/2025/1880/ogl). | Pytanie dotyczy podmiotu prowadzącego księgi. Uproszczona ewidencja ma odrębną podstawę i warunki; z odpowiedzi nie wynika obowiązek prowadzenia pełnych ksiąg przez każdą organizację. |
 | 48 | [Ustawa o VAT, art. 29a ust. 1, Dz.U. 2026 poz. 1263, s. 39–40](https://eli.gov.pl/api/acts/DU/2026/1263/text/T/D20261263L.pdf#page=40). | Rozróżnij bezpośredni wpływ na cenę od samego finansowania działania. Tekst jednolity jest punktem odniesienia; sprawdzaj zmianę na dzień czynności. |
 | 49 | [Ministerstwo Finansów: etapy KSeF 2.0](https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/) i [zakres obowiązkowego KSeF](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). | Zachowaj datę sceny w pytaniu. Etap uruchomienia nie dowodzi obowiązku dla każdej czynności i każdego podmiotu. |
 
 W wersji roboczej pozycje poprawnych odpowiedzi rozkładają się nierównomiernie (A: 2, B: 33, C: 14, D: 1). To sygnał do zrównoważenia wersji przed wydaniem uczestnikom, nie podstawa do podmienienia prawidłowych odpowiedzi. Przy mieszaniu opcji przetestuj klucz na ostatecznej wersji; sam rozkład liter nie zastępuje walidacji pytań.
 
-Weryfikacja strukturalna i kontrola tych czterech punktów nie są aktualizacją prawną pozostałych 46 pytań. Zob. [27.3 §7.6](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej) w sprawie przekazania wyniku T i warunków jakościowych.
+Weryfikacja struktury 50 pytań i udokumentowana kontrola źródeł dla 23 pytań nie są potwierdzeniem aktualności pozostałych 27 pytań. Zob. [27.3 §7.6](27_3_ocena_kompetencji.md#76-od-ocen-części-do-decyzji-końcowej) w sprawie przekazania wyniku T i warunków jakościowych.
 
 ---
 
