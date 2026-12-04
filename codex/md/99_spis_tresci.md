@@ -25,12 +25,12 @@
 | [`12_ksiega_XII_objawienia.md`](./12_ksiega_XII_objawienia.md) | Księga XII — Księga Objawień, nadrzędna synteza spektrum prawdy, piękna, sprawiedliwości i miłości; zawiera wzajemne odesłanie do Księgi XCIX: Tytuły I–XIX; zniesienie grzechu, spektrum prawdy, piękna i sprawiedliwości w miłości Bożej, siedem stopni jednego aktu oraz odrębne serie duchowe | kan. 518–549²⁴ oraz kanony uzupełniające wskazane w strukturze szczegółowej |
 | [`audyt_zgodnosci_ksiegi_IV_i_XII.md`](./audyt_zgodnosci_ksiegi_IV_i_XII.md) | Audyt zgodności Księgi IV i XII — cnoty, Dary, charyzmaty i przedmioty błogosławione | dokument kontrolny i zalecenia redakcyjne; bez odrębnej numeracji kanonów |
 | [`ksiega-XII.md`](./ksiega-XII.md) | Aneks pomocniczy do Księgi XII — uporządkowane Septenarium | indeks dydaktyczny siedmiu stopni i odrębnych serii duchowych; bez odrębnej numeracji kanonów |
+| [`93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md`](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) | Księga XCIII (93) — Przyjmowanie, praktykowanie i rozdysponowywanie sakramentów świętych; model 4 + 4 | kan. 93.1–93.72 (projekt) |
 | [`94_ksiega_XCIV_ochrona_zycia_prenatalnego.md`](./94_ksiega_XCIV_ochrona_zycia_prenatalnego.md) | Księga 94 — Ochrona życia prenatalnego, przedwczesne zakończenie ciąży i miłosierdzie wobec matki oraz dziecka | kan. 1–34 |
 | [`95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md`](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md) | Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia | kan. 549²⁵–549⁷⁹ |\n| [`96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md`](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md) | Księga 96 — Zniesienie grzechu, sprawiedliwość naprawcza i ratunkowe użycie cudzego dobra | kan. 550–599; kan. 599¹–599⁷ |
 | [`97_ksiega_97x_samotna_matka_przekazanie_rodu.md`](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md) | Księga 97* — Księga o samotnej matce, która przekazuje swój ród; obejmuje także późniejsze Tytuły XIII A, XIII B i XIII C | kan. 600–639 oraz kan. 639¹–639²¹ |
 | [`98_tradycja_bizantyjsko_slowianska.md`](./98_tradycja_bizantyjsko_slowianska.md) | Studium komplementarne — Tradycja bizantyjsko-słowiańska i staro-cerkiewno-słowiański (obrządek, język, źródła; rekonstrukcja najstarszych podań słowiańskich) | studium historyczno-teologiczne (bez numeracji kanonów) |
 | [`99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md`](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Księga 99 — Rozeznawanie spektrum cnót i siedmiu wad; praktyczny komentarz do Księgi XII; cnoty kardynalne i teologalne, cnoty pokrewne, siedem wad, siedem dóbr mylonych z wadami, pełne macierze relacji i reguły poprawnej klasyfikacji | kan. 780–978 |
-| [`9_x_ksiega_formacja_sakramentalna_i_szafarska.md`](./9_x_ksiega_formacja_sakramentalna_i_szafarska.md) | Księga 9_x — Trójetapowa formacja sakramentalna i szafarska 8 + 8: przygotowanie, przyjęcie, praktyka, biegłość i mentoring | kan. 9x.1–9x.72 (projekt) |
 
 ## Księga I — Normy Ogólne
 -   **Tytuł I: Przedmiot i zakres stosowania** — kan. 1–7
@@ -451,12 +451,12 @@
 - **Część VIII. Teksty źródłowe w przekładzie** (A–E) + Posłowie + Bibliografia
 
 
-## KSIĘGA 9_x — Formacja sakramentalna i szafarska człowieka
+## KSIĘGA XCIII — Formacja sakramentalna i szafarska człowieka
 
-[Pełny tekst Księgi 9_x](./9_x_ksiega_formacja_sakramentalna_i_szafarska.md) — projekt komplementarny do Ksiąg IVa, Va, IXa i XIII.
+[Pełny tekst Księgi XCIII](./93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md) — projekt komplementarny do Ksiąg IVa, Va, IXa i XIII.
 
-- Tytuł I–II: fundament i model cykli (9x.1–9x.12).
-- Tytuł III–VIII: chrzest, bierzmowanie, Eucharystia, posługa chorym, kapłaństwo i małżeństwo (9x.13–9x.48).
-- Tytuł IX: pokuta i pojednanie (9x.49–9x.52).
-- Tytuł X–XII: metodyka, ochrona osoby, zgodność porządków (9x.53–9x.72).
+- Tytuł I–II: fundament i model cykli (93.1–93.12).
+- Tytuł III–VIII: chrzest, bierzmowanie, Eucharystia, posługa chorym, kapłaństwo i małżeństwo (93.13–93.48).
+- Tytuł IX: pokuta i pojednanie (93.49–93.52).
+- Tytuł X–XII: metodyka, ochrona osoby, zgodność porządków (93.53–93.72).
 - Aneksy A–E: macierze, przypadki, dokumentacja, pytania i źródła.
