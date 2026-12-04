@@ -1619,6 +1619,12 @@ flowchart TD
 
 Za rozwiązanie równoważne uznaj osobny aneks dla każdej pozycji lub jeden aneks, jeśli zachowuje identyfikatory i odrębne granice. Nie uznawaj jako dowodu tabeli z poprawną sumą, jeśli nie odróżnia ona decyzji częściowej od pełnej. Nie nagradzaj formy wypowiedzi kosztem poprawności. Do obserwacji obrony użyj [§13.4 rozdziału 27.3](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie). Po ćwiczeniu można wykonać [samokontrolę GIFT](materialy/27_2_zmiana_i_ocena.gift); nie zastępuje ona obrony dokumentów.
 
+#### Materiały audiowizualne i źródła internetowe
+
+**[Keyboard Compatibility](https://www.w3.org/WAI/perspective-videos/keyboard/)**, W3C WAI, seria *Web Accessibility Perspectives*. Pod linkiem wydawcy potwierdzono 4.12.2026 opis filmu, angielski transkrypt z opisem obrazu i widoczną opcję audiodeskrypcji. Nie potwierdzono odtwarzania ani włączenia i synchronizacji napisów. Odsyłacz prowadzi do wydawcy; pliku nie kopiowano, nie osadzono ani nie ustalano praw do ponownego użycia nagrania. Materiał objaśnia barierę, nie poświadcza, że jakakolwiek platforma projektowa jest dostępna.
+
+**Alternatywa tekstowa po polsku i zadanie do wariantu B.** Jeśli formularz zapisów pozwala wybrać termin wyłącznie wskaźnikiem myszy, samo wyświetlenie kalendarza nie daje wszystkim dotarcia do tej funkcji. Sprawdź na przykładowym, niefinansowym formularzu, czy da się przejść po polach klawiszem Tab, odnaleźć widoczny fokus, wybrać lub wpisać dostępny termin i potwierdzić go bez użycia myszy. Sprawdź też, czy da się opuścić otwarty element klawiaturą. Zanotuj: czynność, oczekiwany efekt, wynik i odpowiedzialną osobę. Brak danych z próby oznacz jako „nie sprawdzono”, nie jako „dostępne”. Powodzenie tej jednej ścieżki nie świadczy o pełnej dostępności spotkania: osobno sprawdza się tekstową alternatywę i przebieg udziału.
+
 #### Źródła i materiały do pracy
 
 1. European Commission, DG DIGIT. [PM² Guide 3.1, opis wydania w Urzędzie Publikacji UE](https://op.europa.eu/en/publication-detail/-/publication/97cc2f12-c648-11ee-95d9-01aa75ed71a1). Zweryfikowano 4.12.2026. Metodyka zarządzania projektem, nie przepis ani wzór umowy.

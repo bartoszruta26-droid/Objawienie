@@ -1292,6 +1292,8 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.1. Część teoretyczna
 
+[Rozdział 27.1. Kompendium i Bank 50 pytań](27_1_czesc_teoretyczna_egzaminu_koncowego.md)
+
 1. Podstawy prawne darowizn.
 2. Finansowanie kultu religijnego.
 3. Międzynarodowe granty.
@@ -1306,6 +1308,8 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.2. Część praktyczna
 
+[Rozdział 27.2. Arkusz praktyczny](27_2_czesc_praktyczna_egzaminu_koncowego.md) · [Próba zmiany planu](27_2_czesc_praktyczna_egzaminu_koncowego.md#444-próba-praktyczna-zmiana-zatwierdzonego-planu-bez-utraty-kontroli-nad-wersjami)
+
 1. Przygotowanie umowy darowizny.
 2. Przygotowanie projektu umowy grantowej.
 3. Sporządzenie regulaminu pomocy opiekunom.
@@ -1315,6 +1319,8 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 7. Zaprojektowanie struktury działalności fundacji.
 
 ### 27.3. Ocena kompetencji
+
+[Rozdział 27.3. Model oceny](27_3_ocena_kompetencji.md) · [Próba zgodności ocen](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie)
 
 1. Znajomość podstaw prawnych.
 2. Umiejętność rozróżniania instrumentów finansowania.
