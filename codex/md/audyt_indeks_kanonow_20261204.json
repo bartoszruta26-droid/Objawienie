@@ -3,7 +3,7 @@
  "baseline_commit": "ef1bcefa627a1551d77d54cd6ca70acab94ce258",
  "scope": "codex/md — 38 bazowych plików Markdown",
  "method": "Heurystyczne rozpoznanie oznaczeń Kan. na początku wiersza, również pod nagłówkiem Markdown. Wpis [identyfikator, numer wiersza od 1]. Cytaty historyczne i paralelne redakcje mogą się powtarzać. Nie jest to parser norm ani indeks aktualnego HEAD.",
- "state": "PARTIAL",
+ "state": "COMPLETE_SCAN",
  "expected_files": 38,
  "files": [
   {
@@ -5773,6 +5773,9173 @@
      698
     ]
    ]
+  },
+  {
+   "path": "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+   "blob": "29a4c4af637ff04aef3325d4b52256df1850ad17",
+   "entries": [
+    [
+     "1",
+     39
+    ],
+    [
+     "2",
+     41
+    ],
+    [
+     "3",
+     49
+    ],
+    [
+     "4",
+     53
+    ],
+    [
+     "5",
+     55
+    ],
+    [
+     "6",
+     64
+    ],
+    [
+     "7",
+     68
+    ],
+    [
+     "8",
+     80
+    ],
+    [
+     "9",
+     82
+    ],
+    [
+     "10",
+     90
+    ],
+    [
+     "11",
+     104
+    ],
+    [
+     "12",
+     108
+    ],
+    [
+     "13",
+     115
+    ],
+    [
+     "14",
+     124
+    ],
+    [
+     "15",
+     126
+    ],
+    [
+     "16",
+     133
+    ],
+    [
+     "17",
+     135
+    ],
+    [
+     "18",
+     164
+    ],
+    [
+     "19",
+     166
+    ],
+    [
+     "20",
+     173
+    ],
+    [
+     "21",
+     175
+    ],
+    [
+     "22",
+     204
+    ],
+    [
+     "23",
+     206
+    ],
+    [
+     "24",
+     213
+    ],
+    [
+     "25",
+     215
+    ],
+    [
+     "26",
+     244
+    ],
+    [
+     "27",
+     246
+    ],
+    [
+     "28",
+     253
+    ],
+    [
+     "29",
+     255
+    ],
+    [
+     "30",
+     284
+    ],
+    [
+     "31",
+     286
+    ],
+    [
+     "32",
+     293
+    ],
+    [
+     "33",
+     295
+    ],
+    [
+     "34",
+     324
+    ],
+    [
+     "35",
+     326
+    ],
+    [
+     "36",
+     333
+    ],
+    [
+     "37",
+     335
+    ],
+    [
+     "38",
+     364
+    ],
+    [
+     "39",
+     366
+    ],
+    [
+     "40",
+     373
+    ],
+    [
+     "41",
+     375
+    ],
+    [
+     "42",
+     407
+    ],
+    [
+     "43",
+     409
+    ],
+    [
+     "44",
+     411
+    ],
+    [
+     "45",
+     420
+    ],
+    [
+     "46",
+     422
+    ],
+    [
+     "47",
+     428
+    ],
+    [
+     "48",
+     438
+    ],
+    [
+     "49",
+     446
+    ],
+    [
+     "50",
+     454
+    ],
+    [
+     "51",
+     462
+    ],
+    [
+     "52",
+     470
+    ],
+    [
+     "53",
+     480
+    ],
+    [
+     "54",
+     484
+    ],
+    [
+     "55",
+     490
+    ],
+    [
+     "56",
+     496
+    ],
+    [
+     "57",
+     498
+    ],
+    [
+     "58",
+     500
+    ],
+    [
+     "59",
+     502
+    ],
+    [
+     "60",
+     504
+    ],
+    [
+     "61",
+     506
+    ],
+    [
+     "62",
+     508
+    ],
+    [
+     "63",
+     512
+    ],
+    [
+     "64",
+     514
+    ],
+    [
+     "65",
+     516
+    ],
+    [
+     "66",
+     524
+    ],
+    [
+     "67",
+     532
+    ],
+    [
+     "68",
+     536
+    ],
+    [
+     "69",
+     538
+    ],
+    [
+     "70",
+     542
+    ],
+    [
+     "71",
+     544
+    ],
+    [
+     "72",
+     550
+    ],
+    [
+     "73",
+     562
+    ],
+    [
+     "74",
+     564
+    ],
+    [
+     "75",
+     566
+    ]
+   ]
+  },
+  {
+   "path": "codex/md/93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md",
+   "blob": "d468d9eb1387806cacdd29b90144cdd9c535a82f",
+   "entries": [
+    [
+     "93.1",
+     86
+    ],
+    [
+     "93.2",
+     90
+    ],
+    [
+     "93.3",
+     94
+    ],
+    [
+     "93.4",
+     100
+    ],
+    [
+     "93.5",
+     102
+    ],
+    [
+     "93.6",
+     104
+    ],
+    [
+     "93.7",
+     112
+    ],
+    [
+     "93.8",
+     124
+    ],
+    [
+     "93.9",
+     151
+    ],
+    [
+     "93.10",
+     161
+    ],
+    [
+     "93.11",
+     163
+    ],
+    [
+     "93.12",
+     165
+    ],
+    [
+     "93.13",
+     175
+    ],
+    [
+     "93.14",
+     177
+    ],
+    [
+     "93.15",
+     181
+    ],
+    [
+     "93.16",
+     183
+    ],
+    [
+     "93.17",
+     194
+    ],
+    [
+     "93.18",
+     196
+    ],
+    [
+     "93.19",
+     208
+    ],
+    [
+     "93.20",
+     210
+    ],
+    [
+     "93.21",
+     214
+    ],
+    [
+     "93.22",
+     244
+    ],
+    [
+     "93.23",
+     248
+    ],
+    [
+     "93.24",
+     250
+    ],
+    [
+     "93.25",
+     262
+    ],
+    [
+     "93.26",
+     264
+    ],
+    [
+     "93.27",
+     268
+    ],
+    [
+     "93.28",
+     277
+    ],
+    [
+     "93.29",
+     281
+    ],
+    [
+     "93.30",
+     284
+    ],
+    [
+     "93.31",
+     296
+    ],
+    [
+     "93.32",
+     311
+    ],
+    [
+     "93.33",
+     315
+    ],
+    [
+     "93.34",
+     319
+    ],
+    [
+     "93.35",
+     324
+    ],
+    [
+     "93.36",
+     326
+    ],
+    [
+     "93.37",
+     338
+    ],
+    [
+     "93.38",
+     340
+    ],
+    [
+     "93.39",
+     351
+    ],
+    [
+     "93.40",
+     354
+    ],
+    [
+     "93.41",
+     367
+    ],
+    [
+     "93.42",
+     369
+    ],
+    [
+     "93.43",
+     381
+    ],
+    [
+     "93.44",
+     383
+    ],
+    [
+     "93.45",
+     387
+    ],
+    [
+     "93.46",
+     389
+    ],
+    [
+     "93.47",
+     400
+    ],
+    [
+     "93.48",
+     402
+    ],
+    [
+     "93.49",
+     412
+    ],
+    [
+     "93.50",
+     414
+    ],
+    [
+     "93.51",
+     416
+    ],
+    [
+     "93.52",
+     418
+    ],
+    [
+     "93.53",
+     426
+    ],
+    [
+     "93.54",
+     428
+    ],
+    [
+     "93.55",
+     430
+    ],
+    [
+     "93.56",
+     434
+    ],
+    [
+     "93.57",
+     445
+    ],
+    [
+     "93.58",
+     447
+    ],
+    [
+     "93.59",
+     451
+    ],
+    [
+     "93.60",
+     453
+    ],
+    [
+     "93.61",
+     459
+    ],
+    [
+     "93.62",
+     461
+    ],
+    [
+     "93.63",
+     463
+    ],
+    [
+     "93.64",
+     465
+    ],
+    [
+     "93.65",
+     467
+    ],
+    [
+     "93.66",
+     469
+    ],
+    [
+     "93.67",
+     475
+    ],
+    [
+     "93.68",
+     487
+    ],
+    [
+     "93.69",
+     489
+    ],
+    [
+     "93.70",
+     491
+    ],
+    [
+     "93.71",
+     493
+    ],
+    [
+     "93.72",
+     495
+    ]
+   ]
+  },
+  {
+   "path": "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+   "blob": "6dc4133f97c4f81ce5b9c7ae166dfe70efc54df6",
+   "entries": [
+    [
+     "1",
+     13
+    ],
+    [
+     "2",
+     23
+    ],
+    [
+     "3",
+     33
+    ],
+    [
+     "4",
+     43
+    ],
+    [
+     "5",
+     53
+    ],
+    [
+     "6",
+     70
+    ],
+    [
+     "7",
+     80
+    ],
+    [
+     "8",
+     102
+    ],
+    [
+     "9",
+     114
+    ],
+    [
+     "10",
+     124
+    ],
+    [
+     "11",
+     140
+    ],
+    [
+     "12",
+     150
+    ],
+    [
+     "13",
+     170
+    ],
+    [
+     "14",
+     186
+    ],
+    [
+     "15",
+     196
+    ],
+    [
+     "16",
+     206
+    ],
+    [
+     "17",
+     226
+    ],
+    [
+     "18",
+     240
+    ],
+    [
+     "19",
+     252
+    ],
+    [
+     "20",
+     266
+    ],
+    [
+     "21",
+     276
+    ],
+    [
+     "22",
+     288
+    ],
+    [
+     "23",
+     304
+    ],
+    [
+     "24",
+     316
+    ],
+    [
+     "25",
+     326
+    ],
+    [
+     "26",
+     338
+    ],
+    [
+     "27",
+     348
+    ],
+    [
+     "28",
+     358
+    ],
+    [
+     "29",
+     368
+    ],
+    [
+     "30",
+     382
+    ],
+    [
+     "31",
+     399
+    ],
+    [
+     "32",
+     409
+    ],
+    [
+     "33",
+     419
+    ],
+    [
+     "34",
+     429
+    ]
+   ]
+  },
+  {
+   "path": "codex/md/95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md",
+   "blob": "acb1f9932d2de317c143b31ae1e7966f875d2d2e",
+   "entries": [
+    [
+     "549²⁵",
+     23
+    ],
+    [
+     "549²⁶",
+     25
+    ],
+    [
+     "549²⁷",
+     27
+    ],
+    [
+     "549²⁸",
+     38
+    ],
+    [
+     "549²⁹",
+     40
+    ],
+    [
+     "549³⁰",
+     44
+    ],
+    [
+     "549³¹",
+     46
+    ],
+    [
+     "549³²",
+     55
+    ],
+    [
+     "549³³",
+     57
+    ],
+    [
+     "549³⁴",
+     59
+    ],
+    [
+     "549³⁵",
+     67
+    ],
+    [
+     "549³⁶",
+     69
+    ],
+    [
+     "549³⁷",
+     71
+    ],
+    [
+     "549³⁸",
+     73
+    ],
+    [
+     "549³⁹",
+     75
+    ],
+    [
+     "549⁴⁰",
+     79
+    ],
+    [
+     "549⁴¹",
+     81
+    ],
+    [
+     "549⁴²",
+     83
+    ],
+    [
+     "549⁴³",
+     85
+    ],
+    [
+     "549⁴⁴",
+     87
+    ],
+    [
+     "549⁴⁵",
+     95
+    ],
+    [
+     "549⁴⁶",
+     97
+    ],
+    [
+     "549⁴⁷",
+     99
+    ],
+    [
+     "549⁴⁸",
+     101
+    ],
+    [
+     "549⁴⁹",
+     103
+    ],
+    [
+     "549⁵⁰",
+     107
+    ],
+    [
+     "549⁵¹",
+     118
+    ],
+    [
+     "549⁵²",
+     120
+    ],
+    [
+     "549⁵³",
+     122
+    ],
+    [
+     "549⁵⁴",
+     124
+    ],
+    [
+     "549⁵⁵",
+     132
+    ],
+    [
+     "549⁵⁶",
+     134
+    ],
+    [
+     "549⁵⁷",
+     136
+    ],
+    [
+     "549⁵⁸",
+     138
+    ],
+    [
+     "549⁵⁹",
+     140
+    ],
+    [
+     "549⁶⁰",
+     144
+    ],
+    [
+     "549⁶¹",
+     146
+    ],
+    [
+     "549⁶²",
+     148
+    ],
+    [
+     "549⁶³",
+     156
+    ],
+    [
+     "549⁶⁴",
+     158
+    ],
+    [
+     "549⁶⁵",
+     169
+    ],
+    [
+     "549⁶⁶",
+     171
+    ],
+    [
+     "549⁶⁷",
+     175
+    ],
+    [
+     "549⁶⁸",
+     184
+    ],
+    [
+     "549⁶⁹",
+     186
+    ],
+    [
+     "549⁷⁰",
+     194
+    ],
+    [
+     "549⁷¹",
+     196
+    ],
+    [
+     "549⁷²",
+     198
+    ],
+    [
+     "549⁷³",
+     200
+    ],
+    [
+     "549⁷⁴",
+     202
+    ],
+    [
+     "549⁷⁵",
+     206
+    ],
+    [
+     "549⁷⁶",
+     218
+    ],
+    [
+     "549⁷⁷",
+     220
+    ],
+    [
+     "549⁷⁸",
+     222
+    ],
+    [
+     "549⁷⁹",
+     224
+    ]
+   ]
+  },
+  {
+   "path": "codex/md/96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md",
+   "blob": "9db9974e03fe9ec2ce4647931d30ce7cd85581f1",
+   "entries": [
+    [
+     "550",
+     25
+    ],
+    [
+     "551",
+     35
+    ],
+    [
+     "552",
+     44
+    ],
+    [
+     "553",
+     53
+    ],
+    [
+     "554",
+     60
+    ],
+    [
+     "555",
+     64
+    ],
+    [
+     "556",
+     66
+    ],
+    [
+     "557",
+     76
+    ],
+    [
+     "558",
+     78
+    ],
+    [
+     "559",
+     80
+    ],
+    [
+     "560",
+     88
+    ],
+    [
+     "561",
+     95
+    ],
+    [
+     "562",
+     103
+    ],
+    [
+     "563",
+     105
+    ],
+    [
+     "564",
+     107
+    ],
+    [
+     "565",
+     111
+    ],
+    [
+     "566",
+     113
+    ],
+    [
+     "567",
+     120
+    ],
+    [
+     "568",
+     128
+    ],
+    [
+     "569",
+     130
+    ],
+    [
+     "570",
+     138
+    ],
+    [
+     "571",
+     146
+    ],
+    [
+     "572",
+     148
+    ],
+    [
+     "573",
+     156
+    ],
+    [
+     "574",
+     160
+    ],
+    [
+     "575",
+     162
+    ],
+    [
+     "576",
+     164
+    ],
+    [
+     "577",
+     173
+    ],
+    [
+     "578",
+     182
+    ],
+    [
+     "579",
+     184
+    ],
+    [
+     "580",
+     192
+    ],
+    [
+     "581",
+     201
+    ],
+    [
+     "582",
+     203
+    ],
+    [
+     "583",
+     205
+    ],
+    [
+     "584",
+     212
+    ],
+    [
+     "585",
+     216
+    ],
+    [
+     "586",
+     218
+    ],
+    [
+     "587",
+     220
+    ],
+    [
+     "588",
+     229
+    ],
+    [
+     "589",
+     231
+    ],
+    [
+     "590",
+     239
+    ],
+    [
+     "591",
+     246
+    ],
+    [
+     "592",
+     248
+    ],
+    [
+     "593",
+     250
+    ],
+    [
+     "594",
+     258
+    ],
+    [
+     "595",
+     260
+    ],
+    [
+     "596",
+     264
+    ],
+    [
+     "597",
+     273
+    ],
+    [
+     "598",
+     282
+    ],
+    [
+     "599",
+     290
+    ],
+    [
+     "599¹",
+     304
+    ],
+    [
+     "599²",
+     306
+    ],
+    [
+     "599³",
+     308
+    ],
+    [
+     "599⁴",
+     316
+    ],
+    [
+     "599⁵",
+     325
+    ],
+    [
+     "599⁶",
+     327
+    ],
+    [
+     "599⁷",
+     329
+    ]
+   ]
+  },
+  {
+   "path": "codex/md/97_ksiega_97x_samotna_matka_przekazanie_rodu.md",
+   "blob": "b07b074fd21906a02025e95c9c798581ada729c6",
+   "entries": [
+    [
+     "600",
+     45
+    ],
+    [
+     "601",
+     67
+    ],
+    [
+     "602",
+     83
+    ],
+    [
+     "603",
+     99
+    ],
+    [
+     "604",
+     113
+    ],
+    [
+     "605",
+     129
+    ],
+    [
+     "606",
+     135
+    ],
+    [
+     "607",
+     151
+    ],
+    [
+     "608",
+     159
+    ],
+    [
+     "609",
+     169
+    ],
+    [
+     "610",
+     175
+    ],
+    [
+     "611",
+     195
+    ],
+    [
+     "612",
+     203
+    ],
+    [
+     "613",
+     219
+    ],
+    [
+     "614",
+     245
+    ],
+    [
+     "615",
+     253
+    ],
+    [
+     "616",
+     269
+    ],
+    [
+     "617",
+     283
+    ],
+    [
+     "618",
+     299
+    ],
+    [
+     "619",
+     309
+    ],
+    [
+     "620",
+     319
+    ],
+    [
+     "621",
+     321
+    ],
+    [
+     "622",
+     337
+    ],
+    [
+     "623",
+     345
+    ],
+    [
+     "624",
+     349
+    ],
+    [
+     "625",
+     355
+    ],
+    [
+     "626",
+     371
+    ],
+    [
+     "627",
+     379
+    ],
+    [
+     "628",
+     385
+    ],
+    [
+     "629",
+     404
+    ],
+    [
+     "630",
+     406
+    ],
+    [
+     "631",
+     412
+    ],
+    [
+     "632",
+     420
+    ],
+    [
+     "633",
+     432
+    ],
+    [
+     "634",
+     448
+    ],
+    [
+     "635",
+     468
+    ],
+    [
+     "636",
+     486
+    ],
+    [
+     "637",
+     502
+    ],
+    [
+     "638",
+     522
+    ],
+    [
+     "639",
+     534
+    ],
+    [
+     "639¹",
+     550
+    ],
+    [
+     "639²",
+     568
+    ],
+    [
+     "639³",
+     588
+    ],
+    [
+     "639⁴",
+     620
+    ],
+    [
+     "639⁵",
+     641
+    ],
+    [
+     "639⁶",
+     660
+    ],
+    [
+     "639⁷",
+     677
+    ],
+    [
+     "639⁸",
+     723
+    ],
+    [
+     "639⁹",
+     747
+    ],
+    [
+     "639¹⁰",
+     767
+    ],
+    [
+     "639¹¹",
+     787
+    ],
+    [
+     "639¹²",
+     809
+    ],
+    [
+     "639¹³",
+     827
+    ],
+    [
+     "639¹⁴",
+     845
+    ],
+    [
+     "639¹⁵",
+     881
+    ],
+    [
+     "639¹⁶",
+     897
+    ],
+    [
+     "639¹⁷",
+     917
+    ],
+    [
+     "639¹⁸",
+     939
+    ],
+    [
+     "639¹⁹",
+     955
+    ],
+    [
+     "639²⁰",
+     971
+    ],
+    [
+     "639²¹",
+     985
+    ]
+   ]
+  },
+  {
+   "path": "codex/md/98_tradycja_bizantyjsko_slowianska.md",
+   "blob": "5bdef68abd9d35004f389483b8bdec64b8adc7f4",
+   "entries": []
+  },
+  {
+   "path": "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+   "blob": "ffa610f445f100a2d9806316197df82aafd4f670",
+   "entries": [
+    [
+     "780",
+     27
+    ],
+    [
+     "781",
+     29
+    ],
+    [
+     "782",
+     31
+    ],
+    [
+     "783",
+     41
+    ],
+    [
+     "784",
+     49
+    ],
+    [
+     "785",
+     53
+    ],
+    [
+     "786",
+     55
+    ],
+    [
+     "787",
+     60
+    ],
+    [
+     "788",
+     62
+    ],
+    [
+     "789",
+     64
+    ],
+    [
+     "790",
+     72
+    ],
+    [
+     "791",
+     74
+    ],
+    [
+     "792",
+     83
+    ],
+    [
+     "793",
+     87
+    ],
+    [
+     "794",
+     89
+    ],
+    [
+     "795",
+     98
+    ],
+    [
+     "796",
+     100
+    ],
+    [
+     "797",
+     102
+    ],
+    [
+     "798",
+     110
+    ],
+    [
+     "799",
+     112
+    ],
+    [
+     "800",
+     114
+    ],
+    [
+     "801",
+     123
+    ],
+    [
+     "802",
+     127
+    ],
+    [
+     "803",
+     129
+    ],
+    [
+     "804",
+     137
+    ],
+    [
+     "805",
+     139
+    ],
+    [
+     "806",
+     147
+    ],
+    [
+     "807",
+     149
+    ],
+    [
+     "808",
+     151
+    ],
+    [
+     "809",
+     161
+    ],
+    [
+     "810",
+     163
+    ],
+    [
+     "811",
+     172
+    ],
+    [
+     "812",
+     174
+    ],
+    [
+     "813",
+     182
+    ],
+    [
+     "814",
+     184
+    ],
+    [
+     "815",
+     193
+    ],
+    [
+     "816",
+     197
+    ],
+    [
+     "817",
+     199
+    ],
+    [
+     "818",
+     208
+    ],
+    [
+     "819",
+     210
+    ],
+    [
+     "820",
+     218
+    ],
+    [
+     "821",
+     220
+    ],
+    [
+     "822",
+     222
+    ],
+    [
+     "823",
+     226
+    ],
+    [
+     "824",
+     228
+    ],
+    [
+     "825",
+     230
+    ],
+    [
+     "826",
+     238
+    ],
+    [
+     "827",
+     240
+    ],
+    [
+     "828",
+     242
+    ],
+    [
+     "829",
+     246
+    ],
+    [
+     "830",
+     248
+    ],
+    [
+     "831",
+     250
+    ],
+    [
+     "832",
+     252
+    ],
+    [
+     "833",
+     260
+    ],
+    [
+     "834",
+     262
+    ],
+    [
+     "835",
+     264
+    ],
+    [
+     "836",
+     268
+    ],
+    [
+     "837",
+     270
+    ],
+    [
+     "838",
+     279
+    ],
+    [
+     "839",
+     281
+    ],
+    [
+     "840",
+     289
+    ],
+    [
+     "841",
+     291
+    ],
+    [
+     "842",
+     293
+    ],
+    [
+     "843",
+     295
+    ],
+    [
+     "844",
+     297
+    ],
+    [
+     "845",
+     301
+    ],
+    [
+     "846",
+     303
+    ],
+    [
+     "847",
+     305
+    ],
+    [
+     "848",
+     307
+    ],
+    [
+     "849",
+     309
+    ],
+    [
+     "850",
+     317
+    ],
+    [
+     "851",
+     326
+    ],
+    [
+     "852",
+     328
+    ],
+    [
+     "853",
+     330
+    ],
+    [
+     "854",
+     334
+    ],
+    [
+     "855",
+     336
+    ],
+    [
+     "856",
+     345
+    ],
+    [
+     "857",
+     347
+    ],
+    [
+     "858",
+     355
+    ],
+    [
+     "859",
+     357
+    ],
+    [
+     "860",
+     359
+    ],
+    [
+     "861",
+     361
+    ],
+    [
+     "862",
+     365
+    ],
+    [
+     "863",
+     367
+    ],
+    [
+     "864",
+     369
+    ],
+    [
+     "865",
+     375
+    ],
+    [
+     "866",
+     387
+    ],
+    [
+     "867",
+     389
+    ],
+    [
+     "868",
+     397
+    ],
+    [
+     "869",
+     406
+    ],
+    [
+     "870",
+     408
+    ],
+    [
+     "871",
+     419
+    ],
+    [
+     "872",
+     421
+    ],
+    [
+     "873",
+     423
+    ],
+    [
+     "874",
+     429
+    ],
+    [
+     "875",
+     431
+    ],
+    [
+     "876",
+     433
+    ],
+    [
+     "877",
+     442
+    ],
+    [
+     "878",
+     444
+    ],
+    [
+     "879",
+     446
+    ],
+    [
+     "880",
+     455
+    ],
+    [
+     "881",
+     457
+    ],
+    [
+     "882",
+     459
+    ],
+    [
+     "883",
+     463
+    ],
+    [
+     "884",
+     469
+    ],
+    [
+     "885",
+     478
+    ],
+    [
+     "886",
+     482
+    ],
+    [
+     "887",
+     491
+    ],
+    [
+     "888",
+     495
+    ],
+    [
+     "889",
+     497
+    ],
+    [
+     "890",
+     499
+    ],
+    [
+     "891",
+     501
+    ],
+    [
+     "892",
+     503
+    ],
+    [
+     "893",
+     510
+    ],
+    [
+     "894",
+     512
+    ],
+    [
+     "895",
+     519
+    ],
+    [
+     "896",
+     525
+    ],
+    [
+     "897",
+     527
+    ],
+    [
+     "898",
+     533
+    ],
+    [
+     "899",
+     535
+    ],
+    [
+     "900",
+     537
+    ],
+    [
+     "901",
+     539
+    ],
+    [
+     "902",
+     543
+    ],
+    [
+     "903",
+     545
+    ],
+    [
+     "904",
+     547
+    ],
+    [
+     "905",
+     549
+    ],
+    [
+     "906",
+     553
+    ],
+    [
+     "907",
+     555
+    ],
+    [
+     "908",
+     557
+    ],
+    [
+     "909",
+     559
+    ],
+    [
+     "910",
+     563
+    ],
+    [
+     "911",
+     565
+    ],
+    [
+     "912",
+     567
+    ],
+    [
+     "913",
+     569
+    ],
+    [
+     "914",
+     575
+    ],
+    [
+     "915",
+     577
+    ],
+    [
+     "916",
+     579
+    ],
+    [
+     "917",
+     581
+    ],
+    [
+     "918",
+     585
+    ],
+    [
+     "919",
+     587
+    ],
+    [
+     "920",
+     589
+    ],
+    [
+     "921",
+     591
+    ],
+    [
+     "922",
+     595
+    ],
+    [
+     "923",
+     597
+    ],
+    [
+     "924",
+     599
+    ],
+    [
+     "925",
+     601
+    ],
+    [
+     "926",
+     605
+    ],
+    [
+     "927",
+     607
+    ],
+    [
+     "928",
+     609
+    ],
+    [
+     "929",
+     611
+    ],
+    [
+     "930",
+     613
+    ],
+    [
+     "931",
+     617
+    ],
+    [
+     "932",
+     619
+    ],
+    [
+     "933",
+     631
+    ],
+    [
+     "934",
+     633
+    ],
+    [
+     "935",
+     635
+    ],
+    [
+     "936",
+     637
+    ],
+    [
+     "937",
+     639
+    ],
+    [
+     "938",
+     641
+    ],
+    [
+     "939",
+     643
+    ],
+    [
+     "940",
+     645
+    ],
+    [
+     "941",
+     649
+    ],
+    [
+     "942",
+     651
+    ],
+    [
+     "943",
+     653
+    ],
+    [
+     "944",
+     655
+    ],
+    [
+     "945",
+     657
+    ],
+    [
+     "946",
+     659
+    ],
+    [
+     "947",
+     663
+    ],
+    [
+     "948",
+     668
+    ],
+    [
+     "949",
+     670
+    ],
+    [
+     "950",
+     672
+    ],
+    [
+     "951",
+     679
+    ],
+    [
+     "952",
+     685
+    ],
+    [
+     "953",
+     687
+    ],
+    [
+     "954",
+     696
+    ],
+    [
+     "955",
+     700
+    ],
+    [
+     "956",
+     712
+    ],
+    [
+     "957",
+     716
+    ],
+    [
+     "958",
+     728
+    ],
+    [
+     "959",
+     730
+    ],
+    [
+     "960",
+     734
+    ],
+    [
+     "961",
+     746
+    ],
+    [
+     "962",
+     748
+    ],
+    [
+     "963",
+     752
+    ],
+    [
+     "964",
+     767
+    ],
+    [
+     "965",
+     771
+    ],
+    [
+     "966",
+     781
+    ],
+    [
+     "967",
+     783
+    ],
+    [
+     "968",
+     793
+    ],
+    [
+     "969",
+     797
+    ],
+    [
+     "970",
+     799
+    ],
+    [
+     "971",
+     801
+    ],
+    [
+     "972",
+     803
+    ],
+    [
+     "973",
+     805
+    ],
+    [
+     "974",
+     809
+    ],
+    [
+     "975",
+     816
+    ],
+    [
+     "976",
+     818
+    ],
+    [
+     "977",
+     820
+    ],
+    [
+     "978",
+     822
+    ]
+   ]
+  },
+  {
+   "path": "codex/md/99_spis_tresci.md",
+   "blob": "6b29f2226c46cc3b82eb6316d7086452d570dd76",
+   "entries": []
+  },
+  {
+   "path": "codex/md/audyt_pelny_Ia_Va_VI_VIII_XII_XIII.md",
+   "blob": "a6d2f6474b7e1438932be4034b77eeb7de5e6821",
+   "entries": []
+  },
+  {
+   "path": "codex/md/audyt_zgodnosci_IVa_XII_XIII.md",
+   "blob": "22e51cc7b5641aa53a4bf07dce513de147fa3ce3",
+   "entries": []
+  },
+  {
+   "path": "codex/md/audyt_zgodnosci_ksiegi_IV_i_XII.md",
+   "blob": "5d27a7253c97ad14fb3e0ef7156d9843676fc0d1",
+   "entries": []
+  },
+  {
+   "path": "codex/md/konkordancja_Ksiegi_IV_z_IVa.md",
+   "blob": "18d68a388e22cf0edca7ef589873fe9b076df09f",
+   "entries": []
+  },
+  {
+   "path": "codex/md/ksiega-XII.md",
+   "blob": "b50c53209922ba39a20e53605639637536f3f19a",
+   "entries": []
   }
- ]
+ ],
+ "cross_file_ids": [
+  {
+   "id": "1a",
+   "occurrences": [
+    [
+     "codex/md/00_preambula.md",
+     26
+    ],
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "368",
+   "occurrences": [
+    [
+     "codex/md/00_preambula.md",
+     44
+    ],
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     419
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     210
+    ]
+   ]
+  },
+  {
+   "id": "1",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     9
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     46
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     27
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     39
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "2",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     15
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     59
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     35
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     41
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "3",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     33
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     63
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     40
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     49
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "4",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     37
+    ],
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     235
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     75
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     46
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     53
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     43
+    ]
+   ]
+  },
+  {
+   "id": "5",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     39
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     84
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     52
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     55
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     53
+    ]
+   ]
+  },
+  {
+   "id": "6",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     41
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     92
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     58
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     64
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     70
+    ]
+   ]
+  },
+  {
+   "id": "7",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     43
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     100
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     74
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     68
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     80
+    ]
+   ]
+  },
+  {
+   "id": "8",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     49
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     109
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     83
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     80
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     102
+    ]
+   ]
+  },
+  {
+   "id": "9",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     91
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     111
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     92
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     82
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     114
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     93
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     115
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     94
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     90
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     124
+    ]
+   ]
+  },
+  {
+   "id": "11",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     111
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     128
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     109
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     104
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     140
+    ]
+   ]
+  },
+  {
+   "id": "12",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     115
+    ],
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     237
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     130
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     113
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     108
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     150
+    ]
+   ]
+  },
+  {
+   "id": "13",
+   "occurrences": [
+    [
+     "codex/md/01_ksiega_I_normy_ogolne.md",
+     121
+    ],
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     239
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     137
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     121
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     115
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     170
+    ]
+   ]
+  },
+  {
+   "id": "14a",
+   "occurrences": [
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     176
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "15a",
+   "occurrences": [
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     182
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "16a",
+   "occurrences": [
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     190
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "17a",
+   "occurrences": [
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     196
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     43
+    ]
+   ]
+  },
+  {
+   "id": "18a",
+   "occurrences": [
+    [
+     "codex/md/01a_ksiega_Ia_podstawy_i_normy.md",
+     198
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     51
+    ]
+   ]
+  },
+  {
+   "id": "14",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     6
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     144
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     127
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     124
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     186
+    ]
+   ]
+  },
+  {
+   "id": "15",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     34
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     154
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     133
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     126
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     196
+    ]
+   ]
+  },
+  {
+   "id": "16",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     48
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     162
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     139
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     133
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     206
+    ]
+   ]
+  },
+  {
+   "id": "17",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     96
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     458
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     211
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     145
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     135
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     226
+    ]
+   ]
+  },
+  {
+   "id": "18",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     100
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     222
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     159
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     164
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     240
+    ]
+   ]
+  },
+  {
+   "id": "19",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     114
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     224
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     171
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     166
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     252
+    ]
+   ]
+  },
+  {
+   "id": "20",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     134
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     233
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     185
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     173
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     266
+    ]
+   ]
+  },
+  {
+   "id": "21",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     158
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     243
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     196
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     175
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     276
+    ]
+   ]
+  },
+  {
+   "id": "22",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     184
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     252
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     202
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     204
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     288
+    ]
+   ]
+  },
+  {
+   "id": "23",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     196
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     254
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     208
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     206
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     304
+    ]
+   ]
+  },
+  {
+   "id": "24",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     218
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     263
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     214
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     213
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     316
+    ]
+   ]
+  },
+  {
+   "id": "25",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     232
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     273
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     222
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     215
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     326
+    ]
+   ]
+  },
+  {
+   "id": "26",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     250
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     282
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     228
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     244
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     338
+    ]
+   ]
+  },
+  {
+   "id": "27",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     290
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     462
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     284
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     243
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     246
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     348
+    ]
+   ]
+  },
+  {
+   "id": "28",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     306
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     293
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     252
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     253
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     358
+    ]
+   ]
+  },
+  {
+   "id": "29",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     334
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     478
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     304
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     262
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     255
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     368
+    ]
+   ]
+  },
+  {
+   "id": "30",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     350
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     315
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     271
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     284
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     382
+    ]
+   ]
+  },
+  {
+   "id": "31",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     368
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     319
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     289
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     286
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     399
+    ]
+   ]
+  },
+  {
+   "id": "32",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     384
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     328
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     295
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     293
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     409
+    ]
+   ]
+  },
+  {
+   "id": "33",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     396
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     330
+    ],
+    [
+     "codex/md/06a_ksiega_VIa_subdiecezja_i_patriarchat.md",
+     299
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     295
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     419
+    ]
+   ]
+  },
+  {
+   "id": "34",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     412
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     338
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     324
+    ],
+    [
+     "codex/md/94_ksiega_XCIV_ochrona_zycia_prenatalnego.md",
+     429
+    ]
+   ]
+  },
+  {
+   "id": "35",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     440
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     349
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     326
+    ]
+   ]
+  },
+  {
+   "id": "36",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     452
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     359
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     333
+    ]
+   ]
+  },
+  {
+   "id": "37",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     482
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     373
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     335
+    ]
+   ]
+  },
+  {
+   "id": "38",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     492
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     387
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     364
+    ]
+   ]
+  },
+  {
+   "id": "39",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     498
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     401
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     366
+    ]
+   ]
+  },
+  {
+   "id": "40",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     502
+    ],
+    [
+     "codex/md/02a_ksiega_IIa_lud_boży.md",
+     494
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     416
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     373
+    ]
+   ]
+  },
+  {
+   "id": "41",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     516
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     430
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     375
+    ]
+   ]
+  },
+  {
+   "id": "42",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     534
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     444
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     407
+    ]
+   ]
+  },
+  {
+   "id": "43",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     540
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     456
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     409
+    ]
+   ]
+  },
+  {
+   "id": "44",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     546
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     464
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     411
+    ]
+   ]
+  },
+  {
+   "id": "45",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     560
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     466
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     420
+    ]
+   ]
+  },
+  {
+   "id": "46",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     580
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     470
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     422
+    ]
+   ]
+  },
+  {
+   "id": "47",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     600
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     478
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     428
+    ]
+   ]
+  },
+  {
+   "id": "48",
+   "occurrences": [
+    [
+     "codex/md/02_ksiega_II_lud_bozy.md",
+     614
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     486
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     438
+    ]
+   ]
+  },
+  {
+   "id": "49",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     11
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     11
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     494
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     446
+    ]
+   ]
+  },
+  {
+   "id": "50",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     27
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     27
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     502
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     454
+    ]
+   ]
+  },
+  {
+   "id": "51",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     33
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     33
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     510
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     462
+    ]
+   ]
+  },
+  {
+   "id": "52",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     35
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     35
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     518
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     470
+    ]
+   ]
+  },
+  {
+   "id": "53",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     37
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     37
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     528
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     480
+    ]
+   ]
+  },
+  {
+   "id": "54",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     41
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     41
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     539
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     484
+    ]
+   ]
+  },
+  {
+   "id": "55",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     43
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     43
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     541
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     490
+    ]
+   ]
+  },
+  {
+   "id": "56",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     47
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     47
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     550
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     496
+    ]
+   ]
+  },
+  {
+   "id": "57",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     50
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     50
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     558
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     498
+    ]
+   ]
+  },
+  {
+   "id": "58",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     66
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     66
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     570
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     500
+    ]
+   ]
+  },
+  {
+   "id": "59",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     68
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     68
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     574
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     502
+    ]
+   ]
+  },
+  {
+   "id": "60",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     70
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     70
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     583
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     504
+    ]
+   ]
+  },
+  {
+   "id": "61",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     73
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     73
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     592
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     506
+    ]
+   ]
+  },
+  {
+   "id": "62",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     79
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     79
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     614
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     508
+    ]
+   ]
+  },
+  {
+   "id": "63",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     81
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     81
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     616
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     512
+    ]
+   ]
+  },
+  {
+   "id": "64",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     83
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     83
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     628
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     514
+    ]
+   ]
+  },
+  {
+   "id": "65",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     87
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     87
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     630
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     516
+    ]
+   ]
+  },
+  {
+   "id": "66",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     99
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     99
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     641
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     524
+    ]
+   ]
+  },
+  {
+   "id": "67",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     103
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     103
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     648
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     532
+    ]
+   ]
+  },
+  {
+   "id": "68",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     105
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     105
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     652
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     536
+    ]
+   ]
+  },
+  {
+   "id": "69",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     107
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     107
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     671
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     538
+    ]
+   ]
+  },
+  {
+   "id": "70",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     109
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     109
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     673
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     542
+    ]
+   ]
+  },
+  {
+   "id": "71",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     125
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     125
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     677
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     544
+    ]
+   ]
+  },
+  {
+   "id": "72",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     129
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     129
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     688
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     550
+    ]
+   ]
+  },
+  {
+   "id": "73",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     131
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     131
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     698
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     562
+    ]
+   ]
+  },
+  {
+   "id": "74",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     135
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     135
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     700
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     564
+    ]
+   ]
+  },
+  {
+   "id": "75",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     137
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     137
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     702
+    ],
+    [
+     "codex/md/14_ksiega_XIV_rytual_blogoslawienstw_domowych.md",
+     566
+    ]
+   ]
+  },
+  {
+   "id": "76",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     142
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     142
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     710
+    ]
+   ]
+  },
+  {
+   "id": "77",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     146
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     146
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     716
+    ]
+   ]
+  },
+  {
+   "id": "78",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     150
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     150
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     725
+    ]
+   ]
+  },
+  {
+   "id": "79",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     154
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     154
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     733
+    ]
+   ]
+  },
+  {
+   "id": "80",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     172
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     172
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     735
+    ]
+   ]
+  },
+  {
+   "id": "81",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     176
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     176
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     737
+    ]
+   ]
+  },
+  {
+   "id": "82",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     180
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     180
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     743
+    ]
+   ]
+  },
+  {
+   "id": "83",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     182
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     182
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     761
+    ]
+   ]
+  },
+  {
+   "id": "84",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     184
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     184
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     769
+    ]
+   ]
+  },
+  {
+   "id": "85",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     186
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     186
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     771
+    ]
+   ]
+  },
+  {
+   "id": "86",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     188
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     188
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     786
+    ]
+   ]
+  },
+  {
+   "id": "87",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     190
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     190
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     794
+    ]
+   ]
+  },
+  {
+   "id": "88",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     193
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     193
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     800
+    ]
+   ]
+  },
+  {
+   "id": "89",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     195
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     195
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     810
+    ]
+   ]
+  },
+  {
+   "id": "90",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     197
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     197
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     812
+    ]
+   ]
+  },
+  {
+   "id": "91",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     199
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     199
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     814
+    ]
+   ]
+  },
+  {
+   "id": "92",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     201
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     201
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     818
+    ]
+   ]
+  },
+  {
+   "id": "93",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     203
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     203
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     827
+    ]
+   ]
+  },
+  {
+   "id": "94",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     208
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     208
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     833
+    ]
+   ]
+  },
+  {
+   "id": "95",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     212
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     212
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     835
+    ]
+   ]
+  },
+  {
+   "id": "96",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     214
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     214
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     837
+    ]
+   ]
+  },
+  {
+   "id": "97",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     216
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     216
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     839
+    ]
+   ]
+  },
+  {
+   "id": "98",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     220
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     220
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     848
+    ]
+   ]
+  },
+  {
+   "id": "99",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     222
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     222
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     920
+    ]
+   ]
+  },
+  {
+   "id": "100",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     224
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     224
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     936
+    ]
+   ]
+  },
+  {
+   "id": "101",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     227
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     227
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     938
+    ]
+   ]
+  },
+  {
+   "id": "102",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     231
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     231
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     948
+    ]
+   ]
+  },
+  {
+   "id": "103",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     233
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     233
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     962
+    ]
+   ]
+  },
+  {
+   "id": "104",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     239
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     239
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     971
+    ]
+   ]
+  },
+  {
+   "id": "105",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     241
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     241
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     983
+    ]
+   ]
+  },
+  {
+   "id": "106",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     244
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     244
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     997
+    ]
+   ]
+  },
+  {
+   "id": "107",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     248
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     248
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1009
+    ]
+   ]
+  },
+  {
+   "id": "108",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     256
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     256
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1021
+    ]
+   ]
+  },
+  {
+   "id": "109",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     258
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     258
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1023
+    ]
+   ]
+  },
+  {
+   "id": "110",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     260
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     260
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1035
+    ]
+   ]
+  },
+  {
+   "id": "111",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     262
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     262
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1047
+    ]
+   ]
+  },
+  {
+   "id": "112",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     264
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     264
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1061
+    ]
+   ]
+  },
+  {
+   "id": "113",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     268
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     268
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1075
+    ]
+   ]
+  },
+  {
+   "id": "114",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     274
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     274
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1089
+    ]
+   ]
+  },
+  {
+   "id": "115",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     278
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     278
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1091
+    ]
+   ]
+  },
+  {
+   "id": "116",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     296
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     296
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1107
+    ]
+   ]
+  },
+  {
+   "id": "117",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     314
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     314
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1123
+    ]
+   ]
+  },
+  {
+   "id": "118",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     322
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     327
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1135
+    ]
+   ]
+  },
+  {
+   "id": "119",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     330
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     338
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1151
+    ]
+   ]
+  },
+  {
+   "id": "120",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     332
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     341
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1153
+    ]
+   ]
+  },
+  {
+   "id": "121",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     334
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     344
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1169
+    ]
+   ]
+  },
+  {
+   "id": "122",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     338
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     348
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1189
+    ]
+   ]
+  },
+  {
+   "id": "123",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     342
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     352
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1203
+    ]
+   ]
+  },
+  {
+   "id": "124",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     344
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     354
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1205
+    ]
+   ]
+  },
+  {
+   "id": "125",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     346
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     356
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1221
+    ]
+   ]
+  },
+  {
+   "id": "126",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     348
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     358
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1241
+    ]
+   ]
+  },
+  {
+   "id": "127",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     350
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     360
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1255
+    ]
+   ]
+  },
+  {
+   "id": "128",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     354
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     364
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1257
+    ]
+   ]
+  },
+  {
+   "id": "129",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     356
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     366
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1273
+    ]
+   ]
+  },
+  {
+   "id": "130",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     358
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     368
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1293
+    ]
+   ]
+  },
+  {
+   "id": "131",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     376
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     386
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1307
+    ]
+   ]
+  },
+  {
+   "id": "132",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     390
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     400
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1311
+    ]
+   ]
+  },
+  {
+   "id": "133",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     412
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     407
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1325
+    ]
+   ]
+  },
+  {
+   "id": "134",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     430
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     428
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1355
+    ]
+   ]
+  },
+  {
+   "id": "135",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     444
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     443
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1381
+    ]
+   ]
+  },
+  {
+   "id": "136",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     460
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     460
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1395
+    ]
+   ]
+  },
+  {
+   "id": "137",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     476
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     465
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1401
+    ]
+   ]
+  },
+  {
+   "id": "138",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     494
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     470
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1409
+    ]
+   ]
+  },
+  {
+   "id": "139",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     498
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     475
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1417
+    ]
+   ]
+  },
+  {
+   "id": "140",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     500
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     477
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1431
+    ]
+   ]
+  },
+  {
+   "id": "141",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     502
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     480
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1443
+    ]
+   ]
+  },
+  {
+   "id": "142",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     518
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     496
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1463
+    ]
+   ]
+  },
+  {
+   "id": "143",
+   "occurrences": [
+    [
+     "codex/md/03_ksiega_III_prawo_koscielne.md",
+     520
+    ],
+    [
+     "codex/md/03a_ksiega_IIIa_prawo_koscielne.md",
+     498
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1489
+    ]
+   ]
+  },
+  {
+   "id": "144",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     9
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1501
+    ]
+   ]
+  },
+  {
+   "id": "145",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     25
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1533
+    ]
+   ]
+  },
+  {
+   "id": "146",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     27
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1547
+    ]
+   ]
+  },
+  {
+   "id": "147",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     37
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1579
+    ]
+   ]
+  },
+  {
+   "id": "148",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     51
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1593
+    ]
+   ]
+  },
+  {
+   "id": "149",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     60
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1625
+    ]
+   ]
+  },
+  {
+   "id": "150",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     72
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1639
+    ]
+   ]
+  },
+  {
+   "id": "151",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     86
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1673
+    ]
+   ]
+  },
+  {
+   "id": "152",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     98
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1689
+    ]
+   ]
+  },
+  {
+   "id": "153",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     110
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1721
+    ]
+   ]
+  },
+  {
+   "id": "154",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     112
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1737
+    ]
+   ]
+  },
+  {
+   "id": "155",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     124
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1769
+    ]
+   ]
+  },
+  {
+   "id": "156",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     136
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1785
+    ]
+   ]
+  },
+  {
+   "id": "157",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     150
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1819
+    ]
+   ]
+  },
+  {
+   "id": "158",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     164
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1835
+    ]
+   ]
+  },
+  {
+   "id": "159",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     178
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1855
+    ]
+   ]
+  },
+  {
+   "id": "160",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     180
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1881
+    ]
+   ]
+  },
+  {
+   "id": "161",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     196
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1895
+    ]
+   ]
+  },
+  {
+   "id": "162",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     212
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1913
+    ]
+   ]
+  },
+  {
+   "id": "163",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     224
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1946
+    ]
+   ]
+  },
+  {
+   "id": "164",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     240
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     1976
+    ]
+   ]
+  },
+  {
+   "id": "165",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     242
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2008
+    ]
+   ]
+  },
+  {
+   "id": "166",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     258
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2040
+    ]
+   ]
+  },
+  {
+   "id": "167",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     278
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2070
+    ]
+   ]
+  },
+  {
+   "id": "168",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     292
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2104
+    ]
+   ]
+  },
+  {
+   "id": "169",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     294
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2138
+    ]
+   ]
+  },
+  {
+   "id": "170",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     310
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2164
+    ]
+   ]
+  },
+  {
+   "id": "171",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     330
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2178
+    ]
+   ]
+  },
+  {
+   "id": "172",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     344
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2192
+    ]
+   ]
+  },
+  {
+   "id": "173",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     346
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2202
+    ]
+   ]
+  },
+  {
+   "id": "174",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     362
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2212
+    ]
+   ]
+  },
+  {
+   "id": "175",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     382
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2222
+    ]
+   ]
+  },
+  {
+   "id": "176",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     396
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2232
+    ]
+   ]
+  },
+  {
+   "id": "177",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     400
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2242
+    ]
+   ]
+  },
+  {
+   "id": "178",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     414
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2252
+    ]
+   ]
+  },
+  {
+   "id": "179",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     444
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2266
+    ]
+   ]
+  },
+  {
+   "id": "180",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     470
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2296
+    ]
+   ]
+  },
+  {
+   "id": "181",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     484
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2320
+    ]
+   ]
+  },
+  {
+   "id": "182",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     490
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2336
+    ]
+   ]
+  },
+  {
+   "id": "183",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     498
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2358
+    ]
+   ]
+  },
+  {
+   "id": "184",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     506
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2380
+    ]
+   ]
+  },
+  {
+   "id": "185",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     520
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2402
+    ]
+   ]
+  },
+  {
+   "id": "186",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     532
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2426
+    ]
+   ]
+  },
+  {
+   "id": "187",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     552
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2448
+    ]
+   ]
+  },
+  {
+   "id": "188",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     578
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2472
+    ]
+   ]
+  },
+  {
+   "id": "189",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     590
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2500
+    ]
+   ]
+  },
+  {
+   "id": "190",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     622
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2528
+    ]
+   ]
+  },
+  {
+   "id": "191",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     636
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2552
+    ]
+   ]
+  },
+  {
+   "id": "192",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     668
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2570
+    ]
+   ]
+  },
+  {
+   "id": "193",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     682
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2582
+    ]
+   ]
+  },
+  {
+   "id": "194",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     714
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2596
+    ]
+   ]
+  },
+  {
+   "id": "195",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     728
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2602
+    ]
+   ]
+  },
+  {
+   "id": "196",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     762
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2614
+    ]
+   ]
+  },
+  {
+   "id": "197",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     778
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2620
+    ]
+   ]
+  },
+  {
+   "id": "198",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     810
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2626
+    ]
+   ]
+  },
+  {
+   "id": "199",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     826
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2640
+    ]
+   ]
+  },
+  {
+   "id": "200",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     858
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2652
+    ]
+   ]
+  },
+  {
+   "id": "201",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     874
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2668
+    ]
+   ]
+  },
+  {
+   "id": "202",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     908
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2680
+    ]
+   ]
+  },
+  {
+   "id": "203",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     924
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2721
+    ]
+   ]
+  },
+  {
+   "id": "204",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     944
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2762
+    ]
+   ]
+  },
+  {
+   "id": "205",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     970
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2803
+    ]
+   ]
+  },
+  {
+   "id": "206",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     984
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2844
+    ]
+   ]
+  },
+  {
+   "id": "207",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1002
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2885
+    ]
+   ]
+  },
+  {
+   "id": "208",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1035
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2926
+    ]
+   ]
+  },
+  {
+   "id": "209",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1065
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2967
+    ]
+   ]
+  },
+  {
+   "id": "210",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1097
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     2995
+    ]
+   ]
+  },
+  {
+   "id": "211",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1129
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3037
+    ]
+   ]
+  },
+  {
+   "id": "212",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1159
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3049
+    ]
+   ]
+  },
+  {
+   "id": "213",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1193
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3077
+    ]
+   ]
+  },
+  {
+   "id": "214",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1227
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3087
+    ]
+   ]
+  },
+  {
+   "id": "215",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1253
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3109
+    ]
+   ]
+  },
+  {
+   "id": "216",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1267
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3111
+    ]
+   ]
+  },
+  {
+   "id": "217",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1281
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3115
+    ]
+   ]
+  },
+  {
+   "id": "218",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1291
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3134
+    ]
+   ]
+  },
+  {
+   "id": "219",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1301
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3148
+    ]
+   ]
+  },
+  {
+   "id": "220",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1311
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3160
+    ]
+   ]
+  },
+  {
+   "id": "221",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1321
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3162
+    ]
+   ]
+  },
+  {
+   "id": "222",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1331
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3174
+    ]
+   ]
+  },
+  {
+   "id": "223",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1341
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3186
+    ]
+   ]
+  },
+  {
+   "id": "224",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1355
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3200
+    ]
+   ]
+  },
+  {
+   "id": "225",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1385
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3212
+    ]
+   ]
+  },
+  {
+   "id": "226",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1409
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3216
+    ]
+   ]
+  },
+  {
+   "id": "227",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1425
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3234
+    ]
+   ]
+  },
+  {
+   "id": "228",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1447
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3240
+    ]
+   ]
+  },
+  {
+   "id": "229",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1469
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3254
+    ]
+   ]
+  },
+  {
+   "id": "230",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1491
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3264
+    ]
+   ]
+  },
+  {
+   "id": "231",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1515
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3276
+    ]
+   ]
+  },
+  {
+   "id": "232",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1537
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3323
+    ]
+   ]
+  },
+  {
+   "id": "233",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1561
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3382
+    ]
+   ]
+  },
+  {
+   "id": "234",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1589
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3429
+    ]
+   ]
+  },
+  {
+   "id": "235",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1617
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3494
+    ]
+   ]
+  },
+  {
+   "id": "236",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1641
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3543
+    ]
+   ]
+  },
+  {
+   "id": "237",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1659
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3594
+    ]
+   ]
+  },
+  {
+   "id": "238",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1671
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3649
+    ]
+   ]
+  },
+  {
+   "id": "239",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1685
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3677
+    ]
+   ]
+  },
+  {
+   "id": "240",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1691
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3691
+    ]
+   ]
+  },
+  {
+   "id": "241",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1703
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3693
+    ]
+   ]
+  },
+  {
+   "id": "242",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1709
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3707
+    ]
+   ]
+  },
+  {
+   "id": "243",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1715
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3709
+    ]
+   ]
+  },
+  {
+   "id": "244",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1729
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3713
+    ]
+   ]
+  },
+  {
+   "id": "245",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1741
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3715
+    ]
+   ]
+  },
+  {
+   "id": "246",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1757
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3717
+    ]
+   ]
+  },
+  {
+   "id": "247",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1769
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3719
+    ]
+   ]
+  },
+  {
+   "id": "248",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1810
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3721
+    ]
+   ]
+  },
+  {
+   "id": "249",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1851
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3723
+    ]
+   ]
+  },
+  {
+   "id": "250",
+   "occurrences": [
+    [
+     "codex/md/04_ksiega_IV_prawo_liturgiczne.md",
+     1892
+    ],
+    [
+     "codex/md/04a_ksiega_IVa_liturgia_i_formacja.md",
+     3725
+    ]
+   ]
+  },
+  {
+   "id": "289",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     35
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     38
+    ]
+   ]
+  },
+  {
+   "id": "290",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     53
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "291",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     67
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     50
+    ]
+   ]
+  },
+  {
+   "id": "292",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     83
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     58
+    ]
+   ]
+  },
+  {
+   "id": "293",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     101
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     69
+    ]
+   ]
+  },
+  {
+   "id": "294",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     117
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     81
+    ]
+   ]
+  },
+  {
+   "id": "295",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     133
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     92
+    ]
+   ]
+  },
+  {
+   "id": "296",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     149
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     101
+    ]
+   ]
+  },
+  {
+   "id": "297",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     169
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     108
+    ]
+   ]
+  },
+  {
+   "id": "298",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     173
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     121
+    ]
+   ]
+  },
+  {
+   "id": "299",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     187
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     139
+    ]
+   ]
+  },
+  {
+   "id": "300",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     207
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     145
+    ]
+   ]
+  },
+  {
+   "id": "301",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     231
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     158
+    ]
+   ]
+  },
+  {
+   "id": "302",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     247
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     175
+    ]
+   ]
+  },
+  {
+   "id": "303",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     263
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     182
+    ]
+   ]
+  },
+  {
+   "id": "304",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     279
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     194
+    ]
+   ]
+  },
+  {
+   "id": "305",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     305
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     204
+    ]
+   ]
+  },
+  {
+   "id": "306",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     323
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     217
+    ]
+   ]
+  },
+  {
+   "id": "307",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     339
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     226
+    ]
+   ]
+  },
+  {
+   "id": "308",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     355
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     232
+    ]
+   ]
+  },
+  {
+   "id": "309",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     373
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     243
+    ]
+   ]
+  },
+  {
+   "id": "310",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     387
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     256
+    ]
+   ]
+  },
+  {
+   "id": "311",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     399
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     269
+    ]
+   ]
+  },
+  {
+   "id": "312",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     415
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     284
+    ]
+   ]
+  },
+  {
+   "id": "313",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     425
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     294
+    ]
+   ]
+  },
+  {
+   "id": "314",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     445
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     306
+    ]
+   ]
+  },
+  {
+   "id": "315",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     461
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     316
+    ]
+   ]
+  },
+  {
+   "id": "316",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     481
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     325
+    ]
+   ]
+  },
+  {
+   "id": "317",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     483
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     340
+    ]
+   ]
+  },
+  {
+   "id": "318",
+   "occurrences": [
+    [
+     "codex/md/05_ksiega_V_prawo_sakramentalne.md",
+     485
+    ],
+    [
+     "codex/md/05a_ksiega_Va_posluga_domowa_i_triarchia.md",
+     353
+    ]
+   ]
+  },
+  {
+   "id": "345",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     29
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "346",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     49
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "347",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     67
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "348",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     79
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     45
+    ]
+   ]
+  },
+  {
+   "id": "349",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     101
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     56
+    ]
+   ]
+  },
+  {
+   "id": "350",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     107
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     62
+    ]
+   ]
+  },
+  {
+   "id": "351",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     129
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     74
+    ]
+   ]
+  },
+  {
+   "id": "352",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     165
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     80
+    ]
+   ]
+  },
+  {
+   "id": "353",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     191
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     92
+    ]
+   ]
+  },
+  {
+   "id": "354",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     209
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     106
+    ]
+   ]
+  },
+  {
+   "id": "355",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     219
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     112
+    ]
+   ]
+  },
+  {
+   "id": "356",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     225
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     118
+    ]
+   ]
+  },
+  {
+   "id": "357",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     231
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     120
+    ]
+   ]
+  },
+  {
+   "id": "358",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     239
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     126
+    ]
+   ]
+  },
+  {
+   "id": "359",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     267
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     132
+    ]
+   ]
+  },
+  {
+   "id": "360",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     289
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     145
+    ]
+   ]
+  },
+  {
+   "id": "361",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     315
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     157
+    ]
+   ]
+  },
+  {
+   "id": "362",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     337
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     170
+    ]
+   ]
+  },
+  {
+   "id": "363",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     357
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     176
+    ]
+   ]
+  },
+  {
+   "id": "364",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     377
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     184
+    ]
+   ]
+  },
+  {
+   "id": "365",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     385
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     190
+    ]
+   ]
+  },
+  {
+   "id": "366",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     391
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     192
+    ]
+   ]
+  },
+  {
+   "id": "367",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     409
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     198
+    ]
+   ]
+  },
+  {
+   "id": "369",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     433
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     221
+    ]
+   ]
+  },
+  {
+   "id": "370",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     439
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     227
+    ]
+   ]
+  },
+  {
+   "id": "371",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     445
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     229
+    ]
+   ]
+  },
+  {
+   "id": "372",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     451
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     235
+    ]
+   ]
+  },
+  {
+   "id": "373",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     457
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     241
+    ]
+   ]
+  },
+  {
+   "id": "374",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     467
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     251
+    ]
+   ]
+  },
+  {
+   "id": "375",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     471
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     255
+    ]
+   ]
+  },
+  {
+   "id": "376",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     487
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     259
+    ]
+   ]
+  },
+  {
+   "id": "377",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     509
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     271
+    ]
+   ]
+  },
+  {
+   "id": "378",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     513
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     275
+    ]
+   ]
+  },
+  {
+   "id": "379",
+   "occurrences": [
+    [
+     "codex/md/07_ksiega_VII_przyjecie_i_oddalenie.md",
+     533
+    ],
+    [
+     "codex/md/07a_ksiega_VIIa_przyjecie_oddalenie_i_ochrona_dziedzictwa.md",
+     285
+    ]
+   ]
+  },
+  {
+   "id": "380",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     13
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "381",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     23
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "382",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     41
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     46
+    ]
+   ]
+  },
+  {
+   "id": "383",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     55
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     54
+    ]
+   ]
+  },
+  {
+   "id": "384",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     69
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     64
+    ]
+   ]
+  },
+  {
+   "id": "385",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     91
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     70
+    ]
+   ]
+  },
+  {
+   "id": "386",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     103
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     82
+    ]
+   ]
+  },
+  {
+   "id": "387",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     121
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     95
+    ]
+   ]
+  },
+  {
+   "id": "388",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     139
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     106
+    ]
+   ]
+  },
+  {
+   "id": "389",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     165
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     123
+    ]
+   ]
+  },
+  {
+   "id": "390",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     171
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     129
+    ]
+   ]
+  },
+  {
+   "id": "391",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     189
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     146
+    ]
+   ]
+  },
+  {
+   "id": "392",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     195
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     152
+    ]
+   ]
+  },
+  {
+   "id": "393",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     197
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     154
+    ]
+   ]
+  },
+  {
+   "id": "394",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     213
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     165
+    ]
+   ]
+  },
+  {
+   "id": "395",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     219
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     171
+    ]
+   ]
+  },
+  {
+   "id": "396",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     245
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     187
+    ]
+   ]
+  },
+  {
+   "id": "397",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     267
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     198
+    ]
+   ]
+  },
+  {
+   "id": "398",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     289
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     206
+    ]
+   ]
+  },
+  {
+   "id": "399",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     307
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     212
+    ]
+   ]
+  },
+  {
+   "id": "400",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     323
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     224
+    ]
+   ]
+  },
+  {
+   "id": "401",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     329
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     230
+    ]
+   ]
+  },
+  {
+   "id": "402",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     335
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     238
+    ]
+   ]
+  },
+  {
+   "id": "403",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     345
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     246
+    ]
+   ]
+  },
+  {
+   "id": "404",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     355
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     256
+    ]
+   ]
+  },
+  {
+   "id": "405",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     383
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     272
+    ]
+   ]
+  },
+  {
+   "id": "406",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     405
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     286
+    ]
+   ]
+  },
+  {
+   "id": "407",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     425
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     299
+    ]
+   ]
+  },
+  {
+   "id": "408",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     433
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     307
+    ]
+   ]
+  },
+  {
+   "id": "409",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     471
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     323
+    ]
+   ]
+  },
+  {
+   "id": "410",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     501
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     341
+    ]
+   ]
+  },
+  {
+   "id": "411",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     516
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     349
+    ]
+   ]
+  },
+  {
+   "id": "412",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     534
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     360
+    ]
+   ]
+  },
+  {
+   "id": "413",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     546
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     372
+    ]
+   ]
+  },
+  {
+   "id": "414",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     566
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     378
+    ]
+   ]
+  },
+  {
+   "id": "415",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     574
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     386
+    ]
+   ]
+  },
+  {
+   "id": "416",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     592
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     394
+    ]
+   ]
+  },
+  {
+   "id": "417",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     598
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     400
+    ]
+   ]
+  },
+  {
+   "id": "418",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     618
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     413
+    ]
+   ]
+  },
+  {
+   "id": "419",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     626
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     421
+    ]
+   ]
+  },
+  {
+   "id": "420",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     644
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     437
+    ]
+   ]
+  },
+  {
+   "id": "421",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     648
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     441
+    ]
+   ]
+  },
+  {
+   "id": "422",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     654
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     447
+    ]
+   ]
+  },
+  {
+   "id": "423",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     662
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     455
+    ]
+   ]
+  },
+  {
+   "id": "424",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     676
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     466
+    ]
+   ]
+  },
+  {
+   "id": "425",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     678
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     468
+    ]
+   ]
+  },
+  {
+   "id": "426",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     684
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     474
+    ]
+   ]
+  },
+  {
+   "id": "427",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     690
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     480
+    ]
+   ]
+  },
+  {
+   "id": "428",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     694
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     486
+    ]
+   ]
+  },
+  {
+   "id": "429",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     700
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     492
+    ]
+   ]
+  },
+  {
+   "id": "430",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     720
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     504
+    ]
+   ]
+  },
+  {
+   "id": "431",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     724
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     508
+    ]
+   ]
+  },
+  {
+   "id": "432",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     742
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     517
+    ]
+   ]
+  },
+  {
+   "id": "433",
+   "occurrences": [
+    [
+     "codex/md/08_ksiega_VIII_przekazanie_hierarchi.md",
+     746
+    ],
+    [
+     "codex/md/08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md",
+     521
+    ]
+   ]
+  },
+  {
+   "id": "434",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     24
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "435",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     56
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     34
+    ]
+   ]
+  },
+  {
+   "id": "436",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     70
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     47
+    ]
+   ]
+  },
+  {
+   "id": "437",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     94
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     60
+    ]
+   ]
+  },
+  {
+   "id": "438",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     118
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     68
+    ]
+   ]
+  },
+  {
+   "id": "439",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     138
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     85
+    ]
+   ]
+  },
+  {
+   "id": "440",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     150
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     91
+    ]
+   ]
+  },
+  {
+   "id": "441",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     178
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     103
+    ]
+   ]
+  },
+  {
+   "id": "442",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     182
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     113
+    ]
+   ]
+  },
+  {
+   "id": "443",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     196
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     121
+    ]
+   ]
+  },
+  {
+   "id": "444",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     226
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     134
+    ]
+   ]
+  },
+  {
+   "id": "445",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     242
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     146
+    ]
+   ]
+  },
+  {
+   "id": "446",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     258
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     156
+    ]
+   ]
+  },
+  {
+   "id": "447",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     280
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     164
+    ]
+   ]
+  },
+  {
+   "id": "448",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     304
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     176
+    ]
+   ]
+  },
+  {
+   "id": "449",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     322
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     189
+    ]
+   ]
+  },
+  {
+   "id": "450",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     326
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     195
+    ]
+   ]
+  },
+  {
+   "id": "451",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     348
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     207
+    ]
+   ]
+  },
+  {
+   "id": "452",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     372
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     218
+    ]
+   ]
+  },
+  {
+   "id": "453",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     388
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     233
+    ]
+   ]
+  },
+  {
+   "id": "454",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     402
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     239
+    ]
+   ]
+  },
+  {
+   "id": "455",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     426
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     253
+    ]
+   ]
+  },
+  {
+   "id": "456",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     452
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     267
+    ]
+   ]
+  },
+  {
+   "id": "457",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     478
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     282
+    ]
+   ]
+  },
+  {
+   "id": "458",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     498
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     290
+    ]
+   ]
+  },
+  {
+   "id": "459",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     520
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     303
+    ]
+   ]
+  },
+  {
+   "id": "460",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     538
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     313
+    ]
+   ]
+  },
+  {
+   "id": "461",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     542
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     319
+    ]
+   ]
+  },
+  {
+   "id": "462",
+   "occurrences": [
+    [
+     "codex/md/09_ksiega_IX_rozmnazanie_dobr.md",
+     556
+    ],
+    [
+     "codex/md/09a_ksiega_IXa_rozmnazanie_dobr_i_nowe_koscioly_domowe.md",
+     329
+    ]
+   ]
+  },
+  {
+   "id": "463",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     27
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     22
+    ]
+   ]
+  },
+  {
+   "id": "464",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     43
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     33
+    ]
+   ]
+  },
+  {
+   "id": "465",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     79
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "466",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     105
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     59
+    ]
+   ]
+  },
+  {
+   "id": "467",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     131
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     72
+    ]
+   ]
+  },
+  {
+   "id": "468",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     153
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     80
+    ]
+   ]
+  },
+  {
+   "id": "469",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     169
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     94
+    ]
+   ]
+  },
+  {
+   "id": "470",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     193
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     102
+    ]
+   ]
+  },
+  {
+   "id": "471",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     197
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     108
+    ]
+   ]
+  },
+  {
+   "id": "472",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     223
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     120
+    ]
+   ]
+  },
+  {
+   "id": "473",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     239
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     130
+    ]
+   ]
+  },
+  {
+   "id": "474",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     265
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     149
+    ]
+   ]
+  },
+  {
+   "id": "475",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     289
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     163
+    ]
+   ]
+  },
+  {
+   "id": "476",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     313
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     182
+    ]
+   ]
+  },
+  {
+   "id": "477",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     351
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     196
+    ]
+   ]
+  },
+  {
+   "id": "478",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     375
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     209
+    ]
+   ]
+  },
+  {
+   "id": "479",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     389
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     225
+    ]
+   ]
+  },
+  {
+   "id": "480",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     417
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     233
+    ]
+   ]
+  },
+  {
+   "id": "481",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     477
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     253
+    ]
+   ]
+  },
+  {
+   "id": "482",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     495
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     266
+    ]
+   ]
+  },
+  {
+   "id": "483",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     519
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     279
+    ]
+   ]
+  },
+  {
+   "id": "484",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     541
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     296
+    ]
+   ]
+  },
+  {
+   "id": "485",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     555
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     308
+    ]
+   ]
+  },
+  {
+   "id": "486",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     585
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     323
+    ]
+   ]
+  },
+  {
+   "id": "487",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     603
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     331
+    ]
+   ]
+  },
+  {
+   "id": "488",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     629
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     346
+    ]
+   ]
+  },
+  {
+   "id": "489",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     653
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     358
+    ]
+   ]
+  },
+  {
+   "id": "490",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     665
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     371
+    ]
+   ]
+  },
+  {
+   "id": "491",
+   "occurrences": [
+    [
+     "codex/md/10_ksiega_X_nieruchomosci.md",
+     681
+    ],
+    [
+     "codex/md/10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md",
+     385
+    ]
+   ]
+  },
+  {
+   "id": "880",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     973
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     455
+    ]
+   ]
+  },
+  {
+   "id": "881",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     975
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     457
+    ]
+   ]
+  },
+  {
+   "id": "882",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     977
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     459
+    ]
+   ]
+  },
+  {
+   "id": "883",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     981
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     463
+    ]
+   ]
+  },
+  {
+   "id": "884",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     987
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     469
+    ]
+   ]
+  },
+  {
+   "id": "885",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     996
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     478
+    ]
+   ]
+  },
+  {
+   "id": "886",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1000
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     482
+    ]
+   ]
+  },
+  {
+   "id": "887",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1009
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     491
+    ]
+   ]
+  },
+  {
+   "id": "888",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1013
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     495
+    ]
+   ]
+  },
+  {
+   "id": "889",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1015
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     497
+    ]
+   ]
+  },
+  {
+   "id": "890",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1017
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     499
+    ]
+   ]
+  },
+  {
+   "id": "891",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1019
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     501
+    ]
+   ]
+  },
+  {
+   "id": "892",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1021
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     503
+    ]
+   ]
+  },
+  {
+   "id": "893",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1026
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     510
+    ]
+   ]
+  },
+  {
+   "id": "894",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1028
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     512
+    ]
+   ]
+  },
+  {
+   "id": "895",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1030
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     519
+    ]
+   ]
+  },
+  {
+   "id": "896",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1032
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     525
+    ]
+   ]
+  },
+  {
+   "id": "897",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1034
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     527
+    ]
+   ]
+  },
+  {
+   "id": "898",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1036
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     533
+    ]
+   ]
+  },
+  {
+   "id": "899",
+   "occurrences": [
+    [
+     "codex/md/12_ksiega_XII_objawienia.md",
+     1038
+    ],
+    [
+     "codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md",
+     535
+    ]
+   ]
+  }
+ ],
+ "summary": {
+  "files": 38,
+  "occurrences": 1959,
+  "distinct_ids": 1261,
+  "cross_file_ids": 453,
+  "in_file_duplicate_groups": 0
+ }
 }
