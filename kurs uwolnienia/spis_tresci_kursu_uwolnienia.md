@@ -1213,6 +1213,8 @@
 
 ### 25.2. Studium przypadku – grant międzynarodowy
 
+[Warsztat: dowody kosztu i wykonania pakietu](25_2_studium_przypadku_grant_miedzynarodowy.md) · [plansza SVG](materialy/25_2_dwa_tory_dowodowe.svg) · [karta CSV](materialy/25_2_dowod_i_stan.csv) · [8 pytań GIFT](materialy/25_2_dowod_i_stan.gift). Warianty fikcyjne; webinar KE ma sprawdzone metadane, a przewodnik KE umożliwia ćwiczenie bez odtwarzacza.
+
 1. Zagraniczna organizacja przekazuje fundacji środki na projekt społeczny.
 2. Fundacja zawiera umowę finansowania.
 3. Projekt jest realizowany przez jednostkę organizacyjną.
