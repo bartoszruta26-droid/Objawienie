@@ -1,0 +1,9 @@
+pytanie,wersja,a,b,c,d,kluczowana_opcja,litera_arkusza,oczekiwany_status
+K01,W1,O1,O2,O3,O4,O2,B,zgodny
+K01,W2,O4,O3,O1,O2,O2,B,litera_niezgodna
+K02,W1,O1,O2,O3,O4,O4,D,zgodny
+K02,W2,O2,O4,O1,O3,O4,B,zgodny
+K03,W1,O1,O2,O3,O4,O3,C,zgodny
+K03,W2,O3,O2,O3,O4,O3,A,duplikat_opcji
+K04,W1,O1,O2,O3,O4,O9,D,brak_opcji_z_klucza
+K04,W2,O4,O3,O2,O1,O3,B,zgodny

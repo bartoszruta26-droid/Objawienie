@@ -1195,6 +1195,8 @@ Bank zawiera treść, odpowiedzi i klucz w jednym źródle redakcyjnym. Na egzam
 
 **Rozdziel pliki przed udostępnieniem.** [Arkusz ćwiczeniowy uczestnika](materialy/27_1_arkusz_cwiczeniowy_uczestnika.md) zawiera pytania i cztery opcje, bez klucza. [Pusta karta odpowiedzi](materialy/27_1_pusta_karta_odpowiedzi.csv) zawiera tylko numery. Prześlij uczestnikom osobny plik, nie link do niniejszego rozdziału. Przed każdą edycją porównaj 50 pytań i treść opcji oraz sprawdź pakiet w roli uczestnika. Nawet rozdzielone pliki nie dają poufności, jeśli źródła z odpowiedziami są osiągalne w repozytorium lub w materiałach kursu. Dla egzaminu o rzeczywistych konsekwencjach przygotuj i zatwierdź odrębny zestaw, z dostępem zgodnym z zasadami organizatora.
 
+[Próba kalibracji klucza po zmianie kolejności](materialy/27_1_kalibracja_klucza.md) pozwala sprawdzić przesuniętą literę, powieloną opcję i brak kluczowanej opcji na sztucznych danych. Nie modyfikuje zestawu 50 pytań i nie zastępuje niezależnej kontroli wersji przed wydaniem arkusza.
+
 | Pytanie | Podstawa sprawdzona 04.12.2026 | Zasadniczy test treści |
 |---|---|---|
 | 1 | [Kodeks cywilny, art. 888 § 1, Dz.U. 2026 poz. 795](https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf#page=97). | Przedmiotem pytania jest bezpłatność świadczenia darczyńcy kosztem jego majątku, nie rodzaj przedmiotu ani przesłanki ważności konkretnej umowy. |
