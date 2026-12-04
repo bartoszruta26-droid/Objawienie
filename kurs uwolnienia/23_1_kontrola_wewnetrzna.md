@@ -1816,6 +1816,23 @@ Materiały są odnośnikami do tekstów urzędowych, nie nagraniami. Nie skopiow
 
 **Kontrola wydawcy:** 4 grudnia 2026 r. czasu polskiego odczytano pytanie 34 w aktualnym PDF wskazanej edycji. Tytuł nagrania i kanał Ministerstwa Finansów potwierdził interfejs metadanych YouTube (HTTP 200). Link do filmu jest tu odsyłaczem do materiału już użytego w 22.2, nie nowym nagraniem. Nie potwierdzono odtwarzania, napisów ani licencji; materiałów nie kopiowano.
 
+### 17.7.5. Dowód oznakowania nie jest obowiązkiem ujawnienia listy uczestników
+
+**Scena do ćwiczenia:** Osoba przygotowująca sprawozdanie proponuje zamieścić w internecie listę obecności, bo formularz ma właściwe znaki finansowania i ma „potwierdzić rezultat”. Inna osoba proponuje tylko zrzut strony informacyjnej bez daty i bez zachowania wersji. Obie propozycje mieszają trzy cele: dowód realizacji, dowód oznakowania i publikację informacji o finansowaniu. Zweryfikuj wymagania umowy osobno dla każdego celu. Dokument wewnętrzny może wymagać oznakowania bez stawania się materiałem publicznym.
+
+| Dokument albo informacja | W którym celu może być potrzebny | Jakiego automatycznego wniosku unikać |
+|---|---|---|
+| Oznakowana strona wydarzenia lub wpis informacyjny | Wykazanie, że publiczna informacja zawierała wymagane oznaczenia | Że trzeba pokazać uczestników, ich nazwiska albo listy podpisów. |
+| Lista obecności lub potwierdzenie wykonania | Odpowiedni dowód rezultatu lub wykonania usługi, jeśli określają to dokumenty programu | Że całą listę należy opublikować lub dołączyć zawsze do każdego innego dokumentu. |
+| Wewnętrzny zapis potwierdzający wersję i datę | Powiązanie dowodu z konkretną publikacją i okresem realizacji | Że sam zrzut przesądza o wydatku, kwalifikowalności czy rozliczeniu. |
+| Pakiet dla uprawnionego odbiorcy | Wykazanie tego, czego rzeczywiście dotyczy jego żądanie | Że jest równoważny publicznemu linkowi lub może być rozsyłany bez sprawdzenia zakresu. |
+
+**Próba odtworzenia na fikcyjnej karcie:** Nadaj informacyjnej publikacji identyfikator FIK-PROM-01, zapisz datę i wersję wymagań, zaznacz gdzie znajduje się dowód oznakowania, a gdzie przechowuje się potwierdzenie rezultatu. Następnie poproś drugą osobę, aby ustaliła, co faktycznie dowiedziono bez oglądania danych uczestników. W arkuszu nie podawaj nazwisk, danych kontaktowych, orzeczeń ani danych, które z innymi informacjami wskazują konkretne osoby. Jeżeli w realnej sprawie wymagany jest pełny dokument, udostępnij go właściwym osobom we właściwym trybie, a nie w obiegu szkoleniowym.
+
+**Materiał audiowizualny:** [„Aktualizacja Wytycznych promocji NIW-CRSO – webinarium informacyjne”](https://www.youtube.com/watch?v=1CY9FfnwHZI), Narodowy Instytut Wolności, YouTube. Zweryfikowano tytuł i kanał w usłudze metadanych 4 grudnia 2026 r. (HTTP 200). Materiał dotyczy wcześniejszej aktualizacji; nie opieraj na nim wniosku o wymaganiach obecnej umowy. Polski tytuł publikacji nie jest potwierdzeniem języka ścieżki, napisów ani dostępności odtwarzania; nie potwierdzono licencji osadzania lub ponownego użycia.
+
+**Wariant PL bez filmu:** [strona NIW z wersjami wytycznych i zarządzeniem zmieniającym z 13 stycznia 2026 r.](https://niw.gov.pl/dla-beneficjentow/zasady-promocji-i-oznakowania-zadan-publicznych-dla-umow-podpisanych-od-17-04-2024-r/) oraz [przykład wymagań w regulaminie PROO 2027, priorytet 1a](https://niw.gov.pl/wp-content/uploads/2026/11/Wyciagu-z-Regulaminu-PROO-2027-1a.pdf#page=40). Na ćwiczeniach porównaj zakres tych materiałów z [zasadą minimalizacji i ograniczenia celu z art. 5 RODO](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL). **Klucz:** podaj przynajmniej jeden dowód oznakowania, który nie wymaga publikacji listy, i jedną informację, którą zachowujesz tylko w uprawnionym obiegu. Wymogi i wersje podlegają sprawdzeniu według własnej umowy i aktualnego programu; kurs nie odwzorowuje logotypów, nie kopiuje filmu i nie przesądza, jakie dokumenty wolno opublikować w danej sprawie.
+
 # 18. Przykłady praktyczne i studia przypadków
 
 ## Przypadek 1. Zakup sprzętu bez potwierdzenia budżetu
