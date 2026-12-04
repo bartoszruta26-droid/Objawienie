@@ -1,0 +1,23 @@
+::UW-PILOT-01::Które z tych słów oznacza owoc? {
+=jabłko#To nazwa owocu.
+~kamień#To nie jest nazwa owocu.
+~ołówek#To przedmiot do pisania.
+}
+
+::UW-PILOT-02::Która figura ma trzy boki? {
+=trójkąt#Ma trzy boki.
+~kwadrat#Ma cztery boki.
+~koło#Nie ma boków w tym znaczeniu.
+}
+
+::UW-PILOT-03::Ile wynosi suma 4 i 5? {
+=dziewięć#Cztery i pięć daje dziewięć.
+~osiem#To nie jest suma tych dwóch liczb.
+~dziesięć#To o jeden za dużo.
+}
+
+::UW-PILOT-04::Który dzień następuje bezpośrednio po wtorku? {
+=środa#To kolejny dzień tygodnia.
+~poniedziałek#Jest przed wtorkiem.
+~czwartek#Następuje po środzie.
+}
