@@ -47,3 +47,26 @@ Oś 4 + 4: chrzest 0→4; bierzmowanie 4→8→12; Eucharystia 8→12→16; pos�
 ### Kandydaci do kontroli
 
 - **11_ksiega_XI_odrebnosci_obrzadku.md**: duplikaty brak; linki brak; stara oś brak; nagłówki 360; nieparzyste ogrodzenia 0.
+
+## C. Skan 3/4 — pliki 25–36
+
+| Plik | Znaki | Wiersze | ID kanonów | Powtórzone ID | Brak celu linku | Wzmianki starej osi | Nieparzyste ogrodzenia | Nagłówki z jedną gwiazdką |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 14_ksiega_XIV_rytual_blogoslawienstw_domowych.md | 42570 | 606 | 75 | 0 | 0 | 0 | 0 | 0 |
+| 93_ksiega_XCIII_formacja_sakramentalna_i_szafarska.md | 81757 | 983 | 72 | 0 | 0 | 0 | 0 | 0 |
+| 94_ksiega_XCIV_ochrona_zycia_prenatalnego.md | 35827 | 457 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md | 23695 | 250 | 55 | 0 | 0 | 0 | 0 | 0 |
+| 96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md | 26785 | 354 | 57 | 0 | 0 | 0 | 0 | 0 |
+| 97_ksiega_97x_samotna_matka_przekazanie_rodu.md | 132547 | 1010 | 61 | 0 | 0 | 0 | 0 | 0 |
+| 98_tradycja_bizantyjsko_slowianska.md | 58569 | 743 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md | 84278 | 909 | 199 | 0 | 0 | 0 | 0 | 0 |
+| 99_spis_tresci.md | 36657 | 483 | 0 | 0 | 0 | 0 | 0 | 0 |
+| audyt_pelny_Ia_Va_VI_VIII_XII_XIII.md | 30060 | 328 | 0 | 0 | 0 | 0 | 0 | 0 |
+| audyt_zgodnosci_IVa_XII_XIII.md | 12948 | 163 | 0 | 0 | 0 | 0 | 0 | 0 |
+| audyt_zgodnosci_ksiegi_IV_i_XII.md | 6144 | 124 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+### Kandydaci do kontroli
+
+
+
+Pliki numerowane bez dosłownej nazwy w indeksie: 03a_ksiega_IIIa_prawo_koscielne.md, 06a_ksiega_VIa_subdiecezja_i_patriarchat.md, 14_ksiega_XIV_rytual_blogoslawienstw_domowych.md. Należy odróżnić brak linku od celowego przytoczenia redakcji historycznej.
