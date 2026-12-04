@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "efc55b1aaa7fb6d42913846584b24f969e2f52cb",
-  "verifiedContentHead": "1d2be52c6050453e416109a15548988ba26edb2e",
-  "cycleUtc": "2026-12-04T15:24:00Z",
+  "verifiedContentHead": "709cd1479f6526ea1c4d01b6ff15c783f8d0b584",
+  "cycleUtc": "2026-12-04T16:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.39.9-9",
   "verifiedCommits": [
-    "1d2be52c6050453e416109a15548988ba26edb2e"
+    "709cd1479f6526ea1c4d01b6ff15c783f8d0b584"
   ],
   "resume": [
     {
@@ -115,6 +115,11 @@
       "id": "UW-27-1-BANK-REVIEW",
       "state": "READY_FOR_REVIEW",
       "action": "Źródła 50/50; osobny arkusz ćwiczeniowy i pusta karta odpowiedzi zweryfikowane bez zmiany banku. Nie przedstawiać publicznego zestawu jako niejawnego. Następne: niezależna recenzja prawna i dydaktyczna, uprawnienia roli uczestnika w autoryzowanym Moodle, nie zmieniać ogłoszonej wersji."
+    },
+    {
+      "id": "UW-27-2-REHEARSAL",
+      "state": "READY_FOR_REVIEW",
+      "action": "Cztery dossier kalibracyjne plus pusta karta. Zachowano reguły i rozdzielenie pierwszych ocen od moderacji. Następne: niezależna próba dwóch prowadzących i ewentualny autoryzowany test Moodle."
     }
   ],
   "blobs": {
@@ -125,9 +130,11 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "6e67547847793958207b4f11642c879222ceba6f",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "a9d8825e766c3920e938ce1ad9ffca4d56cae760",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "589522eb5415e53a74dee81d297c8163e7aa6f3e",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
-    "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c"
+    "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
+    "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
+    "kurs uwolnienia/materialy/27_2_karta_zgodnosci_oceny.csv": "dec9ef44d6c9eb23d1dc728e945f2b758047b3f5"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -196,6 +203,12 @@
       "answerKeyIncluded": false,
       "emptyAnswerRows": 50,
       "scope": "practice on public question bank; not secure examination; no Moodle test"
+    },
+    "practiceCalibration": {
+      "cases": 4,
+      "emptyRows": 4,
+      "sourceLinks": 2,
+      "scope": "local structure of Markdown and CSV; unchanged grades; no Moodle or live pilot"
     }
   }
 }
