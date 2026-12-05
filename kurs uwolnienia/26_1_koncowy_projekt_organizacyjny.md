@@ -2159,6 +2159,13 @@ Przegląd końcowy fikcyjnego projektu ma pomóc następnemu zespołowi podjąć
 
 **Zadanie:** uzupełnij [kartę wniosków po projekcie (CSV)](materialy/26_1_karta_wnioskow_po_projekcie.csv). Bez pobierania pliku zapisz dla jednej karty: obserwacja i jej zakres, alternatywne wyjaśnienie, mała próba, oczekiwany dowód, rola i termin przeglądu. Porównaj notatki w parze: druga osoba powinna móc wskazać, z czego wynika obserwacja i co mogłoby podważyć hipotezę. Zapis „brak danych” nie jest niepowodzeniem zmiany. [Pytania GIFT](materialy/26_1_wnioski_po_projekcie.gift) służą samokontroli, bez zmian w punktacji, progach i zasadach egzaminu.
 
+**Przykład rozwiązania WP2.** Prowadzący nie zgadzają się co do tego, czy „wykaz załączników” oznacza listę dokumentów, czy listę z numerami ich wersji. Na dwóch fikcyjnych pracach każdy osobno zapisuje swój odczyt, zanim zobaczy notatkę drugiej osoby. Potem oboje dostają taki sam przykład opisu i osobno oceniają dwie inne, porównywalne prace. Taki układ ogranicza podpowiadanie odpowiedzi, ale nie pozwala oddzielić wpływu przykładu od różnic między pracami.
+
+- Jeśli po przykładzie nadal różnią się w tej samej kwestii, sam przykład nie rozwiązał rozbieżności w tej próbie. Wniosek: doprecyzować termin w instrukcji, a nie powtarzać identycznej próby.
+- Jeśli po przykładzie są zgodni, zapisz, które prace i którą wersję instrukcji sprawdzili. Zgodność ocen nie gwarantuje ich poprawności. Porównaj je z wcześniej uzgodnionym wzorcem albo oznacz „zgodność bez potwierdzenia poprawności”, gdy go brak.
+
+Powyższe wyniki są wariantami ćwiczenia, nie zapisem faktycznego przeglądu przez dwóch prowadzących.
+
 Podstawa metodyczna: Komisja Europejska, [PM² Project Management Highlights, s. 8](https://pm2.europa.eu/document/download/c5093dea-044c-4334-9e49-3b6d56c2afd5_en?filename=PM%C2%B2-PM_Highlights_edition2025.v.1.0.pdf#page=8) oraz [PM² Artefacts, „Closing”](https://pm2.europa.eu/pm2-artefacts_en), odczyt 5.12.2026. PM² rozróżnia raport zamknięcia projektu i narzędzia służące m.in. utrwalaniu wniosków. Cztery sceny i karta są przykładem autorskim, nie procedurą PM², wymaganiem finansującego ani dowodem oceny rzeczywistej organizacji.
 
 ## 30. Zadanie praktyczne uczestnika
