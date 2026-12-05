@@ -1,0 +1,11 @@
+::UW_26_1_T01::W miesiącu nową metodą obsłużono 14 z 20 kwalifikujących się zapisów. Co opisuje 70 procent? {
+=Udział zapisów obsłużonych tą metodą w opisanym miesiącu.#Mianownik obejmuje wszystkie wskazane kwalifikujące się zapisy.
+~Udział osób, których dostęp na pewno się poprawił.#Użycie narzędzia nie jest pomiarem poprawy dostępu.
+~Stopień ukończenia całego projektu.#Zapis dotyczy jednej czynności po przekazaniu.
+}
+
+::UW_26_1_T02::Drugi miesiąc obejmuje tylko zapisy internetowe, a pierwszy również rozmowy telefoniczne. Czy wyniki można zestawić bez zastrzeżenia? {
+~Tak, oba okresy trwały miesiąc.#Długość okresu nie wyrównuje różnic zakresu.
+=Nie. Najpierw porównaj ten sam zakres kanałów albo opisz różnicę oddzielnie.#Zmienił się zbiór danych i możliwy mianownik.
+~Nie, więc należy traktować brakujące zapisy telefoniczne jako zero.#Brak obserwacji nie jest potwierdzonym zerem.
+}
