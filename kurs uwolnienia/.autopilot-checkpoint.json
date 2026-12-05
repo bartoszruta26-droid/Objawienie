@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "2902f2127e95ead63f87bb7e424ac7b770bd93ea",
-  "cycleUtc": "2026-12-05T02:24:00Z",
+  "verifiedContentHead": "29bd2d1efeecb0b7e44e58125d1975a0aa7a1df2",
+  "cycleUtc": "2026-12-05T03:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.42.0-2",
   "verifiedCommits": [
-    "2ffb894a82a688608dc0a179038ae68139d4e260",
-    "2902f2127e95ead63f87bb7e424ac7b770bd93ea"
+    "c6f6f6ec7e55242cd802d5b5b134f3c95325f34f",
+    "29bd2d1efeecb0b7e44e58125d1975a0aa7a1df2"
   ],
   "resume": [
     {
@@ -171,6 +171,11 @@
       "id": "UW-25-4-MISSING-RESULTS",
       "state": "READY",
       "action": "§25.4.3: granice 45–85% przy 24 brakach; pięć wierszy CSV i 3 GIFT/9 feedback sprawdzone. W dalszej pracy streszczaj niepewność bez utożsamiania jej z pomiarem przyczynowym; Moodle i recenzja otwarte."
+    },
+    {
+      "id": "UW-25-4-CHANGE-COMPOSITION",
+      "state": "READY",
+      "action": "§25.4.4: osobno wynik łączny, wyniki w trybach i przeliczenie z wagami. Sprawdzono cztery rekordy oraz 3 GIFT/9 feedback. Następny krok: ćwiczenie z definicją wskaźnika i zmianą sposobu zbierania danych; bez powtarzania arytmetyki."
     }
   ],
   "blobs": {
@@ -341,16 +346,16 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T02:29:19Z",
-  "deadlineAtUtc": "2026-12-05T03:01:19Z",
+  "startedAtUtc": "2026-12-05T03:28:38Z",
+  "deadlineAtUtc": "2026-12-05T04:00:38Z",
   "lastVerified": {
     "chapter": "25.4",
-    "section": "25.4.3",
-    "csvRows": 5,
+    "section": "25.4.4",
+    "csvRows": 4,
     "gift": 3,
     "feedback": 9,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T02:30:47.266Z"
+    "verifiedAtUtc": "2026-12-05T03:30:01.610Z"
   }
 }
