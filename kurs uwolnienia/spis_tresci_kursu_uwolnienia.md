@@ -1266,6 +1266,7 @@
 - [26.1: obserwacja trwałości rezultatu](26_1_koncowy_projekt_organizacyjny.md#291-trwałość-oddziel-udostępnienie-użycie-i-utrzymanie-rezultatu) · [Karta CSV](materialy/26_1_karta_trwalosci_rezultatu.csv)
 - [26.1: aktualność rezultatu po przekazaniu](26_1_koncowy_projekt_organizacyjny.md#292-aktualność-rezultatu-po-przekazaniu) · [Karta CSV](materialy/26_1_karta_aktualnosci_formularza.csv)
 - [26.1: dowody po zamknięciu projektu](26_1_koncowy_projekt_organizacyjny.md#293-jakiego-dowodu-potrzeba-po-zamknięciu-projektu) · [Karta CSV](materialy/26_1_karta_dowodow_po_zamknieciu.csv)
+- [26.1: ryzyko ujawnienia po połączeniu zestawień](26_1_koncowy_projekt_organizacyjny.md#294-czy-podsumowanie-jest-anonimowe-po-połączeniu-tabel) · [Karta CSV](materialy/26_1_karta_ryzyka_zestawien.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

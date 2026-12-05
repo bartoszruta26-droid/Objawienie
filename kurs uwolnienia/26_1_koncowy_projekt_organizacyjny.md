@@ -2092,6 +2092,25 @@ Uzupełnij [kartę dowodów po zamknięciu (CSV)](materialy/26_1_karta_dowodow_p
 
 Źródło: Parlament Europejski i Rada. Rozporządzenie (UE) 2016/679, art. 5 ust. 1 lit. b, c i e. Dz.U. UE L 119, 4 maja 2016 r. EUR-Lex, PL; odczyt 5 gru 2026.
 
+### 29.4. Czy podsumowanie jest anonimowe po połączeniu tabel?
+
+**Cel.** Uczestnik sprawdza, czy publiczne podsumowanie nie ujawnia informacji o osobie po zestawieniu z innymi danymi. Nie utożsamia usunięcia nazwiska z anonimizacją.
+
+Motyw 26 RODO kieruje uwagę na to, czy osobę można zidentyfikować przy użyciu środków, których wykorzystanie jest rozsądnie prawdopodobne. W kontekście sprawozdania kursowego zapytaj więc nie tylko „jakie kolumny zostały?”, lecz także „jakie inne zestawienia może mieć ten odbiorca?”. Artykuł 4 pkt 1 uwzględnia identyfikację pośrednią. Poniższe liczby są w całości fikcyjne. Nie stosuj ćwiczenia jako instrukcji identyfikowania uczestników projektu.
+
+| Karta | Planowany materiał | Co sprawdzić przed udostępnieniem |
+| --- | --- | --- |
+| Z1 | Podsumowanie działania: 9 zgłoszeń. Druga tabela podaje 8 zgłoszeń w jednej z dwóch rozłącznych kategorii, a drugą kategorię ukrywa. | Brakująca liczba daje się odtworzyć przez odejmowanie. To jeszcze nie identyfikuje osoby, ale należy ocenić kontekst i możliwość powiązania. |
+| Z2 | Tabela nie ma nazwisk, lecz opis podaje dokładny dzień i rzadką cechę uczestnika. | Sprawdź, czy szczegół nie pozwala odbiorcy wyróżnić osoby po połączeniu z innymi informacjami. |
+| Z3 | Podsumowanie miesięczne nie zawiera wierszy osób, ale w załączonym skoroszycie nadal znajduje się arkusz źródłowy. | Sprawdź faktyczną zawartość przekazywanego pliku. Sam podgląd pierwszej karty nie potwierdza zakresu danych. |
+| Z4 | Zespół zastąpił podział dzienny jednym wynikiem miesięcznym. | Oceń jeszcze pozostałe zestawienia i odbiorców. Zmiana grupowania zmniejsza szczegółowość, lecz nie daje automatycznej gwarancji. |
+
+**Próba dla dwóch osób.** Redaktorka wypełnia [kartę ryzyka zestawień (CSV)](materialy/26_1_karta_ryzyka_zestawien.csv), używając wyłącznie powyższych przykładów. Druga osoba zaznacza, czy plan ujawnia coś przez pojedynczą tabelę, zestawienie dwóch tabel albo dodatkowy arkusz. Na koniec obie zapisują jedno zdanie: „to wiemy”, „to nadal wymaga oceny” lub „zatrzymujemy ten wariant do wyjaśnienia”. W Z1 odróżnij odtworzenie liczby od identyfikacji konkretnej osoby. Nie wprowadzaj uniwersalnego progu liczebności. W rzeczywistym projekcie ocena zależy od kontekstu i roli odbiorcy; decyzję o udostępnieniu pozostawia się uprawnionej osobie.
+
+[Dwa pytania GIFT do samokontroli](materialy/26_1_ryzyko_zestawien.gift). Ćwiczenie nie zmienia klucza ani progów egzaminu i nie zaleca żadnych operacji na rzeczywistych zbiorach.
+
+Źródło: Parlament Europejski i Rada. Rozporządzenie (UE) 2016/679, motyw 26 i art. 4 pkt 1. Dz.U. UE L 119, 4 maja 2016 r. [EUR-Lex, PL](https://eur-lex.europa.eu/legal-content/pl/ALL/?uri=CELEX%3A32016R0679), odczyt 5 gru 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

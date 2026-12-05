@@ -1,0 +1,11 @@
+::UW_26_1_ZES_01::Czy ukrycie jednej komórki wystarczy, gdy publikujemy sumę i wartość drugiej z dwóch kategorii? {
+~Tak, ukrytej komórki nie można odtworzyć.#Dwie opublikowane liczby mogą ją ujawniać.
+=Nie. Brakującą liczebność można odtworzyć, ale identyfikację osoby ocenia się osobno.#Liczba i ustalenie tożsamości to różne wyniki.
+~Nie. Każde odejmowanie automatycznie podaje dane osoby.#Wnioskowanie o konkretnej osobie wymaga osobnej oceny.
+}
+
+::UW_26_1_ZES_02::Jaka jest właściwa ocena raportu po zamianie dokładnych dat na jeden miesiąc? {
+=Sprawdzić pozostałe informacje i kontekst odbiorcy przed wnioskiem o anonimowości.#Agregacja może pomóc, lecz nie rozstrzyga wyniku.
+~Uznać raport za anonimowy niezależnie od innych dostępnych danych.#Takiej gwarancji nie daje format daty.
+~Przywrócić dokładne daty, bo tylko one umożliwiają podsumowanie.#Wartość miesięczna może wystarczyć do celu raportu.
+}
