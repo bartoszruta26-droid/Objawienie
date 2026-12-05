@@ -1339,7 +1339,7 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.3. Ocena kompetencji
 
-[Rozdział 27.3. Model oceny](27_3_ocena_kompetencji.md) · [Próba zgodności ocen](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie) · [Próby graniczne wyniku](27_3_ocena_kompetencji.md#77-dziewięć-prób-granicznych-dla-egzaminatora) · [Próba decyzji po ogłoszeniu wyniku](27_3_ocena_kompetencji.md#125-próba-decyzji-po-ogłoszeniu-wyniku) · [Próba czytelności informacji zwrotnej](materialy/27_3_czytelna_informacja_zwrotna.md) · [Karta przeglądu zmian po edycji](materialy/27_3_karta_zmiany_po_edycji.csv)
+[Rozdział 27.3. Model oceny](27_3_ocena_kompetencji.md) · [Próba zgodności ocen](27_3_ocena_kompetencji.md#134-próba-zgodności-dwóch-ocen-na-tym-samym-dowodzie) · [Próby graniczne wyniku](27_3_ocena_kompetencji.md#77-dziewięć-prób-granicznych-dla-egzaminatora) · [Próba decyzji po ogłoszeniu wyniku](27_3_ocena_kompetencji.md#125-próba-decyzji-po-ogłoszeniu-wyniku) · [Próba czytelności informacji zwrotnej](materialy/27_3_czytelna_informacja_zwrotna.md) · [Karta przeglądu zmian po edycji](materialy/27_3_karta_zmiany_po_edycji.csv) · [Karta powtórnego działania](materialy/27_3_karta_powtornego_dzialania.csv)
 
 1. Znajomość podstaw prawnych.
 2. Umiejętność rozróżniania instrumentów finansowania.

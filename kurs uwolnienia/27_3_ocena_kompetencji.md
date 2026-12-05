@@ -1549,6 +1549,19 @@ Samoocena ma charakter rozwojowy i nie zastępuje oceny egzaminatora.
 
 ---
 
+### 20.2. Po samoocenie: jedna zmiana, jeden sprawdzalny ślad
+
+Za wyborem następnego ćwiczenia powinna stać konkretna obserwacja, a nie sam poziom z arkusza. Zamiast „słabo dokumentuję” wybierz czynność: „dopisz datę przy wskazaniu wersji dokumentu”. Przed powtórką ustal, jak rozpoznasz jej wykonanie. Następnie zastosuj tę samą czynność do innego fikcyjnego dokumentu, nie do przykładu z podaną odpowiedzią. Obserwacja po próbie służy rozmowie o uczeniu się, nie przeliczeniu wcześniejszego wyniku.
+
+| Karta | Punkt wyjścia | Próba i ślad |
+| --- | --- | --- |
+| SO1 | Uczestnik wskazał nazwę pliku, lecz nie potrafi wskazać daty wersji. | W nowej fikcyjnej karcie zapisuje nazwę i datę oddzielnie. Prowadzący sprawdza, czy odczytano datę wersji, a nie datę wydruku. |
+| SO2 | Przy zadaniu z dokumentacją planuje „zrobić dokładniej”. | W nowym pakiecie sprawdza, czy każda pozycja spisu ma odpowiadający plik. Śladem jest jeden komplet odpowiednio powiązanych wpisów. |
+| SO3 | Po ćwiczeniu nie ma kopii, więc uczestnik nie pamięta, z czego wziął wniosek. | Oznacza brak dowodu z pierwszej próby. W powtórce wskazuje konkretny fragment fikcyjnego źródła, zamiast uzupełniać wcześniejszą kartę z pamięci. |
+| SO4 | Po przeczytaniu przykładowego rozwiązania uczestnik potrafi je powtórzyć. | Używa innego fikcyjnego przypadku. Zapisuje, czy samodzielnie wykonał uzgodniony krok, bez przenoszenia wyniku do poprzedniego egzaminu. |
+
+Uzupełnij [kartę powtórnego działania SO1–SO4 (CSV)](materialy/27_3_karta_powtornego_dzialania.csv) albo zapisz w tekście: „obserwacja / jedno działanie / nowa próba / ślad / co nadal otwarte”. Druga osoba ma móc ocenić ślad bez zgadywania. Inspiracją jest [wskazówka EEF o zaplanowaniu wykorzystania informacji zwrotnej](https://d2tic4wvo1iusb.cloudfront.net/production/eef-guidance-reports/feedback/Teacher_Feedback_to_Improve_Pupil_Learning.pdf?v=1711714690#page=10) (zalecenie 3, wydawca brytyjski, wersja EN, odczyt 5 XII 2026). Źródło dotyczy edukacji szkolnej; tutaj zastosowano jedynie zasadę ćwiczenia po informacji zwrotnej, nie przeniesiono wniosków o skuteczności na ten kurs. Materiał nie zmienia skali, wyniku ani regulaminu.
+
 ## 21. Lista kontrolna zamknięcia egzaminu
 
 ### Przed ogłoszeniem wyniku
