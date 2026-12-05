@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "8c5eff903e5a260d126ba3a5111ae851d4db5668",
-  "cycleUtc": "2026-12-05T22:24:00Z",
+  "verifiedContentHead": "0b7ce9e8692a20d954628e858027ed5279bd137d",
+  "cycleUtc": "2026-12-05T23:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "8c5eff903e5a260d126ba3a5111ae851d4db5668"
+    "0b7ce9e8692a20d954628e858027ed5279bd137d"
   ],
   "resume": [
     {
@@ -230,6 +230,11 @@
       "id": "UW-27-1-SOURCE-EFFECTIVE-DATE",
       "state": "READY_FOR_REVIEW",
       "action": "§22.3.1: DS1–DS4 rozróżniają datę zdarzenia, ogłoszenie, wejście przepisu i datę odczytu. Do niezależnego przeglądu redakcyjnego; bez zmiany banku albo progów."
+    },
+    {
+      "id": "UW-27-3-SUPPORT-SCOPE",
+      "state": "VERIFIED_DRAFT",
+      "action": "§20.3 i 4 scenariusze WS zweryfikowane technicznie; dalej niezależny przegląd i pilotaż. Nie zmieniono zasad egzaminu."
     }
   ],
   "blobs": {
