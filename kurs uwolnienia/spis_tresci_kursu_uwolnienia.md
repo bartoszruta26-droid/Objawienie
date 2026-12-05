@@ -1273,6 +1273,7 @@
 - [26.1: ryzyko ujawnienia po połączeniu zestawień](26_1_koncowy_projekt_organizacyjny.md#294-czy-podsumowanie-jest-anonimowe-po-połączeniu-tabel) · [Karta CSV](materialy/26_1_karta_ryzyka_zestawien.csv)
 - [26.1: odbiór wykresu i opisu](26_1_koncowy_projekt_organizacyjny.md#295-czy-wykres-i-opis-mówią-to-samo) · [Karta CSV](materialy/26_1_karta_odbioru_wykresu.csv)
 - [26.1: próba odtworzenia kopii](26_1_koncowy_projekt_organizacyjny.md#296-kopia-istnieje-ale-czy-da-się-ją-odtworzyć) · [Karta CSV](materialy/26_1_karta_proby_odtworzenia.csv)
+- [26.1: wnioski po projekcie](26_1_koncowy_projekt_organizacyjny.md#297-wniosek-po-projekcie-oddziel-obserwację-hipotezę-i-próbę-zmiany) · [Karta CSV](materialy/26_1_karta_wnioskow_po_projekcie.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

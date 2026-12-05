@@ -2146,6 +2146,21 @@ Samo potwierdzenie „kopia dostępna” nie mówi, czy zawiera właściwą wers
 
 Próba nie wymaga danych uczestników, aktywnych kont ani przetwarzania rzeczywistych kopii. Użyj wyłącznie fikcyjnych materiałów w osobnym miejscu. Dwa [pytania GIFT](materialy/26_1_proba_odtworzenia.gift) stanowią samokontrolę bez wpływu na egzamin i punktację.
 
+### 29.7. Wniosek po projekcie: oddziel obserwację, hipotezę i próbę zmiany
+
+Przegląd końcowy fikcyjnego projektu ma pomóc następnemu zespołowi podjąć lepszą decyzję, a nie ustalić winnego. Obserwacja mówi, co można odtworzyć z materiału. Hipoteza proponuje możliwe wyjaśnienie, lecz wymaga sprawdzenia. Zalecenie proponuje konkretną próbę zmiany. Nie przepisuj zalecenia do obowiązującej procedury bez decyzji osoby uprawnionej i nie przedstawiaj go jako wykazanej korzyści.
+
+| Karta | Materiał do oceny | Co zapisać do następnej próby |
+| --- | --- | --- |
+| WP1 | Dwie z sześciu szkoleniowych kart oddano bez wykazu załączników. Obie pochodziły z jednej tury. | Zapisz 2/6 kart w tej turze. Nie zakładaj, że przyczyną był szablon. W porównywalnej turze sprawdź wersję instrukcji i obecność wykazu. |
+| WP2 | Dwoje prowadzących inaczej rozumiało ten sam termin. W notatkach nie ma zachowanego wspólnego przykładu. | Zachowaj oba odczyty bez przypisywania winy. Wypróbuj jeden wspólny przykład, a przed omówieniem porównaj dwa niezależne odczyty. |
+| WP3 | Zespół zgłosił mniej pytań po zmianie instrukcji, ale w drugiej turze mniej osób oddawało pracę. | Nie oceniaj skuteczności na podstawie samych sum pytań. Uzgodnij, czy mierzysz pytania na oddaną pracę, czy osoby zgłaszające wątpliwości; zbierz odpowiedni mianownik w obu turach. |
+| WP4 | Końcowa notatka zaleca nowy szablon, ale nie odnotowuje decyzji ani terminu próby. | Zostaw status „propozycja”. W ćwiczeniu wskaż rolę podejmującą decyzję, termin sprawdzenia i dowód, po którym zespół zdecyduje o utrzymaniu albo wycofaniu zmiany. |
+
+**Zadanie:** uzupełnij [kartę wniosków po projekcie (CSV)](materialy/26_1_karta_wnioskow_po_projekcie.csv). Bez pobierania pliku zapisz dla jednej karty: obserwacja i jej zakres, alternatywne wyjaśnienie, mała próba, oczekiwany dowód, rola i termin przeglądu. Porównaj notatki w parze: druga osoba powinna móc wskazać, z czego wynika obserwacja i co mogłoby podważyć hipotezę. Zapis „brak danych” nie jest niepowodzeniem zmiany. [Pytania GIFT](materialy/26_1_wnioski_po_projekcie.gift) służą samokontroli, bez zmian w punktacji, progach i zasadach egzaminu.
+
+Podstawa metodyczna: Komisja Europejska, [PM² Project Management Highlights, s. 8](https://pm2.europa.eu/document/download/c5093dea-044c-4334-9e49-3b6d56c2afd5_en?filename=PM%C2%B2-PM_Highlights_edition2025.v.1.0.pdf#page=8) oraz [PM² Artefacts, „Closing”](https://pm2.europa.eu/pm2-artefacts_en), odczyt 5.12.2026. PM² rozróżnia raport zamknięcia projektu i narzędzia służące m.in. utrwalaniu wniosków. Cztery sceny i karta są przykładem autorskim, nie procedurą PM², wymaganiem finansującego ani dowodem oceny rzeczywistej organizacji.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

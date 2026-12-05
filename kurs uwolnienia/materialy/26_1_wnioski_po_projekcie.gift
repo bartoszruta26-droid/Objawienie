@@ -1,0 +1,11 @@
+::UW_26_1_WP_01::Dwie karty w jednej turze nie miały wykazu załączników. Jaki zapis zachowuje granice dowodu? {
+=Dwie z sześciu kart w tej turze nie miały wykazu; przyczynę należy sprawdzić.#Poprawnie. Liczba i zakres są obserwacją, a przyczyna pozostaje hipotezą.
+~Szablon spowodował brak wykazu w każdej niekompletnej pracy.#Materiał nie ustala przyczyny.
+~Po tym wyniku można uznać kolejne tury za tak samo niekompletne.#Brakuje danych z kolejnych tur.
+}
+
+::UW_26_1_WP_02::Notatka końcowa proponuje nowy szablon, ale nie ma udokumentowanej decyzji. Jaki jest następny krok? {
+=Zapisać propozycję i ustalić rolę decyzyjną, kryterium oraz termin próby.#Poprawnie. Wniosek nie zastępuje decyzji ani weryfikacji.
+~Uznać szablon za obowiązujący, ponieważ wymieniono go w podsumowaniu.#Rekomendacja sama nie stanowi decyzji.
+~Zamknąć wniosek jako skuteczny, bo projekt już się zakończył.#Zamknięcie projektu nie mierzy skuteczności przyszłej zmiany.
+}
