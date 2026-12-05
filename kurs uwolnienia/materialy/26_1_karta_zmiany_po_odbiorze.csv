@@ -1,0 +1,5 @@
+karta,nowa_informacja,czego_dotyczy,dowod,proponowany_krok
+Z1,Błędny odsyłacz,Opis decyzji,Zgodność oryginału i dowodu,Sprostuj bez nadpisania protokołu
+Z2,Test innej wersji,Wiarygodność dowodu,Pakiet próby oraz protokół,Zgłoś potrzebę ponownej oceny
+Z3,Prośba o nowy język,Nowe wymaganie,Zapis uzgodnionego zakresu,Zgłoś propozycję do oceny
+Z4,Nierozpoznana usterka,Zgłoszenie operacyjne,Tylko bieżąca obserwacja,Zgłoś zgodnie z przyjętą ścieżką

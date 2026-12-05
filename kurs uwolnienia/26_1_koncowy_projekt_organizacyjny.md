@@ -2009,6 +2009,21 @@ Projekt można uznać za ukończony, jeżeli:
 17. zarząd zatwierdził plan wdrożenia;
 18. istnieje dowód wykonania testów końcowych.
 
+### 28.1. Po odbiorze: sprostowanie zapisu, ponowna ocena czy propozycja zmiany?
+
+Kiedy po podpisaniu protokołu pojawia się nowa informacja, nie nadpisuj pierwotnego zapisu. Najpierw ustal, czy informacja dotyczy **opisu wcześniejszej decyzji**, **wiarygodności dowodu, na którym ją oparto**, czy **nowego wymagania**. Te trzy ścieżki mogą wymagać różnych działań. W ćwiczeniu decyzję podejmuje właściwa rola według już uzgodnionych zasad; kursant opisuje ślad i zgłasza sprawę, nie przyznaje sobie nowego upoważnienia.
+
+| Karta | Co ujawniono po odbiorze fikcyjnych materiałów | Właściwa kwalifikacja i ślad |
+| --- | --- | --- |
+| Z1 | W spisie wpisano v2, ale identyczność dowodu i treść podpisanego dokumentu potwierdzają v3. | Zgłoś sprostowanie odsyłacza, podaj podstawę, zachowaj pierwotny zapis. Sam błąd spisu nie zmienia zatwierdzonego zakresu. |
+| Z2 | Po odbiorze ustalono, że sprawdzono v2, choć protokół wskazywał v3. | Zgłoś rozbieżność dowodu właściwej roli; dopiero ponowna ocena może rozstrzygnąć, co można potwierdzić dla v3. Nie poprawiaj numeru tak, by ukryć brak. |
+| Z3 | Uczestnik proponuje nową wersję językową, której nie obejmowały przyjęte wymagania. | Zapisz propozycję i jej przewidywany wpływ; nie nazywaj jej wykonanym zobowiązaniem dotychczasowego projektu. |
+| Z4 | Nowe zgłoszenie wskazuje możliwy problem po uruchomieniu, lecz brak ustalenia jego źródła i czasu. | Zapisz obserwację i ograniczenia, skieruj ją ustaloną ścieżką. Nie zmieniaj wstecz wyniku odbioru ani nie odkładaj zgłoszenia w oczekiwaniu na pełne wyjaśnienie. |
+
+Uzupełnij [kartę zmiany po odbiorze (CSV)](materialy/26_1_karta_zmiany_po_odbiorze.csv) albo zanotuj **wersję, nową informację, jej wpływ na dowód, rolę decyzyjną i następny krok**. [Dwa pytania GIFT](materialy/26_1_zmiana_po_odbiorze.gift) stanowią samokontrolę, bez ingerencji w bank egzaminacyjny. Wariant tekstowy: wyjaśnij różnicę między Z1 i Z2 oraz wskaż, dlaczego w Z3 zgłoszenie nie oznacza zatwierdzenia.
+
+Podstawa metodyczna: Komisja Europejska, [PM² Project Artefacts, „Project Change Management Plan”, etapy identyfikacji, oceny i decyzji](https://pm2.europa.eu/document/download/8e06613a-5a57-4424-b7ab-c8a92e36cb80_en?filename=PM2-Project-Artefacts-v3.1.v1.pdf#page=120), odczyt 5.12.2026. PM² rozdziela zgłoszenie, ocenę, decyzję i wdrożenie. To ćwiczenie nie tworzy obowiązku prawnego, nie zmienia kryteriów odbioru powyżej ani zakresu konkretnego grantu.
+
 ## 29. Wnioski i zasady trwałości
 
 Dobrze zaprojektowana fundacja nie jest zbiorem przypadkowych wydarzeń, rachunków, regulaminów i grantów. Jest systemem, w którym cel, prawo, struktura, finanse, personel, dokumentacja i ocena rezultatów wzajemnie się uzupełniają.
