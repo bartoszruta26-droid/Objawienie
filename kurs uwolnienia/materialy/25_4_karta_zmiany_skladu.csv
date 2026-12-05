@@ -1,0 +1,5 @@
+okres,tryb,poprawne,wszystkie,odsetek_procent,waga_wariantu_porownawczego
+I,A,90,100,90,0.5
+I,B,4,10,40,0.5
+II,A,10,10,100,0.5
+II,B,50,100,50,0.5

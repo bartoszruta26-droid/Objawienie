@@ -1965,6 +1965,25 @@ Nie zamieniaj różnicy w dowód intencji: brak odpowiedzi może wynikać z ró�
 **Źródło metodyczne:** HM Treasury, [Magenta Book, aneks A, część „Surveys”](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html), odczyt 5 XII 2026. Aneks opisuje ryzyko systematycznych różnic między odpowiadającymi i nieodpowiadającymi. Liczby, granice oraz progi w tabeli są autorskim ćwiczeniem rachunkowym, nie cytatem, wymogiem grantowym ani zaleceniem określonej metody estymacji.
 
 
+#### 25.4.4. Zmiana składu grup: kiedy wynik łączny odwraca kierunek
+
+To odrębna fikcyjna scenka od ćwiczenia z brakującymi odpowiedziami w 25.4.3. Tutaj odpowiedź jest znana dla wszystkich ujętych osób. Pytanie oraz sposób oceny mają tę samą wersję w dwóch okresach. Jednak fundacja prowadzi zajęcia w dwóch trybach A i B i w drugim okresie zmienia się udział uczestników przypadających na dany tryb. Litery nie oznaczają kategorii medycznych ani cech wrażliwych. Zadanie nie porównuje tej samej osoby przed i po zajęciach.
+
+| Tryb | Okres I: poprawne/wszystkie | Okres II: poprawne/wszystkie | Odczyt |
+|---|---:|---:|---|
+| A | 90/100 (90%) | 10/10 (100%) | Obserwowany wzrost o 10 punktów procentowych w tym trybie. |
+| B | 4/10 (40%) | 50/100 (50%) | Obserwowany wzrost o 10 punktów procentowych w tym trybie. |
+| Oba tryby w rzeczywistych proporcjach ćwiczenia | 94/110 (85,5%) | 60/110 (54,5%) | Wynik łączny spadł mimo wzrostu odsetków w obu trybach. |
+
+W pierwszym okresie prawie wszystkie obserwacje pochodziły z trybu A, który w obu okresach ma wyższy odsetek odpowiedzi poprawnych. W drugim okresie przeważał tryb B. Dlatego nie wolno zamienić zdania „wynik zbiorczy był niższy” w zdanie „uczestnicy w każdym trybie radzili sobie gorzej”. Zachowaj prawdziwy wynik łączny i dołóż wyniki z mianownikami dla obu trybów. Liczebność 10 przypomina też, że jedna obserwacja może tu zmienić odsetek o dziesięć punktów procentowych; nie jest to wystarczająca podstawa do rankingu.
+
+**Dodatkowy wariant:** wyłącznie do nauki zastosuj taki sam udział obu trybów, po 50%, do każdego okresu. Średnia ważona wynosi wtedy w okresie I 65%, a w II 75%. To wynik przeliczony przy wspólnych wagach, nie odsetek odpowiedzi w rzeczywiście obecnej grupie. Gdy porównywalność metody albo definicji nie jest pewna, nawet wspólne wagi jej nie przywrócą. Gdy dla któregoś trybu nie ma w danym okresie żadnej obserwacji, wskaźnik wspólny wymaga dodatkowego założenia; w tym ćwiczeniu nie podstawiaj zera ani nie zgaduj. W żadnym z wariantów nie ustalono przyczyn zmiany ani wpływu programu.
+
+**Ćwiczenie:** [karta obliczeń CSV](materialy/25_4_karta_zmiany_skladu.csv) zawiera cztery dane wejściowe. Wariant tekstowy: przepisz liczniki i mianowniki z tabeli, dodaj je osobno dla każdego okresu, a na końcu policz wersję z dwiema równymi wagami. Zapisz przykładową wiadomość dla zarządu: „Wynik ogółem był niższy, ale w obu trybach zauważono wzrost odsetka. Zmieniło się to, z którego trybu pochodzi większość obserwacji. Nie ustalono przyczyny”. Liczb nie używaj jako kryterium rozliczenia ani podstawy do decyzji o konkretnych ludziach.
+
+**Źródło metodyczne:** Office for National Statistics, [User guide to mortality statistics, metoda bezpośrednia standaryzacji](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/methodologies/userguidetomortalitystatisticsjuly2017), UK, EN, odczyt 5 XII 2026. Źródło instytucjonalne wyjaśnia porównanie wskaźników dla różnych struktur przy wspólnej populacji odniesienia. Tutaj wykorzystano wyłącznie analogię z ustalonymi wagami; ani temat medyczny źródła, ani jego konkretne wagi nie są przenoszone do ćwiczenia fundacji.
+
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia
