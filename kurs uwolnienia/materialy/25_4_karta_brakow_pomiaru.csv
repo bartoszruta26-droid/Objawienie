@@ -1,0 +1,6 @@
+id,odpowiedzi_poprawne_znane,odpowiedzi_znane,wszyscy,wynik_nieznany,zalozenie,oczekiwany_wniosek
+B1,27,36,60,24,brak zalozenia,75 procent dotyczy tylko odpowiadajacych
+B2,27,36,60,24,zadna z 24 nie odpowiada poprawnie,granica dolna 45 procent
+B3,27,36,60,24,wszystkie 24 odpowiadaja poprawnie,granica gorna 85 procent
+B4,27,36,60,24,fikcyjny prog co najmniej 70 procent,potrzeba co najmniej 15 poprawnych wsrod 24 brakow
+B5,27,36,60,24,fikcyjny prog co najmniej 90 procent,nieosiagalny przy tej grupie i zalozeniach

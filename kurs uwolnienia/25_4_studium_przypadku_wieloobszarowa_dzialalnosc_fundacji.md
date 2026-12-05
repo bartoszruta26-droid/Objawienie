@@ -1941,6 +1941,28 @@ Po zajęciach odpowiedziało 36 z 60 obecnych, a 27 osób odpowiedziało poprawn
 - HM Treasury. [Magenta Book: Central Government Guidance on Evaluation](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html). Wersja HTML, EN. Brytyjski poradnik ewaluacji, nie polska norma rozliczeniowa. Do ćwiczenia: porównaj monitoring wykonania z próbą wyjaśnienia przyczyn zmiany.
 - **Wariant tekstowy:** dla W2 podaj 27/36 i 36/60 pod osobnymi etykietami. Dla W3 zapisz „nie potwierdzono porównywalności grup”. Dla W4 wskaż równoległe szkolenie jako możliwe wyjaśnienie. Nie potrzeba pobierać filmu ani logować się do narzędzia. Źródła odczytano 5 grudnia 2026 r.
 
+#### 25.4.3. Braki pomiaru: co naprawdę mieści się między 45% a 85%?
+
+Zastosuj te same fikcyjne dane do pytania o **wszystkich 60 obecnych**, przyjmując tylko, że dla każdej osoby interesująca nas odpowiedź jest poprawna albo niepoprawna. Wśród 36 odpowiedzi znamy 27 poprawnych i 9 niepoprawnych. Dla 24 osób nie znamy wyniku. Nie wolno nadać tym osobom zera, ale można obliczyć, jak daleko zmieniłby się wniosek przy skrajnych założeniach.
+
+| Odczyt | Licznik i mianownik | Co to znaczy |
+|---|---|---|
+| Wynik opisany w raporcie | 27/36 = 75% | Obserwacja wśród osób, które odpowiedziały. |
+| Dolna granica przy samych wynikach niepoprawnych w brakującej grupie | 27/60 = 45% | Tyle wyniósłby odsetek przy tym założeniu. Nie wpisuj go jako wyniku ankiety. |
+| Górna granica przy samych wynikach poprawnych w brakującej grupie | (27 + 24)/60 = 85% | Tyle wyniósłby odsetek przy przeciwnym założeniu. Nie jest to prognoza. |
+| Odczyt zarządczy | 45–85% w całej fikcyjnej grupie | To granice z założeń, nie przedział ufności. Nie opisują skutku zajęć ani populacji poza warsztatem. |
+
+Jeżeli na potrzeby przykładu zarząd chce sprawdzić, czy **co najmniej 70%** całej grupy umie wskazać formę pomocy, potrzebuje co najmniej 42 poprawnych odpowiedzi na 60. Przy już znanych 27 wynikach cel wymagałby co najmniej 15 poprawnych wśród 24 brakujących. Próg 70% nie wynika z umowy ani z poradnika. Dane pozwalają stwierdzić, że próg jest osiągalny w scenariuszu, **nie że został osiągnięty**. Gdy w ćwiczeniu przesuniesz próg na 90%, nawet górna granica 85% nie wystarcza. Próg, granice i obserwację trzymaj w oddzielnych polach.
+
+##### 25.4.3.1. Co zanotować przed kolejnym pomiarem
+
+Nie zamieniaj różnicy w dowód intencji: brak odpowiedzi może wynikać z różnych przyczyn, których nie znamy. Sprawdź najpierw, czy pytanie było dostępne w ten sam sposób na wszystkich spotkaniach, czy osoby mogły odpowiedzieć bez presji i czy oddzielono brak formularza od pominiętego pytania. Jeżeli przyczyny nie zarejestrowano, wpisz „nieznana”. Nie odkrywaj tożsamości osób, nie buduj wykazu z domniemanych motywów i nie rozszerzaj zgód na kontakt. Przed kolejnym pomiarem zespół może przygotować równoważny sposób odpowiedzi i zachować wersję pytania oraz okres pomiaru. Jeśli zmienia narzędzie, oznacza tę zmianę, zamiast fałszywie łączyć oba wyniki w trend.
+
+**Zadanie:** uzupełnij [kartę granic wyniku](materialy/25_4_karta_brakow_pomiaru.csv) w arkuszu lub oblicz na papierze granice, liczbę potrzebną przy 70% i wniosek dla 90%. W ostatnim wierszu napisz decyzję, której dane nie uzasadniają. Przykład bez arkusza: „Odnotowano 27 poprawnych wśród 36 odpowiedzi. Wynik pozostałych 24 osób jest nieznany. Nie mamy podstaw do potwierdzenia progu 70% dla wszystkich ani do przypisania różnicy zajęciom”.
+
+**Źródło metodyczne:** HM Treasury, [Magenta Book, aneks A, część „Surveys”](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html), odczyt 5 XII 2026. Aneks opisuje ryzyko systematycznych różnic między odpowiadającymi i nieodpowiadającymi. Liczby, granice oraz progi w tabeli są autorskim ćwiczeniem rachunkowym, nie cytatem, wymogiem grantowym ani zaleceniem określonej metody estymacji.
+
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia
