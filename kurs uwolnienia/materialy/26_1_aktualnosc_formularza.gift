@@ -1,0 +1,11 @@
+::UW26_1_AKT_01::Aktywna strona pokazuje v3, lecz aktualnie używany szablon prowadzi do v2. Co można potwierdzić? {
+~Wszystkie kanały są aktualne, bo strona wskazuje v3.#Wynik jednego kanału nie zastępuje testu drugiego.
+=Strona prowadzi do v3, a szablon nadal do v2.#Kanały wymagają osobnego zapisu.
+~Nikt nie korzystał z v2.#Tego nie ustalono z samych odnośników.
+}
+
+::UW26_1_AKT_02::Czy ostatnia kontrola strony obejmuje nowy szablon utworzony po tym sprawdzeniu? {
+=Nie. Dla nowego kanału trzeba osobno zapisać brak wyniku i wykonać właściwą kontrolę.#Termin i zakres kontroli ograniczają wniosek.
+~Tak, dowód z dowolnego kanału obejmuje całą organizację.#Kanały są różnymi wejściami do materiału.
+~Nie, więc należy założyć, że szablon jest błędny.#Brak wyniku nie jest dowodem błędu.
+}

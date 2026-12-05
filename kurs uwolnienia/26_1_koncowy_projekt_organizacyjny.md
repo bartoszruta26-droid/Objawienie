@@ -2058,6 +2058,23 @@ Wypełnij [kartę trwałości (CSV)](materialy/26_1_karta_trwalosci_rezultatu.cs
 
 Podstawa metodyczna: Komisja Europejska, [PM² Programme Management Guide, §8 „Closing Phase”](https://op.europa.eu/o/opportal-service/download-handler?format=pdf&identifier=66d131c9-8b8c-11eb-b85c-01aa75ed71a1&language=en#page=34), odczyt 5.12.2026. Przywołano zasadę dalszego obserwowania i podtrzymywania korzyści po zamknięciu jako analogię dydaktyczną. Nie jest to zapis warunków finansowania ani termin sprawozdawczy.
 
+### 29.2. Aktualność rezultatu po przekazaniu
+
+W §29.1 sprawdzano, czy nowy formularz jest używany. Tu pytanie jest inne: **czy odbiorca każdego czynnego kanału nadal trafia do wersji wskazanej do użycia?** Archiwalna kopia może być potrzebna do odtworzenia historii. Nie powinna jednak wyglądać jak aktualna instrukcja. Zrzut ekranu przy odbiorze pokazuje stan w tamtym dniu, nie stan w każdym późniejszym okresie.
+
+Rozdziel w notatce: zatwierdzoną wersję i datę, miejsca aktywnej dystrybucji, osobę lub rolę utrzymującą wykaz wejść oraz stan poszczególnych odnośników. Przegląd prowadzi się na nieprodukcyjnych, fikcyjnych materiałach. Nie testuje się go przez składanie rzeczywistego zgłoszenia i nie przepisuje się danych uczestników.
+
+| Karta | Materiał do oceny | Co można stwierdzić i co pozostaje do sprawdzenia |
+| --- | --- | --- |
+| A1 | W wykazie v3 jest aktualna; strona informacyjna prowadzi do v3, ale używany szablon wiadomości nadal zawiera v2. | Jeden z dwóch sprawdzonych kanałów odsyła do starszej wersji. Nie podawaj ogólnego wyniku „wszystkie aktualne”. |
+| A2 | Wpis archiwalny oznacza v2 jako wycofaną i osobno wskazuje aktualne wejście. | Sama obecność v2 w archiwum nie oznacza aktywnej dystrybucji. Sprawdź oznaczenie i link z punktu widzenia odbiorcy. |
+| A3 | Przekazano wykaz odnośników, ale nie odnotowano, kto przyjmuje zadanie sprawdzania szablonów. | Materiał jest dostępny; nie potwierdzono przypisania odpowiedzialności za ten kanał. |
+| A4 | Wczoraj skontrolowano stronę, dziś doszedł nowy szablon powiadomienia i nie był jeszcze sprawdzany. | Oddziel wczorajszy wynik od nowego zakresu. Nie licz niezbadanego kanału jako prawidłowego ani nieprawidłowego. |
+
+Skorzystaj z [karty aktualności (CSV)](materialy/26_1_karta_aktualnosci_formularza.csv). Zapisz stan każdego kanału oddzielnie i wskaż, w którym przypadku trzeba wrócić po konkretny dowód. Potem uzgodnij, jaka sytuacja w ćwiczeniu oznacza potrzebę aktualizacji wykazu, np. dodanie nowego szablonu. [Dwa pytania GIFT](materialy/26_1_aktualnosc_formularza.gift) pozwalają sprawdzić wniosek. Ćwiczenie nie zmienia zasad odbioru ani egzaminu.
+
+Podstawa metodyczna: Komisja Europejska. [PM² Project Management Methodology Overview, część o Business Implementation Plan](https://pm2.europa.eu/document/download/01738ee9-eac4-4101-8ec6-b9032afb9052_en?filename=PM%C2%B2-PM-Overview.2025.v.1.2_0.pdf&prefLang=it#page=30). Odczyt 5.12.2026. Przywołano rozpoznawanie czynności kontynuowanych przez organizację po zamknięciu projektu. Powyższy sposób kontroli odnośników jest przykładem autorskim, nie warunkiem umowy ani procedurą PM².
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
