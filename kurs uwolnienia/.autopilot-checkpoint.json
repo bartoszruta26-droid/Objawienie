@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "29bd2d1efeecb0b7e44e58125d1975a0aa7a1df2",
-  "cycleUtc": "2026-12-05T03:24:00Z",
+  "verifiedContentHead": "97647345c3e0acf724f86c8192e2cfa06a7646c2",
+  "cycleUtc": "2026-12-05T04:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.42.0-2",
   "verifiedCommits": [
-    "c6f6f6ec7e55242cd802d5b5b134f3c95325f34f",
-    "29bd2d1efeecb0b7e44e58125d1975a0aa7a1df2"
+    "25a80b19161744711ce06c1c4c47cd69126b6d42",
+    "97647345c3e0acf724f86c8192e2cfa06a7646c2"
   ],
   "resume": [
     {
@@ -176,6 +176,11 @@
       "id": "UW-25-4-CHANGE-COMPOSITION",
       "state": "READY",
       "action": "§25.4.4: osobno wynik łączny, wyniki w trybach i przeliczenie z wagami. Sprawdzono cztery rekordy oraz 3 GIFT/9 feedback. Następny krok: ćwiczenie z definicją wskaźnika i zmianą sposobu zbierania danych; bez powtarzania arytmetyki."
+    },
+    {
+      "id": "UW-25-4-DEFINITION-CHANGE",
+      "state": "READY_FOR_REVIEW",
+      "action": "§25.4.5: porównanie dwóch definicji przy tych samych odpowiedziach oraz oznaczenie przerwy bez danych. Cztery pozycje CSV i trzy GIFT sprawdzone. Dalej niezależny odczyt i import w autoryzowanym Moodle; nie zmieniać zatwierdzonych kryteriów."
     }
   ],
   "blobs": {
@@ -203,9 +208,11 @@
     "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "85b3bd2208a0ff7fdb76c419b438e0c947bf4622",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
-    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "5860c46a182177a0ba2784e59137bc76f0e87036",
+    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "041659a5eefc57017b3646d24b0f2fd8b9b3d447",
     "kurs uwolnienia/materialy/25_4_karta_odczytu_wskaznika.csv": "aebe75090b4110552fcd32a975eba0329cae6ac7",
-    "kurs uwolnienia/materialy/25_4_odczyt_wskaznika.gift": "2b838587ed9e9ede1c1ff08baaf84d23996bcf2d"
+    "kurs uwolnienia/materialy/25_4_odczyt_wskaznika.gift": "2b838587ed9e9ede1c1ff08baaf84d23996bcf2d",
+    "kurs uwolnienia/materialy/25_4_karta_zmiany_definicji.csv": "7855632bd5e2e85f4aa3b49e2673900941eb0207",
+    "kurs uwolnienia/materialy/25_4_zmiana_definicji.gift": "1e528080a0aba9a8f0c0922d08f91ad2f8b3470f"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -346,16 +353,16 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T03:28:38Z",
-  "deadlineAtUtc": "2026-12-05T04:00:38Z",
+  "startedAtUtc": "2026-12-05T04:21:28Z",
+  "deadlineAtUtc": "2026-12-05T04:53:28Z",
   "lastVerified": {
     "chapter": "25.4",
-    "section": "25.4.4",
+    "section": "25.4.5",
     "csvRows": 4,
     "gift": 3,
     "feedback": 9,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T03:30:01.610Z"
+    "verifiedAtUtc": "2026-12-05T04:23:17Z"
   }
 }
