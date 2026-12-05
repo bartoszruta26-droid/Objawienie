@@ -1,0 +1,11 @@
+::UW_27_1_DS_01::W fikcyjnym zadaniu zmianę ogłoszono przed zdarzeniem, ale właściwy przepis wchodzi w życie później. Co zrobić przy redakcji? {
+=Sprawdzić wcześniejsze brzmienie i przepisy przejściowe.#Tak. Ogłoszenie i wejście w życie to odrębne zdarzenia.
+~Użyć nowego brzmienia wyłącznie dlatego, że akt był już ogłoszony.#Data ogłoszenia nie potwierdza obowiązywania właściwego przepisu.
+~Założyć, że daty nie mają związku z pytaniem o stan prawny.#Czas zdarzenia pozwala określić, które brzmienie wymaga sprawdzenia.
+}
+
+::UW_27_1_DS_02::W pytaniu brak daty, a dwie wersje przepisu prowadzą do różnych odpowiedzi. Co jest właściwe? {
+=Oznaczyć brak do przeglądu i zachować wersję już użytej edycji.#Tak. Najpierw należy uzgodnić datę i podstawę prawną.
+~Wybrać ostatni odczytany tekst i po cichu zmienić klucz.#Czas odczytu nie określa stanu istotnego dla pytania, a oceny nie zmienia się bez śladu.
+~Usunąć wzmiankę o akcie i zachować dowolną odpowiedź.#Nie usuwa to wieloznaczności związanej z datą.
+}

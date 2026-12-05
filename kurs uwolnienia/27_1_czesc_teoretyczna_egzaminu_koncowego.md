@@ -1458,6 +1458,22 @@ Pierwszeństwo należy przyznawać:
 
 Wyszukiwarka internetowa, artykuł prasowy, wpis na forum lub wzór umowy znaleziony w sieci nie zastępują aktu prawnego.
 
+### 22.3.1. Data pytania, data ogłoszenia i stan prawny
+
+W notatce do pytania prawnego oddziel: datę zdarzenia opisanego w pytaniu, datę ogłoszenia dokumentu, dzień wejścia w życie właściwego przepisu oraz dzień, w którym prowadzący sprawdził źródło. Jeżeli pytanie dotyczy stanu na konkretną datę, porównuj brzmienie i przepisy przejściowe dla tego momentu. Data odczytu metryki nie zastępuje daty zdarzenia. Wątpliwość wpisujemy do rejestru redakcyjnego, nie rozwiązujemy jej przez zmianę już opublikowanego klucza.
+
+Na [metryce ustawy o doręczeniach elektronicznych w ELI](https://eli.gov.pl/eli/DU/2020/2320/ogl/pol) widać osobne pola daty ogłoszenia i wejścia w życie oraz uwagi o innych terminach dla wskazanych przepisów. To przykład budowy metryki, odczyt 5 XII 2026, a nie zalecenie dotyczące doręczeń ani rozstrzygnięcie, jaki przepis stosuje się do konkretnej organizacji. Jeżeli metryka nie wystarcza, trzeba odczytać właściwy przepis i jego zmiany, nie zgadywać na podstawie tytułu dokumentu.
+
+| Karta | Materiał fikcyjny | Odpowiedź redakcyjna |
+| --- | --- | --- |
+| DS1 | Pytanie dotyczy 15 maja. Zmianę ogłoszono 1 maja; właściwy przepis ma wejść w życie 1 czerwca. | Samo ogłoszenie nie wystarcza do zastosowania nowego brzmienia w maju. Sprawdź wcześniejszy tekst i przepisy przejściowe. |
+| DS2 | Akt podaje termin ogólny 1 marca, ale w uwagach dla przepisu z pytania wskazano 1 września. | Sprawdź dokładnie ten przepis oraz wyjątek. Ogólny termin nie rozstrzyga tej karty. |
+| DS3 | Metrykę odczytano w grudniu, natomiast zdarzenie w fikcyjnym archiwum miało miejsce w styczniu. | Zachowaj obie daty i sprawdź wersję dla stycznia. Grudniowy odczyt może pomóc odszukać historię, lecz jej nie zastępuje. |
+| DS4 | Dwie wersje wskazują różne brzmienia, a w pytaniu nie podano daty. | Oznacz pytanie do przeglądu przed nową edycją. Nie zmieniaj jednej odpowiedzi na drugą po ocenieniu. |
+
+Wypełnij [kartę daty stanu prawnego (CSV)](materialy/27_1_karta_daty_stanu_prawnego.csv) lub zapisz: datę zdarzenia, właściwy przepis, termin jego wejścia w życie, ograniczenie i następny krok. [Dwa pytania samokontroli GIFT](materialy/27_1_data_stanu_prawnego.gift) stanowią odrębne ćwiczenie. Nie wchodzą do banku 50 pytań i nie zmieniają kryteriów ani ocen.
+
+
 ---
 
 ## 23. Lista kontrolna przygotowania do egzaminu
