@@ -2046,6 +2046,21 @@ Zostaw ślad umożliwiający odtworzenie odczytu: **okres realizacji, data stanu
 
 Wypełnij [kartę wersji odczytu](materialy/25_4_karta_wersji_odczytu.csv), a potem rozwiąż [dwa pytania samokontroli](materialy/25_4_wersje_odczytu.gift). Wszystkie dane są fikcyjne. W każdej odpowiedzi wskaż, czy odtwarzasz historyczny komunikat, czy najnowszy stan danego okresu.
 
+#### 25.4.8. Zmieniony cel nie zmienia wykonanego wyniku
+
+Po odczytaniu wyników fundacja porównuje je z celem. Rozdziel **wartość zmierzoną**, **cel pierwotny**, **propozycję zmiany** i **cel obowiązujący według właściwej decyzji**. To inny problem niż rewizja danych z §25.4.7: tym razem liczba potwierdzonych działań nie zmienia się. Zmienia się jedynie punkt porównania, jeśli właściwa decyzja pozwala go zastosować do danego okresu.
+
+| Fikcyjna sytuacja | Jak odczytać wskaźnik? |
+|---|---|
+| Potwierdzono 18 działań przy celu 20 | Wykonanie względem tego celu: 18/20 = 90%. |
+| Złożono wniosek o cel 18, nie ma decyzji | Wynik to nadal 18, a 100% jest tylko wariantem obliczeniowym. Nie zastępuje statusu według obowiązującego celu. |
+| Cel 18 zatwierdzono tylko dla następnego okresu | Dla bieżącego okresu nadal 18/20 = 90%. Nie przenoś decyzji wstecz. |
+| W scenariuszu szkoleniowym cel 18 zatwierdzono dla rozliczanego okresu | Właściwe porównanie wynosi 18/18 = 100%. Pełny ślad pokazuje także pierwotny cel 20 i podstawę zmiany. Nie wykonano dodatkowych działań. |
+
+W [materiałach PM² Komisji Europejskiej](https://pm2.europa.eu/document/download/8e06613a-5a57-4424-b7ab-c8a92e36cb80_en?filename=PM2-Project-Artefacts-v3.1.v1.pdf#page=119) rejestr wniosków służy między innymi odróżnianiu propozycji od zmiany zatwierdzonej i wprowadzonej do dokumentów. Używamy tej zasady jako inspiracji metodycznej. W rzeczywistym projekcie o dopuszczalności zmiany, osobie podejmującej decyzję i jej skutku dla okresu decydują właściwe dokumenty i procedury. Sam nowy procent nie rozstrzyga o rozliczeniu ani finansowaniu.
+
+**Zadanie:** uzupełnij [kartę zmiany celu](materialy/25_4_karta_zmiany_celu.csv). Do komunikatu zarządczego wpisz: wynik, wersję celu, datę i zakres decyzji albo jej brak. Następnie rozwiąż [dwa pytania samokontroli](materialy/25_4_zmiana_celu.gift). Nie zmieniaj kryteriów kursu ani zatwierdzonego zestawu egzaminacyjnego.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia

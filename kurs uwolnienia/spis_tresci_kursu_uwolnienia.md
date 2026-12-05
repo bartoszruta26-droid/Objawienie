@@ -1246,6 +1246,7 @@
 - [Rozdział 25.4: porównanie po zmianie definicji](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2545-zmiana-definicji-najpierw-porównaj-zasady-pomiaru) · [Karta CSV](materialy/25_4_karta_zmiany_definicji.csv) · [3 pytania GIFT](materialy/25_4_zmiana_definicji.gift)
 - [Rozdział 25.4: jednostki liczenia kontaktów i osób](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2546-jednostka-pomiaru-kontakty-to-nie-liczba-osób) · [Karta CSV](materialy/25_4_karta_jednostki_pomiaru.csv) · [3 pytania GIFT](materialy/25_4_jednostka_pomiaru.gift)
 - [Rozdział 25.4: wersje odczytu i rewizja danych](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2547-wersja-odczytu-korekta-czerwca-nie-jest-wynikiem-lipca) · [Karta CSV](materialy/25_4_karta_wersji_odczytu.csv) · [2 pytania GIFT](materialy/25_4_wersje_odczytu.gift)
+- [Rozdział 25.4: wynik i zmieniony cel](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2548-zmieniony-cel-nie-zmienia-wykonanego-wyniku) · [Karta CSV](materialy/25_4_karta_zmiany_celu.csv) · [2 pytania GIFT](materialy/25_4_zmiana_celu.gift)
 
 1. Fundacja otrzymuje darowizny.
 2. Fundacja realizuje bezpłatne programy społeczne.

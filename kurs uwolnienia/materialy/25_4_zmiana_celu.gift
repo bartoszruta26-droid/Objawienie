@@ -1,0 +1,11 @@
+::UW_25_04_ZC_01::Fundacja zrealizowała osiemnaście działań. Wniosek o zmianę celu z dwudziestu na osiemnaście czeka na decyzję. Jak raportować? {
+=Pokazać wynik względem obowiązującego celu, a nowy cel tylko jako propozycję.#Wniosek nie zastępuje decyzji.
+~Zastąpić dotychczasowy cel przez proponowany.#Propozycja nie potwierdza zmiany.
+~Wykazać dodatkowe dwa działania.#Wynik wykonania pozostaje niezmieniony.
+}
+
+::UW_25_04_ZC_02::Wskaźnik przeszedł z dziewięćdziesięciu do stu procent po zatwierdzonej zmianie celu przy tym samym wykonaniu. Co to oznacza? {
+~Wykonano więcej działań.#Liczba działań się nie zmieniła.
+=Zmienił się mianownik porównania, a nie liczba wykonanych działań.#Raport wskazuje podstawę i okres stosowania zmienionego celu.
+~Dane pierwotne należy usunąć.#Pierwotna wersja jest potrzebna do odtworzenia porównania.
+}
