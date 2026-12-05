@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "e10090cdde10aa85f541afd0b28b19ccccbbc7ec",
-  "cycleUtc": "2026-12-05T06:24:00Z",
+  "verifiedContentHead": "1e1e8e4780b2ebcd6f48b3553d0e575960025ac2",
+  "cycleUtc": "2026-12-05T07:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.42.0-2",
+  "autopilot": "0.42.1-1",
   "verifiedCommits": [
-    "69d9e35b77297aa8e2fb6fe396746ef631a08fbc",
-    "e10090cdde10aa85f541afd0b28b19ccccbbc7ec"
+    "bdf214cfc5b1717a3227ec324d846fe1f8d21c05",
+    "1e1e8e4780b2ebcd6f48b3553d0e575960025ac2"
   ],
   "resume": [
     {
@@ -360,16 +360,16 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T06:25:07Z",
-  "deadlineAtUtc": "2026-12-05T06:57:07Z",
+  "startedAtUtc": "2026-12-05T07:24:56Z",
+  "deadlineAtUtc": "2026-12-05T07:56:56Z",
   "lastVerified": {
     "chapter": "26.1",
-    "section": "27.8.3",
+    "section": "28.1",
     "csvRows": 4,
     "gift": 2,
     "feedback": 6,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T06:26:22Z"
+    "verifiedAtUtc": "2026-12-05T07:26:01Z"
   }
 }
