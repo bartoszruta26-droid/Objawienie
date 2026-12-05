@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "04a87cfd4639c15e5cbb8e862aee2e7eea3d798f",
-  "cycleUtc": "2026-12-05T18:24:00Z",
+  "verifiedContentHead": "9eededfd2c53126b8e5a0662b9fe86846558d333",
+  "cycleUtc": "2026-12-05T19:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "04a87cfd4639c15e5cbb8e862aee2e7eea3d798f"
+    "9eededfd2c53126b8e5a0662b9fe86846558d333"
   ],
   "resume": [
     {
@@ -219,7 +219,12 @@
     {
       "id": "UW-25-4-CHANGE-ATTRIBUTION",
       "state": "READY_FOR_REVIEW",
-      "action": "§25.4.10 rozdziela zmianę obserwowaną od jej przypisania programowi; sprawdzono 4 sceny, 2 GIFT i HTML. Rozważyć kolejny odrębny brak 26.1 lub 27.1; nie dublować kolejnych ćwiczeń o wskaźnikach. Import Moodle nadal wymaga uprawnionej instancji."
+      "action": "§25.4.10 rozdziela obserwację od przypisania przyczyny. Cztery sceny, dwa GIFT i HTML sprawdzone poprzednio; nie dublować."
+    },
+    {
+      "id": "UW-26-1-LESSONS-AND-TRIAL",
+      "state": "READY_FOR_REVIEW",
+      "action": "§29.7: WP1–WP4 odróżniają obserwację od hipotezy i decyzji o próbie, bez zmian progów. Dwa pytania i cztery wiersze CSV sprawdzone strukturalnie. Następne: dwa niezależne odczyty na fikcyjnym materiale; bez zastępowania nimi próby Moodle."
     }
   ],
   "blobs": {
@@ -230,7 +235,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "304183688002df58f20fb4535ce7cb74f528a9e7",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "5196d592b2fc27ac967256a6ea9e370352524b7a",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -244,7 +249,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "4049bfd0c07fdbc47dd830ca7188656632ee0b70",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "4013e8e1fac15cdbfb64e4dde5bc8920c25f0209",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "d6290550980da6ed4b800bcb7a5fe16b3fc41962",
@@ -271,7 +276,9 @@
     "kurs uwolnienia/materialy/25_4_karta_zmiany_celu.csv": "7f5400a6fa8b3df4990108590bea39c1eb97c3cc",
     "kurs uwolnienia/materialy/25_4_zmiana_celu.gift": "655dce56b6f6495ffb9ebbf821b63f66aae223b1",
     "kurs uwolnienia/materialy/25_4_karta_okna_obserwacji.csv": "1aa1e2cd3b8a2195a02b590d3941d0dfb7ac741f",
-    "kurs uwolnienia/materialy/25_4_okno_obserwacji.gift": "136f8f26c3028ff21beedbef8db3e66b63dcf49f"
+    "kurs uwolnienia/materialy/25_4_okno_obserwacji.gift": "136f8f26c3028ff21beedbef8db3e66b63dcf49f",
+    "kurs uwolnienia/materialy/26_1_karta_wnioskow_po_projekcie.csv": "21fbd7151b909474f06d694b93d73b0ca3dc89c4",
+    "kurs uwolnienia/materialy/26_1_wnioski_po_projekcie.gift": "d7aae4726869641dccd275c9e844c8859b972836"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -412,17 +419,18 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T17:22:33Z",
-  "deadlineAtUtc": "2026-12-05T17:54:33Z",
+  "startedAtUtc": "2026-12-05T19:27:24.921Z",
+  "deadlineAtUtc": "2026-12-05T20:02:24.921Z",
   "lastVerified": {
-    "chapter": "25.4",
-    "section": "25.4.9",
-    "check": "separate observation windows, missing and not due",
+    "chapter": "26.1",
+    "section": "29.7",
+    "check": "observation versus hypothesis and decision about a trial",
     "cases": 4,
     "giftQuestions": 2,
     "giftFeedback": 6,
-    "html": "pass",
+    "source": "European Commission PM² Artefacts and Project Management Highlights",
+    "html": "not run",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T17:25:25Z"
+    "verifiedAtUtc": "2026-12-05T19:28:50.397Z"
   }
 }
