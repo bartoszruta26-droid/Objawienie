@@ -1,0 +1,5 @@
+id,zapis_przy_wykresie,co_sprawdzic,oczekiwany_wniosek
+OW1,"Opis podaje tylko osiem potwierdzeń w marcu","Czy opis wskazuje liczbę zaproszonych","Brakuje mianownika 12"
+OW2,"Luty opisano jako zero potwierdzeń","Czy zero jest zmierzoną liczbą","Nie zebrano wyniku; trzeba skorygować opis"
+OW3,"Wpisano stały wzrost przez trzy miesiące","Czy w każdym miesiącu zebrano wynik","Nie; słowa stały wzrost nie potwierdzono"
+OW4,"Wykres i opis podają obie pary liczb oraz brak wyniku za luty","Czy oba warianty umożliwiają te same wnioski","Tak w tym ćwiczeniu; osobny test dostępności pozostaje niewykonany"

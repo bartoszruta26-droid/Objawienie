@@ -1,0 +1,11 @@
+::UW_26_1_OW_01::Co powinien przekazać opis fikcyjnego wykresu o lutym? {
+~Że nikt nie potwierdził odbioru.#Nie zebrano wyniku i nie wiadomo, ile osób potwierdziło.
+=Że wyniku nie zebrano, więc odsetek pozostaje nieznany.#Brak obserwacji nie stanowi pomiaru zera.
+~Że wynik był taki jak w styczniu.#Nie ma podstaw do przeniesienia poprzedniej wartości.
+}
+
+::UW_26_1_OW_02::W marcu w opisie podano osiem potwierdzeń, lecz nie podano liczby zaproszonych. Czego potrzeba do porównania odsetków? {
+=Odpowiedniego mianownika dla marca i dla drugiego miesiąca.#Same liczniki nie wystarczą do porównania odsetków.
+~Informacji o kolorze słupka.#Kolor nie określa liczby zaproszonych.
+~Wystarczy sam miesiąc.#Nazwa miesiąca nie zastępuje mianownika.
+}

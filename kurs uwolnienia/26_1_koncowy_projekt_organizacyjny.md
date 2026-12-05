@@ -2111,6 +2111,26 @@ Motyw 26 RODO kieruje uwagę na to, czy osobę można zidentyfikować przy użyc
 
 Źródło: Parlament Europejski i Rada. Rozporządzenie (UE) 2016/679, motyw 26 i art. 4 pkt 1. Dz.U. UE L 119, 4 maja 2016 r. [EUR-Lex, PL](https://eur-lex.europa.eu/legal-content/pl/ALL/?uri=CELEX%3A32016R0679), odczyt 5 gru 2026.
 
+### 29.5. Czy wykres i opis mówią to samo?
+
+Przy odbiorze materiałów porównaj **treść wykresu z treścią dostępnego opisu**, nie tylko obecność obrazka i podpisu. [Poradnik W3C WAI o obrazach złożonych](https://www.w3.org/WAI/tutorials/images/complex/) pokazuje, jak połączyć krótką identyfikację grafiki z opisem przekazującym istotne dane i zależności. To wskazówka do ćwiczenia, nie audyt zgodności ani orzeczenie o obowiązkach prawnych organizacji.
+
+![Fikcyjny wykres potwierdzeń; pełne liczby i ograniczenia podano w tabeli poniżej](materialy/26_1_wykres_przekazania.svg)
+
+**Wersja tekstowa wykresu.** Dla trzech miesięcy porównujemy liczbę osób, które potwierdziły odbiór materiału, z liczbą zaproszonych w danym miesiącu. To dane fikcyjne. W lutym wyniku nie zebrano, więc nie wykazano zera.
+
+| Miesiąc fikcyjnej próby | Potwierdzenia | Zaproszeni | Wniosek |
+|---|---:|---:|---|
+| Styczeń | 6 | 10 | Potwierdziło 60% zaproszonych |
+| Luty | Nie zebrano | 10 | Odsetek nieznany |
+| Marzec | 8 | 12 | Potwierdziło ok. 67% zaproszonych |
+
+W dwóch miesiącach z wynikiem zarejestrowano więcej potwierdzeń w marcu niż w styczniu. Nie znamy wyniku za luty, a w marcu zaproszono więcej osób. Nie można zatem opisać stałego wzrostu przez trzy miesiące. Potwierdzenie odbioru nie jest dowodem wykorzystania materiału.
+
+**Próba odbiorowa w dwóch rolach.** Jedna osoba widzi wyłącznie opis i tabelę. Druga porównuje je z wykresem i kartą źródłową. Każda odpowiada bez uzgadniania: „Jaki był mianownik w marcu?”, „Co wiadomo o lutym?” oraz „Czy można mówić o stałym wzroście?”. Jeśli odpowiedzi różnią się przez błąd lub brak opisu, zapisz, które pole poprawić, i sprawdź ponownie ten sam komplet plików. Nie wpisuj „sprawdzone przez dwie osoby”, dopóki rzeczywiście nie przeprowadzono próby.
+
+W [karcie odbioru wykresu CSV](materialy/26_1_karta_odbioru_wykresu.csv) są cztery warianty do samokontroli. Można je omówić bez otwierania grafiki. Dwa dodatkowe [pytania GIFT dla prowadzącego](materialy/26_1_odbior_wykresu.gift) stanowią ćwiczenie, nie zmieniają egzaminu ani punktacji.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
