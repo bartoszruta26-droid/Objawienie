@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "edd1e0b6f8f11d6923fde3a1fef076732d93e041",
-  "cycleUtc": "2026-12-05T01:24:00Z",
+  "verifiedContentHead": "2902f2127e95ead63f87bb7e424ac7b770bd93ea",
+  "cycleUtc": "2026-12-05T02:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.42.0-2",
   "verifiedCommits": [
-    "dc121d720f1d6fe8242abe94413704f4630a0eaa",
-    "edd1e0b6f8f11d6923fde3a1fef076732d93e041"
+    "2ffb894a82a688608dc0a179038ae68139d4e260",
+    "2902f2127e95ead63f87bb7e424ac7b770bd93ea"
   ],
   "resume": [
     {
@@ -166,6 +166,11 @@
       "id": "UW-25-4-INDICATOR-READBACK",
       "state": "READY_FOR_REVIEW",
       "action": "§25.4: rozdzielenie liczby działań, wyniku wśród odpowiadających i przypisania przyczyny. Cztery sceny CSV, trzy pytania GIFT. Dalej niezależny odczyt i import na autoryzowanym Moodle, nie zmieniać kryteriów."
+    },
+    {
+      "id": "UW-25-4-MISSING-RESULTS",
+      "state": "READY",
+      "action": "§25.4.3: granice 45–85% przy 24 brakach; pięć wierszy CSV i 3 GIFT/9 feedback sprawdzone. W dalszej pracy streszczaj niepewność bez utożsamiania jej z pomiarem przyczynowym; Moodle i recenzja otwarte."
     }
   ],
   "blobs": {
@@ -335,5 +340,17 @@
       "calculations": "27/36 = 75%; 36/60 = 60%; 24 without response",
       "scope": "no real observations, Moodle or grading changes"
     }
+  },
+  "startedAtUtc": "2026-12-05T02:29:19Z",
+  "deadlineAtUtc": "2026-12-05T03:01:19Z",
+  "lastVerified": {
+    "chapter": "25.4",
+    "section": "25.4.3",
+    "csvRows": 5,
+    "gift": 3,
+    "feedback": 9,
+    "html": "pass",
+    "moodle": "not run",
+    "verifiedAtUtc": "2026-12-05T02:30:47.266Z"
   }
 }

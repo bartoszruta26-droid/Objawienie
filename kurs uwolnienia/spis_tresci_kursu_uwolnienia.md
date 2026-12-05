@@ -1241,6 +1241,7 @@
 - [Warsztat: działanie, efekt i mianownik](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#254-warsztat-liczba-wykonanych-działań-nie-jest-dowodem-zmiany) · [karta CSV](materialy/25_4_karta_odczytu_wskaznika.csv)
 
 - [Rozdział 25.4: laboratorium od ewidencji do dwóch rozliczeń](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#126-laboratorium-jedna-faktura-cztery-części-i-dwa-różne-tryby-rozliczenia) · [CSV](materialy/25_4_rozliczenie_czesci_kosztu.csv) · [10 pytań GIFT](materialy/25_4_rozliczenie_czesci_kosztu.gift)
+- [Rozdział 25.4: braki pomiaru i granice wyniku](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2543-braki-pomiaru-co-naprawdę-mieści-się-między-45-a-85) · [Karta CSV](materialy/25_4_karta_brakow_pomiaru.csv) · [3 pytania GIFT](materialy/25_4_braki_pomiaru.gift)
 
 1. Fundacja otrzymuje darowizny.
 2. Fundacja realizuje bezpłatne programy społeczne.
