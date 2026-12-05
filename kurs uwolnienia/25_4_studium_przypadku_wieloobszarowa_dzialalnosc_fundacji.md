@@ -1909,6 +1909,36 @@ Należy zapewnić:
 - liczba przypadków podwójnego finansowania wykrytych przed rozliczeniem;
 - skuteczność działań naprawczych.
 
+### 25.4. Warsztat: liczba wykonanych działań nie jest dowodem zmiany
+
+Fikcyjna fundacja raportuje zajęcia służące orientacji w lokalnych formach wsparcia. Zarząd otrzymuje trzy liczby: liczbę zajęć, liczbę osób, które odpowiedziały na pytanie sprawdzające, i liczbę poprawnych odpowiedzi. Każda liczba dotyczy innego pytania. Polecenie nie dotyczy konkretnego naboru ani umowy; to ćwiczenie z czytania dowodu. Nie zapisuj danych osobowych i nie oceniaj stanu zdrowia uczestników.
+
+| Pytanie | Jaki zapis odpowiada na pytanie | Granica wniosku |
+|---|---|---|
+| Co wykonano? | Liczba odbytych spotkań w danym okresie, zgodna z listą działań. | Harmonogram albo obecność nie wykazują zmiany u uczestników. |
+| Co zaobserwowano u uczestników? | Odsetek poprawnych odpowiedzi wśród osób, które udzieliły odpowiedzi, z określeniem pytania i czasu. | Nie przenoś wyniku na osoby, które nie odpowiedziały. |
+| Czy zaszła zmiana? | Dwa porównywalne pomiary tego samego zagadnienia, z opisem grup i braków. | Dwa procenty z różnych grup nie potwierdzają zmiany u tych samych osób. |
+| Czy to skutek działania? | Oddzielna metoda ewaluacji odnosząca się do alternatywnych wyjaśnień. | Sam trend lub porównanie przed/po nie wykazuje, że program spowodował zmianę. |
+
+#### 25.4.1. Dwa mianowniki do jednego zdania
+
+Po zajęciach odpowiedziało 36 z 60 obecnych, a 27 osób odpowiedziało poprawnie. W ćwiczeniu można napisać „27 z 36 osób odpowiadających (75%) podało poprawną odpowiedź; odpowiedź uzyskano od 36 z 60 obecnych (60%)”. To **pokrycie pomiarem** i **wynik wśród odpowiadających**. Nie wiemy, jak odpowiedziałyby pozostałe 24 osoby. Zapis „75% wszystkich uczestników poprawiło wiedzę dzięki warsztatom” jest nieuprawniony: inne są grupa odniesienia, rodzaj dowodu i treść wniosku.
+
+| Karta | Dane fikcyjne | Wzorcowy odczyt |
+|---|---|---|
+| W1 | Zaplanowano cztery spotkania, odbyły się trzy. | Trzy to liczba wykonanych spotkań, cztery to plan. Nie odnotowano zmiany wiedzy. |
+| W2 | 27 poprawnych, 36 odpowiedzi, 60 obecnych. | Wynik wśród odpowiadających 75%; pokrycie 60%. Wynik pozostałych osób nieznany. |
+| W3 | Przed zajęciami 20/40, po zajęciach 27/36; nie ustalono zgodności grup. | Opisz odrębne wyniki. Nie wolno na tej podstawie podać zmiany indywidualnej. |
+| W4 | W obu pomiarach odpowiadały te same osoby, ale w międzyczasie korzystały też z innego szkolenia. | Można opisać porównywalną zmianę po sprawdzeniu obu zapisów. Jej przyczyna pozostaje nierozstrzygnięta. |
+
+**Zadanie:** uzupełnij [kartę odczytu wskaźnika](materialy/25_4_karta_odczytu_wskaznika.csv) lub na papierze zanotuj okres, źródło, licznik, mianownik oraz granicę wniosku. Przy braku odpowiedzi nie wpisuj zera jako wyniku osoby. Jeżeli w innym miesiącu zmieniła się definicja pytania, zaznacz zmianę wersji narzędzia zamiast łączyć wartości w prosty trend.
+
+#### 25.4.2. Źródła i wariant tekstowy
+
+- OECD. [Glossary of Key Terms in Evaluation and Results-Based Management for Sustainable Development, wyd. 2](https://doi.org/10.1787/632da462-en-fr-es). 2023. Słownik międzynarodowy w wersji EN/FR/ES. Do ćwiczenia: porównaj terminy *output* i *outcome*. Stosujemy dydaktyczne rozróżnienie produktu i zmiany, nie definicję właściwą konkretnej umowie.
+- HM Treasury. [Magenta Book: Central Government Guidance on Evaluation](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html). Wersja HTML, EN. Brytyjski poradnik ewaluacji, nie polska norma rozliczeniowa. Do ćwiczenia: porównaj monitoring wykonania z próbą wyjaśnienia przyczyn zmiany.
+- **Wariant tekstowy:** dla W2 podaj 27/36 i 36/60 pod osobnymi etykietami. Dla W3 zapisz „nie potwierdzono porównywalności grup”. Dla W4 wskaż równoległe szkolenie jako możliwe wyjaśnienie. Nie potrzeba pobierać filmu ani logować się do narzędzia. Źródła odczytano 5 grudnia 2026 r.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia

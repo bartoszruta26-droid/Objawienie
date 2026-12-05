@@ -1238,6 +1238,8 @@
 
 ### 25.4. Studium przypadku – wieloobszarowa działalność fundacji
 
+- [Warsztat: działanie, efekt i mianownik](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#254-warsztat-liczba-wykonanych-działań-nie-jest-dowodem-zmiany) · [karta CSV](materialy/25_4_karta_odczytu_wskaznika.csv)
+
 - [Rozdział 25.4: laboratorium od ewidencji do dwóch rozliczeń](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#126-laboratorium-jedna-faktura-cztery-części-i-dwa-różne-tryby-rozliczenia) · [CSV](materialy/25_4_rozliczenie_czesci_kosztu.csv) · [10 pytań GIFT](materialy/25_4_rozliczenie_czesci_kosztu.gift)
 
 1. Fundacja otrzymuje darowizny.
