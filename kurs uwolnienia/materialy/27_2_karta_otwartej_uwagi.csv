@@ -1,0 +1,5 @@
+id,scena,ustalenie,status,rola_nastepnego_kroku,termin_umowny,dowod_zamkniecia
+UW1,Brak załącznika,Brak wymaganego elementu,,,,
+UW2,Myląca etykieta,Zgodna treść i wersja,,,,
+UW3,Dwie decyzje,Rozbieżność potwierdzona,,,,
+UW4,Zgłoszona poprawka,Brak odczytu nowej wersji,,,,

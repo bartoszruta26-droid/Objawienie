@@ -1650,6 +1650,21 @@ Uzupełnij [kartę odbioru załączników O1–O4 (CSV)](materialy/27_2_karta_od
 
 Przykład poprawionej etykiety: „Plan działań, wersja 03 (PDF, do odbioru)”. Etykieta nie zastępuje odczytu pliku. [Omówienie celu odnośnika w kontekście przez W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html) wyjaśnia, po co opisywać przeznaczenie odsyłaczy (tekst angielski, sprawdzony 4 grudnia 2026 r.). Jest to źródło pomocnicze oceny zrozumiałości, nie potwierdzenie zgodności platformy z WCAG. Ćwiczenie nie zmienia kryteriów, progów, decyzji poprzedniej edycji ani dostępu do plików.
 
+### 44.6. Próba odbioru z otwartą uwagą: kto może ją zamknąć?
+
+Osoba sprawdzająca pakiet opisuje wynik swojej kontroli. Jeżeli nie ma umocowania do przyjęcia pracy, nie zmienia tej informacji w decyzję. Usterkę uznaje się za usuniętą w ćwiczeniu dopiero po odczytaniu dowodu, który odpowiada wcześniejszej uwadze. Nie wystarczy etykieta „poprawiono” ani ustna zapowiedź.
+
+| Scena | Co zapisuje odbiorca | Co byłoby dowodem zamknięcia |
+| --- | --- | --- |
+| UW1: brak niezbędnego załącznika | Otwarte: pakiet jest niepełny, a prowadzący wskazał załącznik jako wymagany. | Właściwa osoba odczyta brakujący dokument i potwierdzi jego zgodność z pakietem. |
+| UW2: czytelna omyłka w opisie | Treść i wersja zgodne; etykieta na liście wciąż myląca. Oddziel ustalenie techniczne od decyzji o odbiorze. | Drugi odbiorca po poprawce rozpoznaje przeznaczenie odsyłacza bez zgadywania. |
+| UW3: dwie sprzeczne decyzje | Ustalono rozbieżność; nie rozstrzygnięto, którą decyzję uznać za wiążącą. | Wskazany prowadzący rozstrzyga i zapisuje decyzję z odniesieniem do obu notatek. |
+| UW4: poprawka zgłoszona bez dowodu | Wykonawca zgłosił zmianę, lecz osoba oceniająca nie sprawdziła nowej wersji. | Niezależny od zgłoszenia odczyt potwierdza konkretną poprawkę. |
+
+Przygotuj [kartę otwartej uwagi UW1–UW4 (CSV)](materialy/27_2_karta_otwartej_uwagi.csv). Uzupełnij status, rolę odpowiedzialną za następny krok, termin uzgodniony na potrzeby symulacji i dowód zamknięcia. W wersji tekstowej użyj tych samych pól. Wymień się kartą z drugą osobą: ma ona umieć odróżnić „ustalono”, „zgłoszono poprawkę” i „potwierdzono poprawkę” bez kontaktu z autorem.
+
+[PM² Artefacts Komisji Europejskiej](https://pm2.europa.eu/pm2-artefacts_en) rozdzielają rejestr spraw wymagających rozwiązania i rejestr decyzji. To wzór dokumentowania, nie norma prawna ani zmiana skali z §45. Ćwiczenie nie wprowadza odbioru warunkowego do rzeczywistej edycji egzaminu.
+
 ## 45. Arkusz oceny egzaminatora
 
 **Uczestnik:** ........................................................................  
