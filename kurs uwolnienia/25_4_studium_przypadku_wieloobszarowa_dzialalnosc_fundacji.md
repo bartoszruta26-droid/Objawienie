@@ -1986,6 +1986,30 @@ W pierwszym okresie prawie wszystkie obserwacje pochodziły z trybu A, który w 
 **Źródło metodyczne:** Office for National Statistics, [User guide to mortality statistics, metoda bezpośrednia standaryzacji](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/methodologies/userguidetomortalitystatisticsjuly2017), UK, EN, odczyt 5 XII 2026. Źródło instytucjonalne wyjaśnia porównanie wskaźników dla różnych struktur przy wspólnej populacji odniesienia. Tutaj wykorzystano wyłącznie analogię z ustalonymi wagami; ani temat medyczny źródła, ani jego konkretne wagi nie są przenoszone do ćwiczenia fundacji.
 
 
+#### 25.4.5. Zmiana definicji: najpierw porównaj zasady pomiaru
+
+W ćwiczeniu z 25.4.4 zmieniał się udział trybów, ale pytanie pozostawało to samo. Teraz grupy mają po 100 fikcyjnych odpowiedzi, bez braków i bez podziału na tryby. Zmienia się **to, co uznajemy za poprawną odpowiedź**. Obie wersje dotyczą orientacji w drodze kontaktu z fundacją. Wymóg **D1** obejmuje wskazanie kanału i terminu kolejnego kontaktu. Szersze **D2** zalicza wskazanie kanału, niezależnie od tego, czy podano termin. Są to przykładowe reguły liczenia w anonimowym ćwiczeniu, nie kryteria egzaminu ani przyznawania pomocy.
+
+| Okres | Zgodne z obiema regułami | Zgodne tylko z D2 | Niezgodne z obiema | Wynik D1 | Wynik D2 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| I | 60 | 12 | 28 | 60/100 (60%) | 72/100 (72%) |
+| II | 63 | 12 | 25 | 63/100 (63%) | 75/100 (75%) |
+
+W sprawozdaniu okresu I użyto D1, w okresie II D2. Odjęcie 60% od 75% daje 15 punktów procentowych, ale zestawia inne kryteria. W fikcyjnym przykładzie przechowano odpowiedzi na oba elementy i dlatego można policzyć obie wersje dla każdego okresu. Przy tym samym D1 różnica między okresami wynosi **3 punkty procentowe**. Przy tym samym D2 też wynosi 3 punkty. Różnica **12 punktów** między D1 i D2 w każdym pojedynczym okresie pokazuje wpływ samej zmiany kryterium na wynik dla tych odpowiedzi. Równość tych różnic jest właściwością dobranych liczb, a nie zasadą ogólną. Nie przenosimy współczynnika ani poprawki na inne grupy i nie przypisujemy tych 3 punktów działaniu fundacji.
+
+| Stan materiału | Co można zrobić | Jak to uczciwie nazwać |
+| --- | --- | --- |
+| Zachowano obie składowe w obu okresach. | Oblicz i podpisz obie wersje; zachowaj pierwotne zestawienia. | „Porównanie po ponownym przeliczeniu tą samą definicją; nie jest to dowód efektu projektu”. |
+| Z okresu I pozostał tylko agregat D1. | Nie wyliczaj z niego D2; pokaż przerwę między okresami, jeśli nie ma innej podstawy porównania. | „60% według D1, 75% według D2. Zmiana wyniku w jednej definicji jest nieustalona z tych dwóch liczb”. |
+| Zmieniono też zbieranie odpowiedzi, np. z anonimowego formularza na rozmowę. | Opisz zmianę osobno; sprawdź, czy obie metody dostarczają porównywalnych informacji. | „Wspólna definicja nie usuwa automatycznie różnicy w sposobie pomiaru”. |
+| Dwie reguły uruchomiono równolegle tylko w późniejszym okresie. | Zachowaj podwójny odczyt tego okresu, ale nie używaj różnicy do odtwarzania brakujących odpowiedzi historycznych. | „Ocena wpływu kryterium dotyczy tylko zbadanych odpowiedzi”. |
+
+**Zadanie dla uczestnika:** w [karcie CSV](materialy/25_4_karta_zmiany_definicji.csv) przelicz cztery pozycje i przygotuj dwuwierszową informację dla zarządu. W pierwszym wierszu oznacz wersję każdego ogłoszonego wyniku; w drugim podaj różnicę w jednej definicji lub, w wersji bez danych, zaznacz brak porównywalności. Wariant tekstowy nie wymaga arkusza: najpierw dodaj kategorie spełniające D2, potem porównaj wiersze przy zachowaniu tego samego kryterium.
+
+**Metryka wskaźnika:** przed następnym pomiarem zapisz wersję pytania, licznik, mianownik, źródło odpowiedzi, datę zmiany i jej powód. Jeśli użyto obu wersji równolegle, dopisz zakres ponownego przeliczenia. Dokładna wersja i data są częścią wyniku, nie przypisem do ukrycia. Nie zmieniaj wcześniej zatwierdzonych kryteriów projektu ani danych historycznych w ramach tego ćwiczenia.
+
+**Źródło metodyczne:** Eurostat, [Short-term business statistics: revisions, część „Methodological changes”](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Short-term_business_statistics_-_revisions), EN, odczyt 5 XII 2026. Instytucja opisuje zmianę definicji jako możliwą przyczynę przerwy w porównywalności szeregu. Zastosowano wyłącznie analogię do ćwiczenia fundacji, nie przeniesiono przepisów ani standardu statystyki publicznej.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia
