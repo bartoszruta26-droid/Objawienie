@@ -2075,6 +2075,23 @@ Skorzystaj z [karty aktualności (CSV)](materialy/26_1_karta_aktualnosci_formula
 
 Podstawa metodyczna: Komisja Europejska. [PM² Project Management Methodology Overview, część o Business Implementation Plan](https://pm2.europa.eu/document/download/01738ee9-eac4-4101-8ec6-b9032afb9052_en?filename=PM%C2%B2-PM-Overview.2025.v.1.2_0.pdf&prefLang=it#page=30). Odczyt 5.12.2026. Przywołano rozpoznawanie czynności kontynuowanych przez organizację po zamknięciu projektu. Powyższy sposób kontroli odnośników jest przykładem autorskim, nie warunkiem umowy ani procedurą PM².
 
+### 29.3. Jakiego dowodu potrzeba po zamknięciu projektu?
+
+Przegląd trwałości może mieć inny cel niż dokumentowanie odbioru. Na pytanie, czy nadal używa się zaakceptowanej wersji formularza, nie odpowiada lista nazwisk. Wskaźnik użycia i przechowywanie dokumentu źródłowego to odrębne zadania: pytamy, które informacje są potrzebne do każdego z nich i kto ocenia obowiązki dotyczące oryginału.
+
+W art. 5 ust. 1 lit. b, c i e [RODO](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679) określono zasady ograniczenia celu, minimalizacji danych i ograniczenia przechowywania. Nie wyznaczają one tutaj wspólnego terminu dla wszystkich dokumentów fundacji. Odróżnij potrzeby ćwiczenia od decyzji uprawnionej osoby o rzeczywistej retencji. Zamknięcie projektu nie oznacza samo przez się ani dowolnego zachowywania danych, ani automatycznego usuwania dokumentacji.
+
+| Karta | Materiał fikcyjny | Rzetelny wniosek |
+| --- | --- | --- |
+| R1 | Do porównania wersji odnośników zaproponowano listę uczestników i ich dane kontaktowe. | Sprawdź wersje w kanałach, nie poszerzaj zestawu danych o pola bez związku z pytaniem. |
+| R2 | W raporcie dla prowadzących potrzebne są miesięczne liczby zgłoszeń, ale szablon przenosi także wiersze z danymi osób. | Opracuj podsumowanie odpowiadające celowi ćwiczenia. Nie kopiuj danych osób do nowego odbiorcy. |
+| R3 | Zespół ma krótkie podsumowanie, ale nie wie, czy dokument źródłowy musi być nadal przechowywany. | Oddziel użycie podsumowania od decyzji o oryginale. Ustal właściwą rolę i podstawę przechowywania zamiast zgadywać termin. |
+| R4 | W raporcie użyto kodów, do których w pliku roboczym nadal istnieje tabela powiązań. | Sam kod nie dowodzi anonimowości. Nie przedstawiaj takiego zbioru jako pozbawionego danych osobowych. |
+
+Uzupełnij [kartę dowodów po zamknięciu (CSV)](materialy/26_1_karta_dowodow_po_zamknieciu.csv): **cel / najmniejszy wystarczający dowód / informacja zbędna w ćwiczeniu / decyzja, której nie rozstrzygamy**. Oceń tylko materiały fikcyjne. [Dwa pytania GIFT](materialy/26_1_dowody_po_zamknieciu.gift) służą samokontroli. Nie wykonuj żadnych operacji na rzeczywistych dokumentach ani nie zmieniaj kryteriów egzaminu.
+
+Źródło: Parlament Europejski i Rada. Rozporządzenie (UE) 2016/679, art. 5 ust. 1 lit. b, c i e. Dz.U. UE L 119, 4 maja 2016 r. EUR-Lex, PL; odczyt 5 gru 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

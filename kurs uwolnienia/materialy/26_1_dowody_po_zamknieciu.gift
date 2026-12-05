@@ -1,0 +1,11 @@
+::UW26_1_MIN_01::Co wystarcza do fikcyjnego sprawdzenia, czy strona prowadzi do bieżącej wersji formularza? {
+~Lista nazwisk osób zapisanych na warsztat.#Ten zbiór nie odpowiada na pytanie o wersję.
+=Odnośnik z czynnego kanału i potwierdzony numer wersji.#To dane potrzebne do tego ćwiczenia.
+~Kopie ukończonych zgłoszeń.#Test odnośnika nie wymaga odczytu zgłoszeń.
+}
+
+::UW26_1_MIN_02::Czy sporządzenie podsumowania oznacza, że oryginał należy natychmiast usunąć? {
+=Nie. Przydatność podsumowania i obowiązki dotyczące oryginału to osobne decyzje.#Nie zakładaj terminu bez ustalenia celu i podstawy.
+~Tak, każda kopia zbędna do ćwiczenia podlega natychmiastowemu usunięciu.#Zakres ćwiczenia nie rozstrzyga obowiązków organizacji.
+~Nie, oryginał zawsze należy przechowywać bezterminowo.#Cel i obowiązki wymagają osobnej oceny.
+}
