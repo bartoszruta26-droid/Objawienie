@@ -1,0 +1,11 @@
+::UW_26_1_Z01::Dowody po odbiorze pokazują, że sprawdzono v2, a przyjęto v3. Co można zrobić bez nadpisywania decyzji? {
+=Zgłosić rozbieżność i poprosić właściwą rolę o ponowną ocenę dowodu.#Sprawdzenia v2 nie da się bez dowodu przypisać v3.
+~Zastąpić numer w protokole i uznać v3 za sprawdzoną.#Zmiana opisu nie tworzy dowodu.
+~Usunąć oba zapisy, aby nie było niezgodności.#Zachowaj ślad, żeby można było zrozumieć rozbieżność.
+}
+
+::UW_26_1_Z02::Po odbiorze zaproponowano nową wersję językową poza uzgodnionym zakresem. Co oznacza samo zgłoszenie? {
+~Nowa wersja jest zatwierdzona i odebrana.#Zgłoszenie nie jest decyzją ani wykonaniem.
+=Istnieje propozycja do oceny, a nie zatwierdzona zmiana.#Dalsze decyzje należą do właściwej roli.
+~Trzeba automatycznie zmienić dawny protokół.#Nowa propozycja nie zmienia wstecz uzgodnionego zakresu.
+}
