@@ -2028,6 +2028,8 @@ Suma 3 + 2 = 5 opisuje **pary osoba–działanie**, nie osoby ogółem: P2 wchod
 
 **Ćwiczenie bez arkusza:** w A zapisz P1, P2, P1, P3, a w B P2, P4, P2. Podaj trzy liczby wraz z nazwami jednostek. Następnie dopisz zdanie o wariancie bez kodu i wymień warunki obu granic. Do raportu dla zarządu dodaj zakres okresu, regułę liczenia i liczbę nieuzgodnionych wpisów. Ćwiczenie nie wymaga danych prawdziwych osób ani zmiany zasad sprawozdawczych programu.
 
+**Samokontrola:** [trzy pytania GIFT](materialy/25_4_jednostka_pomiaru.gift) ćwiczą podpisywanie jednostki, rozpoznanie nakładania się grup i uczciwe opisanie brakującego kodu.
+
 **Źródło metodyczne:** Komisja Europejska. [ESF+ Common Indicators Toolbox, §3.4.1–3.4.2](https://sfc.ec.europa.eu/system/files/documents/documents/toolbox-october-2021-0.pdf#page=16). Wydanie z października 2021 r., EN, odczyt 5 XII 2026. Materiał rozróżnia jednostkę obserwacji i opisuje pojedynczy rekord uczestnictwa w danej operacji ESF+. Służy tu jako przykład jawnego określenia jednostki, nie jako reguła dla innych programów lub tej fikcyjnej organizacji.
 
 ## 26. Ćwiczenia warsztatowe

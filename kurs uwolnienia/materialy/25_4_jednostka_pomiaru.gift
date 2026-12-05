@@ -1,0 +1,17 @@
+::UW_25_4_UNIT_01::W kartach występuje siedem odrębnych kontaktów i cztery różne osoby. Jak podać oba wyniki? {
+=Zapisać siedem kontaktów i cztery osoby, z określeniem zakresu.#Liczby odpowiadają dwóm różnym jednostkom obserwacji.
+~Zapisać siedem osób, ponieważ każdy wiersz ma numer kontaktu.#Numery kontaktów nie identyfikują odrębnych osób.
+~Zapisać cztery kontakty, ponieważ tylu było ludzi.#Powroty tej samej osoby są kolejnymi kontaktami.
+}
+
+::UW_25_4_UNIT_02::W działaniu A było trzech uczestników, w B dwóch. Znana jest jedna osoba występująca w obu działaniach. Jak nazwać sumę pięć? {
+~To potwierdzona liczba osób w obu działaniach bez powtórzeń.#Osoba z obu działań została w tej sumie uwzględniona dwukrotnie.
+=To liczba par osoba–działanie, a nie liczba różnych osób ogółem.#Każde działanie liczy tę osobę raz w swoim zakresie.
+~To liczba wszystkich odrębnych kontaktów.#Udział w działaniu może obejmować więcej niż jeden kontakt.
+}
+
+::UW_25_4_UNIT_03::Do siedmiu uzgodnionych kontaktów czterech osób dochodzi ósmy, bez kodu osoby. Nie ma innych braków. Co można potwierdzić? {
+~Potwierdzono pięć osób, bo każdy brakujący kod oznacza nową osobę.#Taki kontakt może dotyczyć już ujętej osoby.
+~Potwierdzono cztery osoby jako pełny wynik, bo brak kodu nie zmienia danych.#Kontakt może należeć do jeszcze nieuwzględnionej osoby.
+=Potwierdzono osiem kontaktów, a liczba osób może wynosić cztery albo pięć.#Granice wynikają z tego, czy ósmy kontakt dotyczy jednej z czterech osób czy kogoś nowego.
+}
