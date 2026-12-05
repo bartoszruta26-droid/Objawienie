@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "f6df5f29c0a8aa89c7bb85975a973e4d5f50c382",
-  "cycleUtc": "2026-12-05T21:24:00Z",
+  "verifiedContentHead": "8c5eff903e5a260d126ba3a5111ae851d4db5668",
+  "cycleUtc": "2026-12-05T22:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "f6df5f29c0a8aa89c7bb85975a973e4d5f50c382"
+    "8c5eff903e5a260d126ba3a5111ae851d4db5668"
   ],
   "resume": [
     {
