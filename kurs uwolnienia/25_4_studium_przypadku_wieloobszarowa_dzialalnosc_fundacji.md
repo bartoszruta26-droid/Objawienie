@@ -1981,6 +1981,8 @@ W pierwszym okresie prawie wszystkie obserwacje pochodziły z trybu A, który w 
 
 **Ćwiczenie:** [karta obliczeń CSV](materialy/25_4_karta_zmiany_skladu.csv) zawiera cztery dane wejściowe. Wariant tekstowy: przepisz liczniki i mianowniki z tabeli, dodaj je osobno dla każdego okresu, a na końcu policz wersję z dwiema równymi wagami. Zapisz przykładową wiadomość dla zarządu: „Wynik ogółem był niższy, ale w obu trybach zauważono wzrost odsetka. Zmieniło się to, z którego trybu pochodzi większość obserwacji. Nie ustalono przyczyny”. Liczb nie używaj jako kryterium rozliczenia ani podstawy do decyzji o konkretnych ludziach.
 
+**Samokontrola:** [trzy pytania GIFT](materialy/25_4_zmiana_skladu.gift). Bez importu ułóż po jednym zdaniu o wyniku łącznym, wyniku przy wspólnych wagach i przypadku braku mianownika.
+
 **Źródło metodyczne:** Office for National Statistics, [User guide to mortality statistics, metoda bezpośrednia standaryzacji](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/methodologies/userguidetomortalitystatisticsjuly2017), UK, EN, odczyt 5 XII 2026. Źródło instytucjonalne wyjaśnia porównanie wskaźników dla różnych struktur przy wspólnej populacji odniesienia. Tutaj wykorzystano wyłącznie analogię z ustalonymi wagami; ani temat medyczny źródła, ani jego konkretne wagi nie są przenoszone do ćwiczenia fundacji.
 
 

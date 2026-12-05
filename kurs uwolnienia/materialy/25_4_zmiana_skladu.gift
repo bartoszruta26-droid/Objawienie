@@ -1,0 +1,17 @@
+::UW_25_4_M01::Wynik łączny spadł, choć w trybach A i B odsetki wzrosły. Co można odnotować? {
+=Pokazać oba poziomy wyniku i zaznaczyć zmianę liczebności trybów w okresach.#Inny udział grup zmienia wynik łączny bez sprzeczności arytmetycznej.
+~Potwierdzić, że każdy uczestnik radził sobie gorzej.#Wynik zbiorczy nie mierzy indywidualnej zmiany.
+~Usunąć wynik ogółem z raportu jako błąd.#Jest poprawny dla faktycznego składu, ale wymaga kontekstu.
+}
+
+::UW_25_4_M02::Dla obu okresów użyto tych samych równych wag A i B. Jak nazwać uzyskane 65 i 75 procent? {
+~Rzeczywistymi odsetkami uczestników w obu okresach.#Przeliczenie nie korzysta z faktycznej proporcji grup.
+=Odsetkami przeliczonymi przy wspólnych wagach ćwiczebnych.#Dodatkowe porównanie nie zastępuje wartości obserwowanych.
+~Oszacowaniem wpływu programu po odjęciu wszystkich innych przyczyn.#Wspólne wagi nie wykazują związku przyczynowego.
+}
+
+::UW_25_4_M03::W nowym miesiącu tryb B nie ma żadnych obserwacji. Jak bezpiecznie opisać porównanie obu trybów? {
+~Wpisać zero procent w trybie B.#Brak mianownika nie jest zmierzonym zerem.
+~Użyć ostatniego wyniku B jako pewnego wyniku za nowy okres.#To wymagałoby jawnego założenia, nie jest obserwacją.
+=Oznaczyć brak mianownika i nie liczyć wspólnego wskaźnika bez osobnego założenia.#Oddziel dostępny wynik A od nieobserwowalnego B.
+}
