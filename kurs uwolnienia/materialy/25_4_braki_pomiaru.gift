@@ -1,0 +1,17 @@
+::UW_25_4_B01::Znanych jest 27 poprawnych, 9 niepoprawnych i 24 brakujące wyniki. Jak interpretować zakres 45–85 procent? {
+~To przedział ufności wyznaczony z ankiety.#Nie wyznaczano rozkładu ani niepewności losowej.
+=To granice obliczone przy dwóch skrajnych założeniach o 24 brakach.#Granice wynikają z licznika 27 lub 51 i mianownika 60.
+~To oszacowanie przyczynowego wpływu zajęć.#Nie ustalano co by się stało bez zajęć.
+}
+
+::UW_25_4_B02::Próg ćwiczebny to co najmniej 70 procent spośród 60 osób. Jest 27 znanych poprawnych wyników. Co jest prawdą? {
+=Warunek spełniłoby co najmniej 15 poprawnych odpowiedzi wśród 24 brakujących, lecz nie wiemy czy tak było.#42 minus 27 daje 15; możliwość nie potwierdza osiągnięcia progu.
+~Wystarczy co najmniej 7 dodatkowych poprawnych odpowiedzi.#Z takim przyrostem byłoby tylko 34 z 60.
+~Wynik 75 procent u odpowiadających potwierdza próg w całej grupie.#To odsetek z 36 znanych odpowiedzi, nie z 60 osób.
+}
+
+::UW_25_4_B03::Zespół nie ustalił przyczyny 24 braków. Jaki opis jest rzetelny? {
+~Brakujące wyniki to osoby bez nabytej wiedzy.#Nie znamy ich odpowiedzi ani stanu wiedzy.
+~Nieodpowiadający mieli z pewnością trudniejszy dostęp.#Tego powodu nie udokumentowano.
+=Przyczyna braków jest nieznana; przed kolejnym pomiarem można sprawdzić dostępność sposobu odpowiedzi.#Hipotezę o dostępności trzeba sprawdzić zamiast wpisywać ją jako fakt.
+}

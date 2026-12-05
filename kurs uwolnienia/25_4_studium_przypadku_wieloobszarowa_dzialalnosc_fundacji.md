@@ -1960,6 +1960,8 @@ Nie zamieniaj różnicy w dowód intencji: brak odpowiedzi może wynikać z ró�
 
 **Zadanie:** uzupełnij [kartę granic wyniku](materialy/25_4_karta_brakow_pomiaru.csv) w arkuszu lub oblicz na papierze granice, liczbę potrzebną przy 70% i wniosek dla 90%. W ostatnim wierszu napisz decyzję, której dane nie uzasadniają. Przykład bez arkusza: „Odnotowano 27 poprawnych wśród 36 odpowiedzi. Wynik pozostałych 24 osób jest nieznany. Nie mamy podstaw do potwierdzenia progu 70% dla wszystkich ani do przypisania różnicy zajęciom”.
 
+**Samokontrola:** [trzy pytania GIFT o brakach pomiaru](materialy/25_4_braki_pomiaru.gift). Bez importu można odpowiedzieć pisemnie: podaj założenia obu granic, policz liczbę potrzebną przy 70% i wyjaśnij, dlaczego same granice nie mówią nic o przyczynie zmiany.
+
 **Źródło metodyczne:** HM Treasury, [Magenta Book, aneks A, część „Surveys”](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html), odczyt 5 XII 2026. Aneks opisuje ryzyko systematycznych różnic między odpowiadającymi i nieodpowiadającymi. Liczby, granice oraz progi w tabeli są autorskim ćwiczeniem rachunkowym, nie cytatem, wymogiem grantowym ani zaleceniem określonej metody estymacji.
 
 
