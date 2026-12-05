@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "d7e720452f18224463492973f817399e2af02517",
-  "cycleUtc": "2026-12-05T10:24:00Z",
+  "verifiedContentHead": "d5b498fdfb0fe6e937b79f23e8e23cd8c96fa204",
+  "cycleUtc": "2026-12-05T11:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.42.1-1",
+  "autopilot": "0.43.3-1",
   "verifiedCommits": [
-    "d7e720452f18224463492973f817399e2af02517"
+    "d5b498fdfb0fe6e937b79f23e8e23cd8c96fa204"
   ],
   "resume": [
     {
@@ -195,7 +195,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "a9a9d9457de856d84efe5b7bbd54f003763544fc",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "6a0bf413ff6183ec5975f2b38501b2beae871cfc",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -222,7 +222,8 @@
     "kurs uwolnienia/materialy/26_1_karta_aktualnosci_formularza.csv": "ba7f611187c921e74d56ed597dd2ea2eb89fd210",
     "kurs uwolnienia/materialy/26_1_aktualnosc_formularza.gift": "5ebf3cb4f9fc91476965470babd78c791c95b915",
     "kurs uwolnienia/materialy/26_1_karta_dowodow_po_zamknieciu.csv": "010779807b6642edee27a3fe1b55c2edd64c5f8f",
-    "kurs uwolnienia/materialy/26_1_dowody_po_zamknieciu.gift": "e2239c88554655ceeee3e7dfeae125f35bef7b82"
+    "kurs uwolnienia/materialy/26_1_dowody_po_zamknieciu.gift": "e2239c88554655ceeee3e7dfeae125f35bef7b82",
+    "kurs uwolnienia/materialy/27_1_sprawdzenie_arkusza_uczestnika.md": "fc1a82b36c245fa2ae56f6e702773d4de0bbbbba"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -363,16 +364,17 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T10:28:39Z",
-  "deadlineAtUtc": "2026-12-05T11:00:39Z",
+  "startedAtUtc": "2026-12-05T11:30:45Z",
+  "deadlineAtUtc": "2026-12-05T12:02:45Z",
   "lastVerified": {
-    "chapter": "26.1",
-    "section": "29.3",
-    "csvRows": 4,
-    "gift": 2,
-    "feedback": 6,
+    "chapter": "27.1",
+    "check": "training worksheet alignment",
+    "prompts": 50,
+    "options": 200,
+    "keyRows": 50,
+    "blankAnswerSlots": 50,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T10:30:24Z"
+    "verifiedAtUtc": "2026-12-05T11:31:49Z"
   }
 }
