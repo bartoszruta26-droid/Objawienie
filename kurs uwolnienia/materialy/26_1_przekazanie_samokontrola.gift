@@ -1,0 +1,17 @@
+::UW_26_1_P01::Osoba dyżurna potwierdza odbiór wiadomości, ale nie może przejąć przeglądu dokumentacji. Co zapisać? {
+=Otrzymanie wiadomości oraz niepotwierdzone przejęcie zadania jako dwa osobne fakty.#Odbiór komunikatu nie zmienia odpowiedzialności.
+~Przejęcie zadania przez dyżurnego.#Sama deklaracja odbioru nie oznacza przejęcia.
+~Ukończenie przeglądu.#Nikt nie przedstawił dowodu przeglądu.
+}
+
+::UW_26_1_P02::Raport końcowy zaleca zmianę formularza. W rejestrze nie ma decyzji. Jaki następny krok jest uzasadniony? {
+=Przekazać zalecenie do przeglądu właściwej roli i zachować aktualny formularz do osobnej decyzji.#Wniosek z przeglądu nie zmienia obowiązującej wersji.
+~Zastąpić formularz w dniu zamknięcia projektu.#Zamknięcie projektu nie zatwierdza tej zmiany.
+~Wykreślić zalecenie z raportu, żeby uniknąć pomyłki.#Zalecenie jest przydatne, jeśli opisano je jako niezatwierdzone.
+}
+
+::UW_26_1_P03::Właściwa rola przejęła przegląd pakietu v3. Który zapis pozwala potwierdzić, że przegląd rzeczywiście wykonano? {
+=Notatka recenzji wskazująca v3, zakres przeglądu i wynik.#Dowód odnosi się do tej samej wersji i konkretnej czynności.
+~Notatka dotycząca poprzedniego pakietu v2.#Wersje nie są wymienne bez odrębnego uzasadnienia.
+~Termin przeglądu w kalendarzu.#Zaplanowanie nie jest dowodem wykonania.
+}

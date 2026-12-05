@@ -1967,6 +1967,8 @@ Prowadzący przekazuje [kartę przekazania otwartych spraw](materialy/26_1_przek
 
 Komisja Europejska. [PM² Project Management Methodology Overview, 2025, rozdział „Closing Phase”, część „Administrative Closure”](https://pm2.europa.eu/pm2-methodologies/pm2-project-management_en). Rozdział rozróżnia raport zamykający i przekazanie odpowiedzialności oraz dokumentacji rolom prowadzącym późniejszą działalność. [PM² Artefacts](https://pm2.europa.eu/pm2-artefacts_en) wymienia odrębnie raport końcowy, listę sprawdzenia przejścia i rejestr decyzji. Odczyt stron wydawcy i fragmentu opisu: 5.12.2026. Metodyka jest punktem odniesienia dla ćwiczenia, nie warunkiem prawnym ani warunkiem konkretnego grantu. Nie użyto materiałów wideo ani kopii formularzy Komisji.
 
+**Samokontrola (osobny zestaw, bez zmiany banku i oceny):** [3 pytania GIFT](materialy/26_1_przekazanie_samokontrola.gift). Przykład bez importu: potwierdzenie „widzę wiadomość” dokumentuje odbiór, ale nie przenosi odpowiedzialności. Na podstawie scen P2 i P4 wskaż po jednym dowodzie, który rozstrzygnąłby, czy sprawa jest gotowa do podjęcia.
+
 **Wariant tekstowy:** do każdego wiersza P1–P4 pod tabelą zanotuj: „odbiór karty / potwierdzone przejęcie / następna czynność / dowód wykonania”. Tam, gdzie brakuje informacji, wpisz „niepotwierdzone” i nazwij brak. Porównaj odpowiedź z kluczem przed przejściem do § 28.
 
 ## 28. Kryteria odbioru końcowego
