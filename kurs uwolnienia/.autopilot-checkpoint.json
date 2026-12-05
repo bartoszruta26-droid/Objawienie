@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "b7e33ab1f7ab3fee7b93872bfb75430f06c7dce6",
-  "cycleUtc": "2026-12-05T14:24:00Z",
+  "verifiedContentHead": "7ca494f20756b34eac57c46bf149a58dd87877b7",
+  "cycleUtc": "2026-12-05T15:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-1",
   "verifiedCommits": [
-    "b7e33ab1f7ab3fee7b93872bfb75430f06c7dce6"
+    "7ca494f20756b34eac57c46bf149a58dd87877b7"
   ],
   "resume": [
     {
@@ -200,6 +200,11 @@
       "id": "UW-26-1-RESTORE-DRILL",
       "state": "READY_FOR_REVIEW",
       "action": "§29.6: próba odtworzenia na papierze, cztery scenariusze i bank samokontroli. Niezależny odczyt i rzeczywista próba szkoleniowa niepotwierdzone. Nie używać danych produkcyjnych; bez zmian kryteriów."
+    },
+    {
+      "id": "UW-25-4-REVISION-VINTAGE",
+      "state": "READY_FOR_REVIEW",
+      "action": "§25.4.7: cztery fikcyjne przypadki rozróżniają datę stanu danych i okres realizacji. Zweryfikowane GIFT, CSV, link i HTML; niezależna recenzja i Moodle otwarte."
     }
   ],
   "blobs": {
@@ -210,7 +215,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "cf2e91c7fc105e1375edd340ead60a7c7067afb8",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "d0f56146cc838ca47636b044ae5cbbe03575dafd",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -227,7 +232,7 @@
     "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "4049bfd0c07fdbc47dd830ca7188656632ee0b70",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
-    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "627e15ff0fa7e0f63a08aa373d91a9625e9eaf80",
+    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "1c2daf2ab7f8b67a14a3a0be1d29ec0d03d4af64",
     "kurs uwolnienia/materialy/25_4_karta_odczytu_wskaznika.csv": "aebe75090b4110552fcd32a975eba0329cae6ac7",
     "kurs uwolnienia/materialy/25_4_odczyt_wskaznika.gift": "2b838587ed9e9ede1c1ff08baaf84d23996bcf2d",
     "kurs uwolnienia/materialy/25_4_karta_zmiany_definicji.csv": "7855632bd5e2e85f4aa3b49e2673900941eb0207",
@@ -245,7 +250,9 @@
     "kurs uwolnienia/materialy/26_1_odbior_wykresu.gift": "82f554bbe03831b100800a6fb7393c9a1019b31a",
     "kurs uwolnienia/materialy/26_1_wykres_przekazania.svg": "bdc3a427320f999eaec52f29d7a2defcb5504e59",
     "kurs uwolnienia/materialy/26_1_karta_proby_odtworzenia.csv": "0b6df8a38c01a951851c0808534e607828616f28",
-    "kurs uwolnienia/materialy/26_1_proba_odtworzenia.gift": "4a69d1b00cdc3c71b43cbf8a791a45668d69a0ae"
+    "kurs uwolnienia/materialy/26_1_proba_odtworzenia.gift": "4a69d1b00cdc3c71b43cbf8a791a45668d69a0ae",
+    "kurs uwolnienia/materialy/25_4_karta_wersji_odczytu.csv": "33b4d9bb37cc40814df7534ade056132ab3c0836",
+    "kurs uwolnienia/materialy/25_4_wersje_odczytu.gift": "01d518655367b46697fd6085ad98ccf786d09339"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -386,17 +393,17 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T14:20:03Z",
-  "deadlineAtUtc": "2026-12-05T14:52:03Z",
+  "startedAtUtc": "2026-12-05T15:27:48Z",
+  "deadlineAtUtc": "2026-12-05T15:59:48Z",
   "lastVerified": {
-    "chapter": "26.1",
-    "section": "29.6",
-    "check": "separate availability, integrity and synthetic restoration",
+    "chapter": "25.4",
+    "section": "25.4.7",
+    "check": "preserve contemporaneous and revised counts, do not move late entries between periods",
     "cases": 4,
     "giftQuestions": 2,
     "giftFeedback": 6,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T14:21:18Z"
+    "verifiedAtUtc": "2026-12-05T15:29:15Z"
   }
 }
