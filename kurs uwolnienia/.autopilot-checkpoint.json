@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "97647345c3e0acf724f86c8192e2cfa06a7646c2",
-  "cycleUtc": "2026-12-05T04:24:00Z",
+  "verifiedContentHead": "1f008514efb32ebbd58289fce3687dee1ba7167d",
+  "cycleUtc": "2026-12-05T05:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.42.0-2",
   "verifiedCommits": [
-    "25a80b19161744711ce06c1c4c47cd69126b6d42",
-    "97647345c3e0acf724f86c8192e2cfa06a7646c2"
+    "0f1633c0cbc2b1aa1939a437802fd22b414205e9",
+    "1f008514efb32ebbd58289fce3687dee1ba7167d"
   ],
   "resume": [
     {
@@ -181,6 +181,11 @@
       "id": "UW-25-4-DEFINITION-CHANGE",
       "state": "READY_FOR_REVIEW",
       "action": "§25.4.5: porównanie dwóch definicji przy tych samych odpowiedziach oraz oznaczenie przerwy bez danych. Cztery pozycje CSV i trzy GIFT sprawdzone. Dalej niezależny odczyt i import w autoryzowanym Moodle; nie zmieniać zatwierdzonych kryteriów."
+    },
+    {
+      "id": "UW-25-4-COUNTING-UNITS",
+      "state": "READY_FOR_REVIEW",
+      "action": "§25.4.6: 7 kontaktów, 5 par osoba–działanie, 4 osoby; przy jednym nieuzgodnionym dodatkowym kontakcie granice 4–5 osób. Zweryfikowano CSV i GIFT, dalszy krok niezależny odczyt i autoryzowany test Moodle; nie zmieniać zasad raportowania programu."
     }
   ],
   "blobs": {
@@ -208,11 +213,13 @@
     "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "85b3bd2208a0ff7fdb76c419b438e0c947bf4622",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
-    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "041659a5eefc57017b3646d24b0f2fd8b9b3d447",
+    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "627e15ff0fa7e0f63a08aa373d91a9625e9eaf80",
     "kurs uwolnienia/materialy/25_4_karta_odczytu_wskaznika.csv": "aebe75090b4110552fcd32a975eba0329cae6ac7",
     "kurs uwolnienia/materialy/25_4_odczyt_wskaznika.gift": "2b838587ed9e9ede1c1ff08baaf84d23996bcf2d",
     "kurs uwolnienia/materialy/25_4_karta_zmiany_definicji.csv": "7855632bd5e2e85f4aa3b49e2673900941eb0207",
-    "kurs uwolnienia/materialy/25_4_zmiana_definicji.gift": "1e528080a0aba9a8f0c0922d08f91ad2f8b3470f"
+    "kurs uwolnienia/materialy/25_4_zmiana_definicji.gift": "1e528080a0aba9a8f0c0922d08f91ad2f8b3470f",
+    "kurs uwolnienia/materialy/25_4_karta_jednostki_pomiaru.csv": "69b17fc8c35cd752924c1d6c3a07032c2c4a08a9",
+    "kurs uwolnienia/materialy/25_4_jednostka_pomiaru.gift": "6702cdc4d4e6b776dfa76d0b4a177f399f6400e1"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -353,16 +360,16 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T04:21:28Z",
-  "deadlineAtUtc": "2026-12-05T04:53:28Z",
+  "startedAtUtc": "2026-12-05T05:21:59Z",
+  "deadlineAtUtc": "2026-12-05T05:53:59Z",
   "lastVerified": {
     "chapter": "25.4",
-    "section": "25.4.5",
-    "csvRows": 4,
+    "section": "25.4.6",
+    "csvRows": 7,
     "gift": 3,
     "feedback": 9,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T04:23:17Z"
+    "verifiedAtUtc": "2026-12-05T05:23:31Z"
   }
 }
