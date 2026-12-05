@@ -1,0 +1,11 @@
+::UW_25_04_WO_01::Trzy spóźnione wpisy potwierdzają działania z czerwca, choć wpłynęły w lipcu. Co należy odnotować w ćwiczeniu? {
+=Rewizję wyniku czerwca oraz datę nowego odczytu.#Termin wpływu wpisu i okres realizacji to różne informacje.
+~Wykonanie trzech dodatkowych działań w lipcu.#Wpisy opisują działania z czerwca.
+~Zmianę definicji wskaźnika.#W przykładzie definicja pozostaje bez zmian.
+}
+
+::UW_25_04_WO_02::Jak sprawdzić, jaki wynik znał zarząd w dniu decyzji? {
+~Zawsze użyć najnowszej wersji tabeli bez porównania.#Aktualizacja może obejmować informacje wtedy niedostępne.
+=Sięgnąć do ówczesnej wersji z udokumentowaną datą stanu danych.#Dzięki temu odtwarzasz podstawę decyzji bez podmiany historycznego wyniku.
+~Użyć daty pierwszego działania jako daty odczytu.#Data działania nie identyfikuje wersji raportu.
+}

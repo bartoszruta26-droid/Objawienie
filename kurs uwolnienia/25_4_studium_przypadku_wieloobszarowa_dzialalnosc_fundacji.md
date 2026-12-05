@@ -2032,6 +2032,20 @@ Suma 3 + 2 = 5 opisuje **pary osoba–działanie**, nie osoby ogółem: P2 wchod
 
 **Źródło metodyczne:** Komisja Europejska. [ESF+ Common Indicators Toolbox, §3.4.1–3.4.2](https://sfc.ec.europa.eu/system/files/documents/documents/toolbox-october-2021-0.pdf#page=16). Wydanie z października 2021 r., EN, odczyt 5 XII 2026. Materiał rozróżnia jednostkę obserwacji i opisuje pojedynczy rekord uczestnictwa w danej operacji ESF+. Służy tu jako przykład jawnego określenia jednostki, nie jako reguła dla innych programów lub tej fikcyjnej organizacji.
 
+#### 25.4.7. Wersja odczytu: korekta czerwca nie jest wynikiem lipca
+
+Raport może odpowiadać na dwa różne pytania: „Co wiedzieliśmy w dniu decyzji?” i „Jaki jest dziś najlepiej udokumentowany wynik za tamten okres?”. Oba są zasadne, ale do pierwszego potrzebna jest ówczesna wersja, a do drugiego aktualny odczyt. Eurostat omawia to rozróżnienie w [polityce rewizji](https://ec.europa.eu/eurostat/en/web/main/data/data-revision-policy) i pokazuje na przykładzie [zachowanych wersji wskaźników](https://ec.europa.eu/eurostat/cache/metadata/EN/euroind_vtg_esms.htm). To analogia metodologiczna, nie obowiązek raportowy dla fundacji.
+
+| Pytanie | Dane ćwiczeniowe | Co powiedzieć zarządowi |
+|---|---|---|
+| Co ogłoszono 3 lipca? | 19 potwierdzonych działań zrealizowanych w czerwcu według stanu na 3 lipca | To wynik opublikowany wtedy, nie aktualny stan czerwca |
+| Dlaczego 10 lipca czerwiec pokazuje 22? | Potwierdzono trzy spóźnione wpisy dotyczące działań z czerwca; definicja bez zmian | Czerwiec zrewidowano z 19 do 22. Nie dopisujemy tych trzech do lipca |
+| Co porównać, jeśli lipiec ma 20 w tej samej definicji, ale jest wynikiem wstępnym? | Czerwiec: 22 po rewizji; lipiec: 20 według wcześniejszego etapu kompletności | Podaj obie wartości i status; nie przedstawiaj różnicy jako ostatecznego trendu |
+
+Zostaw ślad umożliwiający odtworzenie odczytu: **okres realizacji, data stanu danych, identyfikator wersji, wynik i przyczyna zmiany**. Oznacz oddzielnie korektę błędu i późniejsze potwierdzenie prawidłowego wpisu. Gdy nie wiadomo, którego okresu dotyczy spóźniona pozycja, odnotuj brak zamiast wybierać miesiąc na podstawie daty otrzymania. Materiał nie zmienia definicji wskaźnika ani zasad określonych przez konkretnego grantodawcę.
+
+Wypełnij [kartę wersji odczytu](materialy/25_4_karta_wersji_odczytu.csv), a potem rozwiąż [dwa pytania samokontroli](materialy/25_4_wersje_odczytu.gift). Wszystkie dane są fikcyjne. W każdej odpowiedzi wskaż, czy odtwarzasz historyczny komunikat, czy najnowszy stan danego okresu.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia

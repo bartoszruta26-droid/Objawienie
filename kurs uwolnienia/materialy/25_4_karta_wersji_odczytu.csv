@@ -1,0 +1,5 @@
+id,stan_fikcyjny,pytanie,oczekiwany_odczyt
+WO1,"3 lipca ogłoszono 19 działań czerwcowych; 10 lipca potwierdzono trzy kolejne działania za czerwiec.","Co wiedział zarząd 3 lipca?","Wówczas ogłoszono 19; odnotuj datę stanu danych."
+WO2,"W drugiej wersji są 22 działania z czerwca; trzy wpisy wpłynęły w lipcu.","Ile wynosi obecnie liczba działań czerwca według tego zestawienia?","22. Spóźnionych trzech wpisów nie przenosi się do lipca."
+WO3,"Lipcowy wynik 20 ma status wstępny; czerwcowy 22 jest już po rewizji.","Czy różnica dwóch działań przesądza o kierunku końcowego trendu?","Nie. Ujawnij różną kompletność odczytów i oznacz status obu wartości."
+WO4,"Wpis wpłynął 10 lipca bez daty działania.","Do którego okresu zaliczyć wpis?","Nie rozstrzygaj na podstawie daty otrzymania. Ustal okres lub oznacz brak."
