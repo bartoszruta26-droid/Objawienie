@@ -1562,6 +1562,21 @@ Za wyborem następnego ćwiczenia powinna stać konkretna obserwacja, a nie sam 
 
 Uzupełnij [kartę powtórnego działania SO1–SO4 (CSV)](materialy/27_3_karta_powtornego_dzialania.csv) albo zapisz w tekście: „obserwacja / jedno działanie / nowa próba / ślad / co nadal otwarte”. Druga osoba ma móc ocenić ślad bez zgadywania. Inspiracją jest [wskazówka EEF o zaplanowaniu wykorzystania informacji zwrotnej](https://d2tic4wvo1iusb.cloudfront.net/production/eef-guidance-reports/feedback/Teacher_Feedback_to_Improve_Pupil_Learning.pdf?v=1711714690#page=10) (zalecenie 3, wydawca brytyjski, wersja EN, odczyt 5 XII 2026). Źródło dotyczy edukacji szkolnej; tutaj zastosowano jedynie zasadę ćwiczenia po informacji zwrotnej, nie przeniesiono wniosków o skuteczności na ten kurs. Materiał nie zmienia skali, wyniku ani regulaminu.
 
+### 20.3. Odnotuj zakres wsparcia, a nie tylko końcowy rezultat
+
+Dwie dobrze wypełnione karty w §20.2 mogą świadczyć o różnym etapie nauki. Jedna osoba sama wybrała sposób sprawdzenia wersji. Druga dostała wskazówkę, które pole odczytać. Obie mogły zrobić postęp, ale tylko pierwsza próba dokumentuje samodzielny wybór tego kroku w opisanych warunkach. Nie traktuj merytorycznej pomocy jako porażki: odnotuj ją i dobierz następną próbę. Samodzielność nie wymaga rezygnacji z dostępnego formatu lub pomocy technicznej, która nie podaje rozwiązania.
+
+| Karta | Uzgodniony cel i warunki | Następna czynność |
+| --- | --- | --- |
+| WS1 | Rozpoznać wersję. Prowadzący odczytał tę samą instrukcję, nie wskazując pola ani odpowiedzi. | Zapisz sposób udostępnienia instrukcji; oceń sam wybór pola na podstawie śladu. |
+| WS2 | Rozpoznać wersję. Prowadzący wskazał właściwe pole przed odpowiedzią. | Zapisz skutek po wskazaniu; przygotuj nową fikcyjną kartę, jeśli chcesz poznać samodzielny wybór. |
+| WS3 | Powiązać wpis ze źródłem. Lista kontrolna była jawnie dopuszczona, ale nie zawierała wyniku przykładu. | Oddziel użycie dozwolonego narzędzia od otrzymania gotowej odpowiedzi; wskaż, co uczestnik zrobił sam. |
+| WS4 | Powiązać wpis ze źródłem. W pierwszej karcie nie zachowano informacji, jakiego wsparcia udzielono. | Zapisz „zakres wsparcia nieustalony”; nie uzupełniaj wcześniejszego śladu z domysłu. |
+
+Wypełnij [kartę zakresu wsparcia (CSV)](materialy/27_3_karta_zakresu_wsparcia.csv) albo zapisz osobno: „sprawdzany krok / dostęp / wskazówka merytoryczna / ślad / co sprawdzę następnie”. W WS3 wynik dotyczy pracy z dopuszczoną listą, nie pracy bez niej. W WS4 ustalenie warunków kolejnej próby to zadanie organizatora, a nie dowód braku umiejętności uczestnika.
+
+[Materiał metodyczny EEF o samoregulacji](https://educationendowmentfoundation.org.uk/16-19/developing-independent-learners/metacognition-and-self-regulation) (UK, EN, odczyt 6 XII 2026) opisuje stopniowe przekazywanie odpowiedzialności za wybór strategii i potrzebę sprawdzania działania w konkretnym kontekście. Tu wykorzystano wyłącznie rozróżnienie między ćwiczeniem przy wsparciu a dokumentowaniem samodzielnego kroku. Karta jest dodatkiem szkoleniowym: nie zmienia punktów, dostosowań ani zasad egzaminu.
+
 ## 21. Lista kontrolna zamknięcia egzaminu
 
 ### Przed ogłoszeniem wyniku

@@ -1,0 +1,5 @@
+id,warunek,sprawdzany_krok,nastepna_czynnosc
+WS1,Równoważna instrukcja bez odpowiedzi,Rozpoznanie wersji,Odnotuj format oraz rzeczywisty wybór pola
+WS2,Wskazanie pola przed odpowiedzią,Rozpoznanie wersji,Następna próba na innej fikcyjnej karcie
+WS3,Dopuszczona lista bez klucza,Powiązanie wpisu ze źródłem,Zapisz użycie listy i samodzielne powiązanie
+WS4,Nieustalony zakres otrzymanego wsparcia,Powiązanie wpisu ze źródłem,Zachowaj brak informacji i ustal warunki kolejnej próby
