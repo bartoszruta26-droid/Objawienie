@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "8dcc9d77676039401690323638a6f00124bd86b4",
-  "cycleUtc": "2026-12-05T13:24:00Z",
+  "verifiedContentHead": "b7e33ab1f7ab3fee7b93872bfb75430f06c7dce6",
+  "cycleUtc": "2026-12-05T14:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-1",
   "verifiedCommits": [
-    "8dcc9d77676039401690323638a6f00124bd86b4"
+    "b7e33ab1f7ab3fee7b93872bfb75430f06c7dce6"
   ],
   "resume": [
     {
@@ -195,6 +195,11 @@
       "id": "UW-26-1-CHART-HANDOFF",
       "state": "READY_FOR_REVIEW",
       "action": "§29.5: porównanie wykresu z pełnym opisem i tabelą, cztery scenariusze OW i dwa osobne pytania. Potrzebny niezależny odczyt dwóch osób; bez zmian kryteriów i Moodle."
+    },
+    {
+      "id": "UW-26-1-RESTORE-DRILL",
+      "state": "READY_FOR_REVIEW",
+      "action": "§29.6: próba odtworzenia na papierze, cztery scenariusze i bank samokontroli. Niezależny odczyt i rzeczywista próba szkoleniowa niepotwierdzone. Nie używać danych produkcyjnych; bez zmian kryteriów."
     }
   ],
   "blobs": {
@@ -205,7 +210,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "b303131b3f4d346081e328509340de7dfaa0b37f",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "cf2e91c7fc105e1375edd340ead60a7c7067afb8",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -219,7 +224,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "6b5009e173b071df976bebd1773ad4552f8504ac",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "4049bfd0c07fdbc47dd830ca7188656632ee0b70",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "627e15ff0fa7e0f63a08aa373d91a9625e9eaf80",
@@ -238,7 +243,9 @@
     "kurs uwolnienia/materialy/26_1_ryzyko_zestawien.gift": "57eb8c7e176f23b09f05a2f011ba8eb69dd925eb",
     "kurs uwolnienia/materialy/26_1_karta_odbioru_wykresu.csv": "28c63eab51c822989307ad18f7e482e8026f75c1",
     "kurs uwolnienia/materialy/26_1_odbior_wykresu.gift": "82f554bbe03831b100800a6fb7393c9a1019b31a",
-    "kurs uwolnienia/materialy/26_1_wykres_przekazania.svg": "bdc3a427320f999eaec52f29d7a2defcb5504e59"
+    "kurs uwolnienia/materialy/26_1_wykres_przekazania.svg": "bdc3a427320f999eaec52f29d7a2defcb5504e59",
+    "kurs uwolnienia/materialy/26_1_karta_proby_odtworzenia.csv": "0b6df8a38c01a951851c0808534e607828616f28",
+    "kurs uwolnienia/materialy/26_1_proba_odtworzenia.gift": "4a69d1b00cdc3c71b43cbf8a791a45668d69a0ae"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -379,18 +386,17 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T13:19:55Z",
-  "deadlineAtUtc": "2026-12-05T13:51:55Z",
+  "startedAtUtc": "2026-12-05T14:20:03Z",
+  "deadlineAtUtc": "2026-12-05T14:52:03Z",
   "lastVerified": {
     "chapter": "26.1",
-    "section": "29.5",
-    "check": "equivalence of chart and text in synthetic workshop",
+    "section": "29.6",
+    "check": "separate availability, integrity and synthetic restoration",
     "cases": 4,
     "giftQuestions": 2,
     "giftFeedback": 6,
     "html": "pass",
-    "svg": "Inkscape render",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T13:21:27Z"
+    "verifiedAtUtc": "2026-12-05T14:21:18Z"
   }
 }
