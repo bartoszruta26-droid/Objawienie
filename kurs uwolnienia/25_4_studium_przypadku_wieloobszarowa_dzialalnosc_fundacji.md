@@ -1933,6 +1933,8 @@ Po zajęciach odpowiedziało 36 z 60 obecnych, a 27 osób odpowiedziało poprawn
 
 **Zadanie:** uzupełnij [kartę odczytu wskaźnika](materialy/25_4_karta_odczytu_wskaznika.csv) lub na papierze zanotuj okres, źródło, licznik, mianownik oraz granicę wniosku. Przy braku odpowiedzi nie wpisuj zera jako wyniku osoby. Jeżeli w innym miesiącu zmieniła się definicja pytania, zaznacz zmianę wersji narzędzia zamiast łączyć wartości w prosty trend.
 
+**Samokontrola:** [trzy pytania GIFT](materialy/25_4_odczyt_wskaznika.gift), osobny zestaw ćwiczebny. Nie zmienia zasad egzaminu ani wskaźników w innych rozdziałach. Wariant do rozwiązania bez importu: opisz, czego nie wykazuje W2, W3 i W4, po jednym wniosku dla każdego wiersza.
+
 #### 25.4.2. Źródła i wariant tekstowy
 
 - OECD. [Glossary of Key Terms in Evaluation and Results-Based Management for Sustainable Development, wyd. 2](https://doi.org/10.1787/632da462-en-fr-es). 2023. Słownik międzynarodowy w wersji EN/FR/ES. Do ćwiczenia: porównaj terminy *output* i *outcome*. Stosujemy dydaktyczne rozróżnienie produktu i zmiany, nie definicję właściwą konkretnej umowie.

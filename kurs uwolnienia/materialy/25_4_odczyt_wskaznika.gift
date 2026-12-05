@@ -1,0 +1,17 @@
+::UW_25_4_W01::Spośród 60 obecnych odpowiedziało 36 osób. Poprawnie odpowiedziało 27. Co można napisać? {
+=Poprawnych było 27 z 36 odpowiedzi. Wyniku pozostałych osób nie ustalono.#Zachowaj mianownik odpowiedzi i osobno podaj udział odpowiadających.
+~75 procent wszystkich obecnych poprawiło wiedzę.#Nie ma pełnego pomiaru ani porównania wiedzy.
+~Osoby bez odpowiedzi udzieliły odpowiedzi błędnych.#Brak wyniku nie jest równoważny błędnej odpowiedzi.
+}
+
+::UW_25_4_W02::Odsetki przed i po zajęciach pochodzą z grup o nieustalonej zgodności. Jaki wniosek jest obroniony? {
+=Można opisać oba wyniki z osobna bez wniosku o zmianie indywidualnej.#Nie wiemy czy porównujemy te same osoby.
+~Można policzyć zmianę każdej osoby z różnicy odsetków.#Wynik zbiorczy nie daje par pomiarów.
+~Zmiana jest dowodem działania programu.#Jej źródło nie zostało wykazane.
+}
+
+::UW_25_4_W03::W tej samej grupie wynik wzrósł, ale między pomiarami odbyło się też niezależne szkolenie. Co odnotować? {
+=Obserwowaną zmianę oraz alternatywne wyjaśnienie jej przyczyny.#Wzrost nie pozwala sam przypisać skutku jednemu projektowi.
+~Że pierwszy projekt na pewno spowodował całą zmianę.#Dane nie rozdzielają wpływów.
+~Że nic się nie zmieniło.#Niepewność przyczyny nie unieważnia zaobserwowanej zmiany.
+}
