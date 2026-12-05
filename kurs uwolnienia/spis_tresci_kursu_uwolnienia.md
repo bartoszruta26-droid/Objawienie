@@ -1311,7 +1311,7 @@ Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawier
 
 ### 27.1. Część teoretyczna
 
-[Rozdział 27.1. Kompendium i Bank 50 pytań](27_1_czesc_teoretyczna_egzaminu_koncowego.md) · [Karta odbioru widoczności quizu](materialy/27_1_karta_widocznosci_quizu.md) · [Kalibracja wersji klucza](materialy/27_1_kalibracja_klucza.md) · [Wynik porównania arkusza](materialy/27_1_sprawdzenie_arkusza_uczestnika.md)
+[Rozdział 27.1. Kompendium i Bank 50 pytań](27_1_czesc_teoretyczna_egzaminu_koncowego.md) · [Karta odbioru widoczności quizu](materialy/27_1_karta_widocznosci_quizu.md) · [Kalibracja wersji klucza](materialy/27_1_kalibracja_klucza.md) · [Wynik porównania arkusza](materialy/27_1_sprawdzenie_arkusza_uczestnika.md) · [Data pytania a stan prawny](27_1_czesc_teoretyczna_egzaminu_koncowego.md#2231-data-pytania-data-ogłoszenia-i-stan-prawny) · [Karta daty stanu prawnego (CSV)](materialy/27_1_karta_daty_stanu_prawnego.csv)
 
 1. Podstawy prawne darowizn.
 2. Finansowanie kultu religijnego.
