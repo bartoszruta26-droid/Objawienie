@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "0e073f37a147dba4bd2fe42311689e8aa89678ca",
-  "cycleUtc": "2026-12-05T17:24:00Z",
+  "verifiedContentHead": "04a87cfd4639c15e5cbb8e862aee2e7eea3d798f",
+  "cycleUtc": "2026-12-05T18:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "0e073f37a147dba4bd2fe42311689e8aa89678ca"
+    "04a87cfd4639c15e5cbb8e862aee2e7eea3d798f"
   ],
   "resume": [
     {
@@ -215,6 +215,11 @@
       "id": "UW-25-4-OBSERVATION-WINDOW",
       "state": "READY_FOR_REVIEW",
       "action": "§25.4.9: 4 przypadki, CSV, HTML i 2 GIFT; rozróżnienie okna 30/90 dni, wyniku brakującego i jeszcze nienależnego. Nie dublować."
+    },
+    {
+      "id": "UW-25-4-CHANGE-ATTRIBUTION",
+      "state": "READY_FOR_REVIEW",
+      "action": "§25.4.10 rozdziela zmianę obserwowaną od jej przypisania programowi; sprawdzono 4 sceny, 2 GIFT i HTML. Rozważyć kolejny odrębny brak 26.1 lub 27.1; nie dublować kolejnych ćwiczeń o wskaźnikach. Import Moodle nadal wymaga uprawnionej instancji."
     }
   ],
   "blobs": {
