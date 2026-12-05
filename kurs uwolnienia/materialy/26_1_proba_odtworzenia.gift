@@ -1,0 +1,11 @@
+::UW_26_1_OD_01::Co wolno stwierdzić, gdy kopia widnieje na liście, ale nie przeprowadzono próby? {
+=Kopia jest wskazana, a możliwość odtworzenia pozostaje niepotwierdzona.#Obecność na liście nie potwierdza odzyskania dokumentów.
+~Potwierdzono powrót usługi do działania.#Nie wykonano próby operacyjnej.
+~Potwierdzono kompletność wszystkich dokumentów.#Nie sprawdzono zawartości.
+}
+
+::UW_26_1_OD_02::W próbie otwarto starszą wersję formularza, a plan wskazuje nowszą. Jaki zapis jest właściwy? {
+~Odtworzono aktualny pakiet.#Otwarta kopia nie ma oczekiwanej wersji.
+=Potwierdzono odczyt starego pliku; odtworzenie właściwej wersji nadal jest otwarte.#Wynik techniczny i zgodność wersji są odrębne.
+~Każda czytelna kopia zastępuje planowaną wersję.#Czytelność nie potwierdza aktualności.
+}

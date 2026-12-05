@@ -2131,6 +2131,21 @@ W dwóch miesiącach z wynikiem zarejestrowano więcej potwierdzeń w marcu niż
 
 W [karcie odbioru wykresu CSV](materialy/26_1_karta_odbioru_wykresu.csv) są cztery warianty do samokontroli. Można je omówić bez otwierania grafiki. Dwa dodatkowe [pytania GIFT dla prowadzącego](materialy/26_1_odbior_wykresu.gift) stanowią ćwiczenie, nie zmieniają egzaminu ani punktacji.
 
+### 29.6. Kopia istnieje, ale czy da się ją odtworzyć?
+
+Samo potwierdzenie „kopia dostępna” nie mówi, czy zawiera właściwą wersję i czy można odzyskać potrzebny dokument. Zgodnie z [ramami NIST CSF 2.0](https://csrc.nist.gov/Projects/cybersecurity-framework/Filters), przed użyciem sprawdza się integralność materiału do odtworzenia (RC.RP-03), a po odzyskaniu oddzielnie weryfikuje to, co odtworzono, i potwierdza powrót do działania (RC.RP-05). Poniższe ćwiczenie przenosi to rozróżnienie na kilka dokumentów szkoleniowych; nie jest testem odporności produkcyjnej ani warunkiem umowy.
+
+| Etap | Minimalny dowód w fikcyjnym projekcie | Czego nie wpisywać |
+|---|---|---|
+| Kopia dostępna | Oznaczenie daty, wersji i listy plików w pakiecie szkoleniowym | „Odtworzono” tylko dlatego, że istnieje archiwum |
+| Kopia sprawdzona przed próbą | Zgodność z oczekiwaną listą i wersją plików, z wiarygodnym punktem odniesienia | „Integralność potwierdzona” na podstawie samej nazwy ZIP |
+| Pliki odzyskane w miejscu testowym | Wynik otwarcia dokumentów, w tym zawartość względem fikcyjnego wzorca | „Usługa działa” tylko dlatego, że ekstrakcja się zakończyła |
+| Uczestnik wykonał odrębną próbę | Wynik konkretnej czynności na odzyskanym materiale w kopii ćwiczeniowej | „Wznowiono działanie produkcyjne” na podstawie próby |
+
+**Zadanie do samokontroli.** Do [karty próby odtworzenia](materialy/26_1_karta_proby_odtworzenia.csv) wpisz wniosek w języku dowodu. Jeśli udało się odczytać instrukcję, ale brakuje przykładowego załącznika, odnotuj częściowy wynik, nie „całość działa”. Jeśli bieżący wzór ma wersję 3, a jedyna czytelna kopia ma wersję 2, opisz wynik techniczny i rozbieżność wersji osobno. Nie zastępuj czynnej wersji starszym plikiem na potrzeby sprawdzianu.
+
+Próba nie wymaga danych uczestników, aktywnych kont ani przetwarzania rzeczywistych kopii. Użyj wyłącznie fikcyjnych materiałów w osobnym miejscu. Dwa [pytania GIFT](materialy/26_1_proba_odtworzenia.gift) stanowią samokontrolę bez wpływu na egzamin i punktację.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

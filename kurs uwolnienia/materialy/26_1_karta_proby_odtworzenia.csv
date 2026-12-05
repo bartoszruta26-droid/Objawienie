@@ -1,0 +1,5 @@
+id,obserwacja,potwierdzone,niepotwierdzone,nastepny_krok
+OD1,"Archiwum szkoleniowe jest na liście; plików nie otwarto","Dostępność kopii","Czy kopia jest pełna i odtwarzalna","Sprawdzić wersję i listę oczekiwanych plików"
+OD2,"W miejscu testowym otwarto instrukcję; brakuje fikcyjnego załącznika","Częściowe odtworzenie","Kompletność pakietu","Wskazać brakujący dokument przed kolejną próbą"
+OD3,"W ćwiczeniu otwiera się wersja druga; w planie wskazano trzecią","Czytelność starszej wersji","Dostępność właściwej wersji","Ustalić kopię zawierającą uprawniony aktualny wzór"
+OD4,"Kopia zawiera właściwy wzór i ktoś wykonał ćwiczenie bez autora","Odtworzenie i wykonanie określonej próby","Powrót usługi produkcyjnej","Zapisać zakres próby bez deklarowania wdrożenia"
