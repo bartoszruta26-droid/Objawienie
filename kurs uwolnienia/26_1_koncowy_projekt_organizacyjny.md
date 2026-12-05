@@ -1971,6 +1971,21 @@ Komisja Europejska. [PM² Project Management Methodology Overview, 2025, rozdzia
 
 **Wariant tekstowy:** do każdego wiersza P1–P4 pod tabelą zanotuj: „odbiór karty / potwierdzone przejęcie / następna czynność / dowód wykonania”. Tam, gdzie brakuje informacji, wpisz „niepotwierdzone” i nazwij brak. Porównaj odpowiedź z kluczem przed przejściem do § 28.
 
+#### 27.8.3. Próba ciągłości po przekazaniu
+
+Potwierdzenie przejęcia zadania mówi, **kto za nie odpowiada**. Nie dowodzi jeszcze, że kolejna osoba potrafi wykonać czynność bez autora pakietu. W fikcyjnym projekcie warsztatów wybierz jedną czynność administracyjną, np. przygotowanie zaproszenia ze wzoru. Odbiorca używa tylko wskazanej wersji materiałów, w kopii ćwiczeniowej, bez rzeczywistych adresów czy uprawnień. Ma sporządzić niewysłany szkic albo zapisać dokładne miejsce, w którym nie może kontynuować. To próba instrukcji i przekazania, nie uruchomienie usługi.
+
+| Karta | Obserwacja po przekazaniu | Co można potwierdzić |
+| --- | --- | --- |
+| C1 | Odbiorca sam tworzy szkic zgodny z opisanym kryterium i wskazuje użyty wzór. | Wykazał wykonanie tej czynności w warunkach próbnych. Nie wynika z tego zgoda na wysyłkę. |
+| C2 | Szkic jest poprawny, ale brakujący krok wykonał autor na swoim koncie ćwiczeniowym. | Ukończono demonstrację wspólną; samodzielna ciągłość pozostaje niewykazana. Dopisz brakujący krok i powtórz próbę szkoleniową. |
+| C3 | Odbiorca poprawnie odtwarza szkic, lecz osoba zastępująca nie znajduje właściwej wersji wzoru. | Potwierdzono wynik pierwszej roli, ale nie zastępstwo. Zapisz poprawkę w miejscu prowadzenia aktualnej instrukcji i przeprowadź osobną próbę zastępstwa. |
+| C4 | Odbiorca świadomie zatrzymuje próbę, bo w kopii nie ma zatwierdzonego szablonu ćwiczeniowego. | Potwierdzono bezpieczne zatrzymanie i wskazanie przeszkody, nie wykonanie docelowej czynności. Nie obchodź braku materiału. |
+
+Użyj [karty próby ciągłości (CSV)](materialy/26_1_karta_proby_ciaglosci.csv) albo zapisz: **rola, czynność, warunki próby, dowód, niepotwierdzony element**. Następnie sprawdź się w [dwóch pytaniach GIFT](materialy/26_1_proba_ciaglosci.gift). Wariant bez pliku: uzasadnij, dlaczego szkoleniowy szkic z C1 nie upoważnia do wysyłki, a prawidłowe zatrzymanie z C4 nie dowodzi ukończenia zadania. Nie zmieniaj kryteriów oceny ani banku egzaminacyjnego.
+
+Podstawa metodyczna: Komisja Europejska, [PM² Project Management Methodology Overview, „Manage Transition” i „Manage Business Implementation”](https://pm2.europa.eu/document/download/01738ee9-eac4-4101-8ec6-b9032afb9052_en?filename=PM%C2%B2-PM-Overview.2025.v.1.2_0.pdf#page=42), odczyt 5.12.2026. Dokument rozdziela przekazanie wyników i gotowość organizacji do ich stosowania; cztery karty są autorską adaptacją szkoleniową, nie wzorem wymaganym przez grantodawcę.
+
 ## 28. Kryteria odbioru końcowego
 
 Projekt można uznać za ukończony, jeżeli:

@@ -1,0 +1,5 @@
+karta,rola,czynnosc,warunki,dowod,niepotwierdzony_element
+C1,Odbiorca,Szkic zaproszenia,Samodzielnie według wzoru,Szkic i wersja wzoru,Wysyłka
+C2,Odbiorca i autor,Szkic zaproszenia,Autor wykonał jeden krok,Poprawny szkic wspólny,Samodzielna ciągłość
+C3,Odbiorca i zastępca,Odszukanie wzoru,Zastępca nie odnalazł wersji,Szkic odbiorcy,Zastępstwo
+C4,Odbiorca,Wykrycie brakującego wzoru,Zatrzymana symulacja,Notatka o przeszkodzie,Sporządzenie szkicu
