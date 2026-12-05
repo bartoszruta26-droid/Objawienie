@@ -2043,6 +2043,21 @@ Najważniejsze wnioski:
 
 Prawda wymaga rzetelnego opisu sytuacji. Sprawiedliwość wymaga bezstronnego przydziału środków. Pokój wymaga bezpiecznego rozwiązywania sporów. Miłość wymaga troski o godność i dobro człowieka, a nie jedynie deklaracji. Piękno organizacji ujawnia się w zgodności jej celu, czynów i odpowiedzialności.
 
+### 29.1. Trwałość: oddziel udostępnienie, użycie i utrzymanie rezultatu
+
+Po zakończeniu fikcyjnego projektu przekazano aktualny formularz zapisu na warsztat. Jego istnienie jest **wynikiem pracy projektu**, ale nie mówi, czy zespół nadal go używa ani czy zapis stał się łatwiejszy. Wybierz dla dalszej obserwacji jeden jasno określony wynik i zanotuj okres, zbiór, mianownik oraz rolę odpowiedzialną za przegląd. Zamknięcie projektu nie jest automatycznie końcem obserwacji, a brak obserwacji nie oznacza zera.
+
+| Karta | Materiał do oceny | Co można potwierdzić |
+| --- | --- | --- |
+| T1 | Wersję formularza udostępniono, lecz nie zebrano żadnych danych z użycia. | Produkt jest dostępny. Wdrożenie i korzyść pozostają niepotwierdzone. |
+| T2 | W fikcyjnym miesiącu z 20 kwalifikujących się zapisów 14 obsłużono nową metodą. | Użycie nowej metody wyniosło 14/20 = 70% w opisanym okresie. To nie jest odsetek osób z poprawą dostępu. |
+| T3 | W drugim miesiącu zebrano tylko zapisy internetowe, podczas gdy pierwszy obejmował również telefoniczne. | Nie porównuj miesięcy jako trendu bez ujednolicenia zakresu lub jawnego rozdzielenia kanałów. |
+| T4 | Dwie osoby zgłosiły łatwiejszy zapis; pozostałych nie zapytano. | Można opisać dwie wypowiedzi i brak szerszego pomiaru, nie przypisywać poprawy wszystkim ani wyłącznie formularzowi. |
+
+Wypełnij [kartę trwałości (CSV)](materialy/26_1_karta_trwalosci_rezultatu.csv) lub zapisz **produkt / użycie / dowód korzyści / brak / odpowiedzialna rola**. Dla T2 wskaż, co stanowi mianownik, a dla T4 zaproponuj sposób zebrania opinii w przyszłej fikcyjnej turze bez zapisywania danych wrażliwych. [Dwa pytania GIFT](materialy/26_1_trwalosc_rezultatu.gift) służą samokontroli. Nie zmieniaj kryteriów odbioru ani egzaminu.
+
+Podstawa metodyczna: Komisja Europejska, [PM² Programme Management Guide, §8 „Closing Phase”](https://op.europa.eu/o/opportal-service/download-handler?format=pdf&identifier=66d131c9-8b8c-11eb-b85c-01aa75ed71a1&language=en#page=34), odczyt 5.12.2026. Przywołano zasadę dalszego obserwowania i podtrzymywania korzyści po zamknięciu jako analogię dydaktyczną. Nie jest to zapis warunków finansowania ani termin sprawozdawczy.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
