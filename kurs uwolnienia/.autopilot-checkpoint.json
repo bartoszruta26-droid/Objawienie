@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "fab9a2ac45f3bd129f0f98b63e55f0a3b04c0415",
-  "cycleUtc": "2026-12-05T16:24:00Z",
+  "verifiedContentHead": "0e073f37a147dba4bd2fe42311689e8aa89678ca",
+  "cycleUtc": "2026-12-05T17:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.43.3-3",
+  "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "fab9a2ac45f3bd129f0f98b63e55f0a3b04c0415"
+    "0e073f37a147dba4bd2fe42311689e8aa89678ca"
   ],
   "resume": [
     {
@@ -210,6 +210,11 @@
       "id": "UW-25-4-TARGET-BASELINE",
       "state": "READY_FOR_REVIEW",
       "action": "§25.4.8 rozdziela wynik i zmianę celu w czterech przypadkach; 2 GIFT i HTML sprawdzone. Bez zmiany punktacji i importu Moodle."
+    },
+    {
+      "id": "UW-25-4-OBSERVATION-WINDOW",
+      "state": "READY_FOR_REVIEW",
+      "action": "§25.4.9: 4 przypadki, CSV, HTML i 2 GIFT; rozróżnienie okna 30/90 dni, wyniku brakującego i jeszcze nienależnego. Nie dublować."
     }
   ],
   "blobs": {
@@ -220,7 +225,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "75d678549c893a9dda07d52d9676cc39da37f3b3",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "304183688002df58f20fb4535ce7cb74f528a9e7",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -237,7 +242,7 @@
     "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "4049bfd0c07fdbc47dd830ca7188656632ee0b70",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
-    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "cac91bb2baf6701f450328807e9b807ef4d9819d",
+    "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "d6290550980da6ed4b800bcb7a5fe16b3fc41962",
     "kurs uwolnienia/materialy/25_4_karta_odczytu_wskaznika.csv": "aebe75090b4110552fcd32a975eba0329cae6ac7",
     "kurs uwolnienia/materialy/25_4_odczyt_wskaznika.gift": "2b838587ed9e9ede1c1ff08baaf84d23996bcf2d",
     "kurs uwolnienia/materialy/25_4_karta_zmiany_definicji.csv": "7855632bd5e2e85f4aa3b49e2673900941eb0207",
@@ -259,7 +264,9 @@
     "kurs uwolnienia/materialy/25_4_karta_wersji_odczytu.csv": "33b4d9bb37cc40814df7534ade056132ab3c0836",
     "kurs uwolnienia/materialy/25_4_wersje_odczytu.gift": "01d518655367b46697fd6085ad98ccf786d09339",
     "kurs uwolnienia/materialy/25_4_karta_zmiany_celu.csv": "7f5400a6fa8b3df4990108590bea39c1eb97c3cc",
-    "kurs uwolnienia/materialy/25_4_zmiana_celu.gift": "655dce56b6f6495ffb9ebbf821b63f66aae223b1"
+    "kurs uwolnienia/materialy/25_4_zmiana_celu.gift": "655dce56b6f6495ffb9ebbf821b63f66aae223b1",
+    "kurs uwolnienia/materialy/25_4_karta_okna_obserwacji.csv": "1aa1e2cd3b8a2195a02b590d3941d0dfb7ac741f",
+    "kurs uwolnienia/materialy/25_4_okno_obserwacji.gift": "136f8f26c3028ff21beedbef8db3e66b63dcf49f"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -400,17 +407,17 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T16:29:08Z",
-  "deadlineAtUtc": "2026-12-05T17:01:08Z",
+  "startedAtUtc": "2026-12-05T17:22:33Z",
+  "deadlineAtUtc": "2026-12-05T17:54:33Z",
   "lastVerified": {
     "chapter": "25.4",
-    "section": "25.4.8",
-    "check": "separate observed results from proposed, approved and prospective targets",
+    "section": "25.4.9",
+    "check": "separate observation windows, missing and not due",
     "cases": 4,
     "giftQuestions": 2,
     "giftFeedback": 6,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T16:31:38Z"
+    "verifiedAtUtc": "2026-12-05T17:25:25Z"
   }
 }
