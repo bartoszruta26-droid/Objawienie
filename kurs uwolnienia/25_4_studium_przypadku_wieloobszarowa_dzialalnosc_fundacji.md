@@ -2012,6 +2012,24 @@ W sprawozdaniu okresu I użyto D1, w okresie II D2. Odjęcie 60% od 75% daje 15 
 
 **Źródło metodyczne:** Eurostat, [Short-term business statistics: revisions, część „Methodological changes”](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Short-term_business_statistics_-_revisions), EN, odczyt 5 XII 2026. Instytucja opisuje zmianę definicji jako możliwą przyczynę przerwy w porównywalności szeregu. Zastosowano wyłącznie analogię do ćwiczenia fundacji, nie przeniesiono przepisów ani standardu statystyki publicznej.
 
+#### 25.4.6. Jednostka pomiaru: kontakty to nie liczba osób
+
+Załóż, że fikcyjna fundacja w jednym okresie prowadzi dwa działania, A i B. Potwierdzono siedem odrębnych kontaktów i cztery różne osoby oznaczone wyłącznie kodami szkoleniowymi P1–P4. Jeden kontakt ma jeden wiersz; powrót tej samej osoby to kolejny kontakt, nie kolejna osoba. Przed liczeniem ustal, czy wskaźnik opisuje **kontakty**, **osoby w danym działaniu**, czy **osoby w obu działaniach łącznie**.
+
+| Zakres | Kontakty według [karty CSV](materialy/25_4_karta_jednostki_pomiaru.csv) | Osoby w podanym zakresie |
+| --- | ---: | --- |
+| A | 4 | P1, P2, P3: 3 osoby |
+| B | 3 | P2, P4: 2 osoby |
+| A i B łącznie | 7 | P1, P2, P3, P4: 4 osoby |
+
+Suma 3 + 2 = 5 opisuje **pary osoba–działanie**, nie osoby ogółem: P2 wchodzi do obu działań. Liczba 7 jest poprawna dla kontaktów. Nie świadczy sama o poprawie dostępności albo trwałości wsparcia. Gdy nie ma podstawy do uzgodnienia, czy zapisy w dwóch działaniach dotyczą tej samej osoby, nie wyliczaj z sumy osób „zasięgu łącznego” i nie łącz dokumentacji na podstawie domysłu.
+
+**Wariant kontrolny:** pojawił się ósmy potwierdzony kontakt, ale w jego wierszu brakuje kodu osoby. Jeśli pozostałe siedem wpisów jest uzgodnionych i nie ma innych braków, można wykazać 8 kontaktów. Liczba osób mieści się między 4 a 5: nowy kontakt może dotyczyć osoby już ujętej albo jednej nowej. Nie wpisuj wartości 5 jako potwierdzonej i nie rozdzielaj dodatkowego kontaktu między A i B, jeśli jego przypisania nie ustalono.
+
+**Ćwiczenie bez arkusza:** w A zapisz P1, P2, P1, P3, a w B P2, P4, P2. Podaj trzy liczby wraz z nazwami jednostek. Następnie dopisz zdanie o wariancie bez kodu i wymień warunki obu granic. Do raportu dla zarządu dodaj zakres okresu, regułę liczenia i liczbę nieuzgodnionych wpisów. Ćwiczenie nie wymaga danych prawdziwych osób ani zmiany zasad sprawozdawczych programu.
+
+**Źródło metodyczne:** Komisja Europejska. [ESF+ Common Indicators Toolbox, §3.4.1–3.4.2](https://sfc.ec.europa.eu/system/files/documents/documents/toolbox-october-2021-0.pdf#page=16). Wydanie z października 2021 r., EN, odczyt 5 XII 2026. Materiał rozróżnia jednostkę obserwacji i opisuje pojedynczy rekord uczestnictwa w danej operacji ESF+. Służy tu jako przykład jawnego określenia jednostki, nie jako reguła dla innych programów lub tej fikcyjnej organizacji.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia
