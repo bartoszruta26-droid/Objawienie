@@ -3,12 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "9eededfd2c53126b8e5a0662b9fe86846558d333",
+  "verifiedContentHead": "6f58e4a4a01b4647cb182e86171c2cc46cb3b32f",
   "cycleUtc": "2026-12-05T19:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "9eededfd2c53126b8e5a0662b9fe86846558d333"
+    "9eededfd2c53126b8e5a0662b9fe86846558d333",
+    "6f58e4a4a01b4647cb182e86171c2cc46cb3b32f"
   ],
   "resume": [
     {
@@ -224,7 +225,7 @@
     {
       "id": "UW-26-1-LESSONS-AND-TRIAL",
       "state": "READY_FOR_REVIEW",
-      "action": "§29.7: WP1–WP4 odróżniają obserwację od hipotezy i decyzji o próbie, bez zmian progów. Dwa pytania i cztery wiersze CSV sprawdzone strukturalnie. Następne: dwa niezależne odczyty na fikcyjnym materiale; bez zastępowania nimi próby Moodle."
+      "action": "§29.7: WP1–WP4 odróżniają obserwację, hipotezę i próbę zmiany; WP2 wyjaśnia zgodność bez potwierdzenia poprawności. Zweryfikowano HTML, CSV i GIFT→XML. Niezależny odczyt i import Moodle niewykonane; nie zmieniono progów."
     }
   ],
   "blobs": {
@@ -249,7 +250,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "4013e8e1fac15cdbfb64e4dde5bc8920c25f0209",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "badaaf4c5b20abbc5423a3264e0780699458c985",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "d6290550980da6ed4b800bcb7a5fe16b3fc41962",
@@ -429,8 +430,9 @@
     "giftQuestions": 2,
     "giftFeedback": 6,
     "source": "European Commission PM² Artefacts and Project Management Highlights",
-    "html": "not run",
+    "html": "Pandoc GFM verified chapter 29.7 anchor, table, example and two relative links",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T19:28:50.397Z"
+    "verifiedAtUtc": "2026-12-05T19:30:25.829Z",
+    "gift": "Moodle course maker parser, 2 unique questions, 6 XML answer feedback"
   }
 }
