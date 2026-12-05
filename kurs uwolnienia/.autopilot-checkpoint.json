@@ -3,12 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "8f0d8e65bc8ab63dba2fd333934c601de016a340",
-  "cycleUtc": "2026-12-04T23:24:00Z",
+  "verifiedContentHead": "4c1f04296a97509ca70b31ccb07a61f2156c5a08",
+  "cycleUtc": "2026-12-05T00:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.42.0-2",
   "verifiedCommits": [
-    "8f0d8e65bc8ab63dba2fd333934c601de016a340"
+    "7f33fd387ca7e5db375bc3162835907728387c59",
+    "4c1f04296a97509ca70b31ccb07a61f2156c5a08"
   ],
   "resume": [
     {
@@ -155,6 +156,11 @@
       "id": "UW-27-2-ATTACHMENT-HANDOFF",
       "state": "READY_FOR_REVIEW",
       "action": "Cztery fikcyjne przypadki O1–O4, pusta karta CSV i czytelne odnośniki. Następne: dwa niezależne odczyty w próbie szkoleniowej; nie zmieniać kryteriów, wyników ani dostępu."
+    },
+    {
+      "id": "UW-26-1-HANDOVER-OPEN-ITEMS",
+      "state": "READY_FOR_REVIEW",
+      "action": "§27.8: cztery fikcyjne przypadki P1–P4, karta CSV i trzy osobne pytania GIFT. Następne: dwa niezależne odczyty, próbny import GIFT tylko na autoryzowanym Moodle. Bez zmiany punktacji i zasad uruchomienia."
     }
   ],
   "blobs": {
@@ -165,7 +171,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "d13614f34ceb51ca283f97168f00a4e4e2f40e9d",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "d821e0ae3192df581465380f3e85e19b1e8fd85d",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -178,7 +184,10 @@
     "kurs uwolnienia/materialy/27_3_czytelna_informacja_zwrotna.md": "bac134135061b7eb93392186a540792fa025fa99",
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
-    "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636"
+    "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "85b3bd2208a0ff7fdb76c419b438e0c947bf4622",
+    "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
+    "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -299,6 +308,15 @@
       "html": "Pandoc GFM",
       "source": "W3C WAI understanding 2.4.4 (informative)",
       "scope": "bez żywej próby, Moodle, audytu zgodności i zmian progów"
+    },
+    "openItemHandover": {
+      "cases": 4,
+      "csvColumns": 7,
+      "emptyReviewRows": 4,
+      "giftQuestions": 3,
+      "giftFeedback": 9,
+      "html": "Pandoc GFM checked, anchor and local asset links",
+      "scope": "Parser GIFT i XML offline; Moodle i próba dwóch osób niewykonane. Bez aktualizacji rejestru multimediów, ponieważ nie dodano nagrań."
     }
   }
 }
