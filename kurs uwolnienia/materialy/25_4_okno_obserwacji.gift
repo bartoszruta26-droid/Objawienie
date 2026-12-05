@@ -1,0 +1,11 @@
+::UW_25_04_OO_01::Czy można opisać niższy odsetek innej grupy po dziewięćdziesięciu dniach jako pogorszenie względem pierwszej grupy po trzydziestu dniach? {
+~Tak, każda różnica odsetków oznacza pogorszenie.#Różne grupy i momenty to odrębne pomiary.
+=Nie. Najpierw rozdziel grupy i momenty, nie przypisuj zmiany tym samym osobom.#Dopasowane obserwacje odpowiadają na inne pytanie.
+~Tak, gdy obie grupy miały tę samą liczebność.#Równa liczebność nie wyrównuje momentu ani składu grup.
+}
+
+::UW_25_04_OO_02::Jak zapisać pomiar po dziewięćdziesięciu dniach, jeśli termin jeszcze nie upłynął? {
+=Pomiar jeszcze nienależny.#Nie jest to obserwowane zero ani brak odpowiedzi po terminie.
+~Niepowodzenie programu.#Nie ma obserwacji pozwalającej na taki wniosek.
+~Odmowa uczestnika.#Termin nie wystąpił i nic nie ustalono o odmowie.
+}

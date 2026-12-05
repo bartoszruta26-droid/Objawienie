@@ -2061,6 +2061,19 @@ W [materiałach PM² Komisji Europejskiej](https://pm2.europa.eu/document/downlo
 
 **Zadanie:** uzupełnij [kartę zmiany celu](materialy/25_4_karta_zmiany_celu.csv). Do komunikatu zarządczego wpisz: wynik, wersję celu, datę i zakres decyzji albo jej brak. Następnie rozwiąż [dwa pytania samokontroli](materialy/25_4_zmiana_celu.gift). Nie zmieniaj kryteriów kursu ani zatwierdzonego zestawu egzaminacyjnego.
 
+#### 25.4.9. Ten sam wskaźnik po 30 i po 90 dniach
+
+Jeżeli cel dotyczy utrzymania rezultatu po ustalonym czasie, zapisz od jakiego zdarzenia liczysz ten czas. Wynik mierzony po 30 dniach od szkolenia odpowiada na inne pytanie niż wynik po 90 dniach. Różnica może być prawdziwa w swojej grupie, ale dwa odczyty z różnych grup i różnych momentów nie pokazują samodzielnie trendu. W [ramach ewaluacji CDC, krok 4](https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm) plan gromadzenia danych obejmuje między innymi moment pomiaru, jego metodę i źródło. To pomoc metodyczna, nie warunek polskiej umowy dotacyjnej.
+
+| Fikcyjna sytuacja | Co można przekazać | Czego nie dopisywać |
+|---|---|---|
+| Grupa A: 12 z 15 ocenionych po 30 dniach; grupa B: 9 z 15 po 90 dniach | Wyniki to odpowiednio 80% po 30 dniach i 60% po 90 dniach. Nazwij grupy i momenty pomiaru. | Różnica 20 p.p. nie dowodzi pogorszenia u tych samych osób. |
+| Te same osoby zmierzono w obu terminach | Zestaw dopasowane pary i odnotuj braki oddzielnie. | Nie przypisuj zaobserwowanej zmiany jednemu czynnikowi bez odpowiedniego projektu badania. |
+| Szkolenie odbyło się niedawno i termin 90 dni jeszcze nie upłynął | Oznacz pomiar jako jeszcze nienależny. | Nie zapisuj zera ani odmowy udziału. |
+| Termin 90 dni upłynął, ale nie otrzymano odpowiedzi | Oznacz brak wyniku w należnym oknie. | Nie zamieniaj braku na „rezultat nieutrzymany”. |
+
+W [karcie okna obserwacji](materialy/25_4_karta_okna_obserwacji.csv) wskaż datę odniesienia, od której liczy się okres, status pomiaru i dokładnie to, co odczytano. Dopiero potem rozwiąż [dwa pytania samokontroli](materialy/25_4_okno_obserwacji.gift). Żadne dane nie dotyczą rzeczywistych osób.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia

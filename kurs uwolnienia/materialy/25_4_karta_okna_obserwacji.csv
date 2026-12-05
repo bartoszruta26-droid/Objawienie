@@ -1,0 +1,5 @@
+id,fikcyjny_zapis,zadanie,odczyt
+OO1,"Grupa A: 12 z 15 po 30 dniach; grupa B: 9 z 15 po 90 dniach.","Oblicz odsetki i nazwij ograniczenie.","80% i 60% w różnych grupach i momentach. Brak dowodu zmiany u tej samej osoby."
+OO2,"Dla tej samej grupy zapisano dwie miary; w części par brak drugiego pomiaru.","Wskaż jednostkę porównania.","Porównanie osób między terminami wymaga par. Braki podaj osobno."
+OO3,"W chwili odczytu od szkolenia minęło 40 dni, a zaplanowano pomiar po 90.","Jaki jest status?","Pomiar po 90 dniach jeszcze nie jest należny."
+OO4,"Czas minął, a osoba nie odpowiedziała na uzgodniony kontakt.","Czy można stwierdzić brak utrzymania rezultatu?","Nie. Brak obserwacji jest osobnym statusem."
