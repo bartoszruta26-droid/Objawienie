@@ -1,0 +1,11 @@
+::UW_25_4_ZP01::Przed warsztatem zadanie wykonało 8/20 osób, a po nim 14/20 osób. W tym samym czasie uproszczono stronę. Który wniosek jest uzasadniony? {
+=W tej grupie wynik wzrósł o 30 punktów procentowych, lecz przyczyna zmiany pozostaje nieustalona.#Porównanie przed i po nie rozdziela działania programu i zmian otoczenia.
+~Program spowodował całą poprawę, bo zmierzono te same osoby.#Ci sami uczestnicy nie wykluczają równoległych wpływów.
+~Zmiana strony na pewno spowodowała całą poprawę.#To alternatywne wyjaśnienie, a nie jej zmierzona przyczyna.
+}
+
+::UW_25_4_ZP02::Grupa porównawcza częściej używała formularza już przed pomiarem. Co zachować w raporcie? {
+=Opisać różnicę początkową i ograniczyć wniosek o wpływie programu.#Sama obecność grupy porównawczej nie usuwa znaczących różnic między grupami.
+~Pominąć różnicę, bo grupy porównano w tym samym miesiącu.#Jednoczesny pomiar nie wyrównuje wcześniejszego doświadczenia.
+~Uznać obie grupy za porównywalne tylko dlatego, że mają po tyle samo osób.#Ta sama liczebność nie wyrównuje cech mających wpływ na wynik.
+}

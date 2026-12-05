@@ -1248,6 +1248,7 @@
 - [Rozdział 25.4: wersje odczytu i rewizja danych](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2547-wersja-odczytu-korekta-czerwca-nie-jest-wynikiem-lipca) · [Karta CSV](materialy/25_4_karta_wersji_odczytu.csv) · [2 pytania GIFT](materialy/25_4_wersje_odczytu.gift)
 - [Rozdział 25.4: wynik i zmieniony cel](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2548-zmieniony-cel-nie-zmienia-wykonanego-wyniku) · [Karta CSV](materialy/25_4_karta_zmiany_celu.csv) · [2 pytania GIFT](materialy/25_4_zmiana_celu.gift)
 - [Rozdział 25.4: różne okna obserwacji](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2549-ten-sam-wskaźnik-po-30-i-po-90-dniach) · [Karta CSV](materialy/25_4_karta_okna_obserwacji.csv) · [2 pytania GIFT](materialy/25_4_okno_obserwacji.gift)
+- [Rozdział 25.4: zmiana a jej przyczyna](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#25410-zaobserwowana-zmiana-nie-wskazuje-jeszcze-jej-przyczyny) · [Karta CSV](materialy/25_4_karta_zmiany_i_przyczyn.csv) · [2 pytania GIFT](materialy/25_4_zmiana_i_przyczyny.gift)
 
 1. Fundacja otrzymuje darowizny.
 2. Fundacja realizuje bezpłatne programy społeczne.

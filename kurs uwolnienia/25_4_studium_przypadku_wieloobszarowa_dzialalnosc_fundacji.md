@@ -2074,6 +2074,20 @@ Jeżeli cel dotyczy utrzymania rezultatu po ustalonym czasie, zapisz od jakiego 
 
 W [karcie okna obserwacji](materialy/25_4_karta_okna_obserwacji.csv) wskaż datę odniesienia, od której liczy się okres, status pomiaru i dokładnie to, co odczytano. Dopiero potem rozwiąż [dwa pytania samokontroli](materialy/25_4_okno_obserwacji.gift). Żadne dane nie dotyczą rzeczywistych osób.
 
+#### 25.4.10. Zaobserwowana zmiana nie wskazuje jeszcze jej przyczyny
+
+Fundacja otrzymała fikcyjne dane od tych samych dwudziestu osób. Przed cyklem wsparcia 8 osób potrafiło samodzielnie odnaleźć formularz; w pomiarze po cyklu było to 14 osób. Zastosowano tę samą definicję i objęto pomiarem te same osoby. Można opisać wzrost z 40% do 70%, czyli o 30 punktów procentowych. W tym samym czasie urząd uprościł jednak stronę formularza. Z tych liczb nie wiadomo, ile osób opanowałoby zadanie bez cyklu ani jaki był wkład zmiany strony.
+
+[CDC, ramy ewaluacji, krok 3](https://www.cdc.gov/evaluation/php/evaluation-framework-action-guide/step-3-focus-the-evaluation-questions-and-design.html) rozdziela ocenę osiągnięcia rezultatów od oceny wpływu, która pyta, jaki wynik wystąpiłby bez programu. W kursie używamy tego rozróżnienia jako narzędzia analizy, nie wymogu polskiego grantodawcy.
+
+| Pytanie do raportu | Co można podać w przykładzie? |
+|---|---|
+| Co się zmieniło? | 8/20 przed cyklem, 14/20 po cyklu, w tych samych warunkach pomiaru z wyjątkiem zaobserwowanej zmiany strony. |
+| Co jeszcze mogło wpłynąć? | Uproszczenie strony, zapamiętanie zadania albo pomoc spoza programu. To hipotezy do sprawdzenia, nie potwierdzone wyjaśnienia. |
+| Jak można zwiększyć wiarygodność wniosku? | Zaplanuj przed startem, kogo i w jakim czasie porównasz, jak udokumentujesz zmianę strony oraz które różnice między grupami ograniczają porównanie. Sama grupa porównawcza nie wystarczy, jeśli od początku różni się istotnymi warunkami. |
+
+**Ćwiczenie:** w [karcie zmiany i przyczyn](materialy/25_4_karta_zmiany_i_przyczyn.csv) do każdej sceny dopisz odrębnie obserwację i ograniczenie wniosku. Zastąp zdanie „fundacja spowodowała poprawę o 30 pp” opisem tego, co zmierzono i czego nie ustalono. Nie wstrzymuj przysługującego wsparcia w celu stworzenia grupy porównawczej. [Dwa pytania samokontroli](materialy/25_4_zmiana_i_przyczyny.gift).
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia
