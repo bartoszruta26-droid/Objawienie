@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "d5b498fdfb0fe6e937b79f23e8e23cd8c96fa204",
-  "cycleUtc": "2026-12-05T11:24:00Z",
+  "verifiedContentHead": "83875d2b8ecb156e3d155e0e538d2e523647cc82",
+  "cycleUtc": "2026-12-05T12:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-1",
   "verifiedCommits": [
-    "d5b498fdfb0fe6e937b79f23e8e23cd8c96fa204"
+    "83875d2b8ecb156e3d155e0e538d2e523647cc82"
   ],
   "resume": [
     {
@@ -185,6 +185,11 @@
       "id": "UW-25-4-COUNTING-UNITS",
       "state": "READY_FOR_REVIEW",
       "action": "§25.4.6: 7 kontaktów, 5 par osoba–działanie, 4 osoby; przy jednym nieuzgodnionym dodatkowym kontakcie granice 4–5 osób. Zweryfikowano CSV i GIFT, dalszy krok niezależny odczyt i autoryzowany test Moodle; nie zmieniać zasad raportowania programu."
+    },
+    {
+      "id": "UW-26-1-TABLE-PRIVACY",
+      "state": "READY_FOR_REVIEW",
+      "action": "§29.4: Z1–Z4, karta CSV i dwa pytania GIFT. Dalej niezależna ocena dydaktyczna i prawna, bez zmiany egzaminu i bez użycia prawdziwych danych."
     }
   ],
   "blobs": {
@@ -195,7 +200,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "4f8c4043d588e4fa0447cdac3393ca42b0dda0e4",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "6a0bf413ff6183ec5975f2b38501b2beae871cfc",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "95ce3930369f85877fbf275fa3b29139e2c4163d",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -209,7 +214,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "e330d7d013fa532aeeddb5bfbd97f355ea8f8384",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "abdd0b29d6a640e4d0c984b32e17ae6d45d09659",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "627e15ff0fa7e0f63a08aa373d91a9625e9eaf80",
@@ -223,7 +228,9 @@
     "kurs uwolnienia/materialy/26_1_aktualnosc_formularza.gift": "5ebf3cb4f9fc91476965470babd78c791c95b915",
     "kurs uwolnienia/materialy/26_1_karta_dowodow_po_zamknieciu.csv": "010779807b6642edee27a3fe1b55c2edd64c5f8f",
     "kurs uwolnienia/materialy/26_1_dowody_po_zamknieciu.gift": "e2239c88554655ceeee3e7dfeae125f35bef7b82",
-    "kurs uwolnienia/materialy/27_1_sprawdzenie_arkusza_uczestnika.md": "fc1a82b36c245fa2ae56f6e702773d4de0bbbbba"
+    "kurs uwolnienia/materialy/27_1_sprawdzenie_arkusza_uczestnika.md": "fc1a82b36c245fa2ae56f6e702773d4de0bbbbba",
+    "kurs uwolnienia/materialy/26_1_karta_ryzyka_zestawien.csv": "c17d5517e837e61ff5732f1183685aa8f7a53720",
+    "kurs uwolnienia/materialy/26_1_ryzyko_zestawien.gift": "57eb8c7e176f23b09f05a2f011ba8eb69dd925eb"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -364,17 +371,17 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T11:30:45Z",
-  "deadlineAtUtc": "2026-12-05T12:02:45Z",
+  "startedAtUtc": "2026-12-05T12:26:50.106Z",
+  "deadlineAtUtc": "2026-12-05T12:58:50.106Z",
   "lastVerified": {
-    "chapter": "27.1",
-    "check": "training worksheet alignment",
-    "prompts": 50,
-    "options": 200,
-    "keyRows": 50,
-    "blankAnswerSlots": 50,
+    "chapter": "26.1",
+    "section": "29.4",
+    "check": "privacy risks from combined report tables",
+    "cases": 4,
+    "giftQuestions": 2,
+    "giftFeedback": 6,
     "html": "pass",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-05T11:31:49Z"
+    "verifiedAtUtc": "2026-12-05T12:28:47.877Z"
   }
 }
