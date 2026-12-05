@@ -1946,6 +1946,29 @@ W prawdziwym zdarzeniu nie utrwala się odbioru ani obsługi wrażliwych danych 
 **Pełny wariant tekstowy bez nagrania:** plan odbioru opisuje kryterium i sposób sprawdzenia; lista odbioru porównuje wynik rzeczywisty z kryterium; lista przejścia sprawdza warunki bezpiecznego przejęcia działania; rejestr decyzji zapisuje kto, co i dla jakiej wersji zatwierdził. Zastosuj te cztery kroki do wierszy D05–D08. Poprawna odpowiedź: brak porównywalnego dowodu dla W2 w D05, udokumentowanie zawieszenia w D06, nowa próba dla W2 w D07, udokumentowany brak decyzji o uruchomieniu w D08. Słownik potwierdza funkcję list i punktów decyzyjnych; nie potwierdza żadnego wyniku symulacji.
 
 
+### 27.8. Przekazanie otwartych spraw po zamknięciu projektu
+
+**Cel ćwiczenia:** odróżnić zamknięcie projektu od zamknięcia każdej sprawy, która po nim pozostaje. Wszystkie przykłady dotyczą fikcyjnej organizacji prowadzącej warsztaty ogólnodostępne. Nie zmieniaj decyzji o uruchomieniu, upoważnień ani punktacji z § 30.1. Pracuj wyłącznie na danych szkoleniowych.
+
+#### 27.8.1. Próba odtworzenia następnego kroku
+
+Prowadzący przekazuje [kartę przekazania otwartych spraw](materialy/26_1_przekazanie_otwartych_spraw.csv), wersję pakietu i uzgodnioną datę zamknięcia. Osoba przyjmująca, bez ustnych podpowiedzi, wskazuje dla każdej sprawy: co zaobserwowano, co nadal jest nierozstrzygnięte, która rola przejmuje następny krok i według jakiego dowodu będzie można uznać go za wykonany. Autor potwierdza zgodność odczytu z dokumentacją; o wykonaniu działania decyduje osobno rola właściwa dla tego działania.
+
+| Próba | Dane wejściowe | Co powinien odtworzyć odbiorca |
+|---|---|---|
+| P1 | Koordynator przyjął zadanie przeglądu instrukcji v3 i potwierdził termin w karcie | Przekazano obowiązek przeglądu. Sama instrukcja czeka na sprawdzenie; śladem ukończenia będzie notatka recenzji wskazująca v3. |
+| P2 | Karta wymienia „zespół”, bez roli i bez odbioru | Nie potwierdzono przejęcia. Dotychczasowy opiekun sprawy prosi o wskazanie i potwierdzenie roli; brak odpowiedzi nie jest przyjęciem. |
+| P3 | Wnioski z ostatniego spotkania proponują krótszy formularz, ale nie ma decyzji o zmianie | To zalecenie do przeglądu, nie zlecenie podmiany formularza. Zapis decyzji i jej zakres to odrębny dowód. |
+| P4 | Osoba przyjmująca widzi opis v3, lecz w pakiecie ma jedynie v2 | Może potwierdzić otrzymanie karty, nie gotowość do wykonania zadania na v3. Wpis pozostaje otwarty; trzeba odtworzyć właściwy materiał, bez przenoszenia dowodu z v2. |
+
+**Klucz do omówienia:** tylko P1 ma jednocześnie wskazaną rolę, potwierdzenie przejęcia i ustalony następny krok. Żaden przypadek nie potwierdza wykonania pracy następczej. Jeżeli w P4 braku wersji nie da się usunąć, zapisz przeszkodę oraz termin ponownego kontaktu, zamiast wpisywać „zrobione”. W realnej organizacji decyzję podejmuje właściwa rola według przyjętych zasad; karta ćwiczeniowa jej nie zastępuje.
+
+#### 27.8.2. Źródło i wariant bez pobierania pliku
+
+Komisja Europejska. [PM² Project Management Methodology Overview, 2025, rozdział „Closing Phase”, część „Administrative Closure”](https://pm2.europa.eu/pm2-methodologies/pm2-project-management_en). Rozdział rozróżnia raport zamykający i przekazanie odpowiedzialności oraz dokumentacji rolom prowadzącym późniejszą działalność. [PM² Artefacts](https://pm2.europa.eu/pm2-artefacts_en) wymienia odrębnie raport końcowy, listę sprawdzenia przejścia i rejestr decyzji. Odczyt stron wydawcy i fragmentu opisu: 5.12.2026. Metodyka jest punktem odniesienia dla ćwiczenia, nie warunkiem prawnym ani warunkiem konkretnego grantu. Nie użyto materiałów wideo ani kopii formularzy Komisji.
+
+**Wariant tekstowy:** do każdego wiersza P1–P4 pod tabelą zanotuj: „odbiór karty / potwierdzone przejęcie / następna czynność / dowód wykonania”. Tam, gdzie brakuje informacji, wpisz „niepotwierdzone” i nazwij brak. Porównaj odpowiedź z kluczem przed przejściem do § 28.
+
 ## 28. Kryteria odbioru końcowego
 
 Projekt można uznać za ukończony, jeżeli:

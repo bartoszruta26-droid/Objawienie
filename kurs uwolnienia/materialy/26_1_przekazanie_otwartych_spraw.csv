@@ -1,0 +1,5 @@
+id,material_szkoleniowy,obserwacja,odbior_karty,potwierdzone_przejecie,nastepna_czynnosc,dowod_wykonania
+P1,Instrukcja v3,Koordynator przyjął przegląd i potwierdził termin,,,,
+P2,Karta zadania,Wskazano wyłącznie zespół bez roli i bez odbioru,,,,
+P3,Notatka ze spotkania,Zalecono skrócenie formularza bez decyzji o zmianie,,,,
+P4,Pakiet przejścia,Opis wskazuje v3 a dołączony materiał to v2,,,,
