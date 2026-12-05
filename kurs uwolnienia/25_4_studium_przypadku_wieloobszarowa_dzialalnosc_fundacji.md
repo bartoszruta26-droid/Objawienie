@@ -2006,6 +2006,8 @@ W sprawozdaniu okresu I użyto D1, w okresie II D2. Odjęcie 60% od 75% daje 15 
 
 **Zadanie dla uczestnika:** w [karcie CSV](materialy/25_4_karta_zmiany_definicji.csv) przelicz cztery pozycje i przygotuj dwuwierszową informację dla zarządu. W pierwszym wierszu oznacz wersję każdego ogłoszonego wyniku; w drugim podaj różnicę w jednej definicji lub, w wersji bez danych, zaznacz brak porównywalności. Wariant tekstowy nie wymaga arkusza: najpierw dodaj kategorie spełniające D2, potem porównaj wiersze przy zachowaniu tego samego kryterium.
 
+**Samokontrola:** [trzy pytania GIFT](materialy/25_4_zmiana_definicji.gift) sprawdzają dobór porównania, brak danych do przeliczenia i zmianę sposobu zbierania odpowiedzi. Jeśli nie korzystasz z Moodle, uzasadnij po jednym zdaniu, dlaczego różnica 15 punktów nie wystarcza, czego brakuje do przeliczenia i co może zmienić rozmowa zamiast formularza.
+
 **Metryka wskaźnika:** przed następnym pomiarem zapisz wersję pytania, licznik, mianownik, źródło odpowiedzi, datę zmiany i jej powód. Jeśli użyto obu wersji równolegle, dopisz zakres ponownego przeliczenia. Dokładna wersja i data są częścią wyniku, nie przypisem do ukrycia. Nie zmieniaj wcześniej zatwierdzonych kryteriów projektu ani danych historycznych w ramach tego ćwiczenia.
 
 **Źródło metodyczne:** Eurostat, [Short-term business statistics: revisions, część „Methodological changes”](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Short-term_business_statistics_-_revisions), EN, odczyt 5 XII 2026. Instytucja opisuje zmianę definicji jako możliwą przyczynę przerwy w porównywalności szeregu. Zastosowano wyłącznie analogię do ćwiczenia fundacji, nie przeniesiono przepisów ani standardu statystyki publicznej.

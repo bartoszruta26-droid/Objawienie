@@ -1,0 +1,17 @@
+::UW_25_4_DEF_01::W okresie pierwszym ogłoszono 60 proc. według D1, w drugim 75 proc. według D2. Po przeliczeniu tą samą definicją D1 uzyskano 60 i 63 proc. Co można napisać? {
+=Różnica w ramach D1 wyniosła 3 punkty procentowe. Przyczyny nie ustalono.#Porównanie zachowuje jedną definicję i nie przypisuje przyczyny.
+~Fundacja spowodowała wzrost o 15 punktów procentowych.#Ogłoszone wyniki zmierzono różnymi kryteriami. Nie ma także podstaw do ustalenia przyczyny.
+~Różnica 12 punktów jest gotową poprawką dla każdego przyszłego okresu.#Różnica w tych odpowiedziach nie jest stałą regułą dla innych grup.
+}
+
+::UW_25_4_DEF_02::W pierwszym okresie zachowała się tylko zbiorcza wartość według surowszej reguły D1. Jak uzyskać wynik D2 za ten okres? {
+~Dodać różnicę między D1 i D2 z drugiego okresu.#Różnica z innego okresu nie odtwarza brakujących składowych.
+=Bez odpowiednich danych nie ustalać D2 i oznaczyć przerwę w porównywalności.#Wynik D1 nie mówi, ile odpowiedzi spełniało tylko D2.
+~Przepisać D1 pod inną nazwą, ponieważ liczba badanych nie zmieniła się.#Wspólny mianownik nie dowodzi wspólnej definicji licznika.
+}
+
+::UW_25_4_DEF_03::W obu okresach zastosowano to samo kryterium odpowiedzi, ale anonimowy formularz zastąpiono rozmową z pracownikiem. Jak to opisać? {
+~Jednakowe kryterium automatycznie rozstrzyga porównywalność.#Sposób pozyskania odpowiedzi może się różnić mimo tej samej definicji.
+~Zastąpić poprzedni raport nowszym, bo nazwa wskaźnika pozostała ta sama.#Oba zestawienia powinny zachować opis zasad i źródła odpowiedzi.
+=Odnotować zmianę metody i sprawdzić porównywalność przed interpretacją trendu.#Definicja i procedura pomiaru to osobne warunki porównania.
+}
