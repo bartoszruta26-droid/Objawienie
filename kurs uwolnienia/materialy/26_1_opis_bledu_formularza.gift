@@ -1,0 +1,11 @@
+::UW_26_1_BF1::Pole z brakującą datą ma tylko czerwoną ramkę. Co powinien przekazać komunikat tekstowy? {
+=Które pole jest nieprawidłowe i na czym polega problem.#Opis nie zależy wtedy wyłącznie od koloru.
+~Wyłącznie ogólny napis Wpisz poprawną wartość.#Nie wskazuje pola ani konkretnego problemu.
+~Potwierdzenie, że formularz zapisano.#Błąd pola nie jest potwierdzeniem zapisu.
+}
+
+::UW_26_1_BF2::Po kliknięciu Zapisz przerwało się połączenie, bez odpowiedzi walidacji. Jaki wpis jest uzasadniony? {
+=Zapis niepotwierdzony, brak informacji o błędzie pola.#Awaria połączenia i walidacja to różne stany.
+~W polu Data spotkania na pewno jest błąd.#Brak wyniku walidacji nie wskazuje pola.
+~Formularz na pewno został zapisany.#Samo kliknięcie nie potwierdza zapisu.
+}

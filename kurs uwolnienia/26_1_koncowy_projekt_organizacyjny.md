@@ -2253,6 +2253,22 @@ Z [karty widoczności fokusu (CSV)](materialy/26_1_karta_widocznosci_fokusu.csv)
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding Docs, 2.4.11 i 2.4.7. EN, odczyt 6 XII 2026. Przypadki i tekst ćwiczeń są fikcyjne; nie przedrukowują kryterium.
 
+
+### 29.13. Wskaż pole i opisz błąd tekstem
+
+W odbiorze formularza sprawdź, czy po automatycznym wykryciu błędu użytkownik dowiaduje się **którego pola** dotyczy problem i **na czym on polega**. W [objaśnieniu WCAG 2.2, pkt 3.3.1](https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html) W3C odróżnia opis już wykrytego błędu od sugestii jego poprawienia, omawianej w pkt 3.3.3. Sam kolor lub ogólny sygnał „Nie zapisano” nie identyfikuje pola i problemu. Gdy wiadomo tylko, że zapis przerwało połączenie, nie opisuj tego jako błędu w danych użytkownika.
+
+| Karta | Fikcyjna reakcja formularza | Co odnotować przy odbiorze |
+| --- | --- | --- |
+| BF1 | Puste pole „Data spotkania” ma czerwoną ramkę; brak tekstu. | Komunikat nie określa tekstem, czego brakuje. Przykład poprawy: „Data spotkania: nie podano daty”. |
+| BF2 | Komunikat brzmi „Wpisz poprawną wartość”; na ekranie jest kilka pól. | Opis nie pozwala ustalić, które pole i która reguła są przyczyną. Nie zgaduj na podstawie widoku. |
+| BF3 | Komunikat brzmi „Liczba uczestników: wpisano tekst zamiast liczby”. | Pole i natura błędu są wskazane. Oddzielnie można sprawdzić, czy formularz podpowiada akceptowany zakres, jeśli go zna. |
+| BF4 | Połączenie przerwało się po wybraniu „Zapisz”; brak odpowiedzi o walidacji. | Nie przypisuj winy żadnemu polu. Zapisz brak potwierdzenia zapisu jako osobny stan. |
+
+W [karcie opisu błędu formularza (CSV)](materialy/26_1_karta_opisu_bledu_formularza.csv) zapisz: komunikat widoczny, zidentyfikowane pole, rodzaj błędu i jedno zalecenie do następnej próby. Przepisz BF1 bez polegania na kolorze, a przy BF4 zaznacz, czego zapis nie dowodzi. [Dwa pytania GIFT](materialy/26_1_opis_bledu_formularza.gift) odróżniają błąd danych od niepotwierdzonego zapisu. Kryterium dotyczy dostępności komunikatu, nie potwierdza zgodności całego formularza ani działania Moodle.
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.1 Error Identification, EN, odczyt 6 XII 2026. Przykłady autorskie, fikcyjne.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1281,6 +1281,7 @@
 - [26.1: spójne oznaczenia formularzy](26_1_koncowy_projekt_organizacyjny.md#2910-spójne-oznaczenia-w-formularzach-odbioru) · [Karta CSV](materialy/26_1_karta_spojnych_oznaczen.csv)
 - [26.1: odbiór formularza w wąskim oknie](26_1_koncowy_projekt_organizacyjny.md#2911-odbiór-formularza-w-wąskim-oknie) · [Karta CSV](materialy/26_1_karta_odbioru_waskiego_okna.csv)
 - [26.1: widoczność fokusu klawiatury](26_1_koncowy_projekt_organizacyjny.md#2912-odbiór-formularza-z-widocznym-fokusem-klawiatury) · [Karta CSV](materialy/26_1_karta_widocznosci_fokusu.csv) · [Pytania GIFT](materialy/26_1_widocznosc_fokusu.gift)
+- [26.1: opis błędu formularza](26_1_koncowy_projekt_organizacyjny.md#2913-wskaż-pole-i-opisz-błąd-tekstem) · [Karta CSV](materialy/26_1_karta_opisu_bledu_formularza.csv) · [Pytania GIFT](materialy/26_1_opis_bledu_formularza.gift)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

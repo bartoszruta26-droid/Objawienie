@@ -1,0 +1,5 @@
+id,fikcyjny_zapis,pole,rodzaj,wniosek
+BF1,"czerwona ramka bez tekstu","Data spotkania","brak wartości","opisz tekstem pole i brak daty"
+BF2,"wpisz poprawną wartość","nieustalone","nieustalona reguła","nazwij pole i naturę błędu zamiast zgadywać"
+BF3,"wpisano tekst zamiast liczby","Liczba uczestników","niezgodny typ wartości","opis błędu nie potwierdza osobno wskazówki zakresu"
+BF4,"połączenie przerwane po kliknięciu Zapisz","nie dotyczy","niepotwierdzony zapis","nie nazywaj awarii błędem pola"
