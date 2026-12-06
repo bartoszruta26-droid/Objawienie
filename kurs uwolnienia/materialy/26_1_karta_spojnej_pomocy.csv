@@ -1,0 +1,5 @@
+id,widok_a,widok_b,kolejnosc_a,kolejnosc_b,wniosek
+SP1,Szkic,Podgląd,Nawigacja > Pomoc > Treść,Nawigacja > Pomoc > Treść,Stała kolejność
+SP2,Szkic,Podgląd,Nawigacja > Pomoc > Treść > Stopka,Nawigacja > Treść > Stopka > Pomoc,Zmiana kolejności
+SP3,Strona A,Strona B,Nawigacja > Pomoc > Treść,Nawigacja > Treść,Kanał w zestawie się nie powtarza
+SP4,Strona A,Strona B,Treść > Pomoc > Stopka,Treść > Stopka > Pomoc,Pozycja wizualna nie rozstrzyga

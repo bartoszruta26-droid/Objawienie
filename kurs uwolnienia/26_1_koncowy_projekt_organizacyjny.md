@@ -2344,6 +2344,19 @@ W [samodzielnej makiecie HTML](materialy/26_1_proba_komunikatu_stanu.html) przej
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 4.1.3 Status Messages, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
+### 29.19. Czy pomoc znajduje się w przewidywalnym miejscu?
+
+**Cel:** sprawdzić, czy powtarzającą się pomoc da się odnaleźć w tej samej kolejności względem pozostałych wspólnych elementów formularza. [WCAG 2.2, pkt 3.2.6](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html) dotyczy m.in. kontaktu z człowiekiem, samopomocy i automatycznego mechanizmu kontaktu, jeśli powtarzają się na wielu stronach zestawu. Nie nakazuje dodawania kanału pomocy tam, gdzie go nie ma. Porównuj tę samą odmianę widoku na kilku stronach, a nie szeroki ekran jednej strony z wąskim ekranem drugiej. Odróżnij kolejność odczytu treści od samej pozycji na ekranie. Zmiana rozpoczęta przez użytkownika nie jest tym samym co samoczynne przestawienie elementów.
+
+| Karta | Dwie fikcyjne strony jednego zestawu | Wniosek przy odbiorze |
+| --- | --- | --- |
+| SP1 | Na obu stronach w kolejności odczytu pomoc pojawia się po nawigacji, przed treścią. | Stała kolejność tych elementów. Otwórz odsyłacz i sprawdź jego cel oddzielnie. |
+| SP2 | W szkicu pomoc jest między nawigacją a treścią, a w podglądzie po treści i stopce. Użytkownik nie zmieniał ustawień. | Ta sama pomoc zmieniła kolejność względem wspólnej treści. Odtwórz różnicę w tym samym wariancie widoku. |
+| SP3 | Na jednej stronie jest odsyłacz do kontaktu; na drugiej tego kanału nie ma i mechanizm nigdzie indziej w zestawie się nie powtarza. | Brak powtórzenia nie jest sam przez się naruszeniem 3.2.6. Oceń osobno, czy projekt zapewnia potrzebne wsparcie. |
+| SP4 | Pomoc wygląda na podobnie położoną, ale w kolejności dokumentu raz jest przed stopką, a raz za nią. | Zrzut ekranu nie rozstrzyga. Porównaj uporządkowanie treści, nie same współrzędne. |
+
+**Ćwiczenie:** uzupełnij [kartę spójnej pomocy (CSV)](materialy/26_1_karta_spojnej_pomocy.csv). Zapisz identyfikatory dwóch widoków, stan ustawień oraz wspólny element występujący przed i po pomocy. Dla SP2 opisz zmianę jednym zdaniem; dla SP3 nazwij pytanie o wsparcie, które pozostaje mimo braku naruszenia tego kryterium. Odczyt w autoryzowanym Moodle i próba z technologią wspomagającą są osobnymi kontrolami. Dane są fikcyjne; nie używaj rzeczywistych adresów podopiecznych ani odnośników wymagających zalogowania.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
