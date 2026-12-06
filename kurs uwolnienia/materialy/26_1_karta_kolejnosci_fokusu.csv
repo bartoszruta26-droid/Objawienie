@@ -1,0 +1,5 @@
+id,warunek,obserwacja,typ_problemu,czego_dowiedziec_sie_przy_odbiorze
+KF1,pole ujawnia się po wyborze typu,Tab prowadzi najpierw do Wyślij,kolejność zależnych kroków,zapisz pełną sekwencję od wyboru do wysłania
+KF2,dwie niezależne kolumny materiałów,Tab idzie kolumnami,brak błędu na podstawie samego układu,ustal czy elementy naprawdę są niezależne
+KF3,otwarto okno podglądu,Tab przechodzi do przycisku w tle,kolejność w stanie otwartego okna,zapisz krok po otwarciu oraz przejścia w oknie
+KF4,kroki formularza w logicznej kolejności,brak widocznego wskaźnika na Sprawdź,widoczność fokusu,udokumentuj osobno kolejność i widoczność

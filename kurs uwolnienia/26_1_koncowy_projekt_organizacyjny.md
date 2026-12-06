@@ -2370,6 +2370,19 @@ W [samodzielnej makiecie HTML](materialy/26_1_proba_komunikatu_stanu.html) przej
 
 **Ćwiczenie:** uzupełnij [kartę celu odsyłaczy (CSV)](materialy/26_1_karta_celu_linkow.csv). Zapisz nazwę, dostępny kontekst i oczekiwany cel. Dla CL2 odróżnij wymaganie dotyczące kontekstu od dobrej praktyki przy odczycie listy samych odsyłaczy. Dla CL3 rozdziel zmianę widoku od czynności zapisu. Ćwiczenie nie zastępuje testu gotowego widoku za pomocą klawiatury, czytnika ekranu ani próby w Moodle.
 
+### 29.21. Odbiór kolejności fokusu klawiatury
+
+**Cel:** sprawdzić, czy kolejność przejść klawiszem Tab pozwala zrozumieć formularz i wykonać zadanie. [WCAG 2.2, pkt 2.4.3](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) dotyczy kolejności, która zachowuje znaczenie i pozwala korzystać z kontrolek. Nie wymaga identycznego przebiegu geometrycznego, jeśli alternatywna kolejność nadal ma sens. Widoczny wskaźnik fokusu (§29.12) to odrębna kontrola: może być dobrze widoczny, a mimo to przeskakiwać między zależnymi polami w mylącej kolejności.
+
+| Karta | Fikcyjna próba klawiaturą | Decyzja osoby odbierającej |
+| --- | --- | --- |
+| KF1 | Widać fokus na każdym kroku. Po wyborze typu zgłoszenia Tab prowadzi do „Wyślij”, a dopiero później do pojawiającego się pola, które trzeba uzupełnić. | Niezachowana zależność między wyborem, polem i wysłaniem. Zgłoś pełną kolejność, nie „brak fokusu”. |
+| KF2 | Lista niezależnych materiałów w dwóch kolumnach jest pokonywana kolumnami, choć inna osoba czyta je wierszami. Każdy materiał ma samodzielny cel. | Inny układ przejść sam w sobie nie przesądza o błędzie; sprawdź, czy treść nie sugeruje kolejności zależnych etapów. |
+| KF3 | Po otwarciu okna podglądu Tab przechodzi od razu do przycisku w tle, zamiast pozwolić przejść przez treść i kontrolki okna. | Zapisz, gdzie trafia fokus po otwarciu i przed zamknięciem. Zweryfikuj, czy użytkownik może obsłużyć podgląd w sensownej kolejności. |
+| KF4 | Fokus idzie od pól do „Sprawdź” i „Wyślij”, ale na „Sprawdź” wskaźnik znika. | Kolejność w tej ścieżce ma sens. Zgłoś osobny problem widoczności fokusu; nie zaliczaj całego odbioru tylko na podstawie kolejności. |
+
+**Ćwiczenie:** uzupełnij [kartę kolejności fokusu (CSV)](materialy/26_1_karta_kolejnosci_fokusu.csv). W rzeczywistym odbiorze na fikcyjnym formularzu zapisz stan początkowy, sekwencje Tab i Shift+Tab przed zmianą i po niej, oczekiwany następnik oraz miejsce rozbieżności. Nie wysyłaj prawdziwego zgłoszenia w ramach ćwiczenia. Ten materiał nie zastępuje testu gotowego widoku w przeglądarce, z technologią asystującą ani w Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
