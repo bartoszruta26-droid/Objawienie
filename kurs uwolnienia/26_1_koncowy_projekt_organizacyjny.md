@@ -2357,6 +2357,19 @@ W [samodzielnej makiecie HTML](materialy/26_1_proba_komunikatu_stanu.html) przej
 
 **Ćwiczenie:** uzupełnij [kartę spójnej pomocy (CSV)](materialy/26_1_karta_spojnej_pomocy.csv). Zapisz identyfikatory dwóch widoków, stan ustawień oraz wspólny element występujący przed i po pomocy. Dla SP2 opisz zmianę jednym zdaniem; dla SP3 nazwij pytanie o wsparcie, które pozostaje mimo braku naruszenia tego kryterium. Odczyt w autoryzowanym Moodle i próba z technologią wspomagającą są osobnymi kontrolami. Dane są fikcyjne; nie używaj rzeczywistych adresów podopiecznych ani odnośników wymagających zalogowania.
 
+### 29.20. Czy wiadomo, dokąd prowadzi odsyłacz?
+
+**Cel:** sprawdzić, czy przed wyborem odsyłacza odbiorca może ustalić jego cel. [WCAG 2.2, pkt 2.4.4](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html) przewiduje czytelny cel w tekście odsyłacza lub w jego kontekście rozpoznawalnym programowo, poza sytuacją, kiedy cel byłby niejasny dla ogółu odbiorców. „Tutaj” bez powiązanej informacji nie wskazuje celu. Tekst w tym samym akapicie może dawać potrzebny kontekst, natomiast bliskość wizualna oddzielnej notatki sama nie załatwia sprawy. Format pliku warto podać, gdy pomaga go wybrać, ale sam „PDF” nie zawsze mówi, co się otworzy.
+
+| Karta | Fikcyjna sytuacja | Decyzja przy odbiorze |
+| --- | --- | --- |
+| CL1 | Dwa nieopisane odsyłacze „Tutaj” otwierają osobno harmonogram i wzór zgłoszenia. | Nadaj im różne, czytelne nazwy. Sprawdź każdy rzeczywisty cel po otwarciu. |
+| CL2 | W tym samym akapicie zapisano tytuł harmonogramu i odsyłacz „Pobierz PDF”. | Powiązany kontekst może wskazywać cel. W odczycie samych linków bardziej pomocna będzie nazwa „Pobierz harmonogram (PDF)”. |
+| CL3 | Dwa przyciski wyglądają podobnie: jeden przechodzi do formularza, drugi zapisuje zmiany. | Nie opisuj obu jako „Dalej”. Odróżnij nawigację od wykonania działania; podaj nazwę odpowiednią dla kontrolki. |
+| CL4 | Ikona dokumentu prowadzi do wzoru umowy. Obok jest osobny tekst o zasadach naboru, ale odsyłacz nie ma odczytywalnej nazwy. | Ustal nazwę odsyłacza związaną z jego celem. Sam widoczny tekst obok nie musi być jego dostępną nazwą. |
+
+**Ćwiczenie:** uzupełnij [kartę celu odsyłaczy (CSV)](materialy/26_1_karta_celu_linkow.csv). Zapisz nazwę, dostępny kontekst i oczekiwany cel. Dla CL2 odróżnij wymaganie dotyczące kontekstu od dobrej praktyki przy odczycie listy samych odsyłaczy. Dla CL3 rozdziel zmianę widoku od czynności zapisu. Ćwiczenie nie zastępuje testu gotowego widoku za pomocą klawiatury, czytnika ekranu ani próby w Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
