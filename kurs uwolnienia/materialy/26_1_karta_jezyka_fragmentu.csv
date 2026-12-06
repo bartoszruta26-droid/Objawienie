@@ -1,0 +1,5 @@
+id,obserwacja,zadanie,odpowiedz_uczestnika
+JF1,Polski akapit zawiera pełną instrukcję po angielsku,Wskaż zakres znacznika języka,
+JF2,Opublikowano wyłącznie polskie tłumaczenie,Wskaż język tego zdania,
+JF3,W polskim zdaniu jest wyłącznie nazwa własna partnera,Ustal czy potrzebna jest zmiana języka akapitu,
+JF4,Znacznik występuje w źródle ale pominięto go w HTML,Wskaż czego jeszcze nie potwierdzono,

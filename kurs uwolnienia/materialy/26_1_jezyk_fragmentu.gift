@@ -1,0 +1,12 @@
+// Kurs Uwolnienia | 26.1.29.9
+::UW_26_1_JF1:: Co odróżnia oznaczenie języka angielskiego zdania w polskim raporcie od tłumaczenia? {
+=Oznaczenie przekazuje oprogramowaniu język oryginału, a tłumaczenie wyjaśnia treść po polsku.#To dwa niezależne działania.
+~Samo tłumaczenie programowo oznacza język pozostawionego cytatu.#Sprawdź znacznik na cytacie, jeśli został zachowany.
+~Kursywa zastępuje techniczny znacznik języka.#Kursywa nie przekazuje języka.
+}
+
+::UW_26_1_JF2:: W źródle jest znacznik języka cytatu, ale końcowy HTML go nie zawiera. Co zapisać w odbiorze? {
+=Źródło ma oznaczenie, ale nie zachowało się w sprawdzonym HTML.#Zapis nie obiecuje działania czytnika ani importu.
+~Potwierdzono działanie każdego czytnika.#Takiego testu nie wykonano.
+~Cały raport należy oznaczyć jako angielski.#Język cytatu nie zastępuje języka polskiej strony.
+}

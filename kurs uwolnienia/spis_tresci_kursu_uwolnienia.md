@@ -1277,6 +1277,7 @@
 - [26.1: próba odtworzenia kopii](26_1_koncowy_projekt_organizacyjny.md#296-kopia-istnieje-ale-czy-da-się-ją-odtworzyć) · [Karta CSV](materialy/26_1_karta_proby_odtworzenia.csv)
 - [26.1: wnioski po projekcie](26_1_koncowy_projekt_organizacyjny.md#297-wniosek-po-projekcie-oddziel-obserwację-hipotezę-i-próbę-zmiany) · [Karta CSV](materialy/26_1_karta_wnioskow_po_projekcie.csv)
 - [26.1: czytelne stany w tabeli odbioru](26_1_koncowy_projekt_organizacyjny.md#298-co-oznacza-pusta-komórka-w-tabeli-odbioru) · [HTML](materialy/26_1_tabela_statusow_odbioru.html) · [2 pytania GIFT](materialy/26_1_tabela_statusow_odbioru.gift)
+- [26.1: język cytatu w raporcie odbioru](26_1_koncowy_projekt_organizacyjny.md#299-oznaczenie-języka-cytatu-w-raporcie-odbioru) · [Przykład HTML](materialy/26_1_jezyk_fragmentu.html) · [Karta CSV](materialy/26_1_karta_jezyka_fragmentu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

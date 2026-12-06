@@ -2191,6 +2191,22 @@ Wzorzec podpisu: [W3C WAI, Caption & Summary](https://www.w3.org/WAI/tutorials/t
 
 [Samodzielny przykład HTML](materialy/26_1_tabela_statusow_odbioru.html) · [2 pytania GIFT](materialy/26_1_tabela_statusow_odbioru.gift)
 
+### 29.9. Oznaczenie języka cytatu w raporcie odbioru
+
+Wzorcowy raport organizacji jest po polsku, ale czasem zawiera zdanie z angielskiej instrukcji partnera. **Czytelne tłumaczenie i techniczne oznaczenie języka rozwiązują dwa różne problemy.** Tłumaczenie wyjaśnia treść; `lang="en"` pomaga oprogramowaniu ustalić język oryginalnego fragmentu. Kursywa, cudzysłów ani dopisek „cytat po angielsku” nie przekazują tej informacji programowo.
+
+| Co znajduje się w raporcie | Co sprawdza odbierający | Czego z tego nie wnioskuje |
+|---|---|---|
+| Angielskie zdanie w polskim akapicie | Język strony to `pl`, a zdanie ma własny znacznik `en`. | Oznaczenie języka nie jest tłumaczeniem. |
+| Wyłącznie polskie tłumaczenie | Tłumaczenie opisano jako tłumaczenie i pozostawiono w języku strony. | Nie ma potrzeby oznaczać polskiego zdania językiem źródła. |
+| Nazwa własna zagranicznego partnera | Czy to rzeczywiście nazwa, a nie obcojęzyczna instrukcja? | Sama obecność nazwy nie uzasadnia zmiany języka otaczającego akapitu. |
+| Znacznik widoczny w pliku źródłowym | Czy występuje także w końcowym HTML, na właściwym fragmencie? | Przegląd kodu źródłowego nie dowodzi zachowania znacznika po imporcie. |
+
+**Próba odbioru.** Najpierw porównaj dwa warianty w [przykładzie HTML](materialy/26_1_jezyk_fragmentu.html). W obu zdanie wygląda tak samo, ale tylko w drugim oznaczono język cytatu. Następnie dla czterech fikcyjnych wierszy z [karty CSV](materialy/26_1_karta_jezyka_fragmentu.csv) wpisz osobno (1) język strony, (2) język fragmentu i (3) kontrolę, która jest jeszcze potrzebna. Jeśli importer usunął atrybut, zgłoś brak i nie zmieniaj statusu na „sprawdzony z czytnikiem”. [Dwa pytania GIFT](materialy/26_1_jezyk_fragmentu.gift) utrwalają rozróżnienie.
+
+**Źródło metodyczne:** W3C WAI. [Understanding Success Criterion 3.1.2: Language of Parts (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html). Odczyt 6.12.2026. Atrybut języka pomaga oprogramowaniu dobrać reguły prezentacji, ale nie gwarantuje działania określonej syntezy mowy. Zadanie nie stanowi audytu zgodności całego kursu.
+
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
