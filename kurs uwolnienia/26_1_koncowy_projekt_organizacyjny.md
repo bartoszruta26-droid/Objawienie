@@ -2284,6 +2284,21 @@ W [karcie sugestii poprawki (CSV)](materialy/26_1_karta_sugestii_poprawki.csv) o
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.3 Error Suggestion, objaśnienie informacyjne, EN; odczyt 6 XII 2026. Ćwiczenie nie jest testem formularza ani dowodem zgodności całego kursu.
 
+### 29.15. Nie każ ponownie wpisywać aktualnej informacji
+
+W odbiorze formularza wieloetapowego sprawdź, czy kolejny krok żąda informacji już przekazanej lub udostępnionej w ramach tego samego procesu. [W3C, WCAG 2.2, pkt 3.3.7](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html) opisuje dostępny wybór wcześniejszej wartości albo jej automatyczne uzupełnienie. Uwzględnia wyjątki, gdy ponowny wpis jest niezbędny, potrzebny dla bezpieczeństwa albo poprzednia wartość straciła ważność. Kryterium nie nakłada obowiązku przechowywania informacji między sesjami. Nie traktuj go jako pozwolenia na przenoszenie danych do innego celu lub pokazywanie ich innej osobie.
+
+| Karta | Fikcyjna sytuacja | Rozstrzygnięcie odbioru |
+| --- | --- | --- |
+| PW1 | Po wyborze formy spotkania podsumowanie żąda ponownie tej samej formy. | Pokaż wcześniejszy wybór albo pozwól wybrać go ponownie z listy bez odtwarzania z pamięci. |
+| PW2 | Kolejny krok pyta o termin dyżuru innej osoby. | To inna informacja, choć pole ma podobną nazwę. Nazwij, czyjego terminu dotyczy. |
+| PW3 | Wybrany wcześniej termin jest już niedostępny, a proces to komunikuje. | Wyjaśnij zmianę i pozwól wybrać ważny termin. Nie uzupełniaj danymi, które utraciły ważność. |
+| PW4 | Osoba wraca następnego dnia do nowego zgłoszenia. | Nie zakładaj obowiązku pobrania danych z poprzedniej sesji. Zapisz osobno, jaki proces był oceniany. |
+
+W [karcie ponownego wpisywania (CSV)](materialy/26_1_karta_ponownego_wpisywania.csv) zapisz: krok, zakres informacji, jej ważność i sposób ponownego użycia albo uzasadnienie odrębnego pytania. To próba projektowa na fikcyjnych danych, nie wynik audytu zgodności formularza.
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.7 Redundant Entry, EN; odczyt 6 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

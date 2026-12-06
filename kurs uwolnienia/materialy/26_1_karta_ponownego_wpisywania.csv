@@ -1,0 +1,5 @@
+id,kontekst,to_samo_pole,wynik
+PW1,To samo zgłoszenie,tak,Umożliw użycie aktualnej wartości
+PW2,Termin innej osoby,nie,Jednoznacznie nazwij inną informację
+PW3,Termin nieaktualny,tak,Wyjaśnij zmianę i dokonaj nowego wyboru
+PW4,Nowa sesja,nieustalone,Odnotuj granicę procesu bez założenia przenoszenia danych
