@@ -1,0 +1,5 @@
+id,obserwacja,kontrola,co_pozostaje_otwarte
+KP1,Brak odwołania do arkusza praktyki,Sprawdź identyfikator oryginału,Potwierdzenie źródła wyniku
+KP2,Składnik przemnożony dwa razy,Przelicz z surowej wartości i zachowaj ślad,Potwierdzenie korekty zapisu
+KP3,Inna wersja kryteriów mimo zgodnych rachunków,Sprawdź wersję rzeczywiście zastosowaną,Ustalenie właściwej wersji
+KP4,Brak dowodu dla kryterium krytycznego,Zarejestruj brak i skieruj do właściwej procedury,Niesprawdzone kryterium

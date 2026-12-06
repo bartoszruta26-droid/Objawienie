@@ -1207,6 +1207,19 @@ Oczekiwany sposób rozpatrzenia:
 
 Data i podpis: ............................................................
 
+### 14.8. Przed ogłoszeniem wyniku: sprawdź, czy da się odtworzyć decyzję
+
+Druga osoba nie zaczyna od zatwierdzenia podanej liczby. Najpierw porównuje źródło oceny i wersję kryteriów, potem odtwarza obliczenie lub wskazuje, którego kroku nie da się potwierdzić. Ostatnie pole w karcie rozróżnia „sprawdzono na wskazanym zapisie” od „nie ma wystarczających danych”. To kontrola protokołu, nie kolejna ocena pracy uczestnika. [Poradnik IBE dla instytucji certyfikujących](https://kwalifikacje.gov.pl/wp-content/uploads/2025/10/Jak-przygotowac-i-przeprowadzic-walidacje-2024-v1.pdf#page=99) opisuje odrębne zapisy wyniku końcowego i poszczególnych części. W tym kursie jest to przykład metodyczny, nie źródło obowiązku prawnego ani formalnego statusu egzaminu.
+
+| Karta | Co zauważa druga osoba | Co można zrobić bez nowej oceny |
+| --- | --- | --- |
+| KP1 | Protokół zawiera wynik końcowy, ale pominięto odwołanie do arkusza praktyki. | Odszukaj identyfikator oryginalnego zapisu. Nie odtwarzaj jego wyniku z podsumowania. |
+| KP2 | Wprowadzono wynik składnika już po przemnożeniu przez wagę. Podsumowanie mnoży go jeszcze raz. | Porównaj znaczenie pól i skoryguj przygotowywany zapis. Zachowaj pierwotny zapis i odnotuj ślad korekty. |
+| KP3 | Obliczenie jest zgodne, ale arkusz odsyła do innej wersji kryteriów niż karta wydana na egzamin. | Wstrzymaj zatwierdzenie rozbieżności; potwierdź wersję zastosowaną w danej próbie. Poprawna arytmetyka tego nie rozstrzyga. |
+| KP4 | Wszystkie pola są wypełnione, ale nie ma dowodu potrzebnego do sprawdzenia jednego kryterium krytycznego. | Zapisz brak dowodu i przekaż sprawę zgodnie z istniejącą procedurą. Nie dopisuj zaliczenia ani niezaliczenia na podstawie pustego miejsca. |
+
+W [karcie kontroli protokołu (CSV)](materialy/27_3_karta_kontroli_protokolu.csv) zasłoń trzecią kolumnę i opisz osobno: źródło, sprawdzenie i kwestię otwartą. Dla KP2 wskaż, w którym miejscu liczba zmienia znaczenie z wyniku składnika na wynik ważony. Dla KP3 odpowiedz, dlaczego samo przeliczenie nie usuwa rozbieżności. Używaj wyłącznie fikcyjnych identyfikatorów. Karta nie zmienia wag, progów, zasad zastrzeżeń ani trybu ogłaszania wyników.
+
 ---
 
 ## 15. Ochrona danych i bezpieczeństwo dokumentacji egzaminacyjnej
