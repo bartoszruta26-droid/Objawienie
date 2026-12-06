@@ -1,0 +1,5 @@
+id,droga,co_sprawdzic,granica
+ZB1,Przegląd przed wysłaniem,Poprawka jest widoczna przed zatwierdzeniem,Sam podgląd nie wystarcza
+ZB2,Kontrola i poprawa,Poprawioną wartość można zatwierdzić,Pozostałe wpisy wymagają osobnej kontroli
+ZB3,Odwracalność,Odtworzenie stanu sprzed zmiany,Etykieta nie potwierdza skutku
+ZB4,Brak potwierdzonej drogi,Czy istnieje inny mechanizm?,Pytanie bez danych nie potwierdza przeglądu

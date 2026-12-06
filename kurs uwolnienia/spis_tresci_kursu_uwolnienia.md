@@ -1285,6 +1285,7 @@
 - [26.1: sugestia poprawki](26_1_koncowy_projekt_organizacyjny.md#2914-podaj-znaną-sugestię-poprawki) · [Karta CSV](materialy/26_1_karta_sugestii_poprawki.csv) · [Pytania GIFT](materialy/26_1_sugestia_poprawki.gift)
 - [26.1: ponowne wpisywanie](26_1_koncowy_projekt_organizacyjny.md#2915-nie-każ-ponownie-wpisywać-aktualnej-informacji) · [Karta CSV](materialy/26_1_karta_ponownego_wpisywania.csv)
 - [26.1: etykiety i instrukcje pól](26_1_koncowy_projekt_organizacyjny.md#2916-instrukcja-przed-wpisem-nie-dopiero-po-błędzie) · [Karta CSV](materialy/26_1_karta_etykiet_pol.csv)
+- [26.1: zabezpieczenie ważnego zgłoszenia](26_1_koncowy_projekt_organizacyjny.md#2917-sprawdź-zabezpieczenie-przed-ważnym-wysłaniem) · [Karta CSV](materialy/26_1_karta_ochrony_przed_bledem.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

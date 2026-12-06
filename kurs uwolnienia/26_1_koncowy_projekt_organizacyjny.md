@@ -2314,6 +2314,21 @@ W [karcie etykiet pól (CSV)](materialy/26_1_karta_etykiet_pol.csv) zapisz pole,
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.2 Labels or Instructions, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
+### 29.17. Sprawdź zabezpieczenie przed ważnym wysłaniem
+
+**Cel:** rozpoznać, czy osoba może wychwycić lub usunąć skutek pomyłki, zamiast uznawać każdy dodatkowy ekran za zabezpieczenie. [W3C, WCAG 2.2, pkt 3.3.4](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html) opisuje alternatywne zabezpieczenia dla wskazanych operacji: rzeczywistą odwracalność, kontrolę błędów z możliwością poprawy albo przegląd i poprawę przed finalizacją. Nie trzeba utożsamiać tych trzech dróg ani rozszerzać kryterium na każdy zwykły zapis szkicu.
+
+| Karta | Fikcyjna sytuacja | Co jest dowodem, a czego jeszcze nie wiadomo |
+| --- | --- | --- |
+| ZB1 | Przed ważnym zgłoszeniem ekran pokazuje wybrane pozycje i pozwala wrócić do edycji. | Sprawdź, czy przejście pozwala poprawić dane, a ponowny podgląd pokazuje już poprawkę przed wysłaniem. |
+| ZB2 | Przed złożeniem odpowiedzi formularz wskazuje pole z błędem oraz przyjmuje poprawioną wartość. | Oddziel komunikat o błędzie od potwierdzonej możliwości naprawy. Sprawdź, czy pozostałe wpisy przetrwały powrót. |
+| ZB3 | Po zmianie rekordu istnieje przycisk „Cofnij”, ale w makiecie nie widać stanu po jego użyciu. | Etykieta nie dowodzi odwrócenia. W fikcyjnej próbie porównaj stan przed zmianą, po zmianie i po cofnięciu. |
+| ZB4 | Ekran pyta „Czy na pewno?”, lecz nie pokazuje wysyłanych danych ani sposobu ich korekty. | To nie jest dowód przeglądu i poprawy. Osobno sprawdź, czy istnieje inna droga przewidziana w kryterium. |
+
+W [karcie ochrony przed błędem (CSV)](materialy/26_1_karta_ochrony_przed_bledem.csv) nazwij sprawdzaną drogę, to, co wystarczyłoby jako dowód, i to, czego nie sprawdzono. Pracuj wyłącznie na makiecie z fikcyjnymi rekordami. Nie wysyłaj prawdziwego zgłoszenia, nie usuwaj rekordów i nie przelewaj pieniędzy. Ćwiczenie nie jest oceną zgodności produktu ani zmianą zasad egzaminu.
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.4 Error Prevention (Legal, Financial, Data), objaśnienie informacyjne, EN; odczyt 6 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
