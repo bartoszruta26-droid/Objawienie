@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "0b7ce9e8692a20d954628e858027ed5279bd137d",
-  "cycleUtc": "2026-12-05T23:24:00Z",
+  "verifiedContentHead": "224a3be8d8bd080af7eeb36b30a56c4bfb3f52f2",
+  "cycleUtc": "2026-12-06T00:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "0b7ce9e8692a20d954628e858027ed5279bd137d"
+    "224a3be8d8bd080af7eeb36b30a56c4bfb3f52f2"
   ],
   "resume": [
     {
@@ -235,6 +235,11 @@
       "id": "UW-27-3-SUPPORT-SCOPE",
       "state": "VERIFIED_DRAFT",
       "action": "§20.3 i 4 scenariusze WS zweryfikowane technicznie; dalej niezależny przegląd i pilotaż. Nie zmieniono zasad egzaminu."
+    },
+    {
+      "id": "UW-27-3-PROTOCOL-CHECK",
+      "state": "VERIFIED_DRAFT",
+      "action": "§14.8 i 4 scenariusze KP zweryfikowane technicznie; dalej niezależny przegląd i pilotaż. Nie zmieniono zasad egzaminu."
     }
   ],
   "blobs": {
