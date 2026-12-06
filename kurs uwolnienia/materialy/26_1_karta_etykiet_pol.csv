@@ -1,0 +1,5 @@
+id,pole,luka,sprawdzenie
+EP1,Numer,Niejasne znaczenie,Doprecyzuj identyfikator
+EP2,Data,Format dopiero po błędzie,Podaj potrzebną postać przed wpisem
+EP3,Pole tekstowe,Wskazówka znika,Zapewnij dostęp do etykiety w czasie pisania
+EP4,Pola wymagane,Późne objaśnienie,Podaj zrozumiałe oznaczenie przed wpisem

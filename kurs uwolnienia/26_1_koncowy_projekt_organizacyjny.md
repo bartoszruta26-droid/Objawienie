@@ -2299,6 +2299,21 @@ W [karcie ponownego wpisywania (CSV)](materialy/26_1_karta_ponownego_wpisywania.
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.7 Redundant Entry, EN; odczyt 6 XII 2026.
 
+### 29.16. Instrukcja przed wpisem, nie dopiero po błędzie
+
+Etykieta pola mówi, o jaką informację prosimy. Instrukcja mówi, w jakiej postaci jest potrzebna. [W3C, WCAG 2.2, pkt 3.3.2](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html) dotyczy udostępnienia etykiet lub wskazówek, gdy treść wymaga wpisu. W formularzu do fikcyjnego projektu odróżnij te informacje od komunikatu generowanego po odrzuceniu wartości. Jeśli przykład lub opis formatu jest potrzebny, użytkownik powinien go znać przed nieudanym zapisem.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić w formularzu |
+| --- | --- | --- |
+| EP1 | Pole jest opisane jedynie jako „Numer”. | Doprecyzuj, czy chodzi o numer sprawy czy inny identyfikator. |
+| EP2 | Format daty pojawia się dopiero po odrzuceniu danych. | Podaj oczekiwaną postać przed wpisem i odróżnij ją od późniejszego komunikatu o błędzie. |
+| EP3 | Jedyna wskazówka znika po rozpoczęciu pisania. | Czy nadal można sprawdzić, o jakie dane chodzi, bez usuwania wpisu? |
+| EP4 | Oznaczenie wymaganych pól jest wyjaśnione dopiero na końcu. | Udostępnij zrozumiałe oznaczenie, zanim użytkownik będzie musiał wybierać kolejność wpisu. |
+
+W [karcie etykiet pól (CSV)](materialy/26_1_karta_etykiet_pol.csv) zapisz pole, informację dostępną przed wpisem i brak do uzupełnienia. Nie dodawaj nadmiarowych pytań o dane ani nie uznawaj samego opisu przykładu za dowód dostępności formularza. Przykłady nie pochodzą z rzeczywistej instancji Moodle.
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.2 Labels or Instructions, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
