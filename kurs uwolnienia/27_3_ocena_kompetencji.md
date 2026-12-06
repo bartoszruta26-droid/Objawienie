@@ -1590,6 +1590,21 @@ Wypełnij [kartę zakresu wsparcia (CSV)](materialy/27_3_karta_zakresu_wsparcia.
 
 [Materiał metodyczny EEF o samoregulacji](https://educationendowmentfoundation.org.uk/16-19/developing-independent-learners/metacognition-and-self-regulation) (UK, EN, odczyt 6 XII 2026) opisuje stopniowe przekazywanie odpowiedzialności za wybór strategii i potrzebę sprawdzania działania w konkretnym kontekście. Tu wykorzystano wyłącznie rozróżnienie między ćwiczeniem przy wsparciu a dokumentowaniem samodzielnego kroku. Karta jest dodatkiem szkoleniowym: nie zmienia punktów, dostosowań ani zasad egzaminu.
 
+#### 20.3.1. Dwie kopie zdarzenia nie są dwiema próbami
+
+Po zakończeniu ćwiczenia sprawdź, czy dwa zapisy opisują tę samą czynność, czy dwa rzeczywiście różne wykonania. Niezależność oceniających i niezależność prób to osobne sprawy. Druga osoba może niezależnie odczytać istniejący materiał i potwierdzić jego interpretację, ale wciąż nie jest to obserwacja kolejnego wykonania. Wniosek o powtarzalności pracy wymaga osobnego zdarzenia i warunków, które da się porównać.
+
+| Karta | Fikcyjny ślad | Wniosek do obrony |
+| --- | --- | --- |
+| NS1 | Arkusz A oraz eksport PDF zawierają ten sam wpis z ćwiczenia T01. | Jedna próba, dwa formaty. |
+| NS2 | Dwie osoby niezależnie zaznaczyły to samo kryterium po obejrzeniu T01. | Dwa odczyty jednej próby; można omawiać zgodność odczytów, nie powtórzenie działania. |
+| NS3 | T01 wykonano po wskazówce, a T02 samodzielnie według tej samej rubryki. | Dwie udokumentowane próby o różnych warunkach; tylko T02 mówi o samodzielności w tych warunkach. |
+| NS4 | Są dwa pliki z różnymi nazwami, lecz nie mają identyfikatora zdarzenia ani informacji o pochodzeniu. | Liczba prób nieustalona; nazwa pliku nie wystarcza do rozstrzygnięcia. |
+
+**Ćwiczenie:** uzupełnij [kartę niezależności śladów](materialy/27_3_karta_niezaleznosci_sladow.csv) albo zapisz: „jaki krok sprawdzam / z którego zdarzenia pochodzi każdy ślad / co było niezależne / jakiego dowodu brakuje”. W NS4 wskaż jedno pole, które pozwoliłoby ustalić pochodzenie, np. identyfikator ćwiczenia w notatce obserwatora. Nie dopisuj przebiegu, którego nie zarejestrowano.
+
+[Opracowanie IBE o analizie dowodów i deklaracji](https://www.ibe.edu.pl/files/BIBLIOTEKA/ZSK/Analiza-dowodow-i-deklaracjipraktyczne-wskazowki-Ekspertyza-v1.pdf#page=55) wiąże kryteria z metodami i narzędziami weryfikacji. Rozróżnienie kopii i niezależnej próby to zastosowanie dydaktyczne tej zasady, a nie dodatkowy próg egzaminu ani roszczenie o kwalifikację w ZSK.
+
 ## 21. Lista kontrolna zamknięcia egzaminu
 
 ### Przed ogłoszeniem wyniku
