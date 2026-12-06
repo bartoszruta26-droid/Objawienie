@@ -1178,6 +1178,21 @@ Organizator powinien przygotować:
 
 [Próba czytelności informacji zwrotnej](materialy/27_3_czytelna_informacja_zwrotna.md) pokazuje, jak w czterech fikcyjnych komunikatach oddzielić wynik, dowód i następny krok. Nie zmienia zasad oceny ani prawa do kolejnej próby.
 
+#### 14.5.1. Błąd formularza nie jest oceną kompetencji
+
+Komunikat o przyjęciu materiału, komunikat o problemie z formularzem i informacja o ocenie to trzy odrębne rzeczy. Po próbie przesłania pliku uczestnik powinien móc rozpoznać, czy system odebrał materiał, co wymaga poprawy technicznej oraz czy ocenę w ogóle wykonano. Opis błędu nie musi zdradzać odpowiedzi. Wskazuje pole lub etap oraz przekazuje powód prostym tekstem, zamiast polegać na czerwonej ramce, samym symbolu albo znikającym napisie.
+
+| Karta | Fikcyjna sytuacja | Komunikat nie wykraczający poza potwierdzony stan |
+| --- | --- | --- |
+| FP1 | Formularz odrzucił rozszerzenie pliku. | „Pole «Załącznik»: plik ma nieobsługiwany format. Materiał nie został przyjęty do oceny”. |
+| FP2 | Potwierdzenie podaje numer zgłoszenia, ale egzaminator nie rozpoczął przeglądu. | „Materiał przyjęto. Ocena nie jest jeszcze dostępna”. Numer nie jest wynikiem. |
+| FP3 | Po kliknięciu „Wyślij” połączenie się przerwało, brak potwierdzenia po stronie systemu. | „Nie potwierdzono, czy materiał dotarł. Sprawdź status zgłoszenia według procedury”. Nie kwalifikuj automatycznie jako odrzuconego ani nie żądaj ponowienia bez uzgodnienia stanu. |
+| FP4 | Po przeglądzie egzaminator nie potwierdził jednego kryterium. | Podaj kryterium i podstawę oceny w informacji zwrotnej. Nie oznaczaj właściwie przyjętego formularza jako technicznie wadliwego. |
+
+Z [karty przyjęcia zgłoszenia (CSV)](materialy/27_3_karta_przyjecia_zgloszenia.csv) wybierz FP1 i FP3. Napisz do każdego krótki komunikat, który nie wymaga rozpoznania koloru. Wskaż, czy można poprosić o poprawiony plik od razu, czy najpierw trzeba potwierdzić stan. Sprawdź się w [dwóch pytaniach GIFT](materialy/27_3_przyjecie_zgloszenia.gift). Ćwiczenie nie zmienia zasad zgłaszania prac, terminu, oceny ani dostępności kolejnych prób.
+
+Źródło metodyczne: W3C WAI. [Understanding Success Criterion 3.3.1: Error Identification](https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html). Tekst objaśniający EN, odczyt 6 XII 2026. Przywołano zasadę opisania automatycznie wykrytego błędu wejścia i wskazania elementu; rozróżnienie przyjęcia i oceny jest przykładem autorskim, nie audytem zgodności.
+
 ### 14.6. Wzór planu poprawy
 
 | Działanie | Odpowiedzialny | Termin | Dowód wykonania | Status |

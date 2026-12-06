@@ -1,0 +1,11 @@
+::UW_27_3_FP_01::Formularz odrzucił błędny format pliku. Co potwierdzono? {
+=Błąd techniczny pola załącznika, nie ocenę kompetencji.#Komunikat wskazuje element i opisuje problem.
+~Niespełnienie kryterium egzaminu.#Nie oceniono treści pracy.
+~Zaliczenie wraz z ostrzeżeniem.#Nie ma podstaw do oceny.
+}
+
+::UW_27_3_FP_02::Po przerwaniu połączenia nie ma potwierdzenia wysyłki. Co zapisujesz? {
+=Stan niepotwierdzony i sprawdzenie istniejącego zapisu przed ponowieniem.#Brak potwierdzenia nie dowodzi odrzucenia.
+~Na pewno odrzucono materiał.#Połączenie mogło zaniknąć po odbiorze.
+~Ocena jest gotowa.#Nie ma takiej informacji.
+}

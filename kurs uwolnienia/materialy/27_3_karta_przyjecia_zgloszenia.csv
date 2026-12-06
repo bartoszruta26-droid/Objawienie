@@ -1,0 +1,5 @@
+id,stan_przyjecia,stan_oceny,potwierdzony_krok
+FP1,Nie przyjęto z powodu formatu,Nie oceniono,Nazwij pole i problem
+FP2,Potwierdzono numer zgłoszenia,Oczekuje,Rozdziel odbiór i ocenę
+FP3,Niepotwierdzony,Niepotwierdzony,Sprawdź istniejący zapis przed ponowieniem
+FP4,Przyjęto,Ocena wykonana,Wskaż kryterium i dowód oceny
