@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "224a3be8d8bd080af7eeb36b30a56c4bfb3f52f2",
-  "cycleUtc": "2026-12-06T00:24:00Z",
+  "verifiedContentHead": "b15cab7045cb9302db56b83fed885dccf8dbed71",
+  "cycleUtc": "2026-12-06T02:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6",
   "verifiedCommits": [
-    "224a3be8d8bd080af7eeb36b30a56c4bfb3f52f2"
+    "b15cab7045cb9302db56b83fed885dccf8dbed71"
   ],
   "resume": [
     {
@@ -240,11 +240,16 @@
       "id": "UW-27-3-PROTOCOL-CHECK",
       "state": "VERIFIED_DRAFT",
       "action": "§14.8 i 4 scenariusze KP zweryfikowane technicznie; dalej niezależny przegląd i pilotaż. Nie zmieniono zasad egzaminu."
+    },
+    {
+      "id": "UW-27-3-INDEPENDENT-EVIDENCE",
+      "state": "READY_FOR_REVIEW",
+      "action": "Cztery karty NS rozróżniają kopię, niezależny odczyt i inne wykonanie; nie zmieniać progów. Próba zespołu i Moodle jeszcze niewykonane."
     }
   ],
   "blobs": {
     "kurs uwolnienia/27_2_czesc_praktyczna_egzaminu_koncowego.md": "4d37654d308dd3aa9db75867d5ae628f68145d10",
-    "kurs uwolnienia/27_3_ocena_kompetencji.md": "0cdc5fbc6601aa27191fd06b1d44608bafc18634",
+    "kurs uwolnienia/27_3_ocena_kompetencji.md": "fb3e0ca0218756f88b25ffea2e60248dfddabb35",
     "kurs uwolnienia/materialy/27_3_bramki_oceny.svg": "c94bde8071650dc92b7854f84b5ae90a871a964f",
     "kurs uwolnienia/materialy/27_3_probki_progow.csv": "c618e3d95eb2cd313c4ae56cb0c00ccd24519823",
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
@@ -295,7 +300,8 @@
     "kurs uwolnienia/materialy/26_1_karta_wnioskow_po_projekcie.csv": "21fbd7151b909474f06d694b93d73b0ca3dc89c4",
     "kurs uwolnienia/materialy/26_1_wnioski_po_projekcie.gift": "d7aae4726869641dccd275c9e844c8859b972836",
     "kurs uwolnienia/materialy/27_1_karta_daty_stanu_prawnego.csv": "ad10e08b9dc603c90476312057680a6df4ade060",
-    "kurs uwolnienia/materialy/27_1_data_stanu_prawnego.gift": "6374cd269c4d94ff4368d745b401e73d8f83c821"
+    "kurs uwolnienia/materialy/27_1_data_stanu_prawnego.gift": "6374cd269c4d94ff4368d745b401e73d8f83c821",
+    "kurs uwolnienia/materialy/27_3_karta_niezaleznosci_sladow.csv": "8ed196015cc963e95cd7577baa7184b6741ab774"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -436,18 +442,14 @@
       "scope": "no real observations, Moodle or grading changes"
     }
   },
-  "startedAtUtc": "2026-12-05T20:26:00.483Z",
-  "deadlineAtUtc": "2026-12-05T21:01:00.483Z",
+  "startedAtUtc": "2026-12-06T03:21:15.672Z",
+  "deadlineAtUtc": "2026-12-06T03:56:15.672Z",
   "lastVerified": {
-    "chapter": "27.1",
-    "section": "22.3.1",
+    "chapter": "27.3",
+    "section": "20.3.1",
     "caseCount": 4,
-    "giftQuestions": 2,
-    "giftFeedback": 6,
     "html": "pass",
     "moodle": "not run",
-    "examBank": "unchanged, compared exact sections 16–18",
-    "source": "ELI Dz.U. 2020 poz. 2320, date/remarks metadata",
-    "verifiedAtUtc": "2026-12-05T20:28:33.202Z"
+    "verifiedAtUtc": "2026-12-06T03:23:49.863Z"
   }
 }
