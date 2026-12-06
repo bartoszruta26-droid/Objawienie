@@ -2108,6 +2108,21 @@ W **PP4** odsetek wzrósł, ale liczba osób z kompletem kart spadła z 40 do 36
 
 **Źródło metodyczne:** Komisja Europejska. [Better regulation toolbox 2025, rozdział 7, s. 484–485](https://commission.europa.eu/document/download/7b10fdd6-a992-4c65-b23d-185d45a5589f_en?filename=BR+Toolbox+-+Dec+2025+-+Chapter+7.pdf&prefLang=lt#page=39). Źródło odróżnia procenty od punktów procentowych i zaleca podawanie liczebności obok udziałów. Dane PP1–PP4 są autorskimi przykładami ćwiczeniowymi, nie danymi fundacji ani zasadą rozliczenia grantu.
 
+#### 25.4.12. Zaokrąglenie na ekranie a porównanie z celem
+
+Fundacja stosuje w ćwiczeniu próg **co najmniej 75%**. Wyświetlane 75% może pochodzić zarówno z 74,8%, jak i z 75,2% po zaokrągleniu do całego procenta. Najpierw porównaj dane źródłowe zgodnie z przyjętą regułą, a dopiero potem zaokrąglij wynik do prezentacji. W przykładach reguła oznacza porównanie niezaokrąglonego ilorazu; w rzeczywistym projekcie obowiązuje zatwierdzona definicja, w tym ewentualna osobna reguła zaokrąglania. Nie dopisuj takiej reguły po zobaczeniu wyniku.
+
+| Karta | Dane źródłowe | Widok w pełnych procentach | Ocena przy wskazanej regule |
+| --- | ---: | ---: | --- |
+| ZA1 | 187/250 = 74,8% | 75% | Poniżej progu. |
+| ZA2 | 188/250 = 75,2% | 75% | Powyżej progu. |
+| ZA3 | 150/200 = 75% | 75% | Dokładnie na progu; warunek „co najmniej” jest spełniony. |
+| ZA4 | Dostępny tylko wyświetlany procent, bez źródłowej wartości | 75% | Nie można potwierdzić spełnienia warunku. |
+
+**Ćwiczenie:** na [karcie CSV](materialy/25_4_karta_zaokraglenia_wskaznika.csv) wpisz osobno wynik porównania i liczbę wyświetlaną czytelnikowi. W ZA4 zapisz, o jakie dane poprosisz. Gdy nie możesz ujawnić liczebności w publicznym raporcie, zachowaj kontrolę wyniku w uprawnionym rejestrze i opisz sposób prezentacji bez ujawniania danych. [Dwa pytania samokontroli](materialy/25_4_zaokraglenia_wskaznika.gift) sprawdzają rozróżnienie decyzji i prezentacji.
+
+**Źródło metodyczne:** UK Government Analysis Function. [Releasing statistics in spreadsheets: Rounding](https://analysisfunction.civilservice.gov.uk/policy-store/releasing-statistics-in-spreadsheets/). Wskazówki dotyczą precyzji prezentacji i możliwości zachowania wartości niezaokrąglonych do obliczeń. Dane i reguła progu w ćwiczeniu są fikcyjne; źródło nie ustanawia warunków rozliczania polskich grantów.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia

@@ -1,0 +1,11 @@
+::UW_25_4_ZA_01::Widok pokazuje 75%, a dane źródłowe to 187 z 250. Próg co najmniej 75% ocenia się bez zaokrąglenia. Co zapiszesz? {
+=Wynik jest poniżej progu.#Iloraz wynosi 74,8%, mimo takiego samego zaokrąglonego widoku.
+~Wynik jest dokładnie na progu.#Liczba wyświetlana nie jest dokładnym ilorazem.
+~Brakuje mianownika.#W mianowniku jest 250.
+}
+
+::UW_25_4_ZA_02::Widać tylko zaokrąglone 75% i nie ma danych źródłowych. Jak ocenić próg? {
+=Nie rozstrzygać i poprosić o wartość źródłową oraz opis reguły.#Zaokrąglony wynik może pochodzić z liczb po obu stronach progu.
+~Uznać próg za spełniony.#Nie znamy wartości przed zaokrągleniem.
+~Uznać próg za niespełniony.#Brak danych nie dowodzi wyniku poniżej progu.
+}
