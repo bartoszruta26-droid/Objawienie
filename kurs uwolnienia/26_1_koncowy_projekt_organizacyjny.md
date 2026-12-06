@@ -2383,6 +2383,19 @@ W [samodzielnej makiecie HTML](materialy/26_1_proba_komunikatu_stanu.html) przej
 
 **Ćwiczenie:** uzupełnij [kartę kolejności fokusu (CSV)](materialy/26_1_karta_kolejnosci_fokusu.csv). W rzeczywistym odbiorze na fikcyjnym formularzu zapisz stan początkowy, sekwencje Tab i Shift+Tab przed zmianą i po niej, oczekiwany następnik oraz miejsce rozbieżności. Nie wysyłaj prawdziwego zgłoszenia w ramach ćwiczenia. Ten materiał nie zastępuje testu gotowego widoku w przeglądarce, z technologią asystującą ani w Moodle.
 
+### 29.22. Czy wybór w formularzu niespodziewanie zmienia widok?
+
+**Cel:** odróżnić aktualizację treści w bieżącym formularzu od zmiany kontekstu, takiej jak przejście na inną stronę lub nieoczekiwane przeniesienie fokusu. [WCAG 2.2, pkt 3.2.2](https://www.w3.org/WAI/WCAG22/Understanding/on-input.html) dotyczy automatycznej zmiany kontekstu po zmianie wartości kontrolki, jeśli użytkownik nie został o takim zachowaniu uprzedzony. Nie jest zakazem każdej bieżącej aktualizacji ani zamiennikiem kontroli zabezpieczeń przed ważnym wysłaniem (§29.17).
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić przy odbiorze |
+| --- | --- | --- |
+| ZK1 | Zmiana kategorii na liście natychmiast przenosi na inną stronę. Przed listą nie ma zapowiedzi. | Zgłoś automatyczne przejście bez uprzedzenia. Rozważ osobny przycisk „Przejdź do formularza” zamiast nawigowania samą zmianą opcji. |
+| ZK2 | Po zmianie kategorii pojawia się pole pod listą. Fokus zostaje na liście, a widok pozostaje ten sam. | Nie wnioskuj o zmianie kontekstu na podstawie samego pojawienia się pola. Sprawdź również kolejność, etykietę i możliwość dotarcia do niego. |
+| ZK3 | W sekcji przed listą umieszczono czytelną zapowiedź przejścia po zmianie opcji. | Zweryfikuj, czy zapowiedź można odebrać przed użyciem kontrolki w badanej ścieżce. Sama obecność tekstu gdzieś na stronie nie wystarcza. |
+| ZK4 | Po wyborze kategorii widok się nie zmienia. Dopiero przycisk „Sprawdź zgłoszenie” otwiera podgląd. | Przejście wynika z osobnego działania, nie ze zmiany opcji. Oceń zrozumiałość przycisku i to, czy podgląd nie wysyła danych. |
+
+**Ćwiczenie:** wypełnij [kartę zmiany kontekstu (CSV)](materialy/26_1_karta_zmiany_kontekstu.csv). Zapisz kontrolkę, moment zmiany, skutek, miejsce i kolejność odczytu zapowiedzi oraz fokus po zmianie. Test dotyczy wyłącznie fikcyjnego formularza: nie wysyłaj w jego imieniu prawdziwego zgłoszenia. Cztery scenariusze nie stanowią certyfikacji strony ani testu importu Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

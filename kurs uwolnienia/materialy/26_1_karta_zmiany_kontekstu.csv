@@ -1,0 +1,5 @@
+id,wyzwalacz,skutek,zapowiedz_przed_uzyciem,co_sprawdzic
+ZK1,zmiana opcji,automatyczne przejście na stronę,nie,oddziel wybór od przejścia lub dodaj uprzedzenie
+ZK2,zmiana opcji,pole pojawia się i fokus pozostaje na liście,nie dotyczy dla samej aktualizacji,sprawdź dostęp do nowego pola
+ZK3,zmiana opcji,automatyczne przejście na stronę,zapowiedziano przed listą,potwierdź dostępność zapowiedzi w kolejności odczytu
+ZK4,osobny przycisk,przejście do podglądu po aktywacji,etykieta określa działanie,sprawdź że podgląd nie wysyła
