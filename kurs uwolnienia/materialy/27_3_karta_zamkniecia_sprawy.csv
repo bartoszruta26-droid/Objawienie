@@ -1,0 +1,5 @@
+id,ostatni_wpis,stan_decyzji,stan_przekazania,brakujacy_dowod
+ZK1,Wyniki wysłane oraz zastrzeżenie oczekujące,,,
+ZK2,Decyzja zapisana bez potwierdzenia przekazania,,,
+ZK3,Status zamknięta bez potwierdzonego odczytu dokumentu,,,
+ZK4,Potwierdzono decyzję i jej przekazanie,,,

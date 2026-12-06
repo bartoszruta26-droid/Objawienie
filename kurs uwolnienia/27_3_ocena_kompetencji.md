@@ -1632,6 +1632,20 @@ Po zakończeniu ćwiczenia sprawdź, czy dwa zapisy opisują tę samą czynnoś�
 - [ ] Przeprowadzono przegląd jakości egzaminu.
 - [ ] Zapisano propozycje zmian dla kolejnej edycji.
 
+#### 21.1. Zamknięcie edycji nie zamyka wszystkich spraw
+
+Po ogłoszeniu wyniku odróżnij zamknięcie prac organizacyjnych od zakończenia konkretnego zastrzeżenia lub sprawdzenia. W zbiorczej liście można odnotować, że wyniki przekazano, i jednocześnie wskazać otwartą sprawę wymagającą odpowiedzi. Nie przepisuj całej pracy do rejestru zbiorczego. W ćwiczeniu wystarcza kod sprawy, wskazanie uprawnionej roli, status i odsyłacz do miejsca, gdzie jest właściwy zapis. Nie zastępuj braku dokumentu pozytywnym zaznaczeniem kratki.
+
+| Karta | Ostatni dostępny wpis | Co znaczy na etapie zamknięcia |
+| --- | --- | --- |
+| ZK1 | Potwierdzono wysłanie wyników, a zastrzeżenie Z01 oczekuje na rozpatrzenie. | Zakończono wysyłkę, nie rozpatrzono Z01. Wskaż, komu przekazano sprawę. |
+| ZK2 | Zapisano uzasadnioną decyzję Z02, lecz brak potwierdzenia jej przekazania. | Decyzja istnieje. Nie zgłaszaj zakończenia komunikacji. |
+| ZK3 | W wykazie jest pozycja Z03 ze statusem „zamknięta”, ale osoba uprawniona nie może odczytać wskazanego zapisu. | Zaznacz, że dowodu zamknięcia nie potwierdzono. Nie ustalaj wyniku z zawartości nazwy pliku. |
+| ZK4 | W Z04 odczytano rozstrzygnięcie i potwierdzono jego przekazanie. | Można opisać oba zakończone kroki bez przenoszenia danych uczestnika do zestawienia. |
+
+**Ćwiczenie:** uzupełnij [kartę zamknięcia sprawy (CSV)](materialy/27_3_karta_zamkniecia_sprawy.csv) albo zapisz status decyzji i status przekazania w dwóch zdaniach. ZK3 wymaga sprawdzenia z uprawnioną rolą, nie nadania szerszych dostępów. W ZK1 nie dopisuj terminu, którego zadanie nie podaje. [Poradnik IBE o walidacji](https://kwalifikacje.gov.pl/images/Publikacje/Jak-przygotowac-i-przeprowadzic-walidacje.pdf#page=102) wskazuje, że zapis może być potrzebny do ponownego odczytu w razie odwołania. To źródło metodyczne; ćwiczenie nie ustala terminów, wyjątków od retencji ani trybu formalnego rozpoznania zastrzeżeń.
+
+
 ---
 
 ## 22. Podsumowanie i standard kompetencji końcowych
