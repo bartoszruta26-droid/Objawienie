@@ -34,7 +34,7 @@
 
 **Kan. 52.** Jedynie te ustawy należy uznać za unieważniające lub uniezdalniające, które wyraźnie postanawiają, że akt jest nieważny albo osoba niezdolna (por. kan. 10 KPK). Kościół Domowy nie ustanawia własnych norm unieważniających poza zakresem prawa partykularnego domowego.
 
-**Kan. 53 § 1.** W wątpliwości prawnej ustawy kościelne nie obowiązują członków Kościoła Domowego, nawet unieważniające i uniezdalniające. W wątpliwości faktycznej Głowa Rodu jako biskup domowy może od nich dyspensować, byleby — gdy idzie o dyspensę zastrzeżoną — zwykła jej udzielać władza, której jest zarezerwowana (por. kan. 14 KPK).
+**Kan. 53 § 1.** Wątpliwość prawną i faktyczną rozpatruje się w granicach właściwego porządku. W prawie własnym kompetentna osoba może rozstrzygać wątpliwości i udzielać dopuszczalnych dyspens od norm wewnętrznych. W katolickim porządku przesłanki kan. 14 KPK ocenia właściwa władza katolicka. Sam tytuł wewnętrzny nie daje kompetencji do dyspensowania od norm zewnętrznych.
 
 **§ 2.** Głowa Rodu rozstrzyga wątpliwości prawne dotyczące członków wspólnoty domowej zgodnie z zasadą, że w przypadkach nieuregulowanych należy orzekać na korzyść strony słabszej, z zachowaniem Prawa Bożego i Naturalnego.
 
@@ -241,23 +241,23 @@
 **Kan. 105.** Kto nadużywa władzy udzielonej mu przywilejem w Kościele Domowym, zasługuje na pozbawienie samego przywileju. Głowa Rodu jako biskup domowy po bezskutecznym upomnieniu posiadacza przywileju, który poważnie go nadużywa, powinien pozbawić go przywileju, którego sam udzielił, a jeśli przywilej został przyznany przez Stolicę Apostolską, Głowa Rodu ma obowiązek powiadomić ją o tym (por. kan. 84 KPK).
 
 ### Rozdział V: Dyspensy
-**Kan. 106 § 1.** Kościół Domowy uznaje, że dyspensa, czyli rozluźnienie prawa czysto kościelnego w poszczególnym wypadku, może zostać udzielona przez tych, którzy posiadają władzę wykonawczą w granicach ich kompetencji, a także przez tych, którym wyraźnie lub pośrednio przysługuje władza dyspensowania, bądź mocą samego prawa, bądź mocą zgodnej z prawem delegacji (por. kan. 85 KPK) także władza wykonawcza Kościoła Domowego.
+**Kan. 106 § 1.** Dyspensa jest rozluźnieniem normy dyscyplinarnej w poszczególnym wypadku przez właściwą władzę. W Kościele Domowym dotyczy norm własnych w granicach rzeczywiście przyznanej kompetencji. Katolicką dyspensę ocenia się odrębnie według kan. 85–93 KPK, bez domniemania delegacji wynikającej z tytułu domowego.
 
 **§ 2.** Nie podlegają dyspensie ustawy, o ile definiują to, co jest istotnie konstytutywne dla instytucji albo aktów prawnych (por. kan. 86 KPK).
 
-**Kan. 107 § 1.** Głowa Rodu jako biskup domowy może dyspensować członków wspólnoty domowej — ilekroć uzna to za pożyteczne dla ich duchowego dobra — od ustaw dyscyplinarnych partykularnych wydanych przez siebie dla subdiecezji domowej lub dla jej podwładnych także w sposób rozważny od ustaw powszechnych, jednak nie od ustaw procesowych lub karnych ani od których dyspensa jest specjalnie zarezerwowana Stolicy Apostolskiej lub innej władzy (por. kan. 87 § 1 KPK, zastosowany analogicznie).
+**Kan. 107 § 1.** Głowa Rodu może, w granicach kompetencji określonej prawem własnym, udzielić dyspensy od wewnętrznych norm dyscyplinarnych, jeżeli istnieje uzasadniona przyczyna. Nie jest to dyspensa od katolickich ustaw powszechnych ani państwowych, chyba że dana osoba posiada odrębne, rzeczywiste uprawnienie w odpowiednim porządku. Kan. 87 § 1 KPK przywołuje się porównawczo.
 
 **§ 2.** Głowa Rodu jako biskup domowy może dyspensować od ustaw domowych, a także, ilekroć uzna, że będzie to dla dobra wspólnoty domowej, od ustaw wydanych przez synod domowy (por. kan. 88 KPK, zastosowany analogicznie).
 
-**§ 3.** Głowa WszechRodu jako biskup tytularny Królestwa Niebieskiego, szafarz święty w osobie Chrystusa pasterzujący Ludowi Bożemu może dyspensować członków wspólnoty Ludu Bożego - zarówno wierzących jak i niewierzących — ilekroć uzna to za pożyteczne dla ich duchowego dobra — od ustaw dyscyplinarnych partykularnych wydanych przez siebie dla Królestwa Niebieskiego lub dla jej podwładnych także w sposób rozważny od ustaw powszechnych,
+**§ 3.** Wewnętrzne kompetencje hierarchy Królestwa Niebieskiego dotyczą wyłącznie osób i spraw objętych właściwym zakresem prawa własnego. Nie obejmują automatycznie wszystkich ludzi, osób niewierzących ani wspólnot zewnętrznych. Uczestnictwo i skutki norm wewnętrznych nie mogą naruszać wolności sumienia ani praw osób trzecich.
 
-**§ 4.** Dyspensa w sprawach dużej i bardzo dużej wagi powinna być udzielona przez dwoje lub troje biskupów tytularnych lub diecezjalnych zebranych w imię Jezusa Chrystusa zarówno.
+**§ 4.** W sprawach dużej wagi stosuje się wewnętrzną konsultację i kontrolę kolegialną. Liczba uczestniczących osób nie rozszerza ich kompetencji. Dyspensę zastrzeżoną właściwej władzy zewnętrznej może udzielić wyłącznie ta władza.
 
-**Kan. 108.** Od ustawodawstwa kościelnego nie należy dyspensować bez słusznej i racjonalnej przyczyny, z uwzględnieniem okoliczności przypadku i ważności ustawy, od której się dyspensuje. W przeciwnym razie dyspensa jest niegodziwa a także nieważna, chyba że została udzielona przez prawodawcę lub jego przełożonego (por. kan. 90 § 1 KPK).
+**Kan. 108.** Dyspensy wewnętrznej udziela się z uzasadnionej przyczyny, proporcjonalnie do celu normy i bez naruszania praw innych osób. Warunki ważności i godziwości dyspens katolickich określa właściwe prawo, w szczególności kan. 90 KPK.
 
-**Kan. 109.** W wątpliwości co do wystarczalności przyczyny dyspensa jest udzielona ważnie i godziwie (por. kan. 90 § 2 KPK).
+**Kan. 109.** Wątpliwość co do przyczyny dyspensy należy rozpatrywać zgodnie z prawem właściwym dla danego aktu. Nie domniemywa się ważności aktu zewnętrznego ani kompetencji jego autora na podstawie samej oceny wewnętrznej.
 
-**Kan. 110.** Kto posiada władzę dyspensowania w Kościele Domowym lub Kościele Królestwa Niebieskiego, ma prawo wykonywać ją także w stosunku do podwładnych, chociażby nieobecnych na terytorium domu lub Królestwa Niebieskiego, a także względem samego siebie (por. kan. 91 KPK).
+**Kan. 110.** Zakres podmiotowy i terytorialny dyspensy wynika z właściwego prawa i rzeczywistej kompetencji. Dyspensa we własnej sprawie wymaga podstawy oraz kontroli konfliktu interesów. Kan. 91 KPK stanowi odrębne źródło katolickie, nie podstawę automatycznej władzy domowej.
 
 **Kan. 111.** Ścisłej interpretacji podlega nie tylko dyspensa, lecz sama władza dyspensowania udzielona do konkretnego przypadku (por. kan. 92 KPK).
 
@@ -516,4 +516,4 @@ Kompetencje organów oraz relacje między Głową Rodu, hierarchą subdiecezji, 
 
 ## Nota redakcyjna Księgi IIIa
 
-Księga IIIa została utworzona, ponieważ w katalogu `/codex/md` nie istniał odrębny plik Księgi IIIa. Zachowuje wszystkie 95 ponumerowanych kanonów Księgi III (kan. 49–143) w ich dotychczasowym brzmieniu. Nie usuwa ani nie zastępuje Księgi III. Jej dalsza redakcja powinna polegać na harmonizacji terminologii i numeracji z Księgami Ia, IIa, IVa, Va oraz VIa, bez pomijania norm źródłowych.
+Księga IIIa została utworzona, ponieważ w katalogu `/codex/md` nie istniał odrębny plik Księgi IIIa. Zachowuje numerację wszystkich 95 kanonów Księgi III (kan. 49–143). W ramach AUD-11 doprecyzowano osiem przepisów dotyczących wątpliwości prawnej i dyspens. Prawo własne nie zastępuje odrębnej kompetencji państwowej ani katolickiej. Zob. [KPK, kan. 14](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html) oraz [kan. 85–93](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann35-93_en.html). Nie usuwa ani nie zastępuje Księgi III. Jej dalsza redakcja powinna polegać na harmonizacji terminologii i numeracji z Księgami Ia, IIa, IVa, Va oraz VIa, bez pomijania norm źródłowych.
