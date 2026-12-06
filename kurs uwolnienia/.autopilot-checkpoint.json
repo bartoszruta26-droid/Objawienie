@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "ba82b48b530ed604ab521fdcf4f7439c18648743",
-  "cycleUtc": "2026-12-06T06:24:00Z",
+  "verifiedContentHead": "85d646430bb1a491399fea9e50d57d558da0bc0a",
+  "cycleUtc": "2026-12-06T07:24:00Z",
   "mode": "NATIVE",
-  "autopilot": "0.43.3-6",
+  "autopilot": "0.43.3-6.3",
   "verifiedCommits": [
-    "ba82b48b530ed604ab521fdcf4f7439c18648743"
+    "85d646430bb1a491399fea9e50d57d558da0bc0a"
   ],
   "resume": [
     {
@@ -260,6 +260,11 @@
       "id": "UW-25-4-ROUNDING-THRESHOLD",
       "state": "READY_FOR_REVIEW",
       "action": "Cztery przykłady ZA rozdzielają prezentację od progu. Zweryfikowane obliczenia dokładne, HTML i XML. Dalej niezależny odczyt i import na autoryzowanym Moodle, nie dublować."
+    },
+    {
+      "id": "UW-26-1-TABLE-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "W autoryzowanym teście sprawdzić, czy Moodle zachowuje podpis i nagłówki tabeli oraz importuje 2 pytania. Nie deklarować testu czytnika ani publikacji."
     }
   ],
   "blobs": {
@@ -270,7 +275,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "6b2f45280bed83efdd0c1ae8c059be74767b8de2",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "ca2b13653507ecb1e98eb33de7ee6fd6eeed430b",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -284,7 +289,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "badaaf4c5b20abbc5423a3264e0780699458c985",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "d7c6e11ad65055e3c4f20746f71e323232f4ddff",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -321,7 +326,9 @@
     "kurs uwolnienia/materialy/25_4_karta_zmiany_wskaznika_pp.csv": "0260da7d41bac513caea74e65f96e976cdfde776",
     "kurs uwolnienia/materialy/25_4_zmiana_wskaznika_pp.gift": "481c1fb7e674ebcac17de488ffc16399c3fb0ca0",
     "kurs uwolnienia/materialy/25_4_karta_zaokraglenia_wskaznika.csv": "96ecba99fe11dd45faa675ab2bbdc989ad1f4533",
-    "kurs uwolnienia/materialy/25_4_zaokraglenia_wskaznika.gift": "4f9bbf0458255309354d32dd43441434911a99c3"
+    "kurs uwolnienia/materialy/25_4_zaokraglenia_wskaznika.gift": "4f9bbf0458255309354d32dd43441434911a99c3",
+    "kurs uwolnienia/materialy/26_1_tabela_statusow_odbioru.html": "471cef0261d40771e73b0d230642f2af1b7cc21d",
+    "kurs uwolnienia/materialy/26_1_tabela_statusow_odbioru.gift": "f745a7388b4b608c67e32a2e5530452daf4644e7"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -460,18 +467,27 @@
       "html": "Pandoc plus local links",
       "calculations": "27/36 = 75%; 36/60 = 60%; 24 without response",
       "scope": "no real observations, Moodle or grading changes"
+    },
+    "acceptanceTableStates": {
+      "caption": 1,
+      "columnHeaders": 3,
+      "rowHeaders": 4,
+      "gift": 2,
+      "feedback": 6,
+      "scope": "HTML i XML offline, bez testu czytnika, niezależnej recenzji i Moodle"
     }
   },
-  "startedAtUtc": "2026-12-06T06:22:15.399Z",
-  "deadlineAtUtc": "2026-12-06T06:57:15.399Z",
+  "startedAtUtc": "2026-12-06T07:24:20.177Z",
+  "deadlineAtUtc": "2026-12-06T07:59:20.177Z",
   "lastVerified": {
-    "chapter": "25.4",
-    "section": "12",
+    "chapter": "26.1",
+    "section": "29.8",
     "cases": 4,
     "gift": 2,
     "xmlFeedback": 6,
-    "html": "pass",
+    "html": "semantyka i wartości sprawdzone lokalnie",
+    "review": "własna kontrola, bez niezależnej recenzji",
     "moodle": "not run",
-    "verifiedAtUtc": "2026-12-06T06:23:18.385Z"
+    "verifiedAtUtc": "2026-12-06T07:25:38.942Z"
   }
 }
