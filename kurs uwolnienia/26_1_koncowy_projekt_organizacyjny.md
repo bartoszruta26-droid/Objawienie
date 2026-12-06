@@ -2329,6 +2329,21 @@ W [karcie ochrony przed błędem (CSV)](materialy/26_1_karta_ochrony_przed_blede
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.4 Error Prevention (Legal, Financial, Data), objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
+### 29.18. Ogłoś zmianę stanu bez zabierania fokusu
+
+**Cel:** sprawdzić, czy osoba korzystająca z technologii wspomagającej może dowiedzieć się o zmianie stanu bez przechodzenia do komunikatu. [W3C, WCAG 2.2, pkt 4.1.3](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) opisuje rozpoznawalne programowo komunikaty stanu, które nie otrzymują fokusu. To nie jest zakaz przeniesienia fokusu do odrębnego okna z ważną decyzją. Najpierw ustal, czy to krótkie powiadomienie o postępie, czy nowy kontekst wymagający działania.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+| --- | --- | --- |
+| ST1 | Operator wybiera zapis szkicu i widzi „Trwa zapis”. | Czy tekst wskazuje etap w toku, a nie gotowy wynik? Czy nie trzeba odchodzić z przycisku, by go usłyszeć? |
+| ST2 | Po symulowanym zapisie pojawia się „Szkic zapisany”. | Czy komunikat mówi, czego dotyczy wynik, i pozostawia fokus tam, gdzie był? |
+| ST3 | Po krótkiej próbie widoczny jest błąd zapisu. | Czy tekst podaje brak zapisu i możliwy następny krok? Sama zmiana koloru nie wystarcza do przekazania informacji. |
+| ST4 | Zespół potwierdza w osobnym oknie nieodwracalną decyzję. | To inny rodzaj interakcji. Nie zastępuj możliwości przeglądu i potwierdzenia z §29.17 krótkim komunikatem stanu. |
+
+W [samodzielnej makiecie HTML](materialy/26_1_proba_komunikatu_stanu.html) przejdź klawiaturą do trzech przycisków i odtwórz ST1–ST3. Odnotuj oddzielnie: widoczny komunikat, położenie fokusu i zachowanie w użytym czytniku wraz z jego wersją. Przy braku czytnika zaznacz „nie sprawdzono”; lokalny test kodu nie jest dowodem faktycznego odczytania. Makieta nie zapisuje danych i nie wysyła żądań. ST4 opisz na papierze, bez wykonywania realnej operacji.
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 4.1.3 Status Messages, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

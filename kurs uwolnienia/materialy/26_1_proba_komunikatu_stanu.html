@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makieta: komunikat stanu szkicu</title>
+<main>
+<h1>Symulacja komunikatu stanu szkicu</h1>
+<p>Użyj przycisków klawiaturą. Niczego nie zapisujesz ani nie wysyłasz.</p>
+<button type="button" data-outcome="pending">Symuluj zapis w toku</button>
+<button type="button" data-outcome="saved">Symuluj udany zapis</button>
+<button type="button" data-outcome="failed">Symuluj błąd zapisu</button>
+<p id="draft-status" role="status" aria-atomic="true"></p>
+</main>
+<script>
+  const messages = {
+    pending: "Szkic: trwa symulacja zapisu.",
+    saved: "Szkic: symulacja zakończyła się zapisem.",
+    failed: "Szkic: nie zapisano w symulacji. Wybierz inny wynik, aby powtórzyć ćwiczenie."
+  };
+  const output = document.getElementById("draft-status");
+  for (const button of document.querySelectorAll("[data-outcome]")) {
+    button.addEventListener("click", () => {
+      output.textContent = messages[button.dataset.outcome];
+    });
+  }
+</script>
+</html>
