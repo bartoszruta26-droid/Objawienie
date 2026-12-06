@@ -2168,6 +2168,29 @@ Powyższe wyniki są wariantami ćwiczenia, nie zapisem faktycznego przeglądu p
 
 Podstawa metodyczna: Komisja Europejska, [PM² Project Management Highlights, s. 8](https://pm2.europa.eu/document/download/c5093dea-044c-4334-9e49-3b6d56c2afd5_en?filename=PM%C2%B2-PM_Highlights_edition2025.v.1.0.pdf#page=8) oraz [PM² Artefacts, „Closing”](https://pm2.europa.eu/pm2-artefacts_en), odczyt 5.12.2026. PM² rozróżnia raport zamknięcia projektu i narzędzia służące m.in. utrwalaniu wniosków. Cztery sceny i karta są przykładem autorskim, nie procedurą PM², wymaganiem finansującego ani dowodem oceny rzeczywistej organizacji.
 
+### 29.8. Co oznacza pusta komórka w tabeli odbioru?
+
+Osoba przejmująca projekt dostaje tabelę prób. W jednym wierszu widzi „0”, w trzech kreskę. Czy cztery materiały przeszły odbiór? Nie da się tego stwierdzić z takiego zapisu. Zero to wynik wykonanej próby, a kreska może ukrywać brak zapisu, niewykonanie próby albo wyłączenie kryterium. Każda z tych sytuacji wymaga innego działania.
+
+<table>
+<caption>Próba odbioru materiałów szkoleniowych: cztery fikcyjne przypadki</caption>
+<thead><tr><th scope="col">Zadanie</th><th scope="col">Liczba błędów</th><th scope="col">Stan próby</th></tr></thead>
+<tbody>
+<tr><th scope="row">Karta A</th><td>0</td><td>Wykonano. Nie wykryto błędów w tej próbie.</td></tr>
+<tr><th scope="row">Karta B</th><td>Brak danych</td><td>Próbę wykonano, ale nie odnotowano liczby.</td></tr>
+<tr><th scope="row">Karta C</th><td>Nie oceniono</td><td>Próby jeszcze nie wykonano.</td></tr>
+<tr><th scope="row">Karta D</th><td>Nie dotyczy</td><td>Karta nie zawierała elementu objętego oceną.</td></tr>
+</tbody>
+</table>
+
+**Próba dla uczestnika:** wskaż, w którym przypadku trzeba odzyskać pomiar (B), zaplanować brakującą próbę (C) lub potwierdzić zakres kryterium (D). Wynik A nie przenosi się na pozostałe karty ani na inne kryteria. Nie przypisuj autorowi błędu tylko dlatego, że dokumentacja nie daje odpowiedzi.
+
+**Odbiór tabeli:** podpis identyfikuje zestawienie, nagłówki wskazują związek wartości z kartą i kryterium, a status jest zrozumiały bez koloru i symboli. Odczytaj jeden wiersz nie patrząc na wyróżnienia i poproś drugą osobę o wskazanie następnego działania. Jeżeli po eksporcie tabela traci podpis lub nagłówki, popraw plik lub zapisz te cztery rekordy jako listę z pełnymi etykietami. Nie oznaczaj takiej próby jako testu czytnika ekranowego.
+
+Wzorzec podpisu: [W3C WAI, Caption & Summary](https://www.w3.org/WAI/tutorials/tables/caption-summary/), strona sprawdzona 6 grudnia 2026 r. W3C opisuje podpis jako identyfikator tabeli; dodatkowy opis służy wyjaśnianiu trudniejszej struktury, nie powtórzeniu podpisu. Rozróżnienie czterech stanów jest ćwiczeniem autorskim.
+
+[Samodzielny przykład HTML](materialy/26_1_tabela_statusow_odbioru.html) · [2 pytania GIFT](materialy/26_1_tabela_statusow_odbioru.gift)
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1,0 +1,11 @@
+::UW_26_1_29_8_01:: Karta B nie ma liczby w zapisie, chociaż próbę wykonano. Co wpisujesz do zestawienia? {
+=Brak danych i krok weryfikacji zapisu.#Nie da się wywnioskować wyniku z samego faktu wykonania próby.
+~Zero błędów.#Zero wymaga odnotowanego wyniku.
+~Nie dotyczy.#Przypadek jest w zakresie kryterium.
+}
+
+::UW_26_1_29_8_02:: Jaka jest rola podpisu prostej tabeli odbioru? {
+=Pomaga rozpoznać, czego dotyczy tabela.#Nagłówki i statusy nadal mają odrębne zadania.
+~Zastępuje nagłówki wierszy i kolumn.#Podpis nie opisuje powiązań każdej komórki.
+~Pozwala odczytywać decyzje wyłącznie z kolorów.#Status powinien być dostępny w tekście.
+}
