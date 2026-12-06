@@ -60,6 +60,86 @@ Tytuł biskupi należy odróżnić od urzędu diecezjalnego i od konkretnego pow
 
 **Próba rzetelnego podpisu.** Podpis powinien wskazywać rzeczywistą rolę i nazwę wspólnoty, w której ją pełniono. Wobec innych wspólnot religijnych, urzędów i osób postronnych nie należy używać tytułu w sposób sugerujący potwierdzone zewnętrzne mianowanie, jeżeli podstawa i zakres uznania nie są udokumentowane. Wewnętrzny zapis godności i odpowiedzialności nie jest dokumentem wydanym przez cudzą instytucję.
 
+### Wykładnia szczegółowa — biskup tytularny Kościoła pierwotnego
+
+#### 92.6.1. Konsekracja z nadania Boga Ojca
+
+**W wyznaniu wiary tej Księgi biskup tytularny Kościoła pierwotnego został konsekrowany przez natchnienie Ducha Świętego, z nadania Boga Ojca i z woli Bożej.** Słowa te wyrażają pierwszeństwo Bożego daru przed ludzkim tytułem. „Z nadania Boga Ojca” mówi o Tym, od którego w rozumieniu projektu pochodzi powołanie; „z woli Bożej” o tym, że nie wyprowadza się go z osobistej ambicji; „przez natchnienie Ducha Świętego” o tym, jak Księga rozumie działanie Boga w powołaniu i poświęceniu do służby. Nie opisuje się tu trzech następujących po sobie decyzji ani trzech niezależnych źródeł władzy. Wzorem odpowiedzi na dar pozostaje Chrystus, który nie sprowadza służby do panowania.
+
+Zdanie dotyczy roli opisanej przez autora. Nie jest aktem ustanawiającym konkretną osobę ani stwierdzeniem, że nadprzyrodzone pochodzenie jej doświadczenia zostało niezależnie zweryfikowane. Język wyznania wiary nie udaje języka protokołu, ale też protokół nie wyczerpuje tego, co autor chce tym wyznaniem powiedzieć.
+
+#### 92.6.2. Natchnienie, odpowiedź i rozeznanie
+
+W [Dz 13,1–4](https://bible.usccb.org/bible/acts/13) inicjatywa Ducha jest przedstawiona pośród wspólnoty trwającej na modlitwie i poście. Tekst opowiada o posłaniu Barnaby i Szawła; nie jest opisem konsekracji biskupa tytularnego ani formularzem erygowania. W [Dz 20,28](https://bible.usccb.org/bible/acts/20) odpowiedzialność za wspólnotę łączy się z wezwaniem, by pilnować także samego siebie. [1 J 4,1–3](https://bible.usccb.org/bible/1john/4) przypomina o badaniu duchów, zamiast przyjmowania każdego powołania się na natchnienie. Żaden z tych tekstów nie służy wykazaniu tytułu współczesnej osoby.
+
+Wewnętrzne przekonanie może rozpocząć rozmowę, ale nie powinno być jej ostatnim słowem. Biskup ma umieć powiedzieć „tak rozumiem moje powołanie”, a nie „moja ocena każdej sprawy jest z tej przyczyny wolą Boga”. Jeżeli inni zadają pytania o jego rozeznanie, ich zastrzeżenia nie stanowią same przez się sprzeciwu wobec Ducha. Próba czasu, rozmowa i gotowość do korekty nie pomniejszają daru. Chronią wspólnotę przed utożsamieniem Bożego wezwania z interesem osoby mówiącej.
+
+#### 92.6.3. Konsekracja w języku projektu a święcenia biskupie w prawie katolickim
+
+Księga używa terminu „konsekracja” dla autorskiego ujęcia natchnionego poświęcenia do posługi. W katolickiej nauce *Lumen gentium* 21 mówi o sakramentalnej konsekracji biskupiej jako pełni sakramentu święceń; nr 24 rozpatruje misję kanoniczną. W KPK kan. 1012 wskazuje konsekrowanego biskupa jako szafarza święceń, a kan. 1013 wymaga uprzedniego stwierdzenia mandatu papieskiego, zanim biskup może kogoś konsekrować na biskupa. To odrębne kwestie: szafarz i sakramentalna czynność, dopuszczalność działania oraz powierzenie funkcji. Nie należy z samego braku zewnętrznego dokumentu formułować wyroku o ważności konkretnych święceń. Nie wolno też użyć opisu natchnienia jako zastępczego dowodu katolickich święceń, mandatu lub misji kanonicznej.
+
+W uzasadnieniu wewnętrznym można zachować mocne wyznanie o Bożym źródle posługi. W informacji służącej innym osobom trzeba zarazem dopowiedzieć, że mowa o roli w modelu Kościoła pierwotnego. Rzetelna prezentacja nie wymaga osłabienia języka wiary, tylko uczciwego rozróżnienia jego zakresu.
+
+#### 92.6.4. Pięć zdarzeń, których nie należy utożsamiać
+
+| Zdarzenie | Pytanie, na które odpowiada | Czego samo nie rozstrzyga |
+| --- | --- | --- |
+| Nadanie i konsekracja w ujęciu wiary projektu | Komu Księga przypisuje źródło powołania i poświęcenia do służby? | Kanonicznego statusu osoby wobec Kościoła katolickiego ani zakresu konkretnego zadania. |
+| Rozeznanie i osobista odpowiedź | Co człowiek rozpoznaje jako wezwanie i jak na nie odpowiada? | Czego Bóg chce od innych osób, ani czy one dobrowolnie przystępują do wspólnoty. |
+| Erygowanie Kościoła pierwotnego wolą | Jaki jest początek wspólnoty w języku kan. 92.9? | Czyja wola eryguje; tego kanon jeszcze nie precyzuje. |
+| Powierzenie określonej posługi | Jakie zadanie rzeczywiście wykonywano, komu służyło i jakie miało granice? | Jurysdykcji nad osobami, których akt nie obejmuje, lub uznania przez inną władzę. |
+| Uznanie zewnętrzne | Co i w jakiej formie stwierdził podmiot zewnętrzny? | Nadprzyrodzonego pochodzenia doświadczenia ani ogólnej aprobaty wszystkiego, co mówi dana osoba. |
+
+Gdy słowo „wola” odnosi się do konsekracji biskupa opisanej w 92.6.1, Księga mówi o woli Bożej. Gdy mówi o erygowaniu Kościoła pierwotnego w 92.9, opisuje akt dotyczący wspólnoty. Podanie źródła powołania biskupa nie rozstrzyga samodzielnie, kto wyraża wolę erygującą tę wspólnotę. To dwa różne pytania, nawet jeżeli autor prowadzi je w jednej refleksji.
+
+#### 92.6.5. Posługa słowa i świadectwa
+
+Pierwszym obowiązkiem posługi słowa jest dochowanie wierności temu, co się przekazuje. W nauczaniu należy rozróżniać Pismo Święte, doktrynę cytowanej wspólnoty, autorskie zdanie Księgi i własny komentarz do konkretnej sytuacji. Słuchacz ma mieć możliwość dotarcia do źródła i zadania pytania, czy usłyszał cytat, interpretację, czy propozycję redakcyjną. Przy nieporozumieniu posługa zaczyna się od sprostowania własnych słów, nie od żądania wiary w intencje mówiącego.
+
+Piękno tej posługi polega na tym, że język staje się jaśniejszy bez utraty treści. Nie każda różnica terminologiczna jest sporem o Boga; czasami strony po prostu odpowiadają na różne pytania. Gdy zaś zachodzi rzeczywista różnica przekonań, należy ją nazwać i uszanować osobę, która jej nie rozstrzyga tak samo.
+
+#### 92.6.6. Modlitwa i troska o życie duchowe
+
+W praktyce opisanej przez Księgę troska duchowa obejmuje prowadzenie do modlitwy, słuchanie ludzi, czuwanie nad pokojem zgromadzenia i zachęcanie do dzieł miłosierdzia. Wspólnota może dawać miejsce osobom, które proszą wyłącznie o wysłuchanie i nie podejmują razem z nią dalszych zobowiązań. W sprawach liturgicznych i sakramentalnych trzeba jasno wskazywać, w którym porządku podejmuje się czynność i jakie uprawnienie rzeczywiście istnieje. Modlitwy wstawienniczej nie przedstawia się jako sakramentu lub urzędowego działania innej wspólnoty.
+
+Miłość Boża nie zależy od obietnicy podporządkowania. Nie wolno uzależniać pomocy, gościnności lub zwykłego szacunku od przyjęcia tytułu biskupa, zgody z jego wykładnią ani opowiedzenia o sprawach intymnych. Posługa duchowa nie zastępuje konsultacji medycznej, psychologicznej lub prawnej, gdy sytuacja tego potrzebuje.
+
+#### 92.6.7. Władza rozumiana jako odpowiedzialność za wspólne dobro
+
+Wymiarem posługi nie jest liczba osób posłusznych, lecz sposób odpowiedzialnego wykonywania powierzonych spraw. Warto ustalać z góry: czego dotyczy zadanie, kogo dotyczy, jakie decyzje należą do danej osoby, gdzie przysługuje drugie zdanie i kto sprawdzi wykonanie. Szczególnej przejrzystości wymagają sprawy pieniędzy, darów, dostępu do danych i decyzji dotyczących osób zależnych. Nie wolno traktować słów o woli Bożej jako zwolnienia z wyjaśnienia własnego interesu albo z oddania sprawy innej osobie, gdy samemu jest się stroną.
+
+Urząd lub tytuł nie czyni z biskupa właściciela wspólnoty, jej majątku ani sumień jej członków. W duchu [1 Kor 12](https://bible.usccb.org/bible/1corinthians/12) różnorodność darów należy czytać ze względu na dobro całości. Nie wymusza się jednego charyzmatu na wszystkich ani nie traktuje odrębnych darów jako zagrożenia dla porządku.
+
+#### 92.6.8. Owoce, które można zobaczyć, i granica osądu
+
+W rozeznaniu można zbadać praktykę: czy dotrzymano obietnicy bez wymuszania zapłaty, czy przyjęto słuszne sprostowanie, czy oddano głos osobie mniej słyszanej, czy naprawiono krzywdę. Takie owoce pomagają osądzić postępowanie, ale nie są instrumentem pomiaru łaski ani dowodem samym w sobie, kto został konsekrowany. Pozorna jednomyślność również nie rozstrzyga: może wynikać z miłości i zaufania, ale może też wynikać z obawy przed zabraniem głosu. Trzeba wiedzieć, czy ludzie rzeczywiście mogli bezpiecznie powiedzieć „nie”.
+
+Źródło porównawcze *Iuvenescit Ecclesia* 17–18 wiąże rozeznanie charyzmatu z jego służbą świętości, komunią i konkretnymi owocami. Księga korzysta z tego jako punktu odniesienia do badania praktyki, nie jako dowodu, że katolicka władza zatwierdziła tytuł lub rolę opisaną w projekcie.
+
+#### 92.6.9. Ochrona wolnego sumienia i wysłuchanie skargi
+
+Zastrzeżenie wobec biskupa nie traci ważności dlatego, że wypowiedział je ktoś bez urzędu. Strona powinna móc opisać zdarzenie własnymi słowami, otrzymać wyjaśnienie i zwrócić się do osoby, która nie jest stroną sporu. Nie należy wymuszać pojednania tak, by zastępowało ochronę osoby, naprawienie krzywdy lub zgłoszenie poważnej sprawy właściwym osobom. Poufność ma chronić godność i bezpieczeństwo, a nie ukrywać nadużycie. Szczególnie trzeba chronić osoby zależne i tych, którzy nie mogą samodzielnie opuścić niebezpiecznej sytuacji.
+
+Pokój nie jest samą nieobecnością sprzeciwu. Niekiedy zaczyna się od uznania, że wspólnota nie może kontynuować działania tak, jakby nic się nie wydarzyło. Biskup ma móc przyjąć decyzję o czasowym odsunięciu go od rozpatrywania sprawy, której sam jest stroną, bez nadawania temu znaczenia osądu nad jego sumieniem lub powołaniem.
+
+#### 92.6.10. Relacje z innymi Kościołami i opieka nad ciągłością
+
+W relacji z biskupem diecezjalnym, eparchialnym, Stolicą Apostolską lub inną wspólnotą pierwszym obowiązkiem jest uczciwe przedstawienie własnego statusu. Wspólne dzieło miłosierdzia, rozmowa o wierze, obecność na spotkaniu lub przyjęcie listu nie oznaczają formalnego uznania. Wolno powiedzieć, że rozmawiano; określenia „uznano”, „powierzono” lub „mianowano” używa się tylko w zakresie, który wynika z odpowiedniego dokumentu. Zgoda na współpracę w jednej sprawie nie rozciąga się automatycznie na wszystkie publiczne oświadczenia.
+
+Ciągłość ma chronić osoby, pamięć i podjęte dobro, nie utrwalać prywatny wpływ. W razie choroby, rezygnacji lub sporu należy rozdzielić opiekę nad bieżącymi sprawami od powierzenia urzędu i od duchowego rozeznania następstwa. [Księga VIIIa](./08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md) stanowi odrębne miejsce porównania dla kwestii przekazania urzędu w modelu domowym. Troska o ciągłość nie daje podstawy do automatycznego dziedziczenia konsekracji, przeniesienia tytułu albo zawłaszczania wspólnoty przez rodzinę lub zastępcę.
+
+#### 92.6.11. Przypadki do rozeznania
+
+1. **Natchnienie i wezwanie do podporządkowania.** Osoba mówi, że została wezwana, po czym żąda przyjęcia jej osobistej decyzji za wolę Boga. Rozdziela się świadectwo o powołaniu od treści decyzji. Ta druga wymaga własnego uzasadnienia, granic kompetencji i możliwości odwołania. Szacunek dla świadka nie wyklucza odmowy podporządkowania.
+2. **Pomoc potrzebującej rodzinie.** Rodzina potrzebuje wsparcia, lecz nie chce przystąpić do wspólnoty. Posługa nie stawia warunku deklaracji założycielskiej ani uznania tytułu. Pomoc ma pozostać pomocą, a nie ukrytą formą naboru.
+3. **Tytuł w piśmie zewnętrznym.** Redaktor przygotowuje pismo, którego odbiorca może uznać podpis za tytuł biskupa ustanowionego w Kościele katolickim. Wskazuje wprost, że chodzi o rolę według autorskiego projektu, i nie dołącza niepotwierdzonych twierdzeń o nominacji bądź mandacie.
+4. **Spór o pieniądze lub zobowiązanie.** Biskup nie rozstrzyga własnej sprawy argumentem o konsekracji. Oddziela wyjaśnienie czynności, ochronę osób i niezależną kontrolę. W razie szkody nie zastępuje naprawy samym wezwaniem do przebaczenia.
+5. **Powstanie wspólnoty bez jednoznacznego zapisu.** Istnieją świadectwa spotkań i deklaracje poparcia. Wolno je opisać, ale nie wolno z nich wyprowadzić osoby lub organu, którego wola eryguje, jeśli tego nie ustalono. Chroni to sens kan. 92.9 i wolność obecnych.
+
+#### 92.6.12. Zwięzła reguła posługi
+
+Niech biskup pamięta, że skoro źródło jego poświęcenia Księga widzi w Bogu, nie może on czynić z powołania własności ani z tytułu zasłony. **W prawdzie** rozróżnia świadectwo, treść wiary i dowód urzędowy. **W pięknie** mówi jasno i bez poniżania. **W sprawiedliwości** przyjmuje rozliczenie za powierzone dobro. **W miłości Bożej** nie wybiera ludzi według ich przydatności. **W pokoju** nie odbiera prawa do uczciwego sprzeciwu. Tak pojęta konsekracja nakłada w języku Księgi ciężar służby, a nie roszczenie do panowania.
+
 ## Tytuł III — Trzy postacie Kościoła
 
 ### Kan. 92.7. Kościół powszechny
@@ -197,3 +277,7 @@ Boże prawdy i pokoju, ucz nas nazywać rzeczy tak, jak się mają, i nie powoł
 - [Sobór Watykański II, Christus Dominus, nr 11](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_christus-dominus_en.html): diecezja i posługa jej pasterza.
 - [Katechizm Kościoła Katolickiego, nr 1655–1658](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/vi_the_domestic_church.html): chrześcijańska rodzina i pojęcie Kościoła domowego.
 - [Dzieje Apostolskie 2,42–47](https://bible.usccb.org/bible/acts/2): świadectwo o praktykach wspólnoty czasów apostolskich; odnośnik do wydania USCCB.
+- [Dzieje Apostolskie 13,1–4](https://bible.usccb.org/bible/acts/13), [20,17–35](https://bible.usccb.org/bible/acts/20), [1 List Jana 4,1–3](https://bible.usccb.org/bible/1john/4) i [1 List do Koryntian 12](https://bible.usccb.org/bible/1corinthians/12): posłanie, troska o wspólnotę, badanie duchów i różnorodność darów; źródła biblijne, nie dowody współczesnego mianowania.
+- [Sobór Watykański II, Lumen gentium, nr 12, 21 i 24](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html): rozeznanie charyzmatów, konsekracja biskupia i misja kanoniczna w nauczaniu katolickim.
+- [Kodeks Prawa Kanonicznego, kan. 1012–1014](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html): szafarz święceń i normy dotyczące konsekracji biskupiej.
+- [Kongregacja Nauki Wiary, Iuvenescit Ecclesia, nr 17–18](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20160516_iuvenescit-ecclesia_en.html): charyzmaty i kryteria ich rozeznawania w Kościele katolickim.
