@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "de33f7c6c27cc2ccb8f161ddbf9a4a08e00ee36e",
-  "cycleUtc": "2026-12-06T12:24:00Z",
+  "verifiedContentHead": "18d6b8dd2c803066ac8671271ebf8b3ab2c8ce8d",
+  "cycleUtc": "2026-12-06T13:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.3",
   "verifiedCommits": [
-    "de33f7c6c27cc2ccb8f161ddbf9a4a08e00ee36e"
+    "18d6b8dd2c803066ac8671271ebf8b3ab2c8ce8d"
   ],
   "resume": [
     {
@@ -295,7 +295,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "679b108c1962aa9b5b9b12b22564fdf65c56b063",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "d2bdcb67d869a2045d435da375fc3d6942cebd10",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -309,7 +309,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "033e3feea9278ffd05dcb592094a4c6b8ed964d5",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "58a5748dc3ebb837de650381e94c20e100b9889b",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -359,7 +359,9 @@
     "kurs uwolnienia/materialy/26_1_karta_odbioru_waskiego_okna.csv": "ceba051b9526ad879a86d7429601d4d7eee53064",
     "kurs uwolnienia/materialy/26_1_odbior_waskiego_okna.gift": "4a858fe362eef2e17be16adfd1b736a831b5ce92",
     "kurs uwolnienia/materialy/26_1_karta_widocznosci_fokusu.csv": "62f508926ae0b8202688deda3dfbd32aae000a39",
-    "kurs uwolnienia/materialy/26_1_widocznosc_fokusu.gift": "a1dbd0032ccfb52eb0990beb2ef9a67e7748fda7"
+    "kurs uwolnienia/materialy/26_1_widocznosc_fokusu.gift": "a1dbd0032ccfb52eb0990beb2ef9a67e7748fda7",
+    "kurs uwolnienia/materialy/26_1_karta_opisu_bledu_formularza.csv": "d0c6096a2eaffc3a106e12763b6a67a939d11d8e",
+    "kurs uwolnienia/materialy/26_1_opis_bledu_formularza.gift": "04d6d55e3e4dc944ab629a67b9b9ed3266275a73"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -540,17 +542,26 @@
       "csv": 4,
       "moodleImport": false,
       "independentReview": false
+    },
+    "errorIdentification": {
+      "source": "W3C WCAG 2.2 Understanding, 3.3.1",
+      "html": true,
+      "gift": 2,
+      "xmlFeedback": 6,
+      "csv": 4,
+      "moodleImport": false,
+      "independentReview": false
     }
   },
-  "startedAtUtc": "2026-12-06T12:25:11.673Z",
-  "deadlineAtUtc": "2026-12-06T13:00:11.673Z",
+  "startedAtUtc": "2026-12-06T13:27:22.348Z",
+  "deadlineAtUtc": "2026-12-06T14:02:22.348Z",
   "lastVerified": {
     "chapter": "26.1",
-    "section": "29.12",
+    "section": "29.13",
     "cases": 4,
     "gift": 2,
     "feedback": 6,
     "scope": "HTML i XML offline, bez testu przeglądarki, Moodle i niezależnej recenzji",
-    "verifiedAtUtc": "2026-12-06T12:26:58.475Z"
+    "verifiedAtUtc": "2026-12-06T13:29:26.181Z"
   }
 }
