@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "06fb0c9677839872bd6435f07daa37a20799b532",
-  "cycleUtc": "2026-12-06T22:24:00Z",
+  "verifiedContentHead": "9ad2ad245f03db3fd4a89e6bbe380d64b76b3447",
+  "cycleUtc": "2026-12-06T23:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.11",
   "verifiedCommits": [
-    "06fb0c9677839872bd6435f07daa37a20799b532"
+    "9ad2ad245f03db3fd4a89e6bbe380d64b76b3447"
   ],
   "resume": [
     {
@@ -295,7 +295,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "097a3cb30889b958fbd2e37455ae3930f56ba322",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "a3baca9d6b2850f41db081e5a063daf25e27b26d",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -309,7 +309,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "1742f9a1f27769c0aa50ea6ca6a45c3d99bb2da5",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "f5d3d6e33af54d627f5547d09199959662fabd44",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -371,7 +371,8 @@
     "kurs uwolnienia/materialy/26_1_karta_spojnej_pomocy.csv": "0c2067185e6c9a2f55ded49cc75116d238d96456",
     "kurs uwolnienia/materialy/26_1_karta_celu_linkow.csv": "d974ca107d20cfe622ac07edd2010f74e572a14f",
     "kurs uwolnienia/materialy/26_1_karta_kolejnosci_fokusu.csv": "ce5d33086f99339f3341c1789529969733de5e17",
-    "kurs uwolnienia/materialy/26_1_karta_zmiany_kontekstu.csv": "c03f596e7ebe9ed1cfc2ecafd3db28ba1c4249b3"
+    "kurs uwolnienia/materialy/26_1_karta_zmiany_kontekstu.csv": "c03f596e7ebe9ed1cfc2ecafd3db28ba1c4249b3",
+    "kurs uwolnienia/materialy/26_1_karta_alternatywy_dla_przeciagania.csv": "c863af79c46fc2df83fa2e6e5251bde83a0c8caf"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -603,9 +604,14 @@
     "consistentHelp": "W3C 3.2.6; 4 scenariusze SP, CSV, render HTML i link; bez Moodle/AT.",
     "linkPurpose": "W3C 2.4.4; 4 scenariusze CL, CSV, nagłówek i link HTML; bez Moodle/AT.",
     "focusOrder": "W3C WCAG 2.2, 2.4.3; 4 fikcyjne przypadki KF, 5 kolumn CSV i odnośnik po Pandoc HTML. Bez przeglądarkowej próby Tab, AT, niezależnej recenzji i Moodle.",
-    "onInput": "W3C WCAG 2.2, 3.2.2; 4 scenariusze ZK, CSV/Pandoc HTML i link. Bez próby w przeglądarce, AT, niezależnej recenzji i Moodle."
+    "onInput": "W3C WCAG 2.2, 3.2.2; 4 scenariusze ZK, CSV/Pandoc HTML i link. Bez próby w przeglądarce, AT, niezależnej recenzji i Moodle.",
+    "draggingAlternatives": {
+      "cases": 4,
+      "html": "Odsyłacz CSV oraz kotwica w spisie sprawdzone w HTML Pandoc",
+      "scope": "WCAG 2.2, 2.5.7; bez testu przeglądarki, technologii asystujących, niezależnej recenzji i Moodle"
+    }
   },
-  "startedAtUtc": "2026-12-06T22:27:26.327Z",
-  "deadlineAtUtc": "2026-12-06T23:02:26.327Z",
-  "lastVerified": "2026-12-06T22:28:26.352Z"
+  "startedAtUtc": "2026-12-06T23:20:35.082Z",
+  "deadlineAtUtc": "2026-12-06T23:55:35.082Z",
+  "lastVerified": "2026-12-06T23:21:50.682Z"
 }
