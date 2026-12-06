@@ -1249,6 +1249,7 @@
 - [Rozdział 25.4: wynik i zmieniony cel](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2548-zmieniony-cel-nie-zmienia-wykonanego-wyniku) · [Karta CSV](materialy/25_4_karta_zmiany_celu.csv) · [2 pytania GIFT](materialy/25_4_zmiana_celu.gift)
 - [Rozdział 25.4: różne okna obserwacji](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#2549-ten-sam-wskaźnik-po-30-i-po-90-dniach) · [Karta CSV](materialy/25_4_karta_okna_obserwacji.csv) · [2 pytania GIFT](materialy/25_4_okno_obserwacji.gift)
 - [Rozdział 25.4: zmiana a jej przyczyna](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#25410-zaobserwowana-zmiana-nie-wskazuje-jeszcze-jej-przyczyny) · [Karta CSV](materialy/25_4_karta_zmiany_i_przyczyn.csv) · [2 pytania GIFT](materialy/25_4_zmiana_i_przyczyny.gift)
+- [Rozdział 25.4: punkty procentowe i zmiana względna](25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md#25411-punkty-procentowe-i-zmiana-względna) · [Karta CSV](materialy/25_4_karta_zmiany_wskaznika_pp.csv) · [2 pytania GIFT](materialy/25_4_zmiana_wskaznika_pp.gift)
 
 1. Fundacja otrzymuje darowizny.
 2. Fundacja realizuje bezpłatne programy społeczne.

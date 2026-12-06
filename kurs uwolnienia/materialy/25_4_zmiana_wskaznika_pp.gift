@@ -1,0 +1,11 @@
+::UW_25_4_PP_01::Komplet kart wykazało 36 z 80 osób, poprzednio 40 ze 100. Który opis jest poprawny? {
+=Odsetek wzrósł o 5 p.p., a liczba osób z kompletem spadła o 4.#Porównujesz osobno udział i liczebność.
+~Odsetek wzrósł o 5% względnie, a liczba osób z kompletem wzrosła.#Zmiana względna to 12,5%, a liczba spadła z 40 do 36.
+~Udział spadł, bo osób z kompletem było mniej.#Mniejszy licznik nie przesądza o kierunku zmiany udziału przy innym mianowniku.
+}
+
+::UW_25_4_PP_02::Udział wzrósł z 0% do 5%. Co można podać? {
+=Różnicę 5 p.p.; zmiana względna jest nieokreślona.#Względne porównanie wymaga dzielenia przez niezerową wartość początkową.
+~Zmianę względną 5%, ale bez różnicy w punktach procentowych.#Punkty procentowe wynikają z odejmowania, nie z dzielenia.
+~Brak zmiany w obu miarach.#Różnica odsetków jest określona i wynosi 5 p.p.
+}

@@ -2088,6 +2088,26 @@ Fundacja otrzymała fikcyjne dane od tych samych dwudziestu osób. Przed cyklem 
 
 **Ćwiczenie:** w [karcie zmiany i przyczyn](materialy/25_4_karta_zmiany_i_przyczyn.csv) do każdej sceny dopisz odrębnie obserwację i ograniczenie wniosku. Zastąp zdanie „fundacja spowodowała poprawę o 30 pp” opisem tego, co zmierzono i czego nie ustalono. Nie wstrzymuj przysługującego wsparcia w celu stworzenia grupy porównawczej. [Dwa pytania samokontroli](materialy/25_4_zmiana_i_przyczyny.gift).
 
+#### 25.4.11. Punkty procentowe i zmiana względna
+
+Redaktorka sprawozdania widzi, że odsetek odpowiedzi „tak” wzrósł z 40% do 50%. Zdanie „wzrósł o 10%” nie oddaje zmiany: **różnica wynosi 10 punktów procentowych (p.p.), a wzrost względny wynosi 25%**. Pierwszą liczbę otrzymujesz odejmując odsetki, drugą dzieląc różnicę przez odsetek początkowy. Jeżeli ten odsetek wynosi zero, względna zmiana procentowa nie jest określona. Nadal możesz podać oba odsetki, liczniki, mianowniki i różnicę w p.p.
+
+| Przypadek szkoleniowy | Poprzedni odczyt | Nowy odczyt | Zmiana w p.p. | Zmiana względna odsetka |
+| --- | ---: | ---: | ---: | ---: |
+| PP1: zgłoszenia ukończone w terminie | 40/100 = 40% | 50/100 = 50% | +10 | +25% |
+| PP2: rekordy z brakującym podpisem | 20/100 = 20% | 10/100 = 10% | −10 | −50% |
+| PP3: wnioski wymagające drugiego odczytu | 0/100 = 0% | 5/100 = 5% | +5 | Nieokreślona |
+| PP4: uczestnicy z kompletem kart | 40/100 = 40% | 36/80 = 45% | +5 | +12,5% |
+
+W **PP4** odsetek wzrósł, ale liczba osób z kompletem kart spadła z 40 do 36. Zdanie do sprawozdania: „Komplet kart wykazało 36 z 80 osób (45%), wobec 40 ze 100 osób (40%) poprzednio. Udział wzrósł o 5 p.p., choć liczba osób z kompletem spadła o 4.” Takie porównanie opisuje oba zestawienia; nie przesądza, czy uczestnicy byli ci sami ani czy zmiana wynikała z działania fundacji. Przed porównaniem sprawdź, czy w obu okresach obowiązywała ta sama definicja kompletu kart i ten sam sposób liczenia.
+
+**Samokontrola:** zakryj dwie ostatnie kolumny. Dla PP2 i PP4 zapisz osobno zmianę odsetka i zmianę liczby przypadków. Potem ułóż po jednym zdaniu z danymi początkowymi i końcowymi. W PP3 nie wpisuj zera ani nieskończoności w polu zmiany względnej.
+
+- [Karta ćwiczeniowa CSV: cztery pary liczników i mianowników](materialy/25_4_karta_zmiany_wskaznika_pp.csv)
+- [Samokontrola: dwa pytania GIFT](materialy/25_4_zmiana_wskaznika_pp.gift)
+
+**Źródło metodyczne:** Komisja Europejska. [Better regulation toolbox 2025, rozdział 7, s. 484–485](https://commission.europa.eu/document/download/7b10fdd6-a992-4c65-b23d-185d45a5589f_en?filename=BR+Toolbox+-+Dec+2025+-+Chapter+7.pdf&prefLang=lt#page=39). Źródło odróżnia procenty od punktów procentowych i zaleca podawanie liczebności obok udziałów. Dane PP1–PP4 są autorskimi przykładami ćwiczeniowymi, nie danymi fundacji ani zasadą rozliczenia grantu.
+
 ## 26. Ćwiczenia warsztatowe
 
 ### Ćwiczenie 1. Kwalifikacja szkolenia

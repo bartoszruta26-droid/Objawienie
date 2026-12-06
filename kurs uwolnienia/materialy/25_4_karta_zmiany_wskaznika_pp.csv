@@ -1,0 +1,5 @@
+id,licznik_poprzedni,mianownik_poprzedni,licznik_nowy,mianownik_nowy,zmiana_pp_do_uzupelnienia,zmiana_wzgledna_do_uzupelnienia
+PP1,40,100,50,100,,
+PP2,20,100,10,100,,
+PP3,0,100,5,100,,
+PP4,40,100,36,80,,
