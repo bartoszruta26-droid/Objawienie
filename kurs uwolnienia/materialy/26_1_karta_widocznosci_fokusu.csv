@@ -1,0 +1,5 @@
+id,fokus,widok,zakres_wniosku
+FK1,Zapisz,"całość zakryta przez przyklejoną stopkę","odnotuj pełne zasłonięcie mimo osiągnięcia przycisku klawiaturą"
+FK2,Zapisz,"część kontrolki i wskaźnik widoczne","nie jest to pełne zasłonięcie; nie rozstrzyga zgodności całego formularza"
+FK3,Pole tekstowe,"pole widoczne; brak widocznego wskaźnika","sprawdź osobno widoczność wskaźnika 2.4.7"
+FK4,Zapisz,"panel otwarty przez użytkownika; da się odsłonić bez zmiany fokusu","zapisz wyjątek opisany w uwadze 2 kryterium 2.4.11"

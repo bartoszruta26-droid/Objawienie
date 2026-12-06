@@ -1,0 +1,11 @@
+::UW_26_1_FK1::Podczas tabulacji przycisk Zapisz przyjmuje fokus, ale stopka zasłania go w całości. Co zapisać? {
+=Fokus osiąga przycisk, lecz widok kontrolki jest całkowicie zasłonięty.#Osiągnięcie elementu i jego widoczność to dwa różne wyniki.
+~Test jest zaliczony, bo przycisk da się aktywować.#To nie rozstrzyga widoczności elementu.
+~Klawiatura na pewno omija przycisk.#Z opisu wynika, że przycisk przyjmuje fokus.
+}
+
+::UW_26_1_FK2::Pole nie jest zakryte, ale nie można zobaczyć, czy właśnie na nim jest fokus. Co zweryfikować osobno? {
+=Widoczność wskaźnika fokusu.#Brak wskaźnika nie jest tym samym co zasłonięcie pola.
+~Jedynie szerokość okna.#Szerokość nie rozstrzyga, czy wskaźnik jest widoczny.
+~Wyłącznie kolejność pól w źródle.#Kolejność nie potwierdza widoczności wskaźnika.
+}

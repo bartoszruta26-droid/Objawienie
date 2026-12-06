@@ -2237,6 +2237,22 @@ W [karcie odbioru wąskiego okna (CSV)](materialy/26_1_karta_odbioru_waskiego_ok
 
 **Źródło metodyczne:** W3C WAI. [Understanding Success Criterion 1.4.10: Reflow (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html). Odczyt 6.12.2026. To przykłady do nauki oceny, nie wyniki prób Moodle ani audytu zgodności.
 
+
+### 29.12. Odbiór formularza z widocznym fokusem klawiatury
+
+W raporcie odbioru odróżnij **element, do którego dotarła klawiatura**, od **tego, co da się zobaczyć w oknie**. Przycisk może przyjąć fokus i działać, a jednocześnie znaleźć się w całości pod przyklejoną stopką. To nie jest brak obsługi klawiatury ani problem samej kolejności tabulacji. W [objaśnieniu WCAG 2.2, pkt 2.4.11](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html) W3C rozróżnia pełne zasłonięcie przez treść dodaną przez autora od częściowego. Brak widocznego wskaźnika skupienia na odsłoniętej kontrolce to inny problem, omawiany w [pkt 2.4.7](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html). Same opisy W3C są materiałem informacyjnym do standardu technicznego; nie są ustaleniem prawnym dla projektu.
+
+| Karta | Fikcyjna obserwacja odbioru | Co odnotować |
+| --- | --- | --- |
+| FK1 | Klawisz Tab przenosi fokus na „Zapisz”, ale zawsze widoczna stopka zakrywa cały przycisk. | Gdzie i w jakich warunkach element był całkowicie zasłonięty. Nie zaliczaj próby tylko dlatego, że przycisk dało się aktywować. |
+| FK2 | Stopka zakrywa część przycisku, lecz część nadal widać wraz ze wskaźnikiem fokusu. | Nie opisuj całkowitego zasłonięcia. Odnotuj utrudnienie i nie wyciągaj wniosku o zgodności całego formularza. |
+| FK3 | Pole tekstowe nie jest zasłonięte; po przejściu Tabem nie widać, że to ono ma fokus. | Osobno zbadaj widoczność wskaźnika. Nie przypisuj niepotwierdzonego nakładania. |
+| FK4 | Panel otwarty przez użytkownika zasłania przycisk; zgodnie z opisem próby można go zamknąć bez przesunięcia fokusu na inny element. | Zanotuj tę możliwość i warunki. Sam chwilowy widok zasłonięcia nie rozstrzyga 2.4.11; uwzględnij uwagę 2 W3C. |
+
+Z [karty widoczności fokusu (CSV)](materialy/26_1_karta_widocznosci_fokusu.csv) wybierz FK1 i FK3. Dla każdej sytuacji przygotuj krótkie zgłoszenie zawierające nazwę pola lub przycisku, kierunek tabulacji i to, co obserwator może zobaczyć. Jeżeli raport nie podaje, który element ma fokus, zapisz, że nie da się rozstrzygnąć tej części próby. [Dwa pytania GIFT](materialy/26_1_widocznosc_fokusu.gift) sprawdzają rozpoznanie tych różnic, nie potwierdzają działania konkretnej strony w Moodle.
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding Docs, 2.4.11 i 2.4.7. EN, odczyt 6 XII 2026. Przypadki i tekst ćwiczeń są fikcyjne; nie przedrukowują kryterium.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
