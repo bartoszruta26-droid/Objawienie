@@ -1,0 +1,5 @@
+id,metoda_podstawowa,alternatywa,zakres,oczekiwany_wniosek
+PC1,przeciąganie,przyciski góra i dół,ta sama lista,sprawdź ten sam stan zapisany
+PC2,przeciąganie,tylko fizyczna klawiatura,ta sama lista,brak dowodu alternatywy dla pojedynczego wskaźnika
+PC3,przeciąganie między sekcjami,przyciski tylko w jednej sekcji,zakres przycisków węższy,sprawdź brakujące przeniesienie między sekcjami
+PC4,przeciąganie,dwa oddzielne stuknięcia,wybór pozycji i celu,sprawdź równoważny wynik bez przytrzymania

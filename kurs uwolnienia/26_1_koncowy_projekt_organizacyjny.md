@@ -2396,6 +2396,19 @@ W [samodzielnej makiecie HTML](materialy/26_1_proba_komunikatu_stanu.html) przej
 
 **Ćwiczenie:** wypełnij [kartę zmiany kontekstu (CSV)](materialy/26_1_karta_zmiany_kontekstu.csv). Zapisz kontrolkę, moment zmiany, skutek, miejsce i kolejność odczytu zapowiedzi oraz fokus po zmianie. Test dotyczy wyłącznie fikcyjnego formularza: nie wysyłaj w jego imieniu prawdziwego zgłoszenia. Cztery scenariusze nie stanowią certyfikacji strony ani testu importu Moodle.
 
+### 29.23. Zmień kolejność bez przeciągania
+
+**Cel:** sprawdzić, czy odbiorca może osiągnąć ten sam wynik pojedynczym wskaźnikiem bez przeciągania. Na przykład w formularzu projektu można zmienić kolejność fikcyjnych zadań przez naciśnięcie „W górę” lub „W dół”, a nie jedynie przez przytrzymanie pozycji i przesunięcie palcem. [WCAG 2.2, pkt 2.5.7](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements) traktuje taką alternatywę oddzielnie od obsługi klawiaturą. Oba sposoby warto sprawdzić osobno. Kryterium dopuszcza wyjątki, gdy przeciąganie jest istotą czynności albo zachowaniem oprogramowania użytkownika niemodyfikowanym przez autora; wygoda wykonawcy interfejsu nie jest sama w sobie wyjątkiem.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić przy odbiorze |
+| --- | --- | --- |
+| PC1 | Zadanie można przesunąć palcem albo nacisnąć umieszczone przy nim przyciski „W górę” i „W dół”. | Ułóż tę samą kolejność bez przytrzymywania i zapisz szkic. Porównaj stan po ponownym otwarciu z wynikiem przeciągania. |
+| PC2 | Zadanie można przeciągnąć myszą albo przesunąć samymi strzałkami fizycznej klawiatury. | Odnotuj, że obsługa klawiaturą nie dowodzi istnienia alternatywy dla osoby używającej samego ekranu dotykowego. |
+| PC3 | Pole da się przeciągnąć do dowolnej sekcji, ale przyciski pozwalają zmienić kolejność tylko w obrębie jednej sekcji. | Sprawdź równoważność dla przeniesienia do innej sekcji. Działające przesuwanie lokalne nie zastępuje całej funkcji. |
+| PC4 | Dwa osobne stuknięcia wybierają pozycję i jej nowe miejsce. Po wybraniu miejsca kolejność jest taka sama jak po przeciągnięciu. | To kandydat na alternatywę bez przeciągania; sprawdź każdy dostępny cel i możliwość anulowania wyboru jako oddzielną cechę obsługi. |
+
+**Ćwiczenie:** uzupełnij [kartę alternatywy dla przeciągania](materialy/26_1_karta_alternatywy_dla_przeciagania.csv). Zapisz sposób wejścia, dostępny zakres działania i stan końcowy. Pracuj wyłącznie na danych fikcyjnych. Karta wspiera odbiór interfejsu, ale nie jest wynikiem testu przeglądarkowego, czytnika ekranu ani importu Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
