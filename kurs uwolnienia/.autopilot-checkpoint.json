@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "a4f5776b56b68b15c06fbc953f5446b761d14440",
-  "cycleUtc": "2026-12-06T10:24:00Z",
+  "verifiedContentHead": "f7cebf25a90311790bd05157bd7d7c390ccd3a76",
+  "cycleUtc": "2026-12-06T11:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.3",
   "verifiedCommits": [
-    "a4f5776b56b68b15c06fbc953f5446b761d14440"
+    "f7cebf25a90311790bd05157bd7d7c390ccd3a76"
   ],
   "resume": [
     {
@@ -280,6 +280,11 @@
       "id": "UW-26-1-CONSISTENT-LABELS-IMPORT",
       "state": "WAITING_FOR_TEST_INSTANCE",
       "action": "Sprawdzić nazwy powtarzalnych kontrolek i ich skutki w autoryzowanym teście Moodle."
+    },
+    {
+      "id": "UW-26-1-REFLOW-IMPORT",
+      "state": "WAITING_FOR_TEST_INSTANCE",
+      "action": "Sprawdzić dostęp do informacji i zakończenie zadania przy szerokości 320 CSS px w autoryzowanym teście Moodle."
     }
   ],
   "blobs": {
@@ -290,7 +295,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "09e928013f9dd96dd5ddbac98a3053b9ef32b1e0",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "6611705368ee85313fa84539d7e40d3392e3cae9",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -304,7 +309,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "f476ae79df65b4b0d9a9634f10d96b60492512bd",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "c4f7680398c997c921db4a704fc3b2e3f6ebe8dd",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -350,7 +355,9 @@
     "kurs uwolnienia/materialy/26_1_jezyk_fragmentu.html": "0620030c5a6a89806ba4d57a27363bc8735f975a",
     "kurs uwolnienia/materialy/26_1_karta_jezyka_fragmentu.csv": "841e9ca7b7e4b76cfaf92e474f3f7b0f4f27a17f",
     "kurs uwolnienia/materialy/26_1_karta_spojnych_oznaczen.csv": "cda8b03fe43c8d38ccaeb19e58f5dc35827411ea",
-    "kurs uwolnienia/materialy/26_1_spojne_oznaczenia.gift": "8cb8a011059addea2248c1863cb1d908e33ff42a"
+    "kurs uwolnienia/materialy/26_1_spojne_oznaczenia.gift": "8cb8a011059addea2248c1863cb1d908e33ff42a",
+    "kurs uwolnienia/materialy/26_1_karta_odbioru_waskiego_okna.csv": "ceba051b9526ad879a86d7429601d4d7eee53064",
+    "kurs uwolnienia/materialy/26_1_odbior_waskiego_okna.gift": "4a858fe362eef2e17be16adfd1b736a831b5ce92"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -516,17 +523,23 @@
       "gift": 2,
       "feedback": 6,
       "scope": "HTML i XML offline, bez Moodle, czytnika i niezależnej recenzji"
+    },
+    "narrowViewport": {
+      "cases": 4,
+      "gift": 2,
+      "feedback": 6,
+      "scope": "HTML i XML offline, bez Moodle, testu układu i niezależnej recenzji"
     }
   },
-  "startedAtUtc": "2026-12-06T10:25:44.017Z",
-  "deadlineAtUtc": "2026-12-06T11:00:44.017Z",
+  "startedAtUtc": "2026-12-06T11:21:35.684Z",
+  "deadlineAtUtc": "2026-12-06T11:56:35.684Z",
   "lastVerified": {
     "chapter": "26.1",
-    "section": "29.10",
+    "section": "29.11",
     "cases": 4,
     "gift": 2,
     "feedback": 6,
-    "scope": "HTML i XML offline, bez Moodle, czytnika i niezależnej recenzji",
-    "verifiedAtUtc": "2026-12-06T10:27:16.238Z"
+    "scope": "HTML i XML offline, bez Moodle, testu układu i niezależnej recenzji",
+    "verifiedAtUtc": "2026-12-06T11:22:49.229Z"
   }
 }
