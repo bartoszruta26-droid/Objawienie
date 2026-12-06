@@ -1,0 +1,5 @@
+id,material_fikcyjny,warunek,co_sprawdzic,wynik_uczestnika
+WO1,Opis pola wystaje poza stronę,wąski obszar treści,czy instrukcję można odczytać i dokończyć zadanie,
+WO2,Tabela danych przewijana lokalnie,układ porównawczy,czy przewijanie dotyczy tylko uzasadnionego fragmentu,
+WO3,Znikający błąd walidacji,zmiana szerokości,czy informacja i funkcja zostały zachowane,
+WO4,Zdjęcie urządzenia,szerokość nieznana,jakiego dowodu brakuje do odbioru,

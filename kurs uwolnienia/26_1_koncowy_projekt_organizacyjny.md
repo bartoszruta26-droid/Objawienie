@@ -2222,6 +2222,21 @@ W [karcie spójnych oznaczeń (CSV)](materialy/26_1_karta_spojnych_oznaczen.csv)
 
 **Źródło metodyczne:** W3C WAI. [Understanding Success Criterion 3.2.4: Consistent Identification (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html). Odczyt 6.12.2026. Kryterium dotyczy rozpoznawalnych powtórzeń komponentów o tej samej funkcji w zbiorze stron. Ćwiczenie nie jest oceną zgodności Moodle ani próbą z czytnikiem.
 
+### 29.11. Odbiór formularza w wąskim oknie
+
+W raporcie odbioru zapisz **szerokość obszaru treści**, konkretny fragment oraz to, czy można odczytać instrukcję i zakończyć zadanie. To, że przycisk mieści się na ekranie, nie oznacza, że mieszczą się też jego etykieta, komunikat o błędzie i objaśnienia. Dla pionowo przewijanej treści W3C podaje szerokość odpowiadającą 320 pikselom CSS w kryterium 1.4.10. Nie chodzi o liczbę fizycznych pikseli matrycy. Wyjątek dla treści wymagających układu dwuwymiarowego, np. pewnych tabel danych, dotyczy takiego fragmentu, nie całej strony.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić w odbiorze |
+| --- | --- | --- |
+| WO1 | W wąskim oknie opis pola wychodzi poza szerokość strony. | Zapisz, który tekst wymaga dodatkowego przewijania. Sprawdź instrukcję i działanie kontrolki, nie tylko jej obecność. |
+| WO2 | Tabela porównań ma własny obszar przewijania w poziomie, a tekst poza tabelą mieści się w oknie. | Opisz, dlaczego relacja wierszy i kolumn wymaga tego układu. Nie przenoś wyjątku na resztę strony. |
+| WO3 | Formularz po zmianie szerokości ukrywa treść komunikatu walidacyjnego. | Zapisz utratę informacji oraz wpływ na zakończenie zadania. Brak przewijania nie jest sam w sobie sukcesem. |
+| WO4 | Raport zawiera tylko zdjęcie telefonu bez zapisu szerokości i wyniku wykonania zadania. | Zaznacz, że próba w warunkach kryterium nie została udokumentowana. Sam obraz nie wystarcza do potwierdzenia. |
+
+W [karcie odbioru wąskiego okna (CSV)](materialy/26_1_karta_odbioru_waskiego_okna.csv) odnotuj warunki i próbę wykonania zadania dla każdego przypadku. Nie wykreślaj funkcji, by uniknąć przewijania. [Dwa pytania GIFT](materialy/26_1_odbior_waskiego_okna.gift) rozdzielają pomiar warunków od wyniku odbioru.
+
+**Źródło metodyczne:** W3C WAI. [Understanding Success Criterion 1.4.10: Reflow (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html). Odczyt 6.12.2026. To przykłady do nauki oceny, nie wyniki prób Moodle ani audytu zgodności.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

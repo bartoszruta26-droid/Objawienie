@@ -1,0 +1,11 @@
+::UW_26_1_WO1::Tabela z danymi wymaga lokalnego przewijania poziomego, a instrukcja pod tabelą jest zwykłym tekstem. Jaki jest właściwy zapis? {
+=Uzasadnij układ tabeli i sprawdź niezależnie zawijanie instrukcji.#Wyjątek nie obejmuje automatycznie całej strony.
+~Skoro tabela ma wyjątek, instrukcja już go nie wymaga.#Zwykły tekst ocenia się oddzielnie.
+~Tabela dowodzi zgodności całego kursu.#Pojedynczy fragment nie zastępuje testu.
+}
+
+::UW_26_1_WO2::Przy zmniejszonej szerokości znika treść komunikatu o błędzie, ale strona się nie przewija poziomo. Co zapisać? {
+=Utracono informację potrzebną do poprawy formularza.#Brak przewijania nie kompensuje utraty informacji.
+~Próba przeszła, bo nie ma poziomego paska.#Potrzebna jest też zachowana informacja i funkcjonalność.
+~Pomiń komunikat, jeśli widzisz pole formularza.#Widoczność pola nie przywraca treści błędu.
+}
