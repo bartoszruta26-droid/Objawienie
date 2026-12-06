@@ -1,0 +1,11 @@
+::UW_26_1_SP1::System wykrył wartość spoza jawnej listy. Który tekst pomaga poprawić dane bez wyręczania użytkownika? {
+=Podaj dostępne opcje i pozostaw wybór użytkownikowi.#Znasz dopuszczalne wartości, ale nie intencję osoby.
+~Wybierz pierwszą opcję bez pytania.#Taka zmiana może wpisać nieprawdziwą treść.
+~Pokaż tylko napis Błąd.#Sam napis nie podaje znanej drogi poprawy.
+}
+
+::UW_26_1_SP2::Brakuje potwierdzenia zapisu i nie wykryto błędu pola. Co można podać? {
+=Zapisz niepotwierdzony status i wskaż dostępny sposób jego odczytania.#Nie dopisuj błędu pola bez dowodu.
+~Wskaż obowiązkowo ostatnio edytowane pole jako winne.#Kolejność edycji nie jest wynikiem walidacji.
+~Potwierdź przyjęcie formularza.#Nie zaobserwowano potwierdzenia przyjęcia.
+}

@@ -1,0 +1,5 @@
+id,przyklad,czy_wykryto_blad_pola,sugestia_lub_ograniczenie
+SP1,Miesiąc podany cyfrą,tak,Podaj przyjmowany format i neutralny przykład
+SP2,Forma spotkania poza listą,tak,Pokaż obie dozwolone opcje bez dokonywania wyboru
+SP3,Puste pole wymagane,tak,Wskaż pole i poproś o uzupełnienie bez podstawiania wartości
+SP4,Niepotwierdzony zapis,brak dowodu,Jeżeli istnieje osobny widok sprawdź status bez ponownej wysyłki

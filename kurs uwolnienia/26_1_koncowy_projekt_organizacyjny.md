@@ -2269,6 +2269,21 @@ W [karcie opisu błędu formularza (CSV)](materialy/26_1_karta_opisu_bledu_formu
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.1 Error Identification, EN, odczyt 6 XII 2026. Przykłady autorskie, fikcyjne.
 
+### 29.14. Podaj znaną sugestię poprawki
+
+Opis błędu mówi, co poszło nie tak. Sugestia poprawki wskazuje, co można zrobić dalej. Przy automatycznie wykrytym błędzie danych [objaśnienie WCAG 2.2, pkt 3.3.3](https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html) odnosi się do znanej sugestii, której podanie nie narusza bezpieczeństwa ani celu treści. Nie zgaduj wartości za użytkownika. Jeśli brakuje dowodu, że dane odrzucono, nie podawaj poprawki do przypadkowego pola.
+
+| Karta | Fikcyjna sytuacja | Sugestia albo granica |
+| --- | --- | --- |
+| SP1 | Pole „Miesiąc” odrzuca cyfrę; przyjmuje pełną polską nazwę miesiąca. | Obok opisu błędu podaj oczekiwany format, np. „Wpisz pełną nazwę miesiąca, np. maj”. Przykład nie zastępuje odpowiedzi. |
+| SP2 | W polu „Forma spotkania” wpisano swobodny tekst, mimo że formularz przyjmuje dwie jawne opcje. | Podaj obie dostępne opcje: „stacjonarnie” i „online”. Wybór pozostaw osobie wypełniającej. |
+| SP3 | Wymagane pole jest puste; formularz nie zna prawidłowej wartości dla tej osoby. | Wskaż nazwę pola i poproś o jego uzupełnienie. Nie wstawiaj za użytkownika domyślnej informacji. |
+| SP4 | Po wysłaniu pojawia się komunikat „Nie można potwierdzić zapisu”; brak informacji o błędzie pola. | Zapisz niepewność wyniku i wskaż, gdzie bez ponownego wysłania sprawdzić status, jeśli taki widok istnieje. Nie nazywaj tego błędem danych. |
+
+W [karcie sugestii poprawki (CSV)](materialy/26_1_karta_sugestii_poprawki.csv) oddziel przyczynę wykrytego błędu od wskazówki. Dla SP1 i SP2 przygotuj tekst możliwy do zrozumienia bez żargonu. [Dwa pytania GIFT](materialy/26_1_sugestia_poprawki.gift) sprawdzają, czy wskazówka zachowuje decyzję użytkownika i czy nie myli braku potwierdzenia zapisu z błędem pola.
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.3 Error Suggestion, objaśnienie informacyjne, EN; odczyt 6 XII 2026. Ćwiczenie nie jest testem formularza ani dowodem zgodności całego kursu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
