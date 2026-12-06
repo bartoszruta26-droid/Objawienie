@@ -31,6 +31,7 @@
 | [`97_ksiega_97x_samotna_matka_przekazanie_rodu.md`](./97_ksiega_97x_samotna_matka_przekazanie_rodu.md) | Księga 97* — Księga o samotnej matce, która przekazuje swój ród; obejmuje także późniejsze Tytuły XIII A, XIII B i XIII C | kan. 600–639 oraz kan. 639¹–639²¹ |
 | [`98_tradycja_bizantyjsko_slowianska.md`](./98_tradycja_bizantyjsko_slowianska.md) | Studium komplementarne — Tradycja bizantyjsko-słowiańska i staro-cerkiewno-słowiański (obrządek, język, źródła; rekonstrukcja najstarszych podań słowiańskich) | studium historyczno-teologiczne (bez numeracji kanonów) |
 | [`99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md`](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) | Księga 99 — Rozeznawanie spektrum cnót i siedmiu wad; praktyczny komentarz do Księgi XII; cnoty kardynalne i teologalne, cnoty pokrewne, siedem wad, siedem dóbr mylonych z wadami, pełne macierze relacji i reguły poprawnej klasyfikacji | kan. 780–978 |
+| [`standard_identyfikacji_kanonow.md`](./standard_identyfikacji_kanonow.md) | Standard redakcyjny identyfikacji i cytowania | dokument pomocniczy; bez numeracji kanonów |
 
 ## Księga I — Normy Ogólne
 -   **Tytuł I: Przedmiot i zakres stosowania** — kan. 1–7
