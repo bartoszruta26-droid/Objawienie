@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "f7cebf25a90311790bd05157bd7d7c390ccd3a76",
-  "cycleUtc": "2026-12-06T11:24:00Z",
+  "verifiedContentHead": "de33f7c6c27cc2ccb8f161ddbf9a4a08e00ee36e",
+  "cycleUtc": "2026-12-06T12:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.3",
   "verifiedCommits": [
-    "f7cebf25a90311790bd05157bd7d7c390ccd3a76"
+    "de33f7c6c27cc2ccb8f161ddbf9a4a08e00ee36e"
   ],
   "resume": [
     {
@@ -531,15 +531,30 @@
       "scope": "HTML i XML offline, bez Moodle, testu układu i niezależnej recenzji"
     }
   },
-  "startedAtUtc": "2026-12-06T11:21:35.684Z",
-  "deadlineAtUtc": "2026-12-06T11:56:35.684Z",
+  "startedAtUtc": "2026-12-06T12:25:11.673Z",
+  "deadlineAtUtc": "2026-12-06T13:00:11.673Z",
   "lastVerified": {
     "chapter": "26.1",
-    "section": "29.11",
+    "section": "29.12",
     "cases": 4,
     "gift": 2,
     "feedback": 6,
-    "scope": "HTML i XML offline, bez Moodle, testu układu i niezależnej recenzji",
-    "verifiedAtUtc": "2026-12-06T11:22:49.229Z"
+    "scope": "HTML i XML offline, bez testu przeglądarki, Moodle i niezależnej recenzji",
+    "verifiedAtUtc": "2026-12-06T12:26:58.475Z"
+  },
+  "verification": {
+    "source": "W3C WCAG 2.2 Understanding, 2.4.11 i 2.4.7",
+    "html": true,
+    "gift": 2,
+    "xmlFeedback": 6,
+    "csv": 4,
+    "moodleImport": false,
+    "independentReview": false
+  },
+  "verifiedBlobs": {
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "033e3feea9278ffd05dcb592094a4c6b8ed964d5",
+    "kurs uwolnienia/materialy/26_1_karta_widocznosci_fokusu.csv": "62f508926ae0b8202688deda3dfbd32aae000a39",
+    "kurs uwolnienia/materialy/26_1_widocznosc_fokusu.gift": "a1dbd0032ccfb52eb0990beb2ef9a67e7748fda7",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "679b108c1962aa9b5b9b12b22564fdf65c56b063"
   }
 }
