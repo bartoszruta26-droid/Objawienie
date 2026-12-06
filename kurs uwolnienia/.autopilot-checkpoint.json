@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "3f92065c28d4a35b1fd428fe87b953b1ffafd9b4",
-  "cycleUtc": "2026-12-06T19:24:00Z",
+  "verifiedContentHead": "7ed619091157aa01749760dedd5dbbf3983357fb",
+  "cycleUtc": "2026-12-06T20:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.9",
   "verifiedCommits": [
-    "3f92065c28d4a35b1fd428fe87b953b1ffafd9b4"
+    "7ed619091157aa01749760dedd5dbbf3983357fb"
   ],
   "resume": [
     {
@@ -309,7 +309,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "699d39ca16f05fc7f24a6a4065148e10b001c0e9",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "abb6fdf2686eea0a4e8b7de891e399c7aca93dd4",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -368,7 +368,8 @@
     "kurs uwolnienia/materialy/26_1_karta_etykiet_pol.csv": "8e0facc69d8e7227c696753e08d80f84acf711e8",
     "kurs uwolnienia/materialy/26_1_karta_ochrony_przed_bledem.csv": "e45e45a1c14a0d1b81bb5172e0bd6667c313eb39",
     "kurs uwolnienia/materialy/26_1_proba_komunikatu_stanu.html": "ae14801d1ead247640fb931c07319ed27a2d3887",
-    "kurs uwolnienia/materialy/26_1_karta_spojnej_pomocy.csv": "0c2067185e6c9a2f55ded49cc75116d238d96456"
+    "kurs uwolnienia/materialy/26_1_karta_spojnej_pomocy.csv": "0c2067185e6c9a2f55ded49cc75116d238d96456",
+    "kurs uwolnienia/materialy/26_1_karta_celu_linkow.csv": "d974ca107d20cfe622ac07edd2010f74e572a14f"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -597,9 +598,10 @@
       "moodleImport": false,
       "independentReview": false
     },
-    "consistentHelp": "W3C 3.2.6; 4 scenariusze SP, CSV, render HTML i link; bez Moodle/AT."
+    "consistentHelp": "W3C 3.2.6; 4 scenariusze SP, CSV, render HTML i link; bez Moodle/AT.",
+    "linkPurpose": "W3C 2.4.4; 4 scenariusze CL, CSV, nagłówek i link HTML; bez Moodle/AT."
   },
-  "startedAtUtc": "2026-12-06T19:24:15.223Z",
-  "deadlineAtUtc": "2026-12-06T19:59:15.223Z",
-  "lastVerified": "2026-12-06T19:26:29.459Z"
+  "startedAtUtc": "2026-12-06T20:26:45.242Z",
+  "deadlineAtUtc": "2026-12-06T21:01:45.242Z",
+  "lastVerified": "2026-12-06T20:28:03.271Z"
 }
