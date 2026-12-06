@@ -1,0 +1,11 @@
+::UW_26_1_SO1::Ten sam przycisk pobierania na kolejnych stronach dotyczy dwóch różnych protokołów. Który wariant łączy spójność z identyfikacją dokumentu? {
+=Pobierz protokół A i Pobierz protokół B.#Wzorzec pozostaje rozpoznawalny, a dokument się zmienia.
+~Gotowe i Dalej.#Nie nazywają funkcji pobierania.
+~Każdy przycisk powinien nazywać się identycznie bez podawania dokumentu.#Spójność nie wymaga utraty informacji o obiekcie.
+}
+
+::UW_26_1_SO2::Dwie identyczne wizualnie ikonki mają nieznane nazwy dostępne programowo. Co zrobić przed odbiorem? {
+=Sprawdzić nazwy programowe i faktyczne działanie w końcowych stronach.#Sam wygląd nie daje dowodu.
+~Zatwierdzić spójność na podstawie identycznego wyglądu.#Ikonki mogą mieć inne nazwy i skutki.
+~Założyć, że każda identyczna ikonka musi wykonywać inny krok.#Najpierw potrzebna jest obserwacja rzeczywistej funkcji.
+}

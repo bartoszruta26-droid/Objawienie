@@ -2207,6 +2207,21 @@ Wzorcowy raport organizacji jest po polsku, ale czasem zawiera zdanie z angielsk
 **Źródło metodyczne:** W3C WAI. [Understanding Success Criterion 3.1.2: Language of Parts (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html). Odczyt 6.12.2026. Atrybut języka pomaga oprogramowaniu dobrać reguły prezentacji, ale nie gwarantuje działania określonej syntezy mowy. Zadanie nie stanowi audytu zgodności całego kursu.
 
 
+### 29.10. Spójne oznaczenia w formularzach odbioru
+
+Jeżeli ten sam powtarzalny przycisk na kolejnych stronach zapisuje szkic, użytkownik powinien móc rozpoznać tę funkcję także poza pierwszą stroną. Zmiana podpisu z „Zapisz szkic” na „Gotowe” zaciera różnicę między zapisem roboczym i oddaniem zgłoszenia. Z drugiej strony „Pobierz protokół A” i „Pobierz protokół B” mogą być spójnymi nazwami przy różnych dokumentach: zachowują ten sam wzorzec oraz informację, czego dotyczy operacja.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić w odbiorze |
+| --- | --- | --- |
+| SO1 | Powtarzalny zapis szkicu ma podpis „Zapisz szkic” na jednej stronie i „Gotowe” na następnej. | Ustal faktyczny skutek obu kontrolek i zachowaj rozpoznawalną nazwę dla tej samej funkcji. |
+| SO2 | Przyciski „Pobierz protokół A” i „Pobierz protokół B” pobierają odpowiednie dokumenty. | Zachowaj wspólny wzorzec nazwy wraz z oznaczeniem właściwego dokumentu. |
+| SO3 | „Zapisz szkic” i „Prześlij do odbioru” prowadzą do różnych stanów. | Nie ujednolicaj nazw tak, by przestały odróżniać skutki. |
+| SO4 | Dwie ikonki wyglądają tak samo, ale ich nazwy odczytywane przez oprogramowanie są nieznane. | Nie zatwierdzaj na podstawie wyglądu. Sprawdź nazwę i funkcję w końcowych stronach. |
+
+W [karcie spójnych oznaczeń (CSV)](materialy/26_1_karta_spojnych_oznaczen.csv) wypełnij pola osobno dla nazwy widocznej, nazwy dostępnej programowo oraz skutku kontrolki. W przypadku SO4 wskaż, czego jeszcze nie sprawdzono. [Dwa pytania GIFT](materialy/26_1_spojne_oznaczenia.gift) rozdzielają spójność od narzucania identycznego napisu wszystkim elementom.
+
+**Źródło metodyczne:** W3C WAI. [Understanding Success Criterion 3.2.4: Consistent Identification (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html). Odczyt 6.12.2026. Kryterium dotyczy rozpoznawalnych powtórzeń komponentów o tej samej funkcji w zbiorze stron. Ćwiczenie nie jest oceną zgodności Moodle ani próbą z czytnikiem.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

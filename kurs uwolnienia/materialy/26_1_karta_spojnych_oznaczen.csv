@@ -1,0 +1,5 @@
+id,kontrolka_a,kontrolka_b,stan_fikcyjny,ocena_uczestnika
+SO1,Zapisz szkic,Gotowe,obie zachowują szkic,
+SO2,Pobierz protokół A,Pobierz protokół B,pobierają różne protokoły według tego samego wzorca,
+SO3,Zapisz szkic,Prześlij do odbioru,jeden zapisuje a drugi przekazuje do oceny,
+SO4,Ikona A,Ikona B,podpis programowy i skutek wymagają sprawdzenia,
