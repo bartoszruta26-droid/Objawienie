@@ -2670,6 +2670,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** w [karcie kolejności nawigacji (CSV)](materialy/26_1_karta_kolejnosci_nawigacji.csv) zapisz porządek wspólnych pozycji na dwóch stronach i zaznacz, czy zmianę zainicjował użytkownik. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html), odczyt 7 XII 2026. Wynik ćwiczenia nie potwierdza zgodności całego serwisu.
 
+### 29.43. Fokus nie uruchamia akcji
+
+**Cel:** odróżnić wejście fokusu na element od jego świadomej aktywacji. [WCAG 2.2, pkt 3.2.1](https://www.w3.org/TR/WCAG22/#on-focus) wymaga, aby samo uzyskanie fokusu nie wywoływało zmiany kontekstu. Zmiana wyglądu obramowania nie jest tym samym co otwarcie nowej strony lub okna. Przejście klawiszem Tab i późniejsze naciśnięcie Enter to dwa zdarzenia, które w próbie odbiorowej sprawdza się oddzielnie.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić? |
+| --- | --- | --- |
+| FA1 | Użytkowniczka przechodzi klawiszem Tab do odsyłacza. Bez aktywacji otwiera się nowa strona. | Zmianę wywołał sam fokus. Zapisz krok, klawisz i moment przejścia. |
+| FA2 | Po ustawieniu fokusu na przycisku widać obramowanie. Okno pomocy otwiera się dopiero po naciśnięciu Enter. | Rozdziel wizualny wskaźnik od zamierzonej aktywacji przycisku. |
+| FA3 | Sam fokus na polu otwiera okno dialogowe i przenosi użytkownika do niego. | Zapisz, że przeniesienie nastąpiło bez aktywacji. Rozważ osobny przycisk pomocy, zamiast wymuszać przejście. |
+| FA4 | Krótkie nagranie pokazuje przejście do innej strony, ale nie wiadomo, jaki klawisz naciśnięto. | Nie orzekaj, co wywołało zmianę. Powtórz próbę osobno dla fokusu i aktywacji. |
+
+**Próba odbiorowa:** w [karcie fokusu i aktywacji (CSV)](materialy/26_1_karta_fokusu_i_aktywacji.csv) zapisz czynność, moment zmiany kontekstu i obserwowalny rezultat. [W3C WAI, On Focus](https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html), odczyt 7 XII 2026. Ocena karty nie zastępuje testu klawiaturą ani audytu zgodności.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

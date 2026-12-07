@@ -1,0 +1,5 @@
+karta;dzialanie;zmiana;moment;odczyt
+FA1;Tab do odsyłacza;Nowa strona;Samo uzyskanie fokusu;Zmianę wywołał fokus
+FA2;Tab potem Enter;Obramowanie potem okno pomocy;Po aktywacji;Oddziel obie reakcje
+FA3;Fokus na polu;Okno i przeniesienie fokusu;Bez aktywacji;Zmiana kontekstu bez polecenia
+FA4;Nieznany klawisz;Przejście na inną stronę;Nieustalony;Nie dowiedziono co wywołało zmianę
