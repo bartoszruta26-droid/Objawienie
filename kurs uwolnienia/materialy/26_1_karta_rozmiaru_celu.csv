@@ -1,0 +1,5 @@
+id,material,aktywny_obszar_css_px,sasiedztwo,podstawa_odbioru
+RC1,fikcyjny,28x28,Ikona 16x16 wewnątrz przycisku,Zweryfikować kliknięcie całego obszaru
+RC2,fikcyjny,16x16,Środki celów 20 px od siebie,Okręgi przecinają się; wyjątek odstępu nie zachodzi
+RC3,fikcyjny,16x16,Środki celów 32 px od siebie i brak innych celów,Wyjątek odstępu w tej makiecie
+RC4,fikcyjny,Mała ikona,Większy przycisk na tej samej stronie,Potwierdzić identyczną funkcję i spełnienie kryterium

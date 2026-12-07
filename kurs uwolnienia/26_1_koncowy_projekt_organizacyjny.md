@@ -2409,6 +2409,21 @@ W [samodzielnej makiecie HTML](materialy/26_1_proba_komunikatu_stanu.html) przej
 
 **Ćwiczenie:** uzupełnij [kartę alternatywy dla przeciągania](materialy/26_1_karta_alternatywy_dla_przeciagania.csv). Zapisz sposób wejścia, dostępny zakres działania i stan końcowy. Pracuj wyłącznie na danych fikcyjnych. Karta wspiera odbiór interfejsu, ale nie jest wynikiem testu przeglądarkowego, czytnika ekranu ani importu Moodle.
 
+### 29.24. Zmierz obszar aktywacji zamiast ikony
+
+**Cel:** podczas odbioru formularza oddziel widoczny znak od rzeczywistego obszaru, w którym kliknięcie lub stuknięcie aktywuje funkcję. Mała ikona może znajdować się wewnątrz dużego przycisku. Duża dekoracja nie pomaga, jeśli reaguje tylko jej mały fragment. [WCAG 2.2, pkt 2.5.8](https://www.w3.org/TR/WCAG22/#target-size-minimum) na poziomie AA wskazuje co do zasady minimum 24 × 24 piksele CSS dla celu obsługiwanego wskaźnikiem. Nie chodzi o piksele fizyczne ekranu. Sprawdzaj oddzielnie każdy stan i wariant układu, którego dotyczy odbiór.
+
+Jeśli cel jest mniejszy, nie rozstrzygaj na podstawie samego wymiaru. Według [objaśnienia W3C](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) przy wyjątku odstępu rozpatruje się okrąg o średnicy 24 pikseli CSS wyśrodkowany na prostokącie ograniczającym mały cel. Okrąg nie może przecinać innego celu ani okręgu sąsiedniego małego celu. Gdy powołujesz się na równoważny przycisk, ma on wykonywać tę samą funkcję na tej samej stronie i spełniać kryterium. W przykładach zakładamy, że nie zachodzą inne wyjątki, chyba że je wskazano.
+
+| Karta | Fikcyjna sytuacja | Decyzja dla tego kryterium |
+| --- | --- | --- |
+| RC1 | Ikona 16 × 16 mieści się w przycisku, który reaguje w całym obszarze 28 × 28 pikseli CSS. | Oceniaj 28 × 28, nie ikonę. Potwierdź, że naroża przycisku rzeczywiście aktywują właściwą funkcję. |
+| RC2 | Dwa kwadratowe cele 16 × 16 leżą na tej samej wysokości, a ich środki są od siebie o 20 pikseli CSS. Brak równoważnej kontrolki. | Okręgi o średnicy 24 przecinają się. To nie spełnia wyjątku odstępu, mimo że kwadraty fizycznie się nie stykają. |
+| RC3 | Dwa cele 16 × 16 mają środki oddalone o 32 piksele CSS. W ich pobliżu nie ma innych celów. | Okręgi nie przecinają się ani nie sięgają sąsiedniego celu. W tej makiecie odstęp jest wystarczający. |
+| RC4 | Mała ikona „Pobierz” leży tuż przy innej kontrolce, ale niżej na tej samej stronie jest większy przycisk „Pobierz raport”. | Najpierw porównaj efekt obu kontrolek i sprawdź większy przycisk. Inny format albo inny raport nie potwierdza równoważności. |
+
+**Ćwiczenie:** na [karcie rozmiaru celu (CSV)](materialy/26_1_karta_rozmiaru_celu.csv) zapisz rzeczywisty aktywny obszar, położenie sąsiadów i podstawę decyzji. Oblicz dla RC2, o ile odległość środków jest mniejsza od średnicy okręgów. To odbiór jednego aspektu fikcyjnych makiet, nie certyfikat zgodności WCAG ani wynik testu na produkcyjnym formularzu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1288,6 +1288,7 @@
 - [26.1: zabezpieczenie ważnego zgłoszenia](26_1_koncowy_projekt_organizacyjny.md#2917-sprawdź-zabezpieczenie-przed-ważnym-wysłaniem) · [Karta CSV](materialy/26_1_karta_ochrony_przed_bledem.csv)
 - [26.1: ogłaszanie zmiany stanu](26_1_koncowy_projekt_organizacyjny.md#2918-ogłoś-zmianę-stanu-bez-zabierania-fokusu) · [Makieta HTML](materialy/26_1_proba_komunikatu_stanu.html)
 - [26.1: zmiana kolejności bez przeciągania](26_1_koncowy_projekt_organizacyjny.md#2923-zmień-kolejność-bez-przeciągania) · [Karta CSV](materialy/26_1_karta_alternatywy_dla_przeciagania.csv)
+- [26.1: rzeczywisty obszar aktywacji](26_1_koncowy_projekt_organizacyjny.md#2924-zmierz-obszar-aktywacji-zamiast-ikony) · [Karta CSV](materialy/26_1_karta_rozmiaru_celu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
