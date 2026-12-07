@@ -3,13 +3,13 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "19dbe8c3e22250b67c9af528721f03179a9d05b9",
-  "cycleUtc": "2026-12-07T20:24:00Z",
+  "verifiedContentHead": "5067c2ce043ff5ae5a4553acca4f60f018bf0828",
+  "cycleUtc": "2026-12-07T21:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.11",
   "verifiedCommits": [
-    "b4e4fe328d79d66ed4362f908c94646224ca812d",
-    "19dbe8c3e22250b67c9af528721f03179a9d05b9"
+    "19dbe8c3e22250b67c9af528721f03179a9d05b9",
+    "5067c2ce043ff5ae5a4553acca4f60f018bf0828"
   ],
   "resume": [
     {
@@ -296,7 +296,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "f2d5d0d2d25b7a46291c84a20ff2998f90828541",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "030fe95cf414eb9070b08de5dd74b34882093288",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -310,7 +310,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "bfac2c5365057f7895c97b41d32b453f48fe048a",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "d6fb26d932a7defde50995ef76a035555eefa99a",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -395,7 +395,8 @@
     "kurs uwolnienia/materialy/26_1_karta_kolejnosci_nawigacji.csv": "41d6c6dcd21c36034f11f39d441524f2c09f4cd7",
     "kurs uwolnienia/materialy/26_1_karta_fokusu_i_aktywacji.csv": "9af8f0e5de4644ddf2dc024220794e5f0873a6e6",
     "kurs uwolnienia/materialy/26_1_karta_polozenia_w_kursie.csv": "cacf0c8ea4945ccc82592a16e5049562cbece74b",
-    "kurs uwolnienia/materialy/26_1_proba_polozenia_w_kursie.html": "dcb1ec59f09f48aabf3e9b372d89c733a96f7302"
+    "kurs uwolnienia/materialy/26_1_proba_polozenia_w_kursie.html": "dcb1ec59f09f48aabf3e9b372d89c733a96f7302",
+    "kurs uwolnienia/materialy/26_1_karta_wygladu_fokusu.csv": "e3f2936d69ff1e2e75034420cc54348c48e0b86d"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -680,9 +681,10 @@
     "multipleWaysExercise": "§29.41 · WCAG 2.2 2.4.5 · 4 fictional cases; Pandoc HTML anchor and 3 relative links; browser, independent review and Moodle not tested",
     "consistentNavigationExercise": "§29.42 · WCAG 2.2 3.2.3 · 4 fictional cases; Pandoc HTML anchor and 3 relative links; browser, independent review and Moodle not tested",
     "onFocusExercise": "§29.43 · WCAG 2.2 3.2.1 · 4 fictional cases; Pandoc HTML anchor and 3 relative links; browser, independent review and Moodle not tested",
-    "locationExercise": "§29.44 · WCAG 2.2 2.4.8 AAA · 4 fikcyjne przypadki CSV. Pandoc: kotwica i linki; statyczna makieta HTML, oznaczenie bieżącej strony i 2 cele. Bez próby w przeglądarce, nawigacji Moodle, technologii asystujących i niezależnej recenzji."
+    "locationExercise": "§29.44 · WCAG 2.2 2.4.8 AAA · 4 fikcyjne przypadki CSV. Pandoc: kotwica i linki; statyczna makieta HTML, oznaczenie bieżącej strony i 2 cele. Bez próby w przeglądarce, nawigacji Moodle, technologii asystujących i niezależnej recenzji.",
+    "focusAppearanceExercise": "§29.45 · WCAG 2.2 2.4.13 AAA · 4 fikcyjne przypadki CSV. Pandoc: kotwica i linki; kontrasty 21:1 i 2,32:1. Bez przeglądarki, AT, Moodle i niezależnej recenzji."
   },
-  "startedAtUtc": "2026-12-07T20:27:37.160Z",
-  "deadlineAtUtc": "2026-12-07T21:02:37.160Z",
-  "lastVerified": "2026-12-07T20:29:25.001Z"
+  "startedAtUtc": "2026-12-07T21:27:12.963Z",
+  "deadlineAtUtc": "2026-12-07T22:02:12.963Z",
+  "lastVerified": "2026-12-07T21:29:56.329Z"
 }
