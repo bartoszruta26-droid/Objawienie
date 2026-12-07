@@ -2696,6 +2696,20 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** otwórz [fikcyjną makietę położenia w kursie](materialy/26_1_proba_polozenia_w_kursie.html#lekcja) i uzupełnij [kartę CSV](materialy/26_1_karta_polozenia_w_kursie.csv). W rzeczywistej próbie zacznij bez wcześniejszego przechodzenia przez menu. Zapisz miejsce startu, wskazówkę i wynik dotarcia do modułu. Makieta w jednym pliku pokazuje sposób oznaczenia; nie testuje wielostronicowej nawigacji Moodle ani zgodności z WCAG.
 
+### 29.45. Czy wskaźnik fokusu ma odpowiedni rozmiar i kontrast?
+
+[WCAG 2.2, 2.4.13 (AAA)](https://www.w3.org/TR/WCAG22/#focus-appearance) wymaga, aby widoczny wskaźnik fokusu miał dostatecznie duży obszar o zmianie kontrastu co najmniej 3:1. Wzorzec obszaru odpowiada obrysowi o grubości 2 pikseli CSS, lecz to nie jest jedyny dopuszczalny kształt. Porównuje się **te same piksele** w stanie z fokusem i bez niego. To inne sprawdzenie niż porównanie przylegających barw w jednym stanie albo sprawdzenie, czy element został zasłonięty. Kryterium przewiduje wyjątki dla niektórych wskaźników przeglądarki; nie jest wymaganiem poziomu AA.
+
+| Karta | Fikcyjny opis | Odczyt |
+| --- | --- | --- |
+| WFZ1 | Pełny czarny kontur 2 CSS px wokół prostokątnego przycisku; w tych miejscach bez fokusu jest biel. | W uproszczonym przykładzie obszar i kontrast 21:1 spełniają dwa warunki. Nie oceniono całej strony. |
+| WFZ2 | Czarny kontur 1 CSS px. Piksele bez fokusu są białe; nie ma innego wskaźnika. | Kontrast tych pikseli jest wystarczający, ale pole samego cienkiego konturu nie osiąga wzorca dla tego prostokąta. |
+| WFZ3 | Pełny kontur 2 CSS px z kolorem #aaaaaa w miejsce bieli. | Rozmiar przykładu wystarcza; 2,32:1 w tych samych pikselach nie osiąga 3:1. |
+| WFZ4 | Widoczny jest kontur narzucony przez przeglądarkę. Autor nie modyfikuje konturu ani jego tła. | Sprawdź warunek wyjątku. Nie wnioskuj z niego o spełnieniu innych kryteriów ani o całej stronie. |
+
+**Ćwiczenie:** użyj [karty wyglądu fokusu (CSV)](materialy/26_1_karta_wygladu_fokusu.csv). W projekcie szkoleniowym odnotuj osobno rozmiar, kolory tych samych pikseli i ewentualny wyjątek. Przy rzeczywistej kontroli sprawdź położenie wskaźnika w obu stanach, nie tylko wartość zapisaną w arkuszu stylów. Przykłady są rachunkowe, nie potwierdzają dostępności Moodle.
+
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

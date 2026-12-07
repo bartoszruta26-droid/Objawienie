@@ -1309,6 +1309,7 @@
 - [26.1: kolejność nawigacji](26_1_koncowy_projekt_organizacyjny.md#2942-stała-kolejność-powtarzalnej-nawigacji) · [Karta CSV](materialy/26_1_karta_kolejnosci_nawigacji.csv)
 - [26.1: fokus i aktywacja](26_1_koncowy_projekt_organizacyjny.md#2943-fokus-nie-uruchamia-akcji) · [Karta CSV](materialy/26_1_karta_fokusu_i_aktywacji.csv)
 - [26.1: położenie w kursie](26_1_koncowy_projekt_organizacyjny.md#2944-gdzie-jestem-w-kursie-po-wejściu-z-odsyłacza) · [Karta CSV](materialy/26_1_karta_polozenia_w_kursie.csv) · [Makieta HTML](materialy/26_1_proba_polozenia_w_kursie.html#lekcja)
+- [26.1: wygląd wskaźnika fokusu](26_1_koncowy_projekt_organizacyjny.md#2945-czy-wskaźnik-fokusu-ma-odpowiedni-rozmiar-i-kontrast) · [Karta CSV](materialy/26_1_karta_wygladu_fokusu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

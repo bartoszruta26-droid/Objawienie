@@ -1,0 +1,5 @@
+karta;fikcyjny_opis;odczyt
+"WFZ1";"Pełny czarny kontur 2 CSS px wokół prostokątnego przycisku; w tych miejscach bez fokusu jest biel.";"W uproszczonym przykładzie obszar i kontrast 21:1 spełniają dwa warunki. Nie oceniono całej strony."
+"WFZ2";"Czarny kontur 1 CSS px. Piksele bez fokusu są białe; nie ma innego wskaźnika.";"Kontrast tych pikseli jest wystarczający, ale pole samego cienkiego konturu nie osiąga wzorca dla tego prostokąta."
+"WFZ3";"Pełny kontur 2 CSS px z kolorem #aaaaaa w miejsce bieli.";"Rozmiar przykładu wystarcza; 2,32:1 w tych samych pikselach nie osiąga 3:1."
+"WFZ4";"Widoczny jest kontur narzucony przez przeglądarkę. Autor nie modyfikuje konturu ani jego tła.";"Sprawdź warunek wyjątku. Nie wnioskuj z niego o spełnieniu innych kryteriów ani o całej stronie."
