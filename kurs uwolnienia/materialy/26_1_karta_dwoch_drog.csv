@@ -1,0 +1,5 @@
+karta;strona;metoda_1;metoda_2_lub_wyjatek;wynik
+DR1;Zasady zgłoszeń;Menu tematyczne;Wyszukiwarka obejmuje stronę;Sprawdź każdą drogę oddzielnie
+DR2;Strona informacyjna;Spis;Drugi przycisk do tego samego spisu;Nie wykazano drugiej metody
+DR3;Potwierdzenie zgłoszenia;Wysłanie formularza;Wyjątek jako wynik procesu;Nie udostępniaj danych zgłoszenia w indeksie
+DR4;Strona pomocy;Menu;Indeks nie obejmuje strony;Druga metoda niepotwierdzona

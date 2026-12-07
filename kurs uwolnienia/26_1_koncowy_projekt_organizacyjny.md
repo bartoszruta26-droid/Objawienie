@@ -2644,6 +2644,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** przeczytaj listę nagłówków i etykiety przykładowego formularza. W [karcie opisowych nagłówków i etykiet (CSV)](materialy/26_1_karta_opisowych_naglowkow.csv) zapisz: treść, oczekiwany temat lub cel i wynik. Osobno zaznacz, czy sprawdzono strukturę i powiązania. Nie wyciągaj wniosków o całej zgodności na podstawie jednej karty. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html), odczyt 7 XII 2026.
 
+### 29.41. Czy do strony prowadzą dwie różne drogi?
+
+**Cel:** sprawdzić, czy zwykłą stronę w obrębie serwisu można znaleźć na więcej niż jeden sposób. [WCAG 2.2, pkt 2.4.5](https://www.w3.org/TR/WCAG22/#multiple-ways) dotyczy metod odnajdywania stron. Wyjątek obejmuje strony będące krokiem w procesie albo jego wynikiem. Nie myl drugiej metody z dwoma przyciskami, które otwierają ten sam spis.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić? |
+| --- | --- | --- |
+| DR1 | Zasady zgłoszeń da się odnaleźć w menu tematycznym i w wynikach wyszukiwarki serwisu. | Przejdź obie drogi niezależnie i potwierdź, że prowadzą do właściwej strony. |
+| DR2 | Dwa przyciski prowadzą do tego samego spisu. Nie ustalono żadnej innej metody odnalezienia strony. | Zapisz dwa wejścia do jednej metody. Nie licz ich automatycznie jako dwóch różnych metod. |
+| DR3 | Ekran potwierdzenia pojawia się dopiero po wysłaniu fikcyjnego zgłoszenia i pokazuje jego wynik. | Odnotuj, że jest wynikiem procesu. Nie udostępniaj danych zgłoszenia w wyszukiwarce tylko po to, aby dodać drugą drogę. |
+| DR4 | Temat jest w menu, a automatyczny indeks nie obejmuje tej podstrony pomocy. | Nie zaliczaj indeksu, dopóki rzeczywiście nie prowadzi do badanej strony. Ustal drugą metodę właściwą dla tej strony. |
+
+**Próba odbiorowa:** w [karcie dwóch dróg (CSV)](materialy/26_1_karta_dwoch_drog.csv) zapisz nazwę strony, dwie zaobserwowane metody albo udokumentowany wyjątek oraz wynik. Objaśnienie: [W3C WAI, Multiple Ways](https://www.w3.org/WAI/WCAG22/Understanding/multiple-ways.html), odczyt 7 XII 2026. Ocena karty nie przesądza o zgodności całego serwisu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
