@@ -2499,6 +2499,21 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Ćwiczenie:** [karta podpowiedzi po fokusie (CSV)](materialy/26_1_karta_podpowiedzi_po_fokusie.csv). W PNF1 wpisz oczekiwany sposób zamknięcia i element, na którym ma pozostać fokus. Porównaj PNF2 z PNF3: jedna sytuacja dotyczy przejścia wskaźnika, druga czasu utrzymania treści. Karty są fikcyjne, bez testu rzeczywistej przeglądarki lub Moodle.
 
+### 29.30. Czy automatyczny dźwięk ma własną kontrolę?
+
+**Cel:** sprawdzić, czy użytkownik może wyciszyć lub zatrzymać automatyczny dźwięk strony bez odbierania sobie mowy czytnika ekranu. Według [WCAG 2.2, pkt 1.4.2](https://www.w3.org/TR/WCAG22/#audio-control) dla automatycznego odtwarzania dłuższego niż trzy sekundy wystarczy jedna z dwóch możliwości: wstrzymanie lub zatrzymanie dźwięku albo regulacja jego głośności niezależna od głośności całego systemu, z możliwością wyciszenia. Sukces przyciskiem „Ścisz system” jest więc pozorny. Nie utożsamiaj wejścia na stronę z celowym rozpoczęciem odtwarzania; przycisk zapowiadający nagranie pozwala użytkownikowi wybrać moment startu.
+
+| Karta | Fikcyjna sytuacja | Co zanotować w odbiorze |
+| --- | --- | --- |
+| KD1 | Po otwarciu widoku zaczyna się ośmiosekundowe nagranie, a ściszyć można wyłącznie cały system. | Nie spełnia w tym przykładzie: ściszenie systemu nie zastępuje niezależnej kontroli. |
+| KD2 | Po otwarciu widoku gra nagranie osiem sekund. Przycisk Pauza zatrzymuje tylko dźwięk strony. | Mechanizm spełnia opisany warunek, o ile działa i jest dostępny; nie wymaga dodatkowego suwaka. |
+| KD3 | Krótki dźwięk na otwarcie milknie po dwóch sekundach i nie zapętla się. | W tym przykładzie nie występuje automatyczne odtwarzanie przez ponad trzy sekundy. |
+| KD4 | Ośmiosekundowe nagranie zaczyna się wyłącznie po świadomym wybraniu przycisku Odtwórz nagranie. | Ten start nie jest automatyczny w rozumieniu kryterium. |
+
+**Jak zebrać dowód:** odnotuj, co uruchomiło dźwięk i ile rzeczywiście trwał, oraz czy sterowanie strony działało bez zmiany ustawień systemu. Sprawdź, czy do sterowania można dotrzeć klawiaturą i czy można go w ten sposób użyć. Jeśli przeglądarka zablokowała odtwarzanie, odnotuj to jako obserwację konkretnego środowiska; nie uznawaj, że udowadnia to zachowanie strony w innej konfiguracji. Oddziel wynik próby sterowania od testu konkretnego czytnika ekranu, którego w ćwiczeniu nie wykonano.
+
+**Ćwiczenie:** [karta kontroli automatycznego dźwięku (CSV)](materialy/26_1_karta_kontroli_automatycznego_dzwieku.csv). Porównaj KD1 i KD2, wskazując, co pozostanie słyszalne przy wyciszaniu. W KD4 wpisz, jakie działanie sprawia, że start jest oczekiwany. Źródło uzupełniające: [objaśnienie W3C WAI do 1.4.2](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html), odczyt 7 XII 2026. Przykłady nie są certyfikacją zgodności, próbą przeglądarki ani oceną obowiązku prawnego.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

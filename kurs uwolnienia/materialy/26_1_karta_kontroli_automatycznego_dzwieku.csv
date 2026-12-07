@@ -1,0 +1,5 @@
+id,sytuacja,start,sekundy,mechanizm,wniosek
+"KD1","Po otwarciu widoku zaczyna się ośmiosekundowe nagranie, a ściszyć można wyłącznie cały system.","automatyczny","8","tylko system","Nie spełnia w tym przykładzie: ściszenie systemu nie zastępuje niezależnej kontroli."
+"KD2","Po otwarciu widoku gra nagranie osiem sekund. Przycisk Pauza zatrzymuje tylko dźwięk strony.","automatyczny","8","pauza strony","Mechanizm spełnia opisany warunek, o ile działa i jest dostępny; nie wymaga dodatkowego suwaka."
+"KD3","Krótki dźwięk na otwarcie milknie po dwóch sekundach i nie zapętla się.","automatyczny","2","nie dotyczy progu","W tym przykładzie nie występuje automatyczne odtwarzanie przez ponad trzy sekundy."
+"KD4","Ośmiosekundowe nagranie zaczyna się wyłącznie po świadomym wybraniu przycisku Odtwórz nagranie.","zamierzony start","8","po świadomym wyborze","Ten start nie jest automatyczny w rozumieniu kryterium."
