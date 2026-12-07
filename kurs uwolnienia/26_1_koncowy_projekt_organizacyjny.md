@@ -2657,6 +2657,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** w [karcie dwóch dróg (CSV)](materialy/26_1_karta_dwoch_drog.csv) zapisz nazwę strony, dwie zaobserwowane metody albo udokumentowany wyjątek oraz wynik. Objaśnienie: [W3C WAI, Multiple Ways](https://www.w3.org/WAI/WCAG22/Understanding/multiple-ways.html), odczyt 7 XII 2026. Ocena karty nie przesądza o zgodności całego serwisu.
 
+### 29.42. Stała kolejność powtarzalnej nawigacji
+
+**Cel:** sprawdzić, czy powtarzalne elementy nawigacji występują w tej samej względnej kolejności na stronach tego samego zestawu. [WCAG 2.2, pkt 3.2.3](https://www.w3.org/TR/WCAG22/#consistent-navigation) uwzględnia wyjątek, gdy zmianę inicjuje użytkownik. Zasada nie oznacza, że wszystkie strony mają mieć identyczną liczbę pozycji. Sprawdza się, czy wspólne pozycje nie zamieniają się miejscami bez działania użytkownika. Kolejność przechodzenia klawiszem Tab to pokrewna, ale odrębna kontrola.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić? |
+| --- | --- | --- |
+| SN1 | Na dwóch stronach wspólne pozycje to „Start”, „Pomoc” i „Kontakt”. W drugim menu „Kontakt” pojawia się przed „Pomocą” bez działania użytkownika. | Względna kolejność wspólnych pozycji się zmieniła. Zapisz oba porządki i strony, na których je sprawdzono. |
+| SN2 | Na podstronie dołożono lokalny odsyłacz „Materiały” między „Startem” a „Pomocą”. Wspólne pozycje zachowały kolejność. | Sama dodatkowa pozycja nie przesądza o naruszeniu. Porównaj kolejność elementów obecnych po obu stronach. |
+| SN3 | Użytkowniczka w ustawieniach sama przeniosła „Kontakt” wyżej. | Odnotuj, że zmiana nastąpiła z jej inicjatywy. W próbie domyślnej nie stosuj tych ustawień. |
+| SN4 | Dwie strony mają podobne menu, ale dostępny jest tylko ich opis, bez potwierdzonej kolejności. | Oznacz brak dowodu zamiast wpisać zgodność. Sprawdź porządek w pokazanej wersji interfejsu. |
+
+**Próba odbiorowa:** w [karcie kolejności nawigacji (CSV)](materialy/26_1_karta_kolejnosci_nawigacji.csv) zapisz porządek wspólnych pozycji na dwóch stronach i zaznacz, czy zmianę zainicjował użytkownik. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html), odczyt 7 XII 2026. Wynik ćwiczenia nie potwierdza zgodności całego serwisu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1,0 +1,5 @@
+karta;strona_a;strona_b;dzialanie_uzytkownika;odczyt
+SN1;Start - Pomoc - Kontakt;Start - Kontakt - Pomoc;Nie;Względny porządek wspólnych pozycji inny
+SN2;Start - Pomoc - Kontakt;Start - Materiały - Pomoc - Kontakt;Nie;Wspólne pozycje zachowały porządek
+SN3;Układ domyślny;Kontakt przeniesiony w ustawieniach;Tak;Zmiana z inicjatywy użytkowniczki
+SN4;Opis bez kolejności;Opis bez kolejności;Nieustalone;Brak dowodu porządku

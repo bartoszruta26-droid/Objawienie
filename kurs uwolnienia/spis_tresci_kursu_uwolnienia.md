@@ -1306,6 +1306,7 @@
 - [26.1: omijanie bloków](26_1_koncowy_projekt_organizacyjny.md#2939-czy-da-się-ominąć-powtarzalne-bloki) · [Karta CSV](materialy/26_1_karta_omijania_blokow.csv)
 - [26.1: opisowe nagłówki i etykiety](26_1_koncowy_projekt_organizacyjny.md#2940-czy-nagłówek-lub-etykieta-mówi-czego-dotyczy) · [Karta CSV](materialy/26_1_karta_opisowych_naglowkow.csv)
 - [26.1: dwie drogi do strony](26_1_koncowy_projekt_organizacyjny.md#2941-czy-do-strony-prowadzą-dwie-różne-drogi) · [Karta CSV](materialy/26_1_karta_dwoch_drog.csv)
+- [26.1: kolejność nawigacji](26_1_koncowy_projekt_organizacyjny.md#2942-stała-kolejność-powtarzalnej-nawigacji) · [Karta CSV](materialy/26_1_karta_kolejnosci_nawigacji.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
