@@ -2452,6 +2452,23 @@ Jeśli cel jest mniejszy, nie rozstrzygaj na podstawie samego wymiaru. Według [
 
 **Ćwiczenie:** [karta etykiety w nazwie (CSV)](materialy/26_1_karta_etykiety_w_nazwie.csv). Zapisz parę tekstów, wynik porównania i proponowaną poprawkę. Dla EN1 wskaż zmianę zachowującą sformułowanie „Zapisz szkic”. Gdy masz do dyspozycji prawdziwy formularz testowy, odczytaj nazwę w drzewie dostępności i osobno sprawdź sterowanie głosowe, o ile masz takie narzędzie. Nie zamieniaj wyniku „nie testowano głosu” na „głos nie działa” ani „głos działa”. Karty są fikcyjne i nie potwierdzają zgodności wdrożonego serwisu.
 
+### 29.27. Sprawdź odstępy tekstu bez utraty treści
+
+**Cel:** sprawdzić, czy formularz szkoleniowy pozostaje czytelny i użyteczny, kiedy odbiorca zwiększa odstępy. Nie oceniaj, czy domyślny projekt używa poniższych wartości. [WCAG 2.2, pkt 1.4.12](https://www.w3.org/TR/WCAG22/#text-spacing) wymaga zachowania treści i funkcji po zmianie odstępów, nie ustawienia takiego wyglądu wszystkim użytkownikom.
+
+W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pisma**: wysokość wiersza co najmniej **1,5×**, odstęp po akapicie co najmniej **2×**, odstęp między literami co najmniej **0,12×**, a odstęp między słowami co najmniej **0,16×**. Innych właściwości wyglądu w tej samej próbie nie zmieniaj. Wyjątek dotyczący systemów pisma odnosi się tylko do właściwości odstępów, których dany język i zapis nie używają. Dla tej fikcyjnej polskiej karty ćwicz wszystkie cztery.
+
+| Karta | Obserwacja po zmianie | Wniosek |
+| --- | --- | --- |
+| OF1 | **Formularz zgłoszenia.** Pole pozostaje widoczne, lecz drugi wiersz instrukcji znika poza kartą o stałej wysokości. | Pozwól karcie rosnąć. Sprawdź całą instrukcję przy tych samych czterech zmianach. |
+| OF2 | **Zgłoszenie bez wysyłania danych.** Dłuższa etykieta zawija się. Sąsiedni przycisk jest widoczny, lecz nie można go aktywować, gdy zachodzi na niego blok tekstu. | Usuń nakładanie. Sprawdź aktywację w obu wariantach, nie tylko widoczność przycisku. |
+| OF3 | **Instrukcja pobrania karty.** Karta jest wyższa. Każdy warunek da się odczytać, a odnośnik nadal otwiera tę samą fikcyjną kartę. | Zapisz zakres: jeden widok i jedna czynność, bez wniosku o zgodności całego serwisu. |
+| OF4 | **Komunikat o stanie wniosku.** Sprawdzono tylko odstęp wewnątrz słów. Trzech pozostałych właściwości nie ustawiono. | Ustaw wszystkie cztery wartości jednocześnie, bez zmiany innych właściwości, i powtórz odczyt. |
+
+**Jak zebrać dowód:** zanotuj wersję widoku, rozmiar pisma, użyte cztery ustawienia, miejsce usterki oraz jedną konkretną czynność przed zmianą i po niej. Samo zawinięcie tekstu, dodatkowy wiersz albo większa wysokość karty nie jest utratą. Ucięte warunki, zasłonięcie działania lub niemożność zakończenia tej samej czynności są podstawą do odnotowania usterki. Zmianę szerokości widoku, powiększenie, test klawiaturą i test czytnika zapisz oddzielnie, jeśli zostały rzeczywiście wykonane.
+
+**Ćwiczenie:** [karta odstępów tekstu (CSV)](materialy/26_1_karta_odstepow_tekstu.csv). Dla OF1 opisz, którego fragmentu nie da się już odczytać. Dla OF2 podaj, czego nie da się zrobić mimo widocznej kontrolki. W OF3 ogranicz wniosek do jednej próby; w OF4 nazwij brakujące właściwości. To fikcyjne przypadki i instrukcja do pilotażu, a nie audyt wdrożonego serwisu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

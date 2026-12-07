@@ -1,0 +1,5 @@
+"id","widok","obserwacja","ocena_zakresu","następny_krok"
+"OF1","Formularz zgłoszenia","Pole pozostaje widoczne, lecz drugi wiersz instrukcji znika poza kartą o stałej wysokości.","UTRATA_TRESCI","Pozwól karcie rosnąć. Sprawdź całą instrukcję przy tych samych czterech zmianach."
+"OF2","Zgłoszenie bez wysyłania danych","Dłuższa etykieta zawija się. Sąsiedni przycisk jest widoczny, lecz nie można go aktywować, gdy zachodzi na niego blok tekstu.","UTRATA_FUNKCJI","Usuń nakładanie. Sprawdź aktywację w obu wariantach, nie tylko widoczność przycisku."
+"OF3","Instrukcja pobrania karty","Karta jest wyższa. Każdy warunek da się odczytać, a odnośnik nadal otwiera tę samą fikcyjną kartę.","BRAK_UTRATY_W_PROBIE","Zapisz zakres: jeden widok i jedna czynność, bez wniosku o zgodności całego serwisu."
+"OF4","Komunikat o stanie wniosku","Sprawdzono tylko odstęp wewnątrz słów. Trzech pozostałych właściwości nie ustawiono.","PROBA_NIEPELNA","Ustaw wszystkie cztery wartości jednocześnie, bez zmiany innych właściwości, i powtórz odczyt."
