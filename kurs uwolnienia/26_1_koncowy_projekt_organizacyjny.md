@@ -2553,6 +2553,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** uzupełnij [kartę oznaczeń bez koloru (CSV)](materialy/26_1_karta_oznaczen_bez_koloru.csv). Zapisz konkretny komunikat, element, wariant bez rozpoznawania barwy i dowód, że można wykonać ten sam krok. Odczyt w szarościach pomaga znaleźć zależność od barwy, ale sam nie wyczerpuje badań percepcji, kontrastu i współpracy z czytnikiem. [Objaśnienie W3C WAI do 1.4.1](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color), odczyt 7 XII 2026. Przypadki są fikcyjne i nie są wynikiem próby na rzeczywistym kursie.
 
+### 29.34. Czy informacja z obrazu dociera bez oglądania?
+
+**Cel:** sprawdzić, czy najważniejsze informacje z obrazu są dostępne bez patrzenia na ekran. [WCAG 2.2, pkt 1.2.3](https://www.w3.org/TR/WCAG22/#audio-description-or-media-alternative-prerecorded) na poziomie A dopuszcza audiodeskrypcję albo pełną tekstową alternatywę dla nagranego materiału zsynchronizowanego. Zwykła transkrypcja dialogu nie wystarczy, gdy pomija istotny obraz. Gdy potrzebne treści wizualne już znajdują się w głównej ścieżce dźwiękowej, osobna audiodeskrypcja nie jest potrzebna dla tego kryterium.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie do zapisania |
+| --- | --- | --- |
+| OW1 | Narrator mówi „wybierz tutaj”; przycisk i jego nazwa są widoczne tylko w filmie. | Odsłuch nie daje nazwy. Opisz istotną czynność w dźwięku albo zapewnij pełną alternatywę tekstową w tej samej kolejności. |
+| OW2 | Podpisy przekazują całą mowę; bez komentarza pokazano zmianę sali i nowy numer wejścia. | Napisy odpowiadają na inną potrzebę. Dodaj informację z obrazu do opisu dźwiękowego albo kompletnej alternatywy. |
+| OW3 | Narrator czyta właściwy numer wejścia i opisuje zmianę sali; obraz jedynie ilustruje oba komunikaty. | Sprawdź, czy żaden dodatkowy ważny szczegół nie został wyłącznie w obrazie. W takim przypadku nie mnoż ścieżek. |
+| OW4 | Obok filmu zamieszczono pełny tekst z działaniami, wypowiedziami i istotnymi dźwiękami we właściwej kolejności. | Sprawdź dostępność i kompletność alternatywy; nie ogłaszaj zgodności AA z samego spełnienia kryterium 1.2.3. |
+
+**Ćwiczenie:** uzupełnij [kartę do ćwiczenia (CSV)](materialy/26_1_karta_informacji_wizualnej_filmu.csv). W próbie porównaj rzeczywiste wymagania zadania, nie liczbę ścieżek. W3C przewiduje też wyjątek dla nagrania, które samo jest wyraźnie oznaczoną alternatywą kompletnego tekstu. To cztery scenariusze modelowe, nie wyniki odtwarzania i nie ocena zgodności całego kursu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
