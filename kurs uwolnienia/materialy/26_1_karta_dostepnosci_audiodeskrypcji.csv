@@ -1,0 +1,5 @@
+"karta","sytuacja","kontrola"
+"AD1","Tekst opisuje zmieniony numer wejścia, ale ścieżka audio go pomija.","Pełny opis tekstowy może realizować wariant z 1.2.3. Nie stanowi audiodeskrypcji wymaganej tu przez 1.2.5."
+"AD2","Numer wejścia i moment zmiany są czytelnie wypowiedziane w głównym dźwięku; obraz je powtarza.","Sprawdź, czy nic potrzebnego nie pozostaje wyłącznie w obrazie. Dodatkowa ścieżka nie jest celem samym w sobie."
+"AD3","Plik ma ścieżkę opisaną jako «audiodeskrypcja», ale nie potwierdzono jej przełączania w odtwarzaczu.","Sama nazwa ścieżki nie dowodzi dostępności. Sprawdź możliwość uruchomienia i odsłuchu ważnego fragmentu."
+"AD4","Opis jest słyszalny, ale dopiero po momencie, w którym instrukcja wymaga wyboru.","Sprawdź związek czasu opisu z działaniem. W przygotowywanym materiale zmień montaż lub przenieś potrzebną informację do głównej narracji przed wyborem."

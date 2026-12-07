@@ -2566,6 +2566,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Ćwiczenie:** uzupełnij [kartę do ćwiczenia (CSV)](materialy/26_1_karta_informacji_wizualnej_filmu.csv). W próbie porównaj rzeczywiste wymagania zadania, nie liczbę ścieżek. W3C przewiduje też wyjątek dla nagrania, które samo jest wyraźnie oznaczoną alternatywą kompletnego tekstu. To cztery scenariusze modelowe, nie wyniki odtwarzania i nie ocena zgodności całego kursu.
 
+### 29.35. Czy audiodeskrypcję można rzeczywiście odsłuchać?
+
+**Cel:** sprawdzić, czy potrzebne informacje z nagranego obrazu można usłyszeć w odpowiedniej chwili. [WCAG 2.2, pkt 1.2.5](https://www.w3.org/TR/WCAG22/#audio-description-prerecorded) to kryterium poziomu AA dotyczące nagranego wideo w materiale zsynchronizowanym. Sam tekst obok filmu może być alternatywą z § 29.34, ale nie zastępuje wymaganego opisu dźwiękowego. Jeśli główna ścieżka już przekazuje wszystkie ważne informacje z obrazu, dodatkowa audiodeskrypcja nie jest potrzebna. Można przewidzieć wybieraną ścieżkę lub wersję filmu z opisem; ważne jest, co uczestnik faktycznie może odsłuchać w używanym odtwarzaczu.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić lub poprawić? |
+| --- | --- | --- |
+| AD1 | Tekst opisuje zmieniony numer wejścia, ale ścieżka audio go pomija. | Pełny opis tekstowy może realizować wariant z 1.2.3. Nie stanowi audiodeskrypcji wymaganej tu przez 1.2.5. |
+| AD2 | Numer wejścia i moment zmiany są czytelnie wypowiedziane w głównym dźwięku; obraz je powtarza. | Sprawdź, czy nic potrzebnego nie pozostaje wyłącznie w obrazie. Dodatkowa ścieżka nie jest celem samym w sobie. |
+| AD3 | Plik ma ścieżkę opisaną jako «audiodeskrypcja», ale nie potwierdzono jej przełączania w odtwarzaczu. | Sama nazwa ścieżki nie dowodzi dostępności. Sprawdź możliwość uruchomienia i odsłuchu ważnego fragmentu. |
+| AD4 | Opis jest słyszalny, ale dopiero po momencie, w którym instrukcja wymaga wyboru. | Sprawdź związek czasu opisu z działaniem. W przygotowywanym materiale zmień montaż lub przenieś potrzebną informację do głównej narracji przed wyborem. |
+
+**Próba odbiorowa:** w [karcie audiodeskrypcji (CSV)](materialy/26_1_karta_dostepnosci_audiodeskrypcji.csv) zapisz czynność, brakujący szczegół z obrazu, miejsce jego wypowiedzenia i sposób uruchomienia opisu. Porównaj AD1 i AD3: w pierwszym przypadku opis istnieje w innej formie, w drugim nie ma dowodu, że użytkownik może wybrać ścieżkę. Oddziel wynik kontroli jednego kryterium od oceny zgodności całego kursu. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html), odczyt 7 XII 2026. Te karty nie są testem rzeczywistego odtwarzacza.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
