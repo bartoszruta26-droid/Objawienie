@@ -2579,6 +2579,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** w [karcie audiodeskrypcji (CSV)](materialy/26_1_karta_dostepnosci_audiodeskrypcji.csv) zapisz czynność, brakujący szczegół z obrazu, miejsce jego wypowiedzenia i sposób uruchomienia opisu. Porównaj AD1 i AD3: w pierwszym przypadku opis istnieje w innej formie, w drugim nie ma dowodu, że użytkownik może wybrać ścieżkę. Oddziel wynik kontroli jednego kryterium od oceny zgodności całego kursu. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html), odczyt 7 XII 2026. Te karty nie są testem rzeczywistego odtwarzacza.
 
+### 29.36. Czy tekst można powiększyć bez utraty treści?
+
+**Cel:** sprawdzić, czy użytkownik może powiększyć tekst do 200% bez utraty treści lub funkcji, używając przynajmniej jednej obsługiwanej metody skalowania bez dodatkowej technologii wspomagającej. [WCAG 2.2, pkt 1.4.4](https://www.w3.org/TR/WCAG22/#resize-text) to kryterium AA. Obejmuje także tekst etykiet i kontrolek; samo kryterium wyłącza napisy zsynchronizowane z nagraniem oraz obrazy tekstu. Wyłączenie nie zwalnia z oceny innych kryteriów, np. napisów (§ 29.32).
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić lub poprawić? |
+| --- | --- | --- |
+| PT1 | Po powiększeniu strony etykiety i przyciski zawijają się, a próbny formularz nadal można poprawić i wysłać. | Zapisz metodę powiększenia i sprawdzone czynności; sama zmiana układu nie jest błędem. |
+| PT2 | Przy 175% fragment instrukcji znika pod stałym paskiem. Przy 200% pasek zwija się i tekst wraca. | Zapisz utratę przy ustawieniu pośrednim. Po poprawce sprawdź oba ustawienia tym samym mechanizmem. |
+| PT3 | Treść lekcji pozostaje czytelna, ale pole z komentarzem i przycisk wysłania nie mieszczą się w oknie dialogowym. Nie ma dostępu do przycisku inną drogą. | Sprawdź przebieg od wpisania do wysłania; utrata czynności jest istotna tak samo jak utrata tekstu. |
+| PT4 | W tabeli skrócono nazwę projektu. Przycisk Szczegóły nadal udostępnia pełną nazwę i można go uruchomić przy 200%. | Sprawdź, czy sposób dotarcia do nazwy jest zauważalny i działa; samo skrócenie nie przesądza o wyniku. |
+
+**Próba odbiorowa:** porównaj stan wyjściowy z kolejnymi ustawieniami dostępnej funkcji powiększania, aż do 200%. W [karcie powiększenia tekstu (CSV)](materialy/26_1_karta_powiekszenia_tekstu.csv) zapisz metodę i procent, element, czynność, widoczny wynik oraz dalszy krok. Używaj fikcyjnych danych. Wynik przy 200% nie unieważnia stwierdzonej utraty treści przy niższym ustawieniu. Samo zapamiętanie ustawień przez przeglądarkę też nie dowodzi, że używana kontrolka nadal działa. Nie utożsamiaj tej próby z badaniem przepływu treści w wąskim widoku (§ 29.11) ani z oceną zgodności całego kursu. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html), odczyt 7 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

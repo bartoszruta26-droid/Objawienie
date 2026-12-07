@@ -1300,6 +1300,7 @@
 - [26.1: status czytelny bez koloru](26_1_koncowy_projekt_organizacyjny.md#2933-czy-status-da-się-odczytać-bez-rozpoznawania-koloru) · [Karta CSV](materialy/26_1_karta_oznaczen_bez_koloru.csv)
 - [26.1: informacja z obrazu w nagraniu](26_1_koncowy_projekt_organizacyjny.md#2934-czy-informacja-z-obrazu-dociera-bez-oglądania) · [Karta CSV](materialy/26_1_karta_informacji_wizualnej_filmu.csv)
 - [26.1: odsłuch audiodeskrypcji](26_1_koncowy_projekt_organizacyjny.md#2935-czy-audiodeskrypcję-można-rzeczywiście-odsłuchać) · [Karta CSV](materialy/26_1_karta_dostepnosci_audiodeskrypcji.csv)
+- [26.1: powiększanie tekstu bez utraty treści](26_1_koncowy_projekt_organizacyjny.md#2936-czy-tekst-można-powiększyć-bez-utraty-treści) · [Karta CSV](materialy/26_1_karta_powiekszenia_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

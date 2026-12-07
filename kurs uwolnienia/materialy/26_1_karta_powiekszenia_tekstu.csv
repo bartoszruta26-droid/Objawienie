@@ -1,0 +1,5 @@
+"id","sytuacja","wskazowka","metoda_i_procent","zaobserwowany_wynik","dzialanie"
+"PT1","Po powiększeniu strony etykiety i przyciski zawijają się, a próbny formularz nadal można poprawić i wysłać.","Zapisz metodę powiększenia i sprawdzone czynności; sama zmiana układu nie jest błędem.","","",""
+"PT2","Przy 175% fragment instrukcji znika pod stałym paskiem. Przy 200% pasek zwija się i tekst wraca.","Zapisz utratę przy ustawieniu pośrednim. Po poprawce sprawdź oba ustawienia tym samym mechanizmem.","","",""
+"PT3","Treść lekcji pozostaje czytelna, ale pole z komentarzem i przycisk wysłania nie mieszczą się w oknie dialogowym. Nie ma dostępu do przycisku inną drogą.","Sprawdź przebieg od wpisania do wysłania; utrata czynności jest istotna tak samo jak utrata tekstu.","","",""
+"PT4","W tabeli skrócono nazwę projektu. Przycisk Szczegóły nadal udostępnia pełną nazwę i można go uruchomić przy 200%.","Sprawdź, czy sposób dotarcia do nazwy jest zauważalny i działa; samo skrócenie nie przesądza o wyniku.","","",""
