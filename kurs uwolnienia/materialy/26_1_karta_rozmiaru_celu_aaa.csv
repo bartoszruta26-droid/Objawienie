@@ -1,0 +1,5 @@
+karta;fikcyjna_dokumentacja;odczyt
+"RCA1";"Pole aktywacji ma 30 × 30 pikseli CSS. Jest osobnym przyciskiem, bez równoważnego pola i bez innych wyjątków.";"Spełnia wymiar 24 × 24, ale nie 44 × 44. Sam odstęp od sąsiadów nie stanowi wyjątku w 2.5.5."
+"RCA2";"Ikona ma 16 × 16, ale udokumentowany obszar aktywacji przycisku ma 48 × 44 piksele CSS.";"Odczytaj powierzchnię działającą na wskaźnik, nie wymiary grafiki. W tym przykładzie oba wymiary przekraczają lub osiągają wymagane minimum 2.5.5."
+"RCA3";"Przycisk ma 20 × 20, a na tej samej stronie jest przycisk 48 × 44 wykonujący tę samą czynność na tym samym elemencie.";"Sprawdź wyjątek równoważności. Rozmiar drugiego celu jest wystarczający, ale trzeba potwierdzić zgodność działania i dostępność na tej samej stronie."
+"RCA4";"Przycisk 48 × 28 występuje sam, poza blokiem tekstu; brak wyjątków.";"Sama szerokość nie wystarcza: wysokość jest mniejsza niż 44. Nie zastępuj dwóch wymiarów polem całkowitym."

@@ -2710,6 +2710,20 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 **Ćwiczenie:** użyj [karty wyglądu fokusu (CSV)](materialy/26_1_karta_wygladu_fokusu.csv). W projekcie szkoleniowym odnotuj osobno rozmiar, kolory tych samych pikseli i ewentualny wyjątek. Przy rzeczywistej kontroli sprawdź położenie wskaźnika w obu stanach, nie tylko wartość zapisaną w arkuszu stylów. Przykłady są rachunkowe, nie potwierdzają dostępności Moodle.
 
 
+### 29.46. Większy obszar aktywacji: kiedy 24 piksele nie wystarczą?
+
+[WCAG 2.2, 2.5.5 (AAA)](https://www.w3.org/TR/WCAG22/#target-size-enhanced) dotyczy celu dla wskaźnika o szerokości i wysokości co najmniej 44 pikseli CSS, z określonymi wyjątkami. To inne kryterium niż [2.5.8 (AA)](https://www.w3.org/TR/WCAG22/#target-size-minimum), w którym wymiar podstawowy wynosi 24 × 24 i istnieje odrębny wyjątek dotyczący odstępów. Poziom AAA nie wynika z samego spełnienia AA. Mierz aktywny prostokąt, nie ikonę, i sprawdzaj oba wymiary osobno.
+
+| Karta | Fikcyjna dokumentacja | Odczyt |
+| --- | --- | --- |
+| RCA1 | Pole aktywacji ma 30 × 30 pikseli CSS. Jest osobnym przyciskiem, bez równoważnego pola i bez innych wyjątków. | Spełnia wymiar 24 × 24, ale nie 44 × 44. Sam odstęp od sąsiadów nie stanowi wyjątku w 2.5.5. |
+| RCA2 | Ikona ma 16 × 16, ale udokumentowany obszar aktywacji przycisku ma 48 × 44 piksele CSS. | Odczytaj powierzchnię działającą na wskaźnik, nie wymiary grafiki. W tym przykładzie oba wymiary przekraczają lub osiągają wymagane minimum 2.5.5. |
+| RCA3 | Przycisk ma 20 × 20, a na tej samej stronie jest przycisk 48 × 44 wykonujący tę samą czynność na tym samym elemencie. | Sprawdź wyjątek równoważności. Rozmiar drugiego celu jest wystarczający, ale trzeba potwierdzić zgodność działania i dostępność na tej samej stronie. |
+| RCA4 | Przycisk 48 × 28 występuje sam, poza blokiem tekstu; brak wyjątków. | Sama szerokość nie wystarcza: wysokość jest mniejsza niż 44. Nie zastępuj dwóch wymiarów polem całkowitym. |
+
+**Ćwiczenie:** uzupełnij [kartę rozmiaru celu AAA (CSV)](materialy/26_1_karta_rozmiaru_celu_aaa.csv). Zapisz osobno wymiary, poziom kryterium i podstawę ewentualnego wyjątku. W RCA3 sprawdź w rzeczywistej próbie, czy obie kontrolki prowadzą do tego samego wyniku. Sama karta nie jest testem dotyku ani oceną całego Moodle.
+
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
