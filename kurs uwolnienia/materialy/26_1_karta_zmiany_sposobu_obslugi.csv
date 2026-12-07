@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_sposob_sprawdzenia,zaobserwowany_stan,dowod
+"SWO1","Dotykiem otwarto formularz, klawiaturą poprawiono opis, myszą zapisano fikcyjny szkic.","Porównaj zapis z tym samym formularzem obsłużonym jedną metodą. Zbieżność potwierdza tylko tę ścieżkę.","",""
+"SWO2","Po pierwszym stuknięciu witryna blokuje podłączoną klawiaturę aż do przeładowania.","Odtwórz zmianę metody tuż przed zapisem. Nie uznawaj przeładowania za równoważne ukończenie bieżącego zadania.","",""
+"SWO3","System nie widzi myszy Bluetooth również poza kursem.","Rozdziel brak metody na platformie od ograniczenia strony. Zapisz brak możliwości sprawdzenia przełączenia.","",""
+"SWO4","Ćwiczenie mierzy pisanie bezwzrokowe; klawiatura jest istotą pomiaru, ale instrukcję i wyjście można obsługiwać dotykiem.","Oceń wyjątek w granicach samego pomiaru. Nie przenoś go na instrukcję, zapis ani powrót.","",""

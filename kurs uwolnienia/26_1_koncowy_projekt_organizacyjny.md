@@ -2724,6 +2724,38 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 **Ćwiczenie:** uzupełnij [kartę rozmiaru celu AAA (CSV)](materialy/26_1_karta_rozmiaru_celu_aaa.csv). Zapisz osobno wymiary, poziom kryterium i podstawę ewentualnego wyjątku. W RCA3 sprawdź w rzeczywistej próbie, czy obie kontrolki prowadzą do tego samego wyniku. Sama karta nie jest testem dotyku ani oceną całego Moodle.
 
 
+<a id="czy-mozna-zmienic-sposob-obslugi-w-polowie-zadania"></a>
+
+### 29.47. Czy można zmienić sposób obsługi w połowie zadania?
+
+W formularzu na tablecie uczestnik zaczyna dotykiem, poprawia tekst klawiaturą i zapisuje szkic myszą. Kryterium 2.5.6 (AAA) dotyczy ograniczeń narzuconych przez treść wobec metod wejścia dostępnych na danej platformie. Nie wymaga podłączania sprzętu, którego platforma nie obsługuje. Uzasadnione wyjątki obejmują istotę funkcji, bezpieczeństwo treści oraz respektowanie ustawień użytkownika. Sam wybór dotyku jako pierwszej metody nie uzasadnia blokowania klawiatury. [Kryterium W3C](https://www.w3.org/TR/WCAG22/#concurrent-input-mechanisms) · [Objaśnienie i przykłady W3C](https://www.w3.org/WAI/WCAG22/Understanding/concurrent-input-mechanisms.html).
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| SWO1 | Dotykiem otwarto formularz, klawiaturą poprawiono opis, myszą zapisano fikcyjny szkic. | Porównaj zapis z tym samym formularzem obsłużonym jedną metodą. Zbieżność potwierdza tylko tę ścieżkę. |
+| SWO2 | Po pierwszym stuknięciu witryna blokuje podłączoną klawiaturę aż do przeładowania. | Odtwórz zmianę metody tuż przed zapisem. Nie uznawaj przeładowania za równoważne ukończenie bieżącego zadania. |
+| SWO3 | System nie widzi myszy Bluetooth również poza kursem. | Rozdziel brak metody na platformie od ograniczenia strony. Zapisz brak możliwości sprawdzenia przełączenia. |
+| SWO4 | Ćwiczenie mierzy pisanie bezwzrokowe; klawiatura jest istotą pomiaru, ale instrukcję i wyjście można obsługiwać dotykiem. | Oceń wyjątek w granicach samego pomiaru. Nie przenoś go na instrukcję, zapis ani powrót. |
+
+**Próba odbiorowa:** Powtórz ten sam scenariusz, zmieniając metodę po otwarciu widoku i po wprowadzeniu danych. Zapisz opis platformy, pierwszy nieskuteczny krok i stan szkicu. Samo działanie klawiatury od pustego formularza nie rozstrzyga, czy da się przełączyć na nią w połowie pracy. Uzupełnij [kartę CSV](materialy/26_1_karta_zmiany_sposobu_obslugi.csv).
+
+<a id="czy-ruch-mozna-zastapic-i-wylaczyc"></a>
+
+### 29.48. Czy ruch można zastąpić i wyłączyć?
+
+Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urządzeniem lub celowy gest wykrywany przez kamerę. W zwykłej funkcji trzeba sprawdzić dwa warunki osobno: równoważną kontrolkę w interfejsie oraz możliwość wyłączenia reakcji na ruch. Kryterium przewiduje wyjątek dla obsługi przez interfejs wspierany pod względem dostępności oraz dla funkcji, w której ruch jest istotą działania. Dotknięcie zwykłego przycisku nie jest samo w sobie aktywacją ruchem w tym znaczeniu. [Kryterium W3C](https://www.w3.org/TR/WCAG22/#motion-actuation) · [Objaśnienie i przykłady W3C](https://www.w3.org/WAI/WCAG22/Understanding/motion-actuation.html).
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| ARU1 | Ćwiczenie cofa edycję po potrząśnięciu lub po wybraniu „Cofnij”. Przełącznik wyłącza potrząśnięcie. | Sprawdź, czy po wyłączeniu szkic pozostaje bez zmian przy potrząśnięciu, a przycisk nadal cofa ostatnią zmianę. |
+| ARU2 | Przechylenie albo przycisk przechodzą dalej, ale reakcji na przechylenie nie można wyłączyć. | Odnotuj działającą alternatywę i oddzielny brak wyłączenia. Nie zaliczaj obu warunków na podstawie przycisku. |
+| ARU3 | Oprogramowanie pokazuje obraz rozpoznawany po skierowaniu aparatu na fikcyjny kod; nie interpretuje celowego gestu jako polecenia. | Nie przypisuj automatycznie gestu sterującego. Ewentualną dostępność rozpoznawania kodu oceń oddzielnie. |
+| ARU4 | Symulacja mierzy sam kąt obrotu urządzenia; wynik bez wykonania ruchu nie mierzyłby tego samego. | Uzasadnij niezbędność ruchu wyłącznie w pomiarze; instrukcja, anulowanie i powrót nie dziedziczą wyjątku. |
+
+**Próba odbiorowa:** Pracuj na fikcyjnym szkicu. Najpierw porównaj stan po użyciu ruchu i kontrolki, następnie wyłącz reakcję i sprawdź, czy ruch przestał działać, a kontrolka nadal wykonuje zadanie. Gdy nie ma urządzenia do próby, odnotuj niewykonany test, nie domyślną zgodność. Uzupełnij [kartę CSV](materialy/26_1_karta_aktywacji_ruchem.csv).
+
+**Zakres sprawdzenia:** obie próby dotyczą jednego scenariusza szkoleniowego; statyczna karta nie świadczy o zgodności całego interfejsu ani o działaniu na Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

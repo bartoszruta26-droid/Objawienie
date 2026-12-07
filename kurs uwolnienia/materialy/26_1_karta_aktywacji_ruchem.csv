@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_sposob_sprawdzenia,zaobserwowany_stan,dowod
+"ARU1","Ćwiczenie cofa edycję po potrząśnięciu lub po wybraniu „Cofnij”. Przełącznik wyłącza potrząśnięcie.","Sprawdź, czy po wyłączeniu szkic pozostaje bez zmian przy potrząśnięciu, a przycisk nadal cofa ostatnią zmianę.","",""
+"ARU2","Przechylenie albo przycisk przechodzą dalej, ale reakcji na przechylenie nie można wyłączyć.","Odnotuj działającą alternatywę i oddzielny brak wyłączenia. Nie zaliczaj obu warunków na podstawie przycisku.","",""
+"ARU3","Oprogramowanie pokazuje obraz rozpoznawany po skierowaniu aparatu na fikcyjny kod; nie interpretuje celowego gestu jako polecenia.","Nie przypisuj automatycznie gestu sterującego. Ewentualną dostępność rozpoznawania kodu oceń oddzielnie.","",""
+"ARU4","Symulacja mierzy sam kąt obrotu urządzenia; wynik bez wykonania ruchu nie mierzyłby tego samego.","Uzasadnij niezbędność ruchu wyłącznie w pomiarze; instrukcja, anulowanie i powrót nie dziedziczą wyjątku.","",""
