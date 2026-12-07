@@ -2514,6 +2514,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Ćwiczenie:** [karta kontroli automatycznego dźwięku (CSV)](materialy/26_1_karta_kontroli_automatycznego_dzwieku.csv). Porównaj KD1 i KD2, wskazując, co pozostanie słyszalne przy wyciszaniu. W KD4 wpisz, jakie działanie sprawia, że start jest oczekiwany. Źródło uzupełniające: [objaśnienie W3C WAI do 1.4.2](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html), odczyt 7 XII 2026. Przykłady nie są certyfikacją zgodności, próbą przeglądarki ani oceną obowiązku prawnego.
 
+### 29.31. Czy kolejność odczytu zachowuje sens?
+
+**Cel:** sprawdzić, czy informacje można odczytać w kolejności pozwalającej zachować sens bez polegania wyłącznie na układzie ekranu. [WCAG 2.2, pkt 1.3.2](https://www.w3.org/TR/WCAG22/#meaningful-sequence) ma zastosowanie wtedy, gdy kolejność rzeczywiście wpływa na znaczenie. Musi istnieć przynajmniej jedna poprawna kolejność, którą oprogramowanie może ustalić na podstawie treści i jej struktury. Nie ma gwarancji, że kolejność przypisana przez autora stylom wizualnym jest tą, w której treść odczyta narzędzie wspomagające. Nie wymagaj jednak jednej arbitralnej pozycji dla każdej niezależnej informacji.
+
+| Karta | Układ lub wymaganie | Co pokazuje próba | Co zanotować w odbiorze |
+| --- | --- | --- | --- |
+| KO1 | Instrukcja: najpierw sprawdź zgłoszenie, potem je zatwierdź. | A potem B na ekranie, B potem A w odczycie. | Zapisz, jaka zależność między czynnościami została odwrócona. |
+| KO2 | Warunek kwalifikacji widoczny nad terminem, lecz odczyt trafia do niego dopiero po osobnej karcie. | Warunek odczytano razem z treścią innego ogłoszenia. | Zachowaj związek warunku z właściwym terminem; nie wystarczy wskazać kolejności wizualnej. |
+| KO3 | Dwie samodzielne karty o godzinach biura i adresie kancelarii. | Odczyt zmienia kolejność całych kart, lecz obie pozostają czytelne i kompletne. | Sama zamiana niezależnych kart nie jest dowodem usterki 1.3.2. |
+| KO4 | Treść instrukcji jest odczytywana sensownie, ale Tab przeskakuje przyciski w innej kolejności. | Problem dotyczy poruszania się po kontrolkach. | Zbadaj kolejność fokusu osobno; nie przypisuj niepotwierdzonego błędu kolejności treści. |
+
+**Jak zebrać dowód:** zanotuj wersję widoku, jego szerokość i dwie osobne obserwacje: kolejność odczytu treści oraz kolejność fokusu klawiatury. Wskaż konkretny skutek utraty sensu, np. przypisanie terminu do niewłaściwego warunku. W KO3 zmiana kolejności nie zakrywa żadnej z kart i nie zmienia ich znaczenia. Materiał do [ćwiczenia CSV](materialy/26_1_karta_kolejnosci_odczytu.csv); źródło: [objaśnienie W3C WAI do 1.3.2](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence), odczyt 7 XII 2026. Scenariusze są fikcyjne. Nie stanowią dowodu rzeczywistego odczytu przez czytnik, zgodności prawnej ani importu Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
