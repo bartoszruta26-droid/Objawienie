@@ -1,0 +1,5 @@
+"karta","sytuacja","rozroznienie","nastepny_krok"
+"OT1","Termin i zasady zgłoszeń są dostępne wyłącznie na plakacie PNG.","Zwykły tekst może przekazać tę informację.","Opublikuj termin i zasady jako tekst HTML; grafika może być dodatkiem."
+"OT2","Termin i zasady są już w HTML, a obok znajduje się logotyp fundacji.","Oryginalny wygląd napisu będącego częścią logo jest wyjątkiem.","Zachowaj logotyp i odrębnie sprawdź jego alternatywę tekstową; nie rozszerzaj wyjątku na termin."
+"OT3","Uczestnicy porównują kształt tej samej litery w dwóch historycznych krojach.","Kształt liter jest tu przedmiotem zadania.","Zachowaj niezbędną ilustrację i osobno dostarcz opis cech oraz polecenie w tekście."
+"OT4","Zrzut instrukcji można powiększyć, ale użytkownik nie może zmienić kroju ani kolorów znaków.","Powiększenie nie dowodzi dostosowania obrazu do indywidualnych wymagań.","Przenieś instrukcję do tekstu HTML. Jeśli ktoś sugeruje wyjątek, sprawdź rzeczywiste możliwości dopasowania."

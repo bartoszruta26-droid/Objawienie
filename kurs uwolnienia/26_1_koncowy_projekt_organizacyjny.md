@@ -2592,6 +2592,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** porównaj stan wyjściowy z kolejnymi ustawieniami dostępnej funkcji powiększania, aż do 200%. W [karcie powiększenia tekstu (CSV)](materialy/26_1_karta_powiekszenia_tekstu.csv) zapisz metodę i procent, element, czynność, widoczny wynik oraz dalszy krok. Używaj fikcyjnych danych. Wynik przy 200% nie unieważnia stwierdzonej utraty treści przy niższym ustawieniu. Samo zapamiętanie ustawień przez przeglądarkę też nie dowodzi, że używana kontrolka nadal działa. Nie utożsamiaj tej próby z badaniem przepływu treści w wąskim widoku (§ 29.11) ani z oceną zgodności całego kursu. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html), odczyt 7 XII 2026.
 
+### 29.37. Czy obraz tekstu można zastąpić prawdziwym tekstem?
+
+**Cel:** rozpoznać, kiedy informację należy podać jako rzeczywisty tekst, a kiedy obraz tekstu jest uzasadniony. [WCAG 2.2, pkt 1.4.5](https://www.w3.org/TR/WCAG22/#images-of-text) (AA) wymaga tekstu zamiast obrazu tekstu tam, gdzie użyta technologia pozwala osiągnąć daną prezentację. Dwa wyjątki to możliwość wizualnego dopasowania obrazu tekstu do wymagań użytkownika oraz sytuacja, gdy wygląd tekstu jest istotny dla przekazywanej informacji. Napis stanowiący część logotypu jest przykładem drugiego wyjątku.
+
+| Karta | Fikcyjna sytuacja | Rozróżnienie | Co zrobić? |
+| --- | --- | --- | --- |
+| OT1 | Termin i zasady zgłoszeń są dostępne wyłącznie na plakacie PNG. | Zwykły tekst może przekazać tę informację. | Opublikuj termin i zasady jako tekst HTML; grafika może być dodatkiem. |
+| OT2 | Termin i zasady są już w HTML, a obok znajduje się logotyp fundacji. | Oryginalny wygląd napisu będącego częścią logo jest wyjątkiem. | Zachowaj logotyp i odrębnie sprawdź jego alternatywę tekstową; nie rozszerzaj wyjątku na termin. |
+| OT3 | Uczestnicy porównują kształt tej samej litery w dwóch historycznych krojach. | Kształt liter jest tu przedmiotem zadania. | Zachowaj niezbędną ilustrację i osobno dostarcz opis cech oraz polecenie w tekście. |
+| OT4 | Zrzut instrukcji można powiększyć, ale użytkownik nie może zmienić kroju ani kolorów znaków. | Powiększenie nie dowodzi dostosowania obrazu do indywidualnych wymagań. | Przenieś instrukcję do tekstu HTML. Jeśli ktoś sugeruje wyjątek, sprawdź rzeczywiste możliwości dopasowania. |
+
+**Próba odbiorowa:** sprawdź jedną instrukcję zgłoszeń i jedną ilustrację w kopii szkoleniowej. W [karcie obrazów tekstu (CSV)](materialy/26_1_karta_obrazy_tekstu.csv) zapisz, gdzie tekst jest rzeczywiście dostępny, jaki wyjątek zaproponowano i jak można go sprawdzić. Sam tekst alternatywny nie sprawia, że znaki w obrazie da się zmieniać w taki sam sposób jak tekst strony. Z kolei zdjęcie wydarzenia, na którym przypadkowo widać napis, nie jest automatycznie obrazem tekstu w rozumieniu tego kryterium. Ocenę znaczącej ilustracji i jej alternatywy prowadź osobno. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html), odczyt 7 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
