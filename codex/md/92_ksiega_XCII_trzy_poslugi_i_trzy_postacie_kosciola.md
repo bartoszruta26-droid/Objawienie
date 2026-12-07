@@ -28,6 +28,10 @@ Normy 92.1–92.15 zachowują dotychczasowe identyfikatory. Przez KPK rozumie si
 
 **§ 4.** Pierwszeństwo służby jest pierwszeństwem odpowiedzialności, nie wyższością godności człowieka (por. KPK, kan. 208; KKKW, kan. 11).
 
+**§ 5.** W ustroju Kodeksu rozróżnia się trzy wymiary przestrzenne pasterzowania jednemu Ludowi Bożemu: 1° powszechny — na terytorium świata; 2° diecezjalny — na terytorium powierzonej diecezji; 3° pierwotny — w miejscu bytności Ludu Bożego. Pierwszy odpowiada posłudze Biskupa Rzymu, drugi biskupa diecezjalnego, trzeci biskupa tytularnego Kościoła pierwotnego. Miejsce bytności określa bezpośredniość spotkania i służby; zakres władzy urzędowej określa właściwa norma prawa.
+
+**§ 6.** Trzy wymiary nie dzielą człowieka na trzy odrębne podmioty. Ten sam człowiek żyje na świecie, przebywa na obszarze określonej diecezji i znajduje się w konkretnym miejscu bytności. Wymiary pasterzowania mają współdziałać dla jego dobra, z zachowaniem właściwości i wolności sumienia.
+
 ### Kan. 92.2. Trzy rodzaje Kościołów
 
 **Kan. 92.2 § 1.** Rozróżnia się Kościół powszechny, Kościół diecezjalny oraz Kościół pierwotny. Powszechność oznacza jedność i pełnię misji; diecezjalność oznacza pasterzowanie określonej części Ludu Bożego; pierwotność oznacza życie wspólnoty od jej źródła, zgodnie z wolą Bożą, prawem naturalnym, tradycją apostolską i właściwym jej porządkiem.
@@ -64,6 +68,10 @@ Normy 92.1–92.15 zachowują dotychczasowe identyfikatory. Przez KPK rozumie si
 
 **§ 4.** Posługa jedności obejmuje szacunek dla dziedzictwa Kościołów pierwotnych. KKKW, kan. 39–41, i Orientalium ecclesiarum 5–6 chronią wschodnią tradycję liturgiczną i dyscyplinarną.
 
+**§ 5.** Biskup Rzymu sprawuje posługę wobec Ludu Bożego na całym świecie, w jedności Kościołów i ich pasterzy. Świat jest przestrzenią powszechnego posłannictwa, a nie przedmiotem własności ani terytorium świeckiego panowania nad wszystkimi narodami. W katolickim porządku jego władza jest najwyższą, pełną, bezpośrednią i powszechną władzą w Kościele (KPK 331, 333; KKKW 43, 45). Powszechny adres Ewangelii i troski pasterskiej przekracza zakres przynależności instytucjonalnej.
+
+**§ 6.** W prawdzie posługa ta strzeże jedności nauki i komunii; w pięknie pielęgnuje bogactwo obrządków, języków i tradycji; w sprawiedliwości czuwa nad dobrem Kościołów i ochroną praw wiernych. Nie zastępuje zwyczajnej odpowiedzialności biskupów diecezjalnych, lecz służy jej jedności zgodnie z prawem.
+
 ### Kan. 92.5. Biskup diecezjalny
 
 **Kan. 92.5 § 1.** Biskup diecezjalny jest pasterzem powierzonej mu diecezji, części Ludu Bożego zebranej wokół Ewangelii i Eucharystii, we współpracy z prezbiterium (KPK, kan. 369, 376 i 381 § 1; Christus Dominus 11).
@@ -73,6 +81,10 @@ Normy 92.1–92.15 zachowują dotychczasowe identyfikatory. Przez KPK rozumie si
 **§ 3.** Granica diecezji lub eparchii wyznacza zakres powierzonego urzędu, nie granicę miłości Bożej. KPK, kan. 383, wskazuje szeroki obowiązek troski duszpasterskiej, obejmujący również osoby innego obrządku i troskę o nieochrzczonych.
 
 **§ 4.** Wspólnota pierwotna i diecezja współdziałają przez modlitwę, głoszenie Słowa, wychowanie, dzieła miłosierdzia i zachowanie komunii. Księga VI, kan. 319–320, przedstawia ich relację w porządku Kościoła Domowego.
+
+**§ 5.** Biskup diecezjalny sprawuje posługę wobec powierzonej mu części Ludu Bożego na terytorium diecezji. Wschodnim odpowiednikiem jest eparchia. W prawie katolickim terytorium jest zasadniczym sposobem określenia Kościoła partykularnego, przy czym KPK 372 § 2 przewiduje również struktury wyodrębnione według obrządku lub innych podobnych kryteriów. KPK 381 § 1 i KKKW 178 określają własną, zwyczajną i bezpośrednią władzę pasterza w powierzonym Kościele, z przewidzianymi prawem ograniczeniami.
+
+**§ 6.** Pasterz diecezjalny troszczy się o konkretne środowiska życia wiernych, współpracę prezbiterium, parafie, formację, kult i dzieła miłosierdzia. KPK 383 § 1–4 rozszerza jego troskę także na osoby czasowo przebywające na terytorium, wiernych innych obrządków, chrześcijan poza pełną komunią i nieochrzczonych. W prawdzie rozpoznaje potrzeby wspólnoty; w pięknie rozwija jej dziedzictwo; w sprawiedliwości dba o rzetelne i niedyskryminujące wykonywanie powierzonych zadań.
 
 ### Kan. 92.6. Biskup tytularny Kościoła pierwotnego (*De episcopo titulari Ecclesiae primitivae*)
 
@@ -91,6 +103,12 @@ Normy 92.1–92.15 zachowują dotychczasowe identyfikatory. Przez KPK rozumie si
 **§ 7.** W katolickim prawie kanonicznym KPK, kan. 375 § 1, oraz KKKW, kan. 178, łączą posługę biskupią z Bożym ustanowieniem, następcami Apostołów, działaniem Ducha Świętego i odpowiedzialnością pasterską. KPK, kan. 375 § 2, i katolicka nauka o konsekracji biskupiej wiążą wykonywanie zadań biskupich z sakramentalnymi święceniami i hierarchiczną komunią. KPK, kan. 376, i KKKW, kan. 179, określają biskupów tytularnych przez odróżnienie ich od biskupów diecezjalnych lub eparchialnych. Szczegółowa relacja tych pojęć do nauki Księgi XIII została wyjaśniona w wykładni kan. 92.6.
 
 **§ 8.** Posługa biskupa tytularnego Kościoła pierwotnego jest ukierunkowana na budowanie wspólnoty, a jej owoce rozpoznaje się przez służbę, odpowiedzialność, wierność Słowu, ochronę godności człowieka i troskę o jedność. Powołanie nie zwalnia z rozeznania i odpowiedzialności za wykonywane czynności.
+
+**§ 9.** Biskup tytularny Kościoła pierwotnego, w rozumieniu niniejszego Kodeksu, sprawuje posługę pasterską wobec Ludu Bożego w miejscu jego bytności. Miejscem bytności jest konkretna przestrzeń życia człowieka: dom, miejsce zamieszkania, pobytu czasowego, podróży, pracy, nauki, leczenia, modlitwy albo spotkania wspólnoty. Powszechność posłannictwa urzeczywistnia się w bezpośredniej trosce o człowieka tam, gdzie znajduje się on i potrzebuje służby.
+
+**§ 10.** Władza pasterska w rozumieniu Księgi VI, kan. 319–322, obejmuje nauczanie, uświęcanie i kierowanie w ramach subdiecezji oraz powierzonych zadań, w więzi z pasterzem diecezjalnym i Biskupem Rzymu. Posługa może być wykonywana również poza miejscem stałego zamieszkania wspólnoty. Sama obecność człowieka lub szafarza w określonym miejscu nie ustanawia nad nim nowej jurysdykcji katolickiej ani świeckiej. Zasada miejsca bytności wyraża dostępność pasterzowania, a nie przymusowe podporządkowanie osób.
+
+**§ 11.** W prawdzie pasterz rozpoznaje rzeczywiste położenie człowieka i jego potrzeby; w pięknie troszczy się o godność spotkania, kultury i życia wspólnotowego; w sprawiedliwości udziela pomocy bez arbitralności i z poszanowaniem praw. W miłości Bożej łączy te trzy wymiary z pokojem i odpowiedzialnością.
 
 ### Wykładnia szczegółowa — kapłaństwo i posługa szafarza świętego
 
@@ -250,6 +268,32 @@ KPK, kan. 204–205 i 755, oraz KKKW, kan. 7–8, 39–41 i 902–908, stanowią
 | KPK, kan. 1008–1013; KKKW, kan. 743–745 | Sakramentalne święcenia i mandat | Rozróżnienie katolickiej doktryny sakramentalnej od nauki Księgi XIII |
 
 Konkordancję stosuje się łącznie z pozostałymi normami ksiąg, bez przypisywania jednemu kanonowi skutków prawnych przewidzianych dla innego porządku.
+
+#### 92.6.21. Miejsce bytności Ludu Bożego (*De loco praesentiae Populi Dei*)
+
+Miejsce bytności oznacza rzeczywiste miejsce życia lub przebywania człowieka, a nie wyłącznie adres jego stałego zamieszkania. W teologicznej typologii Kodeksu biskup tytularny Kościoła pierwotnego służy Ludowi Bożemu właśnie w tym wymiarze, w którym człowiek doświadcza codziennego życia. Powszechność posłannictwa i bliskość miejsca są wzajemnie dopełniającymi się zasadami.
+
+Księga VI, kan. 319–322, wiąże posługę subdiecezjalną z domem, miejscem czasowego pobytu podczas pielgrzymek, podróży i rekolekcji oraz przestrzenią wirtualnej łączności wspólnoty. Z tego wyrasta zasada ciągłości troski: zmiana miejsca pobytu nie odbiera człowiekowi godności ani prawa do pomocy. Wykładnia obejmuje również miejsca pracy, nauki i leczenia w zakresie dozwolonego apostolstwa i pomocy.
+
+| Miejsce bytności | Potrzeba człowieka | Postać służby |
+| --- | --- | --- |
+| Dom i miejsce zamieszkania | Więź, bezpieczeństwo, wychowanie | Modlitwa, katecheza, troska o rodzinę |
+| Miejsce pracy lub nauki | Rozwój, sprawiedliwość, odpowiedzialność | Formacja i dobrowolne wsparcie |
+| Szpital lub miejsce opieki | Choroba, cierpienie, samotność | Towarzyszenie, miłosierdzie i modlitwa za zgodą zainteresowanych |
+| Podróż, pielgrzymka, migracja | Ciągłość więzi, gościnność | Pomoc, kontakt ze wspólnotą, współpraca z miejscowym duszpasterstwem |
+| Przestrzeń komunikacji zdalnej | Dostępność nauki i wspólnoty | Nauczanie, modlitwa i kontakt formacyjny |
+
+W katolickim prawie kanonicznym zamieszkanie i tymczasowe zamieszkanie są pojęciami technicznymi (KPK 102–107); rzeczywista bytność człowieka może być od nich odmienna. Zgodnie z KPK 376 i KKKW 179 sam tytuł biskupa tytularnego nie powierza mu terytorium ani władzy nad wszystkimi osobami przebywającymi w danym miejscu. Zestawienie służy wykładni teologii XCII i współdziałaniu pasterskiemu w ramach prawa.
+
+#### 92.6.22. Prawda, piękno i sprawiedliwość w bezpośredniej posłudze
+
+Prawda wymaga poznania rzeczywistej sytuacji człowieka, rzetelnego głoszenia nauki, odróżniania faktów od interpretacji oraz odpowiedzialnego wykonywania powierzonych obowiązków. Pasterz nie może zastępować rzeczywistej potrzeby człowieka własnym wyobrażeniem o niej.
+
+Piękno wyraża się przez godność słowa, szacunek dla języka i tradycji, harmonię kultu oraz kulturę spotkania. W miejscu bytności człowieka piękno oznacza również tworzenie warunków pokoju, bezpieczeństwa i wzajemnego szacunku.
+
+Sprawiedliwość wymaga poszanowania praw, sumienia i dobrowolności udziału, ochrony słabszych oraz rozróżniania właściwości urzędów. Władza pasterska jest odpowiedzialnością za powierzony zakres służby; jej miarą jest dobro człowieka, a nie możliwość narzucania mu decyzji.
+
+Wszystkie trzy wymiary łączy miłość Boża. Pasterzowanie w miejscu bytności prowadzi do tego, by powszechna nauka i troska Kościoła znajdowały wyraz w konkretnym dobru człowieka. W ten sposób księga XCII rozwija aksjologię Księgi XII.
 
 ## Tytuł III — TRZY POSTACIE KOŚCIOŁA
 
@@ -536,15 +580,29 @@ Zasada ta wyraża powszechność miłości Bożej, pierwszeństwo komunii i otwa
 
 **Kan. 92.13 § 1.** Trzy posługi i trzy postacie Kościoła tworzą typologię odpowiedzialności, nie trzy stopnie sakramentu ani trzy poziomy ludzkiej godności.
 
-| Posługa | Postać Kościoła | Wymiar służby |
-| --- | --- | --- |
-| Biskup Rzymu | Kościół powszechny | Jedność Kościołów w komunii, troska o całość |
-| Biskup diecezjalny | Kościół diecezjalny lub eparchialny | Pasterzowanie konkretnej powierzonej części Ludu Bożego |
-| Biskup tytularny Kościoła pierwotnego w teologii Kodeksu | Kościół pierwotny, także w formie domowej i subdiecezjalnej | Szafarstwo święte i duchowe posłannictwo skierowane ku całemu Ludowi Bożemu |
+| Posługa | Postać Kościoła | Przestrzeń pasterzowania | Wymiar służby |
+| --- | --- | --- | --- |
+| Biskup Rzymu | Kościół powszechny | Świat | Jedność Kościołów w komunii, troska o całość |
+| Biskup diecezjalny | Kościół diecezjalny lub eparchialny | Terytorium powierzonej diecezji lub eparchii | Pasterzowanie powierzonej części Ludu Bożego |
+| Biskup tytularny Kościoła pierwotnego w teologii Kodeksu | Kościół pierwotny, także w formie domowej i subdiecezjalnej | Miejsce bytności człowieka | Bezpośrednie szafarstwo i powszechne duchowe posłannictwo, z zachowaniem właściwych kompetencji |
 
 **§ 2.** Powszechny cel posłannictwa biskupa tytularnego nie znosi różnic między zakresem duchowej służby i kompetencjami urzędowymi.
 
 **§ 3.** Wspólnota pierwotna nie istnieje wyłącznie dla swoich członków. Zachowuje własną tradycję, lecz jej dzieła miłości, prawdy, piękna i sprawiedliwości mogą służyć każdemu.
+
+**§ 4.** Trzy wymiary przestrzenne mają charakter współzależny: świat obejmuje diecezje, a na terytorium diecezji znajdują się konkretne miejsca bytności ludzi. Pierwotne pasterzowanie opisuje się od strony człowieka i jego życia; diecezjalne od strony powierzonej części Ludu Bożego; powszechne od strony jedności całego Kościoła. Wymiary te mogą współistnieć w tym samym miejscu bez tworzenia konkurencyjnych władz.
+
+**§ 5.** Jeżeli człowiek zmienia miejsce pobytu, ciągłość troski pasterskiej należy zachować poprzez współpracę z właściwymi pasterzami. Nie wynika z tego samoczynna zmiana przynależności do Kościoła sui iuris ani przeniesienie właściwości prawnej. KPK 102–107, 372, 383 i KKKW 29–38, 177–179 stanowią podstawę porównawczą dla rozróżnienia miejsca zamieszkania, przynależności, terytorium oraz urzędu.
+
+**§ 6.** W prawdzie trzy posługi zachowują rozpoznawalność swoich zadań; w pięknie tworzą harmonijną jedność różnorodnych wspólnot; w sprawiedliwości służą osobie bez zawłaszczania jej sumienia, praw ani godności. Ostatecznym celem jest jeden Lud Boży i dobro wszystkich ludzi w miłości i pokoju.
+
+#### Zasada trzech perspektyw pasterzowania
+
+- *Orbis terrarum* — świat: powszechna jedność i odpowiedzialność Biskupa Rzymu.
+- *Territorium dioecesis* — terytorium diecezji: odpowiedzialność biskupa diecezjalnego za powierzony Kościół.
+- *Locus praesentiae personae* — miejsce bytności osoby: bezpośrednie pasterzowanie Kościoła pierwotnego w typologii Kodeksu.
+
+Wspólnota powszechna, diecezja i konkretne miejsce bytności odnoszą się do jednego człowieka. Dobro osoby stanowi wspólny cel, a zakres kompetencji poszczególnych posług określa właściwe prawo. Porównanie z katolickimi normami o biskupach tytularnych pozostaje przedstawione w kan. 92.6.
 
 ### Kan. 92.14. Przykłady wykładni i działania
 
@@ -563,6 +621,16 @@ Zasada ta wyraża powszechność miłości Bożej, pierwszeństwo komunii i otwa
 6° interpretację norm Kościoła Domowego odróżnia się od interpretacji KPK, KKKW i depozytu wiary katolickiej;
 
 7° wspólnota pierwotna organizująca katechezę, opiekę nad chorymi lub pomoc rodzinom realizuje powszechny cel służby również poza domem.
+
+**§ 2.** Przykłady współdziałania trzech wymiarów pasterzowania:
+
+1° wierny przebywający czasowo w szpitalu pozostaje członkiem Kościoła, znajduje się na obszarze konkretnej diecezji i może otrzymać bezpośrednią pomoc w miejscu leczenia; dostęp do sakramentów i posług odbywa się według właściwego prawa i zasad placówki;
+
+2° rodzina podróżująca poza diecezją zachowuje więź swojej wspólnoty, a jej bieżące potrzeby mogą być zaspokajane we współpracy z miejscowym duszpasterstwem;
+
+3° katecheza dostępna w wielu krajach urzeczywistnia powszechny adres nauki, przy jednoczesnym poszanowaniu kompetencji i praw uczestników;
+
+4° człowiek niewierzący potrzebujący pomocy pozostaje adresatem miłości i gościnności, a udzielenie pomocy nie zależy od przyjęcia określonego zwierzchnictwa.
 
 ### Kan. 92.15. Spójność Kodeksu i zasada powszechnej służby
 
