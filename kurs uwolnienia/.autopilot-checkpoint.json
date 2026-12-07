@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "182a65d3d3acaf36dde3d30e48a7fb8388f8363a",
-  "cycleUtc": "2026-12-07T07:24:00.000Z",
+  "verifiedContentHead": "16de3c1872509b82b9b6c688c05637b1bd82e346",
+  "cycleUtc": "2026-12-07T08:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.11",
   "verifiedCommits": [
-    "182a65d3d3acaf36dde3d30e48a7fb8388f8363a"
+    "16de3c1872509b82b9b6c688c05637b1bd82e346"
   ],
   "resume": [
     {
@@ -295,7 +295,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "74343926657483bf6c69194e7b8e8cc07982891e",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "62fc34d6cabe35adff5899bddd40cca65a164490",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -309,7 +309,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "5de87472fc776305ca9881942b9e62543abdfb28",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "efc761ce069236abc99ce9f3f6f0d2631a586859",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -380,7 +380,8 @@
     "kurs uwolnienia/materialy/26_1_karta_kontrastu_nietekstowego.csv": "0a7b6528e3ab93f2ed3da047ae6307cdd5892a91",
     "kurs uwolnienia/materialy/26_1_karta_podpowiedzi_po_fokusie.csv": "0e6578c384c679b8bb3e337cded888d194376b12",
     "kurs uwolnienia/materialy/26_1_karta_kontroli_automatycznego_dzwieku.csv": "e0d98a86466fadb29c9adc38c09acb8951ab7df8",
-    "kurs uwolnienia/materialy/26_1_karta_kolejnosci_odczytu.csv": "b02027f568f093b0c19bb14284f76b3658f0c440"
+    "kurs uwolnienia/materialy/26_1_karta_kolejnosci_odczytu.csv": "b02027f568f093b0c19bb14284f76b3658f0c440",
+    "kurs uwolnienia/materialy/26_1_karta_napisow_nagrania.csv": "ccf05a0bf20161b74e335efb07e57ff0c6f7b86f"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -652,9 +653,10 @@
     "nonTextContrast_29_28": "PASS: dwie luminancje i próg bez zaokrąglania, cztery wiersze CSV, Pandoc HTML i odsyłacze. Niezależny przegląd i próba Moodle otwarte.",
     "hoverOrFocus_29_29": "PASS: cztery karty CSV, kotwica HTML i oba odsyłacze. Niezależny przegląd i próba w rzeczywistej przeglądarce otwarte.",
     "audioControl_29_30": "PASS: Pandoc HTML, kotwica i linki; cztery fikcyjne przypadki CSV. Rzeczywista przeglądarka, czytnik ekranu, niezależna recenzja i Moodle: NOT_RUN.",
-    "meaningfulSequence_29_31": "PASS: Pandoc HTML, kotwica i linki; cztery fikcyjne przypadki CSV. Rzeczywista przeglądarka, czytnik ekranu, niezależna recenzja i Moodle: NOT_RUN."
+    "meaningfulSequence_29_31": "PASS: Pandoc HTML, kotwica i linki; cztery fikcyjne przypadki CSV. Rzeczywista przeglądarka, czytnik ekranu, niezależna recenzja i Moodle: NOT_RUN.",
+    "captionExercise": "§29.32 · WCAG 2.2 1.2.2 · 4 fictional cases; Pandoc HTML anchor and 2 relative links; actual playback and Moodle not tested"
   },
-  "startedAtUtc": "2026-12-07T07:23:34.622Z",
-  "deadlineAtUtc": "2026-12-07T07:58:34.622Z",
-  "lastVerified": "2026-12-07T07:30:48.795Z"
+  "startedAtUtc": "2026-12-07T08:24:22.104Z",
+  "deadlineAtUtc": "2026-12-07T08:59:22.104Z",
+  "lastVerified": "2026-12-07T08:27:12.952Z"
 }
