@@ -1,0 +1,5 @@
+id,etykieta_widoczna,nazwa_obliczona,wynik_2_5_3,nastepny_krok
+EN1,Zapisz szkic,Zachowaj formularz,Brak widocznej etykiety w nazwie,Zachowaj sformułowanie Zapisz szkic
+EN2,Pobierz kartę,Pobierz kartę w PDF,Tekst zawarty na początku,Odrębnie sprawdź działanie przycisku
+EN3,Otwórz listę,Zespół: Otwórz listę,Tekst zawarty lecz nie na początku,Rozważ etykietę na początku i sprawdź sterowanie głosowe
+EN4,Brak tekstu; tylko ikona,Szukaj,Nie dotyczy w tej karcie,Odrębnie sprawdź nazwę i rolę według 4.1.2

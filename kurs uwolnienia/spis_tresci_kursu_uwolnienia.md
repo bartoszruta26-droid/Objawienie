@@ -1290,6 +1290,7 @@
 - [26.1: zmiana kolejności bez przeciągania](26_1_koncowy_projekt_organizacyjny.md#2923-zmień-kolejność-bez-przeciągania) · [Karta CSV](materialy/26_1_karta_alternatywy_dla_przeciagania.csv)
 - [26.1: rzeczywisty obszar aktywacji](26_1_koncowy_projekt_organizacyjny.md#2924-zmierz-obszar-aktywacji-zamiast-ikony) · [Karta CSV](materialy/26_1_karta_rozmiaru_celu.csv)
 - [26.1: anulowanie kliknięcia](26_1_koncowy_projekt_organizacyjny.md#2925-sprawdź-czy-można-anulować-kliknięcie) · [Karta CSV](materialy/26_1_karta_anulowania_klikniecia.csv)
+- [26.1: etykieta w nazwie dostępnej](26_1_koncowy_projekt_organizacyjny.md#2926-czy-widoczna-etykieta-jest-w-nazwie-dostępnej) · [Karta CSV](materialy/26_1_karta_etykiety_w_nazwie.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

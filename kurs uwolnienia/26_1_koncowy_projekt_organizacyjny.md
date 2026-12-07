@@ -2439,6 +2439,19 @@ Jeśli cel jest mniejszy, nie rozstrzygaj na podstawie samego wymiaru. Według [
 
 **Ćwiczenie:** [karta anulowania kliknięcia (CSV)](materialy/26_1_karta_anulowania_klikniecia.csv). Zapisz osobno bodziec, moment wykonania, wynik anulowania i końcowy stan rekordu. Ćwiczenie nie jest deklaracją zgodności całego formularza ani testem produkcyjnego systemu.
 
+### 29.26. Czy widoczna etykieta jest w nazwie dostępnej?
+
+**Cel:** ustalić, czy osoba korzystająca ze sterowania głosem może odwołać się do kontrolki słowami, które widzi. Porównuj widoczną etykietę z **obliczoną nazwą dostępną** tego elementu, a nie z samą wartością jednego atrybutu ani z podpowiedzią obok. [WCAG 2.2, pkt 2.5.3](https://www.w3.org/TR/WCAG22/#label-in-name) wymaga zawarcia widocznego tekstu etykiety w nazwie dostępnej. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name) zaleca umieszczenie go na początku, ale nie czyni z tego osobnego wymogu.
+
+| Karta | Widoczna etykieta | Obliczona nazwa w fikcyjnej karcie | Wniosek dotyczący 2.5.3 |
+| --- | --- | --- | --- |
+| EN1 | Zapisz szkic | Zachowaj formularz | Nazwa pomija cały widoczny tekst etykiety, choć znaczenie jest zbliżone. Opisz różnicę dosłownie, nie tylko jako „ma mylącą nazwę”. |
+| EN2 | Pobierz kartę | Pobierz kartę w PDF | Tekst etykiety jest na początku; dodatkowa informacja nie zastępuje widocznych słów. To nie jest ocena pozostałych kryteriów. |
+| EN3 | Otwórz listę | Zespół: Otwórz listę | Tekst jest zawarty, ale nie na początku. Oddziel spełnienie tego konkretnego warunku od zalecenia dotyczącego kolejności; w realnej próbie sprawdź zachowanie rozpoznawania mowy. |
+| EN4 | Tylko ikona wyszukiwania, bez etykiety tekstowej ani obrazu tekstu | Szukaj | Kryterium 2.5.3 nie ma zastosowania do tej karty. Sprawdzenie samej nazwy przycisku jest nadal odrębnym zadaniem, np. w ramach 4.1.2. |
+
+**Ćwiczenie:** [karta etykiety w nazwie (CSV)](materialy/26_1_karta_etykiety_w_nazwie.csv). Zapisz parę tekstów, wynik porównania i proponowaną poprawkę. Dla EN1 wskaż zmianę zachowującą sformułowanie „Zapisz szkic”. Gdy masz do dyspozycji prawdziwy formularz testowy, odczytaj nazwę w drzewie dostępności i osobno sprawdź sterowanie głosowe, o ile masz takie narzędzie. Nie zamieniaj wyniku „nie testowano głosu” na „głos nie działa” ani „głos działa”. Karty są fikcyjne i nie potwierdzają zgodności wdrożonego serwisu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
