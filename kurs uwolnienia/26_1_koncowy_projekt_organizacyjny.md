@@ -2540,6 +2540,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** uzupełnij [kartę napisów (CSV)](materialy/26_1_karta_napisow_nagrania.csv). Zapisz wersję odtwarzacza i nagrania, czas wybranego fragmentu oraz brakującą lub opóźnioną informację. W NP3 zapisz, gdzie odnaleziono oznaczenie i jak porównano treść filmu z tekstem. To fikcyjne przypadki; nie potwierdzają działania odtwarzacza ani zgodności całego kursu. Źródło: [objaśnienie W3C WAI do 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html), odczyt 7 XII 2026.
 
+### 29.33. Czy status da się odczytać bez rozpoznawania koloru?
+
+**Cel:** sprawdzić, czy odbiorca rozróżni stany mapy, harmonogramu lub formularza, nie musząc najpierw ustalać, który element jest czerwony, zielony lub niebieski. [WCAG 2.2, pkt 1.4.1](https://www.w3.org/TR/WCAG22/#use-of-color) nie zakazuje koloru, ale nie pozwala, by ten był jedynym wizualnym nośnikiem potrzebnej informacji. Dla statusów zależnych od rozpoznania konkretnej barwy użyj tekstu albo innego rozróżnialnego znaku z czytelnym znaczeniem. Sam kontrast nie odpowiada na pytanie, jaki status przypisano do barwy; kryterium kontrastu oceniaj odrębnie.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić w odbiorze |
+| --- | --- | --- |
+| BK1 | W tabeli gotowości czerwone i zielone kropki oznaczają różne decyzje, ale bez tekstu. | Sprawdź każdy wiersz po zasłonięciu koloru; dodaj widoczne etykiety, np. „Wstrzymano” i „Gotowe”. |
+| BK2 | Pole wymagane ma czerwony podpis; znak i objaśnienie pojawiają się dopiero po wysłaniu. | Stan „wymagane” powinien dać się odczytać również przed wysłaniem. Odnotuj widoczną wskazówkę przy polu. |
+| BK3 | Dwie linie na wykresie różnią się kolorem, wzorem i podpisami w legendzie. | Sprawdź, czy wzory dają się skojarzyć z podpisami bez koloru także w małym rozmiarze. Sam fakt użycia koloru nie jest usterką. |
+| BK4 | W kodzie podano nazwy statusów dla czytnika, ale na ekranie mają tylko kolor. | Dostępność programowa nie zastępuje widocznego rozróżnienia dla osób, które nie używają czytnika. Sprawdź obie warstwy osobno. |
+
+**Próba odbiorowa:** uzupełnij [kartę oznaczeń bez koloru (CSV)](materialy/26_1_karta_oznaczen_bez_koloru.csv). Zapisz konkretny komunikat, element, wariant bez rozpoznawania barwy i dowód, że można wykonać ten sam krok. Odczyt w szarościach pomaga znaleźć zależność od barwy, ale sam nie wyczerpuje badań percepcji, kontrastu i współpracy z czytnikiem. [Objaśnienie W3C WAI do 1.4.1](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color), odczyt 7 XII 2026. Przypadki są fikcyjne i nie są wynikiem próby na rzeczywistym kursie.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

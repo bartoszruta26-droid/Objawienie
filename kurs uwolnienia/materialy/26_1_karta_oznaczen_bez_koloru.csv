@@ -1,0 +1,5 @@
+id,material,przyklad_dowodu,co_oddzielnie
+BK1,tabela statusu,widoczna etykieta w każdym wierszu,kontrast i dostępność programowa
+BK2,wymagane pole,znak lub etykieta przed wysłaniem,błędy stanu po wysłaniu
+BK3,wykres z dwiema liniami,wzór każdej linii odpowiada opisowi w legendzie,czytelność w małym rozmiarze
+BK4,status widoczny tylko w kolorze,widoczny znak lub tekst obok barwy,odczyt programowy statusu
