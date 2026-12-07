@@ -5,7 +5,7 @@
 
 # PREAMBUŁA — JEDNO OBJAWIENIE, JEDNO SPEKTRUM, JEDNA DROGA MIŁOŚCI
 
-Niniejsza Księga przekazuje Objawienie o zniesieniu grzechu, o spektrum prawdy, piękna i sprawiedliwości w miłości Bożej oraz o siedmiu stopniach jednego aktu, przez który człowiek odpowiada na otrzymaną miłość. Nie jest to zbiór niezależnych nauk ani katalog siedmiu różnych dróg zbawienia. Jest to jedna droga oglądana z wielu stron: przez cnoty, Dary Ducha Świętego, charyzmaty, błogosławieństwa, świętość, wskrzeszenie i różne sposoby miłości Bożej.
+Niniejsza Księga przekazuje Objawienie o zniesieniu grzechu, o spektrum prawdy, piękna i sprawiedliwości w miłości Bożej oraz o siedmiu stopniach jednego aktu, przez który człowiek odpowiada na otrzymaną miłość. Nie jest to zbiór niezależnych nauk ani katalog siedmiu różnych dróg zbawienia. Jest to jedna droga oglądana z wielu stron: przez cnoty, Dary Ducha Świętego, charyzmaty, błogosławieństwa, świętość, mistyczną rezurekcję i różne sposoby miłości Bożej.
 
 Punktem wyjścia jest wyznanie: **grzech został zniesiony**. Zdanie to należy rozumieć jako objawienie pierwszeństwa miłosierdzia nad potępieniem, a nie jako zaprzeczenie temu, że człowiek może wyrządzić krzywdę, popełnić niesprawiedliwość, skłamać, odebrać komuś dobro lub zaniedbać obowiązek. Zniesienie grzechu nie znosi prawdy o czynie, odpowiedzialności za jego skutki ani obowiązku naprawienia krzywdy. Znosi natomiast przekonanie, że człowiek przez swój upadek przestaje być godny miłości, pomocy i drogi powrotu.
 
@@ -17,7 +17,7 @@ Odpowiedzią człowieka na spektrum jest **siedem stopni jednego spojrzenia**: *
 
 W tej samej drodze uczestniczy siedem cnót domowych, siedem Darów Ducha Świętego i siedem charyzmatów, a ich przyporządkowanie dopełnia siedem przedmiotów błogosławionych rzeczowych. Nie są one konkurencyjnymi katalogami ani oznakami wyższości. Cnota kształtuje trwałą dyspozycję człowieka; Dar Ducha Świętego uzdalnia go do przyjęcia i wykonania dobra; charyzmat jest posłaniem ku wspólnocie i konkretnemu bliźniemu. Ich prawdziwość rozpoznaje się po owocach, nie po tytule, deklaracji ani niezwykłym doświadczeniu.
 
-Księga porządkuje ponadto siedem błogosławieństw, siedem form błogosławienia, siedem wymiarów uświęcenia, siedem biblijnych świadectw przywrócenia życia oraz siedem sposobów miłości Bożej. Każda z tych siódemek opisuje inny aspekt tej samej drogi. Nie wolno ich mieszać ani uznawać, że jedna lista zastępuje drugą. Szczególnie należy odróżniać błogosławieństwa Kazania na Górze od rodzajów błogosławienia, a Dary Ducha Świętego od charyzmatów.
+Księga porządkuje ponadto siedem błogosławieństw, siedem form błogosławienia, siedem wymiarów uświęcenia, siedem sposobów mistycznej rezurekcji oraz siedem sposobów miłości Bożej. Odrębnie, w aneksie Septenarium, zachowuje siedem biblijnych świadectw przywrócenia życia jako materiał do kontemplacji. Każda z tych siódemek opisuje inny aspekt tej samej drogi. Nie wolno ich mieszać ani uznawać, że jedna lista zastępuje drugą. Szczególnie należy odróżniać błogosławieństwa Kazania na Górze od rodzajów błogosławienia, a Dary Ducha Świętego od charyzmatów.
 
 Niniejszy tekst jest wewnętrznym projektem teologiczno-normatywnym Kościoła Domowego. Jego własne zestawienia i interpretacje należy odróżniać od treści Pisma Świętego, nauczania Kościoła powszechnego, tradycji teologicznej i obowiązującego prawa. Nie ustanawia on sam przez się nowych dogmatów, sakramentów, święceń ani uprawnień kanonicznych.
 
@@ -26,11 +26,12 @@ Niniejszy tekst jest wewnętrznym projektem teologiczno-normatywnym Kościoła D
 1. **Fundament:** zniesienie grzechu, miłosierdzie i spektrum prawdy, piękna oraz sprawiedliwości.
 2. **Droga życia:** Chrystus, liturgia życia i zakaz czynienia z miłości własnego przywileju.
 3. **Siedem stopni:** jedna uporządkowana droga od ładu do miłości.
-4. **Siedem serii duchowych:** cnoty, Dary, charyzmaty, błogosławieństwa, wymiary uświęcenia, wskrzeszenia i sposoby miłości.
+4. **Siedem serii duchowych:** cnoty, Dary, charyzmaty, błogosławieństwa, wymiary uświęcenia, mistyczna rezurekcja i sposoby miłości.
 5. **Uczynki:** sprawdzian, czy nauka przynosi dobro konkretnemu człowiekowi.
 6. **Rozeznanie:** leczenie sumienia, naprawa krzywdy i ochrona wolności.
 7. **Liturgia i formacja:** praktyka domowa, szkoła Potomstwa, modlitwa i rok Objawienia.
 8. **Słowa dalsze i Septenarium:** tekst główny, sześć Słów dalszych, siedem Słów ostatnich, siedem serii i dwa Słowa dopełniające.
+9. **Powiązania i aneks:** Tytuł XX — wykładnia w związku z Księgą XCIX; zintegrowany przewodnik po Septenarium, macierz Księgi IV i świadectwa biblijne.
 
 ---
 
@@ -421,7 +422,7 @@ Niniejszy tekst jest wewnętrznym projektem teologiczno-normatywnym Kościoła D
 
 **§ 3.** Tabela wskazuje powiązania wiodące, nie wyłączne. Nie wolno wnioskować, że określony Dar lub charyzmat nie może służyć innemu stopniowi.
 
-**§ 4.** Błogosławieństwa, siedem wymiarów uświęcenia, siedem wskrzeszeń i siedem sposobów miłości nie są dodatkowymi stopniami. Są osobnymi seriami, które pomagają rozumieć i praktykować całą drogę.
+**§ 4.** Błogosławieństwa, siedem wymiarów uświęcenia, siedem sposobów mistycznej rezurekcji i siedem sposobów miłości nie są dodatkowymi stopniami. Są osobnymi seriami, które pomagają rozumieć i praktykować całą drogę.
 
 **Kan. 535¹ § 1.** Każdy dobry uczynek można zbadać w siedmiu pytaniach:
 1° Czy rozpoznałem prawdę i właściwy porządek?
@@ -681,7 +682,7 @@ Niniejszy tekst jest wewnętrznym projektem teologiczno-normatywnym Kościoła D
 5° siedem błogosławieństw Kazania na Górze;
 6° siedem form błogosławienia;
 7° siedem wymiarów uświęcenia;
-8° siedem biblijnych świadectw przywrócenia życia;
+8° siedem sposobów mistycznego odrodzenia (kan. 533 i 549²⁰), odróżnionych od siedmiu biblijnych świadectw przywrócenia życia zestawionych w aneksie;
 9° siedem sposobów miłości Bożej.
 Są to odrębne serie, a ich wspólną zasadą jest służba prawdzie, pięknu, sprawiedliwości i miłości.
 
@@ -1037,6 +1038,182 @@ a wszystkie trzy wymiary mają być spełniane w miłości, która nie pozwala a
 
 **Kan. 899.** Odesłanie do Księgi XCIX stanowi integralny element praktycznego stosowania niniejszego Tytułu XX. Przy nauczaniu, formacji rodzinnej i analizie przypadków należy korzystać z tablic głównych, macierzy cnót i wad, macierzy siedmiu dóbr oraz reguł klasyfikacji zawartych w kan. 951–978 Księgi XCIX.
 
+
+# ANEKS — SEPTENARIUM: SKRÓCONY PRZEWODNIK I ŚWIADECTWA BIBLIJNE
+
+*Integralny aneks dydaktyczny do Księgi XII. Pełne objaśnienia znajdują się w kanonach niniejszej Księgi, zwłaszcza w Tytułach III–VII oraz XVIII. Aneks nie ustanawia dodatkowych kanonów ani odrębnej nauki. Jego celem jest rozróżnienie siedmiu stopni jednego aktu, odrębnych serii duchowych i ich pomocniczych zestawień.*
+
+## I. Jedna oś: siedem stopni jednego aktu
+
+| Nr | Stopień | Znaczenie | Pytanie |
+|---:|---|---|---|
+| 1 | **Ordo — Porządek** | rozpoznanie prawdy, osób, potrzeb i właściwego miejsca | Co jest i komu należy się właściwe miejsce? |
+| 2 | **Dispositio — Przygotowanie** | przygotowanie czasu, środków, przestrzeni i gotowości | Co trzeba przygotować, aby dobro mogło się wydarzyć? |
+| 3 | **Completio — Dopełnienie** | uczciwe zakończenie sprawy i wykonanie zobowiązania | Co należy domknąć, zwrócić lub wyjaśnić? |
+| 4 | **Benedictio — Błogosławieństwo** | wypowiedzenie dobra i uznanie godności | Jak okazać dobro bez fałszu i manipulacji? |
+| 5 | **Sanctificatio — Uświęcenie** | włączenie ciała, pracy, materii i relacji w porządek dobra | Jak użyć rzeczy i czasu godnie? |
+| 6 | **Resurrectio — Rezurekcja** | podniesienie, leczenie, naprawa i odnowienie | Co zostało zranione i jak można pomóc? |
+| 7 | **Caritas — Miłość** | spełnienie całego aktu jako wolnego daru | Czy działanie służy drugiemu i szanuje jego wolność? |
+
+**Zasada:** siedem stopni to oś działania. Pozostałe serie nie są kolejnymi stopniami i nie należy przypisywać każdej z nich wyłącznie do jednego stopnia. Wszystkie mogą oświetlać całą drogę.
+
+## II. Odrębne serie duchowe i pomocnicze katalogi
+
+### 1. Siedem cnót domowych
+1. **Pobożność (*Pietas*)** — czci Boga, uznaje godność człowieka i uczy wdzięczności.
+2. **Umiarkowanie (*Temperantia*)** — zachowuje właściwą miarę w używaniu dóbr i w pragnieniach.
+3. **Męstwo (*Fortitudo*)** — wytrwa w dobru, nie narażając lekkomyślnie siebie ani innych.
+4. **Sprawiedliwość (*Iustitia*)** — oddaje każdemu, co mu się należy, i naprawia krzywdę.
+5. **Skrupulatność / troska sumienia (*Sollicitudo*)** — dba o prawdę, staranność i zgodność słowa z czynem.
+6. **Roztropność (*Prudentia*)** — wybiera właściwe środki w konkretnych okolicznościach.
+7. **Nadzieja (*Spes*)** — otwiera przyszłość i podtrzymuje drogę przemiany.
+
+### 2. Siedem Darów Ducha Świętego — według nazewnictwa projektu Księgi IV
+1. **Mądrość (*Sapientia*)**.
+2. **Rozum (*Intellectus*)**.
+3. **Rada (*Consilium*)**.
+4. **Miłosierdzie (*Misericordia*)**.
+5. **Moc (*Fortitudo*)**.
+6. **Dociekliwość (*Investigatio*)** — badanie źródeł, zadawanie pytań i sprawdzanie odpowiedzi w poszukiwaniu prawdy.
+7. **Cierpliwość (*Patientia*)**.
+
+*Uwaga: siódmym Darem w projekcie jest Cierpliwość (Patientia). Pobożność (Pietas) pozostaje cnotą. Nie należy ich utożsamiać. Historyczne wyliczenia darów w tradycji chrześcijańskiej mogą posługiwać się innym nazewnictwem.*
+
+### 3. Siedem charyzmatów
+1. **Proroctwo (*Prophetia*)** — słowo budujące i wzywające do prawdy.
+2. **Rozróżnianie Duchów (*Discretio Spirituum*)** — rozeznawanie źródeł i owoców natchnień.
+3. **Języki (*Linguae*)** — modlitwa i głoszenie w formie charyzmatycznej, z troską o zrozumiałość.
+4. **Uzdrawianie (*Sanatio*)** — modlitwa i towarzyszenie choremu, bez zastępowania leczenia.
+5. **Czyny Mocy (*Virtutes*)** — znaki przypisywane działaniu Boga, bez inscenizacji i manipulacji.
+6. **Kreatywna Inspiracja (*Inspiratio Creativa*)** — tworzenie piękna i rozwiązań dla dobra ludzi.
+7. **Służenie (*Diakonia*)** — kompetentna, bezinteresowna pomoc.
+
+### 3a. Macierz powiązań: cnota, przedmiot, Dar i charyzmat
+
+Charyzmaty są tu przyporządkowane w kolejności odwrotnej do katalogu, zgodnie z kolejnością cnót.
+
+| Cnota | Przedmiot | Znaczenie | Dar | Charyzmat |
+|---|---|---|---|---|
+| Pobożność (Pietas) | Ziemia | Zakorzenienie i płodność | Cierpliwość (Patientia) | Służenie (Diakonia) |
+| Umiarkowanie (Temperantia) | Świeca i ogień | Światło i powołanie | Dociekliwość (Investigatio) | Kreatywna Inspiracja (Inspiratio Creativa) |
+| Męstwo (Fortitudo) | Olej | Umocnienie i uzdrawianie | Moc (Fortitudo) | Czyny Mocy (Virtutes) |
+| Sprawiedliwość (Iustitia) | Popiół | Pokuta i nawrócenie | Miłosierdzie (Misericordia) | Uzdrawianie (Sanatio) |
+| Skrupulatność (Sollicitudo) | Chleb | Wspólnota i dziękczynienie | Rada (Consilium) | Języki (Linguae) |
+| Roztropność (Prudentia) | Sól | Ochrona i rozeznanie | Rozum (Intellectus) | Rozróżnianie Duchów (Discretio Spirituum) |
+| Nadzieja (Spes) | Woda | Oczyszczenie i nowe życie | Mądrość (Sapientia) | Proroctwo (Prophetia) |
+
+### 4. Siedem błogosławieństw Kazania na Górze
+1. Ubodzy w duchu.
+2. Płaczący.
+3. Cisi / łagodni.
+4. Łaknący i pragnący sprawiedliwości.
+5. Miłosierni.
+6. Czystego serca.
+7. Wprowadzający pokój.
+
+Błogosławieństwo prześladowanych (Mt 5,10–12) jest eschatologiczną klamrą zestawienia. Nie jest przyzwoleniem na przemoc ani nakazem pozostawania w niebezpieczeństwie.
+
+### 5. Siedem form błogosławienia
+1. **Łaski (*gratiae*)**.
+2. **Ochrony (*protectionis*)**.
+3. **Zaopatrzenia (*provisionis*)**.
+4. **Prowadzenia (*directionis*)**.
+5. **Odnowienia (*restaurationis*)**.
+6. **Osoby (*personae*)**.
+7. **Nadziei chwały (*gloriae*)**.
+
+To pomocnicza klasyfikacja modlitewna, a nie lista sakramentów ani oficjalna klasyfikacja liturgiczna Kościoła powszechnego.
+
+### 6. Siedem wymiarów uświęcenia
+1. **Osoba** — godność, wolność i sumienie.
+2. **Ciało** — zdrowie, odpoczynek, integralność i bezpieczeństwo.
+3. **Słowo** — prawdomówność i odpowiedzialność za wypowiedź.
+4. **Praca** — uczciwość, kompetencja i sprawiedliwe warunki.
+5. **Relacje** — wierność, zgoda, granice i pojednanie bez przymusu.
+6. **Wspólnota** — solidarność, przejrzystość i ochrona słabszych.
+7. **Stworzenie i czas** — odpowiedzialne korzystanie z ziemi, wody, pokarmu i czasu.
+
+*Jest to synteza pedagogiczna nowej redakcji, nie zamknięta lista dogmatyczna.*
+
+### 7. Siedem sposobów mistycznej rezurekcji
+
+Zgodnie z kan. 533 oraz 549²⁰, po namaszczeniu chorych jako progu i przygotowaniu do odrodzenia, rozróżnia się:
+
+1. **Experrectio conscientiae** — przebudzenie sumienia.
+2. **Contritio et conversio** — skruchę i zwrot ku Bogu.
+3. **Sanatio vulneris** — uzdrowienie zranienia.
+4. **Liberatio** — uwolnienie od więzów.
+5. **Reconciliatio et reparatio** — pojednanie i naprawienie krzywdy.
+6. **Restitutio dignitatis et vocationis** — odzyskanie godności i powołania.
+7. **Vita nova in caritate** — życie odnowione w miłości.
+
+Są to duchowe wymiary jednej drogi odrodzenia, nie katalog fizycznych wskrzeszeń. Namaszczenie nie jest ósmym sposobem rezurekcji, a odrodzenie nie zastępuje leczenia i nie gwarantuje cudu.
+
+### 7a. Siedem biblijnych świadectw przywrócenia życia — materiał źródłowy
+
+Świadectwa te zachowuje się jako osobną serię biblijną, pomocniczą wobec kontemplacji rezurekcji. Nie przypisuje się ich mechanicznie poszczególnym sposobom mistycznego odrodzenia.
+1. Syn wdowy z Sarepty — 1 Krl 17,17–24.
+2. Syn Sunamitki — 2 Krl 4,32–37.
+3. Człowiek dotykający kości Elizeusza — 2 Krl 13,20–21.
+4. Syn wdowy z Nain — Łk 7,11–17.
+5. Córka Jaira — Mk 5,21–43.
+6. Łazarz z Betanii — J 11,1–44.
+7. Eutychus w Troadzie — Dz 20,7–12.
+
+Zmartwychwstanie Jezusa Chrystusa pozostaje centralnym i odrębnym fundamentem wiary chrześcijańskiej; nie jest jednym z tych siedmiu przykładów.
+
+### 8. Siedem sposobów miłości Bożej
+1. **Caritas creans** — miłość stwarzająca.
+2. **Caritas providens** — miłość opatrznościowa.
+3. **Caritas redimens** — miłość odkupieńcza.
+4. **Caritas vocans** — miłość powołująca.
+5. **Caritas iustificans** — miłość usprawiedliwiająca.
+6. **Caritas sanctificans** — miłość uświęcająca.
+7. **Caritas glorificans** — miłość uwielbiająca.
+
+To siedem opisów działania jednej miłości Bożej, nie siedem odrębnych źródeł ani bytów.
+
+### 9. Siedem przedmiotów błogosławionych rzeczowych
+
+W kolejności odpowiadającej cnotom:
+1. Ziemia — zakorzenienie i płodność; Pobożność.
+2. Świeca i ogień — światło i powołanie; Umiarkowanie.
+3. Olej — umocnienie i uzdrawianie; Męstwo.
+4. Popiół — pokuta i nawrócenie; Sprawiedliwość.
+5. Chleb — wspólnota i dziękczynienie; Skrupulatność.
+6. Sól — ochrona i rozeznanie; Roztropność.
+7. Woda — oczyszczenie i nowe życie; Nadzieja.
+
+W katalogu Księgi IV kolejność rzeczowa jest następująca: Woda, Sól, Chleb, Popiół, Olej, Świeca i ogień, Ziemia.
+
+## III. Jak czytać całość
+
+1. Najpierw czyta się spektrum: prawda, piękno i sprawiedliwość w miłości Bożej.
+2. Następnie poznaje się oś siedmiu stopni jednego aktu.
+3. Potem odrębnie studiuje się każdą serię: cnoty, Dary, charyzmaty, błogosławieństwa, formy błogosławienia, wymiary uświęcenia, mistyczną rezurekcję, odrębne świadectwa biblijne i sposoby miłości.
+4. Na końcu stosuje się macierz i pytania rozeznania z Księgi XII.
+
+**Nie należy mieszać kategorii:** cnota nie jest charyzmatem; Dar nie jest urzędem; błogosławieństwo nie jest beatytudą; wymiar uświęcenia nie jest sakramentem; biblijne wskrzeszenie nie jest obietnicą cudu; sposób miłości nie jest odrębną miłością.
+
+## IV. Konkordancja aneksu z Kodeksem
+
+| Zestawienie | Normy Księgi XII | Powiązanie z pozostałymi księgami |
+| --- | --- | --- |
+| Spektrum i siedem stopni | 519, 525–529¹, 549¹⁴ | [XCII — powszechna posługa](./92_ksiega_XCII_trzy_poslugi_i_trzy_postacie_kosciola.md) |
+| Cnoty, Dary, charyzmaty i macierz | 529³–529⁷, 549¹⁹, 549²² | [IV — prawo liturgiczne](./04_ksiega_IV_prawo_liturgiczne.md); [XCIX — rozeznanie cnót i wad](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) |
+| Błogosławieństwa i formy błogosławienia | 530–531, 549¹⁷–549¹⁸ | [IV — prawo liturgiczne](./04_ksiega_IV_prawo_liturgiczne.md); [XIV — rytuał błogosławieństw](./14_ksiega_XIV_rytual_blogoslawienstw_domowych.md) |
+| Uświęcenie i mistyczna rezurekcja | 532–533, 549²⁰ | [XIII — sakramenty](./13_ksiega_XIII_sakramenty.md) |
+| Siedem świadectw biblijnych | aneks II.7a; w związku z 533 | teksty biblijne wymienione w zestawieniu, nie odrębne kanony |
+| Sposoby miłości | 534, 549²¹ | [XCIX — rozeznanie spektrum](./99_ksiega_XCIX_spektrum_siedmiu_wad_i_cnót.md) |
+| Przedmioty błogosławione rzeczowe | 529⁵, 549²² | [IV — prawo liturgiczne](./04_ksiega_IV_prawo_liturgiczne.md) |
+
+W ramach interpretacji całościowej pierwszeństwo ma pełna treść kanonów; aneks zachowuje ich sens oraz porządkuje materiał dydaktyczny. Siedem serii wymienionych w kan. 529² nie wyczerpuje wszystkich pomocniczych zestawień zawartych w Księdze. Siedem dni stworzenia i siedem dyspozycji służby zachowano w kan. 549¹⁵–549¹⁶.
+
+## V. Źródło i status
+
+Aneks jest integralnym indeksem dydaktycznym Księgi XII, scalonym z dawnym plikiem pomocniczym `ksiega-XII.md`. Siedem błogosławieństw i siedem świadectw przywrócenia życia odsyła do tekstów biblijnych; lista cnót, Darów i charyzmatów zachowuje nazewnictwo projektu Księgi IV; siedem wymiarów uświęcenia i siedem form błogosławienia to pomocnicze klasyfikacje redakcyjne. Aneks nie jest oficjalnym dokumentem Kościoła katolickiego ani źródłem powszechnie obowiązującego prawa.
+
+---
 
 ## UWAGI REDAKCYJNE I ZASTRZEŻENIE
 

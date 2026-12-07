@@ -22,9 +22,9 @@
 | [`10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md`](./10a_ksiega_Xa_nieruchomosci_kosciola_domowego_i_subdiecezji.md) | Księga Xa — Nieruchomości Kościoła Domowego i subdiecezji (uporządkowana redakcja Księgi X) | kan. 463–491 |
 | [`11_ksiega_XI_odrebnosci_obrzadku.md`](./11_ksiega_XI_odrebnosci_obrzadku.md) | Księga XI — Odrębności obrządku domowego od obrządku łacińskiego | kan. 492–517 oraz kan. 513¹ |
 | [`13_ksiega_XIII_sakramenty.md`](./13_ksiega_XIII_sakramenty.md) | Księga XIII — Sakramenty Święte: natura, siedem sakramentów, celebracja, szafarze, przygotowanie i życie sakramentalne | kan. 640–773 |
-| [`12_ksiega_XII_objawienia.md`](./12_ksiega_XII_objawienia.md) | Księga XII — Księga Objawień, nadrzędna synteza spektrum prawdy, piękna, sprawiedliwości i miłości; zawiera wzajemne odesłanie do Księgi XCIX: Tytuły I–XIX; zniesienie grzechu, spektrum prawdy, piękna i sprawiedliwości w miłości Bożej, siedem stopni jednego aktu oraz odrębne serie duchowe | kan. 518–549²⁴ oraz kanony uzupełniające wskazane w strukturze szczegółowej |
+| [`12_ksiega_XII_objawienia.md`](./12_ksiega_XII_objawienia.md) | Księga XII — Księga Objawień, nadrzędna synteza spektrum prawdy, piękna, sprawiedliwości i miłości; zawiera Tytuły I–XX oraz zintegrowany aneks Septenarium i wzajemne odesłanie do Księgi XCIX; zniesienie grzechu, spektrum prawdy, piękna i sprawiedliwości w miłości Bożej, siedem stopni jednego aktu oraz odrębne serie duchowe | kan. 518–549²⁴, kan. 880–899 oraz kanony uzupełniające wskazane w strukturze szczegółowej |
 | [`audyt_zgodnosci_ksiegi_IV_i_XII.md`](./audyt_zgodnosci_ksiegi_IV_i_XII.md) | Audyt zgodności Księgi IV i XII — cnoty, Dary, charyzmaty i przedmioty błogosławione | dokument kontrolny i zalecenia redakcyjne; bez odrębnej numeracji kanonów |
-| [`ksiega-XII.md`](./ksiega-XII.md) | Aneks pomocniczy do Księgi XII — uporządkowane Septenarium | indeks dydaktyczny siedmiu stopni i odrębnych serii duchowych; bez odrębnej numeracji kanonów |
+| [`ksiega-XII.md`](./ksiega-XII.md) | Odsyłacz zgodności do scalonej Księgi XII | wyłącznie przekierowanie tekstowe; nie jest drugą księgą ani odrębnym aneksem |
 | [`92_ksiega_XCII_trzy_poslugi_i_trzy_postacie_kosciola.md`](./92_ksiega_XCII_trzy_poslugi_i_trzy_postacie_kosciola.md) | Księga XCII (92) — Trzech biskupów i trzy postacie Kościoła | kan. 92.1–92.15 (projekt) |
 | [`94_ksiega_XCIV_ochrona_zycia_prenatalnego.md`](./94_ksiega_XCIV_ochrona_zycia_prenatalnego.md) | Księga 94 — Ochrona życia prenatalnego, przedwczesne zakończenie ciąży i miłosierdzie wobec matki oraz dziecka | kan. 1–34 |
 | [`95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md`](./95_ksiega_XCV_prawda_i_koniecznosc_ratowania_zycia.md) | Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia | kan. 549²⁵–549⁷⁹ |\n| [`96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md`](./96_ksiega_XCVI_zniesienie_grzechu_i_koniecznosc.md) | Księga 96 — Zniesienie grzechu, sprawiedliwość naprawcza i ratunkowe użycie cudzego dobra | kan. 550–599; kan. 599¹–599⁷ |
@@ -265,7 +265,7 @@
 
 *Uwaga redakcyjna: w Księdze XI kan. 513¹ oznacza uzupełniający przepis o sprawowaniu sakramentów; kan. 513 pozostaje podstawowym numerem tytułu o przyjęciu do Kościoła katolickiego. Kanony 514–517 otrzymały odrębny Tytuł VI. Księga XII rozpoczyna się od kan. 518.*
 
-## Księga XII — Księga Objawień (Tytuły I–XIX; kan. 518–549²⁴)
+## Księga XII — Księga Objawień (Tytuły I–XX; kan. 518–549²⁴ i 880–899; aneks Septenarium)
 
 *(Redakcja uporządkowana: jedna oś siedmiu stopni i odrębne serie duchowe. Tekst główny rozróżnia treść biblijną, interpretację teologiczną i klasyfikacje pedagogiczne Kościoła Domowego.)*
 
@@ -281,7 +281,7 @@
 - **Tytuł V: Siedem błogosławieństw i siedem wymiarów uświęcenia** — kan. 530–532.
   - Błogosławieństwa Kazania na Górze; siedem form błogosławienia; siedem wymiarów uświęcenia.
 - **Tytuł VI: Siedem rezurekcji i siedem sposobów miłości Bożej** — kan. 533–534.
-  - Siedem biblijnych świadectw przywrócenia życia; siedem sposobów działania jednej miłości Bożej.
+  - Siedem sposobów mistycznej rezurekcji po namaszczeniu chorych; siedem sposobów działania jednej miłości Bożej. Świadectwa biblijne zachowano odrębnie w aneksie.
 - **Tytuł VII: Synteza — jak wszystkie siódemki łączą się w jedną drogę** — kan. 535–535¹.
   - Macierz powiązań i siedem pytań rozeznania.
 - **Tytuł VIII: Uczynki i liturgia życia** — kan. 530¹–530³ oraz 532¹–532⁴.
@@ -295,10 +295,13 @@
 - **Tytuł XVI: Sześć Słów dalszych** — kan. 549¹–549⁶.
 - **Tytuł XVII: Siedem Słów ostatnich** — kan. 549⁷–549¹³.
 - **Tytuł XVIII: Septenarium — jedna oś siedmiu stopni i odrębne serie po siedem** — kan. 549¹⁴–549²².
-  - Siedem dni stworzenia; siedem dyspozycji służby; siedem błogosławieństw; siedem form błogosławienia; siedem Darów; siedem biblijnych wskrzeszeń; siedem sposobów miłości; wykaz cnót i charyzmatów.
+  - Siedem dni stworzenia; siedem dyspozycji służby; siedem błogosławieństw; siedem form błogosławienia; siedem Darów; siedem sposobów mistycznej rezurekcji; siedem sposobów miłości; wykaz cnót i charyzmatów.
 - **Tytuł XIX: Dwa Słowa dopełniające — Imię Ojca i siedem cech jednego aktu** — kan. 549²³–549²⁴.
 
-*Uwaga: dawną, rozbudowaną redakcję i jej Appendix zastąpiono uporządkowanym tekstem głównym. Numerację kanonów zachowano do kan. 549²⁴; Księga 95 rozpoczyna się od kan. 549²⁵.*
+- **Tytuł XX: Powiązanie Księgi XII z Księgą XCIX — spektrum cnót i rozeznawania** — kan. 880–899.
+- **Aneks — Septenarium: skrócony przewodnik i świadectwa biblijne:** oś siedmiu stopni, katalogi, macierz, siedem świadectw biblijnych oraz konkordancja z księgami IV, XIII, XIV, XCII i XCIX. Dawny plik `ksiega-XII.md` jest tylko odsyłaczem.
+
+*Uwaga: zachowano dotychczasowe identyfikatory kanonów, w tym uzupełniający Tytuł XX. Księga 95 rozpoczyna się od kan. 549²⁵. Aneks nie wprowadza nowych kanonów.*
 
 ## Księga 95 — Prawda, ochrona bliźniego i rozeznanie konieczności w ratowaniu życia
 
