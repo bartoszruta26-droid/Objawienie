@@ -2683,6 +2683,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** w [karcie fokusu i aktywacji (CSV)](materialy/26_1_karta_fokusu_i_aktywacji.csv) zapisz czynność, moment zmiany kontekstu i obserwowalny rezultat. [W3C WAI, On Focus](https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html), odczyt 7 XII 2026. Ocena karty nie zastępuje testu klawiaturą ani audytu zgodności.
 
+### 29.44. Gdzie jestem w kursie po wejściu z odsyłacza?
+
+**Cel:** sprawdzić, czy osoba przychodząca bezpośrednio do lekcji rozpoznaje jej miejsce w zbiorze stron. [WCAG 2.2, pkt 2.4.8 „Location”](https://www.w3.org/TR/WCAG22/#location) to kryterium poziomu **AAA**, nie wymóg poziomu AA. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/location) podaje jako przykłady ścieżkę nawigacji, mapę witryny albo inne oznaczenie miejsca. Sam tytuł dokumentu mówi, co otwarto, lecz nie zawsze mówi, do jakiej części kursu należy ta strona.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić? |
+| --- | --- | --- |
+| MK1 | Z wiadomości otwarto „Wniosek o wsparcie”. Nie widać nazwy kursu ani modułu. | Wejdź bezpośrednim odsyłaczem i sprawdź, czy da się ustalić nadrzędną część kursu. |
+| MK2 | Ścieżka rozróżnia kurs, moduł i bieżącą lekcję; bieżący element ma oznaczenie tekstowe. | Sprawdź, czy nazwy odpowiadają faktycznej strukturze, a linki rzeczywiście prowadzą do opisanej części. |
+| MK3 | Menu wyróżnia bieżącą stronę tylko kolorem; bez koloru nie można jej odróżnić. | Dodaj rozpoznawalne oznaczenie stanu, nie polegaj wyłącznie na kolorze. Sprawdź także opis programowy. |
+| MK4 | Ścieżka działa w widoku komputera, ale nie wiadomo, co zachowuje eksport lub widok mobilny. | Zapisz zakres próby. Brak testu innego widoku nie jest dowodem zaliczenia ani awarii. |
+
+**Próba odbiorowa:** otwórz [fikcyjną makietę położenia w kursie](materialy/26_1_proba_polozenia_w_kursie.html#lekcja) i uzupełnij [kartę CSV](materialy/26_1_karta_polozenia_w_kursie.csv). W rzeczywistej próbie zacznij bez wcześniejszego przechodzenia przez menu. Zapisz miejsce startu, wskazówkę i wynik dotarcia do modułu. Makieta w jednym pliku pokazuje sposób oznaczenia; nie testuje wielostronicowej nawigacji Moodle ani zgodności z WCAG.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
