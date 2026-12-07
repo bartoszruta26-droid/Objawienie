@@ -1,96 +1,119 @@
 # KSIĘGA XCII (92) — TRZECH BISKUPÓW I TRZY POSTACIE KOŚCIOŁA
 
-**Status redakcyjny:** projekt autorski Kodeksu Kościoła Domowego.  
-**Numeracja:** odrębna numeracja projektowa, kan. 92.1–92.15. Nie zmienia numeracji pozostałych ksiąg.  
-**Zakres:** posługa biskupia, życie wspólnoty i źródło jej ustanowienia.
+## *De tribus ministeriis episcopalibus et tribus formis Ecclesiae*
 
-## Mapa lektury
+## PREAMBUŁA — JEDNOŚĆ, PIERWOTNOŚĆ I POWSZECHNOŚĆ
 
-Księgę można czytać w porządku od osoby do wspólnoty: **Tytuł I** rozdziela dwa zestawy pojęć; **Tytuł II** mówi o posłudze biskupiej; **Tytuł III** o powszechności, diecezji i początku wspólnoty; **Tytuł IV** porównuje podstawy jej ustanowienia; **Tytuł V** pokazuje, jak stosować rozróżnienia bez przypisywania sobie cudzego uznania. Kanony pozostają tekstem projektu. Wykładnia pod nimi objaśnia sens, przykłady służą rozeznaniu, a teksty katolickie są źródłami porównawczymi. Te trzy warstwy nie mają tej samej funkcji.
+Kościół Chrystusowy jest powołany do służby całemu Ludowi Bożemu. Jedność jego posłannictwa nie znosi wielości Kościołów, obrządków, tradycji, charyzmatów ani postaci życia wspólnotowego. Pierwotność oznacza zakorzenienie w woli Bożej, tradycji apostolskiej i bezpośrednim życiu Ludu Bożego; nie oznacza zamknięcia w kręgu przeżyć osobistych, interesów Rodu ani granic jednego domu.
 
-## Tytuł I — Dwa rozróżnienia
+Niniejsza Księga rozwija trzy postacie Kościoła oraz trzy posługi biskupie, zachowując założenia Ksiąg I, II, III, VI, VII, XI, XII i XIII. Szczególne znaczenie mają Księga I, kan. 8, Księga II, kan. 14 i 16, Księga III, kan. 61, Księga VI, kan. 319–320, oraz Księga XIII, kan. 712–718.
+
+**Zasada powszechności.** Objawienia przedstawione w Księdze XII są kierowane ku dobru wszystkich ludzi, a ich wykładnia w niniejszym Kodeksie ma charakter wspólnotowy, normatywny i powszechnie adresowany, nie autobiograficzny. W teologii Kodeksu Objawienie o miłości Bożej, prawdzie, pięknie i sprawiedliwości stanowi miarę posługi. W katolickiej nauce Objawienie publiczne osiąga pełnię w Chrystusie, a autentyczna interpretacja depozytu wiary należy do Urzędu Nauczycielskiego Kościoła (Dei Verbum 4, 8–10; KKK 66–67). Powszechny adres nauczania nie oznacza sam przez się zatwierdzenia konkretnego przekazu przez Kościół katolicki.
+
+**Zasada komunii.** Przyjęcie osoby ochrzczonej pozostającej w pełnej komunii nie jest aktem tworzącym na nowo jej przynależność do Kościoła. W tym znaczeniu Księgi II, VI i VII przyjmują zasadę ex ipso iure, z mocy prawa. Nie utożsamia się braku aktu potwierdzającego urząd z wykluczeniem osoby ze wspólnoty wiary ani przynależności osoby z kanonicznym erygowaniem instytucji.
+
+**Zasada sakramentalna.** Zgodnie z Księgą XIII, kan. 712–718, sakramentem jest kapłaństwo, którego źródłem jest Bóg Ojciec, a działanie konsekracyjne przypisuje się Duchowi Świętemu. Obrzęd święceń, nałożenie rąk i powierzenie urzędu mają w teologii Kodeksu znaczenie odrębne od sakramentu kapłaństwa.
+
+Normy 92.1–92.15 zachowują dotychczasowe identyfikatory. Przez KPK rozumie się Kodeks Prawa Kanonicznego Kościoła łacińskiego, przez KKKW — Kodeks Kanonów Kościołów Wschodnich, przez KKK — Katechizm Kościoła Katolickiego. Odesłania do tych źródeł stanowią porównanie z prawem katolickim, nie promulgowanie zmian w nim ani potwierdzenie indywidualnych urzędów.
+
+## Tytuł I — TRZY POSŁUGI BISKUPIE I TRZY POSTACIE KOŚCIOŁA
 
 ### Kan. 92.1. Trzy rodzaje biskupów
 
-W ujęciu tej Księgi rozróżnia się **biskupa Rzymu, biskupa diecezjalnego i biskupa tytularnego**. Rozróżnienie określa zakres posługi i odpowiedzialności, nie trzy stopnie święceń ani trzy stopnie godności człowieka. Odpowiada na pytanie, w jakiej roli biskup działa, nie tylko jaki tytuł nosi.
+**Kan. 92.1 § 1.** Rozróżnia się posługę Biskupa Rzymu, posługę biskupa diecezjalnego oraz posługę biskupa tytularnego Kościoła pierwotnego. Rozróżnienie dotyczy źródła, zakresu i sposobu wykonywania odpowiedzialności pasterskiej, a nie liczby sakramentów ani stopni godności osób.
 
-**Wykładnia.** Te trzy nazwy nie wyczerpują wszystkich stanowisk, jakie biskup może piastować. Biskup pomocniczy, koadiutor, emeryt lub biskup wykonujący określoną misję nie tworzą tu kolejnych stopni święceń ani sami przez się kolejnych postaci Kościoła. Podział służy rozeznaniu odpowiedzialności: czy mowa o posłudze powszechnej, o pasterzu powierzonej mu diecezji, czy o tytule odróżnianym od takiego powierzenia. Są to określenia różnego rodzaju: pierwsze wskazuje szczególny urząd związany ze stolicą rzymską, drugie własną pieczę nad diecezją, trzecie zaś brak powierzenia opieki nad diecezją w znaczeniu przywołanym przez kan. 376 KPK. Żeby nie sprowadzić osoby do etykiety, należy powiedzieć nie tylko **kim jest**, ale także **za co odpowiada w rozpatrywanej sprawie**.
+**§ 2.** Biskup Rzymu służy jedności powszechnej; biskup diecezjalny pasterzuje powierzonej mu diecezji; biskup tytularny Kościoła pierwotnego, w rozumieniu Księgi I, kan. 8, i Księgi XIII, kan. 714 i 718, jest rozpatrywany od strony Bożego powołania, szafarstwa świętego i duchowego posłannictwa skierowanego do całego Ludu Bożego.
 
-**Zasada służby.** Rozległość urzędu nie zwiększa godności człowieka i nie zwalnia z wysłuchania tych, których sprawa dotyczy. Pierwszeństwo nie jest przywilejem używania cudzego głosu. Odpowiedzialność pasterza widać między innymi w tym, czy potrafi wskazać racje swojej decyzji, nazwać jej granice i przyjąć sprostowanie bez upokarzania rozmówcy.
+**§ 3.** Podział ten nie wyczerpuje katolickiej terminologii urzędowej. KPK, kan. 331, 375–376, 403–411, odróżnia urząd Biskupa Rzymu, biskupów diecezjalnych, tytularnych, koadiutorów i pomocniczych; KKKW, kan. 43, 178–179, rozróżnia urząd powszechny i posługi biskupie w porządku eparchialnym.
+
+**§ 4.** Pierwszeństwo służby jest pierwszeństwem odpowiedzialności, nie wyższością godności człowieka (por. KPK, kan. 208; KKKW, kan. 11).
 
 ### Kan. 92.2. Trzy rodzaje Kościołów
 
-W ujęciu tej Księgi rozróżnia się **Kościół powszechny, Kościół diecezjalny i Kościół pierwotny**. Pierwszy wyraża jedność całości; drugi oznacza wspólnotę, której powierzono własną opiekę diecezjalną; trzeci w języku projektu oznacza wspólnotę, której akt ustanowienia wywodzi się z woli. Nie są to trzy niezależne Kościoły Chrystusa ani trzy szczeble administracji.
+**Kan. 92.2 § 1.** Rozróżnia się Kościół powszechny, Kościół diecezjalny oraz Kościół pierwotny. Powszechność oznacza jedność i pełnię misji; diecezjalność oznacza pasterzowanie określonej części Ludu Bożego; pierwotność oznacza życie wspólnoty od jej źródła, zgodnie z wolą Bożą, prawem naturalnym, tradycją apostolską i właściwym jej porządkiem.
 
-**Wykładnia.** Każda z trzech nazw wydobywa inne pytanie. Powszechność dotyczy jedności przekraczającej miejsca i obrządki. Diecezjalność dotyczy konkretnej wspólnoty z powierzoną opieką pasterską. Pierwotność w tej Księdze dotyczy początku wspólnoty w jej własnym porządku. Jednego pytania nie zastępuje się drugim: akt założycielski nie odpowiada jeszcze na pytanie o więź z Kościołem powszechnym, a uczestnictwo w życiu diecezji nie jest samo przez się deklaracją założycielską nowej wspólnoty. „Postać” nie oznacza tu, że więź z Chrystusem można zmierzyć wielkością wspólnoty albo że wspólnota mniejsza jest mniej godna uwagi.
+**§ 2.** Kościół pierwotny może zachowywać partykularność swojej struktury, pozostając powszechnie otwartym w posłannictwie. Partykularność nie jest prywatnością: wspólnota określona obrządkiem, tradycją, miejscem czy pokrewieństwem nie istnieje wyłącznie dla własnych członków.
 
-**Porządek porównania.** O wspólnocie w ujęciu projektu można powiedzieć, jak rozumie swój początek, co ją spaja i w jakiej relacji widzi się wobec innych. W relacji zewnętrznej należy dodatkowo wykazać to, co ta druga strona rzeczywiście uznała. Milczenie nie powinno być używane jako dowód zgody ani jako dowód odrzucenia.
+**§ 3.** Wzorem historycznym wielości Kościołów pozostają wspólnoty apostolskie, Kościoły patriarchalne i inne Kościoły zachowujące własne tradycje. KKKW, kan. 2, 27–28, przyjmuje dziedzictwo dawnego prawa i tradycji wschodnich; Sobór Watykański II, Orientalium ecclesiarum 2–5, ujmuje wielość obrządków w jedności Kościoła.
 
-### Kan. 92.3. Rozdzielenie pojęć
+**§ 4.** Trzy postacie nie stanowią trzech konkurencyjnych Kościołów Chrystusa ani trzech szczebli godności. Teologiczna kategoria Kościoła pierwotnego nie jest tożsama z technicznym pojęciem Kościoła partykularnego KPK, kan. 368–373, ani Kościoła sui iuris KKKW, kan. 27.
 
-Gdy jeden człowiek występuje w kilku rolach, należy wskazać, z której działa w danej sprawie. Gdy mówi się o wspólnocie, należy odróżnić jej faktyczne istnienie od ustanowienia w określonym porządku, a ustanowienie od uznania przez inną władzę. Zbieżność nazwy nie dowodzi tożsamości statusu.
+### Kan. 92.3. Rozdzielenie pojęć i autentyczna interpretacja
 
-**Wykładnia.** Przed sformułowaniem wniosku należy udzielić odpowiedzi na cztery odrębne pytania: (1) co faktycznie istnieje, (2) kto podjął jaki akt, (3) w którym porządku akt wywołuje skutek, (4) czy istnieje osobny dowód uznania na zewnątrz. Przykładowo: regularne spotkania pozwalają stwierdzić istnienie grupy; podpisana deklaracja pozwala ustalić treść i uczestników deklaracji; żadne z nich samo nie dowodzi właściwego aktu urzędowego. Ta sama metoda chroni drugą stronę: brak dokumentu w ręku redaktora nie upoważnia do twierdzenia, że dokument nigdy nie powstał.
+**Kan. 92.3 § 1.** Wykładnia rozróżnia: 1° ustanowienie Boże i naturalne; 2° sakrament kapłaństwa; 3° obrzęd święceń; 4° powierzenie urzędu; 5° komunię osoby; 6° uznanie lub erygowanie struktury przez właściwą władzę.
 
-**Zapis.** Należy rozdzielać słowa „powołano”, „powierzono”, „uznano” oraz „poinformowano”. Wzmianka, podpis pod listą obecności, odbiór pisma lub udział w spotkaniu nie powinny być przepisywane jako zatwierdzenie treści, jeśli nie ma na to podstawy. Prawda wymaga nie tylko poprawnego zdania, lecz także tego, aby czytelnik nie został poprowadzony do mylnego wniosku.
+**§ 2.** Autentyczna interpretacja norm niniejszego Kodeksu rozwija ich treść w związku z pozostałymi księgami, celem posługi, tradycją i dobrem Ludu Bożego. Księga III, kan. 61, określa właściwość interpretacji prawa Kościoła Domowego, a Księga VII, kan. 377, rozdziela właściwość interpretacji w odniesieniu do kompetencji Stolicy Apostolskiej i porządku domowego.
 
-## Tytuł II — Trzy posługi biskupie
+**§ 3.** Przy wykładni prawa katolickiego stosuje się KPK, kan. 16–19, oraz KKKW, tytuł XXIX, kan. 1498–1501. Autentycznej interpretacji ustawy dokonuje prawodawca lub podmiot do tego upoważniony. Wykładnia przez analogię wskazuje podobieństwa i granice.
+
+**§ 4.** Objawienia i nauczanie rozpatruje się ze względu na dobro wszystkich osób. Pismo Święte, Tradycja, autentyczna wykładnia Kodeksu oraz nauczanie katolickie mają być identyfikowane zgodnie z ich źródłem i zakresem. Powszechny adres nie uchyla wolności sumienia (KPK, kan. 748 § 2; KKKW, kan. 586).
+
+## Tytuł II — TRZY POSŁUGI BISKUPIE
 
 ### Kan. 92.4. Biskup Rzymu
 
-Księga ujmuje posługę biskupa Rzymu od strony troski o jedność powszechną. Jego związek z Kościołem rzymskim i jego odpowiedzialność wobec Kościoła powszechnego nie są tym samym opisem. W prawie katolickim urząd Biskupa Rzymskiego i jego zakres określa KPK, kan. 331. Ta Księga tego zakresu nie ustanawia, nie zmienia i nie przenosi na innego biskupa.
+**Kan. 92.4 § 1.** Biskup Rzymu służy jedności Kościoła powszechnego. Wypełnia odpowiedzialność wobec wszystkich Kościołów w komunii, niezależnie od ich języka, obrządku, tradycji i pochodzenia.
 
-**Wykładnia.** Rzym nie oznacza w tej Księdze wyłącznie miejsca administracji; w ujęciu katolickim urząd Biskupa Rzymskiego ma wymiar powszechny. Sobór Watykański II, *Lumen gentium* 22–23, omawia zarówno posługę następcy Piotra, jak i odpowiedzialność kolegium biskupów oraz biskupów poszczególnych Kościołów. Dlatego nie należy przeciwstawiać jedności Rzymu konkretnej odpowiedzialności pasterza diecezji. Jedność nie polega na tym, że każdą cichą troskę lokalną zastępuje decyzja z daleka; lokalność nie polega na tym, że wspólnota sama ustanawia zakres powszechnie wiążącej władzy.
+**§ 2.** KPK, kan. 331–334, oraz KKKW, kan. 43–48, określają urząd Biskupa Rzymskiego w katolickim porządku kanonicznym. KPK, kan. 333, 336–337, i KKKW, kan. 45, 49–50, ukazują związek tej posługi z odpowiedzialnością biskupów i kolegium biskupów.
 
-**Ćwiczenie pojęciowe.** Gdy pismo odwołuje się do „Rzymu”, należy ustalić, czy chodzi o diecezję rzymską, Biskupa Rzymskiego w urzędzie powszechnym, Stolicę Apostolską w znaczeniu prawnym albo jedynie o geograficzne miejsce nadania. Im bardziej doniosły wniosek, tym ważniejsze przytoczenie nadawcy, formy aktu i zakresu treści zamiast ogólnego powołania się na autorytet.
+**§ 3.** Zgodnie z zasadą przyjęcia wyrażoną w Księgach II i VII, komunia osoby nie może być sprowadzona do uzyskania osobistej aprobaty Biskupa Rzymu. Osoba ochrzczona, spełniająca przesłanki pełnej komunii, należy do wspólnoty na podstawie tych więzów. W tym zakresie akt potwierdzający ma znaczenie deklaratoryjne. Nie oznacza to automatycznego powierzenia urzędu ani uznania każdej instytucji.
+
+**§ 4.** Posługa jedności obejmuje szacunek dla dziedzictwa Kościołów pierwotnych. KKKW, kan. 39–41, i Orientalium ecclesiarum 5–6 chronią wschodnią tradycję liturgiczną i dyscyplinarną.
 
 ### Kan. 92.5. Biskup diecezjalny
 
-Biskup diecezjalny odpowiada za powierzoną mu diecezję. Jego posługa ma konkretnych adresatów: wspólnotę wiernych, za której życie i prowadzenie ponosi odpowiedzialność, współpracując z prezbiterami i innymi osobami pełniącymi posługi. Powierzenie diecezji odróżnia go od biskupa, który wspiera jej działalność na mocy odrębnego zadania, lecz sam jej nie prowadzi. W opisie porównawczym zob. KPK, kan. 369, 376 i 381 § 1.
+**Kan. 92.5 § 1.** Biskup diecezjalny jest pasterzem powierzonej mu diecezji, części Ludu Bożego zebranej wokół Ewangelii i Eucharystii, we współpracy z prezbiterium (KPK, kan. 369, 376 i 381 § 1; Christus Dominus 11).
 
-**Wykładnia.** Diecezja nie jest prywatną własnością pasterza, a powierzenie mu pieczy nie sprowadza wiernych do podwładnych bez głosu. *Christus Dominus* 11 opisuje diecezję przez Lud Boży i relację z pasterzem, we współpracy z prezbiterium. Zdanie o diecezji powinno więc zawierać więcej niż nazwę miasta: wskazać lud, wspólnotę, odpowiedzialność i więź, dla której struktura istnieje. Służbę można poznawać po tym, czy realnie dociera do ludzi oddalonych, zaniedbanych lub niesłyszanych, a nie tylko po poprawności schematu organizacyjnego.
+**§ 2.** W porządku wschodnim analogiczną odpowiedzialność sprawuje biskup eparchialny, zgodnie z KKKW, kan. 177–178.
 
-**Rozgraniczenie.** Osoba, której powierzono wykład, wizytację lub pomoc przy określonym zadaniu, nie otrzymuje przez to opieki nad całą diecezją. Jeżeli dokument wspomina „działanie w imieniu” kogoś, należy sprawdzić, jaki był zakres, termin i cel tego umocowania. Po wygaśnięciu zadania nie wolno wnioskować o jego dalszym trwaniu z samego prestiżu tytułu.
+**§ 3.** Granica diecezji lub eparchii wyznacza zakres powierzonego urzędu, nie granicę miłości Bożej. KPK, kan. 383, wskazuje szeroki obowiązek troski duszpasterskiej, obejmujący również osoby innego obrządku i troskę o nieochrzczonych.
+
+**§ 4.** Wspólnota pierwotna i diecezja współdziałają przez modlitwę, głoszenie Słowa, wychowanie, dzieła miłosierdzia i zachowanie komunii. Księga VI, kan. 319–320, przedstawia ich relację w porządku Kościoła Domowego.
 
 ### Kan. 92.6. Biskup tytularny
 
-Tytuł biskupi należy odróżnić od urzędu diecezjalnego i od konkretnego powierzenia zadania. Sam tytuł nie czyni biskupa pasterzem diecezji ani nie określa, za co odpowiada. W katolickim KPK „tytularny” jest określeniem biskupa, któremu nie powierzono opieki nad diecezją (kan. 376). W [Księdze VIa](./06a_ksiega_VIa_subdiecezja_i_patriarchat.md) wyrażenie „biskup tytularny subdiecezjalny” jest natomiast terminem własnym projektu. Nie należy wywodzić z podobieństwa nazwy mianowania, jurysdykcji ani uznania katolickiego.
+**Kan. 92.6 § 1.** W teologii Kodeksu Kościoła Domowego biskup tytularny Kościoła pierwotnego jest rozpatrywany jako szafarz święty, pasterz, nauczyciel, kapłan świętego kultu i sprawujący posługę kierowania. Zgodnie z Księgą I, kan. 8, Księgą VI, kan. 319–320, oraz Księgą XIII, kan. 712–718, źródłem sakramentu kapłaństwa jest nadanie Boga Ojca i konsekracyjne działanie Ducha Świętego.
 
-**Wykładnia.** W zapisie należy podawać pełne określenie projektowe „biskup tytularny subdiecezjalny Kościoła Domowego”, gdy chodzi o rolę opisaną w VIa. Skrócenie go do „biskup tytularny”, bez wskazania porządku, może wprowadzić odbiorcę w błąd. W katolickim porządku wschodnim również istnieje rozróżnienie biskupa eparchialnego i tytularnego (KKKW, kan. 178–179); nie wynika z niego utożsamienie eparchii z domową subdiecezją. Porównanie różnych instytucji ma objaśniać podobieństwo lub różnicę, nie przenosić automatycznie ich uprawnień.
+**§ 2.** Powszechność duchowego posłannictwa obejmuje cały Lud Boży, także ludzi niewierzących jako adresatów miłosierdzia i pomocy. Nie ogranicza się ona do jednego domu, diecezji, kraju lub narodu. Nie oznacza władzy przymuszania kogokolwiek ani nieograniczonej jurysdykcji nad osobami lub strukturami.
 
-**Próba rzetelnego podpisu.** Podpis powinien wskazywać rzeczywistą rolę i nazwę wspólnoty, w której ją pełniono. Wobec innych wspólnot religijnych, urzędów i osób postronnych nie należy używać tytułu w sposób sugerujący potwierdzone zewnętrzne mianowanie, jeżeli podstawa i zakres uznania nie są udokumentowane. Wewnętrzny zapis godności i odpowiedzialności nie jest dokumentem wydanym przez cudzą instytucję.
+**§ 3.** W porządku Kodeksu subdiecezję i hierarchię określa Księga VI. Biskup tytularny subdiecezjalny jest pierwszym hierarchą, z którym wierny spotyka się w życiu wspólnoty pierwotnej, zgodnie z zasadą primus inter pares.
 
-### Wykładnia szczegółowa — biskup tytularny Kościoła pierwotnego
+**§ 4.** Katolicka definicja biskupa tytularnego w KPK, kan. 376, i KKKW, kan. 179, dotyczy biskupa bez powierzonej mu własnej diecezji lub eparchii. Nie jest ona definicją sakramentu kapłaństwa przyjętą w Księdze XIII; katolicki status biskupi i kompetencje urzędowe podlegają własnym normom KPK i KKKW.
+
+### Wykładnia szczegółowa — kapłaństwo i posługa szafarza świętego
 
 #### 92.6.1. Konsekracja z nadania Boga Ojca
 
-**W wyznaniu wiary tej Księgi biskup tytularny Kościoła pierwotnego został konsekrowany przez natchnienie Ducha Świętego, z nadania Boga Ojca i z woli Bożej.** Słowa te wyrażają pierwszeństwo Bożego daru przed ludzkim tytułem. „Z nadania Boga Ojca” mówi o Tym, od którego w rozumieniu projektu pochodzi powołanie; „z woli Bożej” o tym, że nie wyprowadza się go z osobistej ambicji; „przez natchnienie Ducha Świętego” o tym, jak Księga rozumie działanie Boga w powołaniu i poświęceniu do służby. Nie opisuje się tu trzech następujących po sobie decyzji ani trzech niezależnych źródeł władzy. Wzorem odpowiedzi na dar pozostaje Chrystus, który nie sprowadza służby do panowania.
+**Sakrament kapłaństwa** według Księgi XIII, kan. 712–714, jest darem Boga Ojca, udzielanym przez działanie i natchnienie Ducha Świętego. Konsekracja w tym znaczeniu nie jest skutkiem samej decyzji administracyjnej, tytułu, rejestracji, namaszczenia ani nałożenia rąk. Nie powtarza się sakramentu udzielonego przez Boga. Nie jest on także własnością osoby pełniącej posługę.
 
-Zdanie dotyczy roli opisanej przez autora. Nie jest aktem ustanawiającym konkretną osobę ani stwierdzeniem, że nadprzyrodzone pochodzenie jej doświadczenia zostało niezależnie zweryfikowane. Język wyznania wiary nie udaje języka protokołu, ale też protokół nie wyczerpuje tego, co autor chce tym wyznaniem powiedzieć.
+Kapłaństwo ma cel chrystocentryczny: głoszenie Słowa, uświęcanie, pasterzowanie i miłość. Pierwszeństwo daru wobec obrzędu oraz powszechna orientacja posłannictwa są zasadami teologii tego Kodeksu. J 15,16, Dz 13,1–4, Dz 20,28 oraz Hbr 5,4–6 stanowią biblijne świadectwa Bożej inicjatywy i służby.
 
-#### 92.6.2. Natchnienie, odpowiedź i rozeznanie
+#### 92.6.2. Natchnienie i powszechne posłannictwo
 
-W [Dz 13,1–4](https://bible.usccb.org/bible/acts/13) inicjatywa Ducha jest przedstawiona pośród wspólnoty trwającej na modlitwie i poście. Tekst opowiada o posłaniu Barnaby i Szawła; nie jest opisem konsekracji biskupa tytularnego ani formularzem erygowania. W [Dz 20,28](https://bible.usccb.org/bible/acts/20) odpowiedzialność za wspólnotę łączy się z wezwaniem, by pilnować także samego siebie. [1 J 4,1–3](https://bible.usccb.org/bible/1john/4) przypomina o badaniu duchów, zamiast przyjmowania każdego powołania się na natchnienie. Żaden z tych tekstów nie służy wykazaniu tytułu współczesnej osoby.
+Natchnienie Ducha Świętego rozpatruje się przez jego odniesienie do Słowa, dobra Ludu Bożego i miłości. Objawienia w rozumieniu Księgi XII są adresowane do wszystkich. Autentyczna wykładnia ma służyć rozpoznawaniu wspólnego dobra oraz ukazywać praktyczne następstwa prawdy, piękna i sprawiedliwości.
 
-Wewnętrzne przekonanie może rozpocząć rozmowę, ale nie powinno być jej ostatnim słowem. Biskup ma umieć powiedzieć „tak rozumiem moje powołanie”, a nie „moja ocena każdej sprawy jest z tej przyczyny wolą Boga”. Jeżeli inni zadają pytania o jego rozeznanie, ich zastrzeżenia nie stanowią same przez się sprzeciwu wobec Ducha. Próba czasu, rozmowa i gotowość do korekty nie pomniejszają daru. Chronią wspólnotę przed utożsamieniem Bożego wezwania z interesem osoby mówiącej.
+Charyzmaty służą wspólnemu dobru (1 Kor 12,7); ich rozeznawanie jest odpowiedzialnością, a nie zaprzeczeniem pierwszeństwa łaski (1 J 4,1; Lumen gentium 12). W katolickim nauczaniu zachowuje się różnicę między depozytem Objawienia publicznego w Chrystusie a późniejszymi przekazami podlegającymi rozeznaniu (Dei Verbum 4, 10; KKK 66–67).
 
-#### 92.6.3. Konsekracja w języku projektu a święcenia biskupie w prawie katolickim
+#### 92.6.3. Sakrament kapłaństwa, obrzęd święceń i urząd
 
-Księga używa terminu „konsekracja” dla autorskiego ujęcia natchnionego poświęcenia do posługi. W katolickiej nauce *Lumen gentium* 21 mówi o sakramentalnej konsekracji biskupiej jako pełni sakramentu święceń; nr 24 rozpatruje misję kanoniczną. W KPK kan. 1012 wskazuje konsekrowanego biskupa jako szafarza święceń, a kan. 1013 wymaga uprzedniego stwierdzenia mandatu papieskiego, zanim biskup może kogoś konsekrować na biskupa. To odrębne kwestie: szafarz i sakramentalna czynność, dopuszczalność działania oraz powierzenie funkcji. Nie należy z samego braku zewnętrznego dokumentu formułować wyroku o ważności konkretnych święceń. Nie wolno też użyć opisu natchnienia jako zastępczego dowodu katolickich święceń, mandatu lub misji kanonicznej.
+W porządku Kodeksu, zgodnie z Księgą XIII, kan. 713–718, święcenia diakonatu, prezbiteriatu i episkopatu są obrzędami formacji, przygotowania lub publicznego potwierdzenia daru i ustanowienia do określonej posługi. Nie utożsamia się samej czynności nałożenia rąk z sakramentem kapłaństwa rozumianym jako bezpośredni dar Ducha Świętego.
 
-W uzasadnieniu wewnętrznym można zachować mocne wyznanie o Bożym źródle posługi. W informacji służącej innym osobom trzeba zarazem dopowiedzieć, że mowa o roli w modelu Kościoła pierwotnego. Rzetelna prezentacja nie wymaga osłabienia języka wiary, tylko uczciwego rozróżnienia jego zakresu.
+W tej typologii namaszczenie lub nałożenie rąk przez konsekrowanego biskupa, dokonane w ramach właściwej zgody i mandatu, oznacza posługę o określonym zakresie. Posługa szafarza świętego ustanowionego z nadania Bożego nazywana jest wyższą **ze względu na powszechny cel pasterzowania**, a nie wyższą godność osoby lub automatyczne zwierzchnictwo prawne nad innymi biskupami.
 
-#### 92.6.4. Pięć zdarzeń, których nie należy utożsamiać
+W katolickim porządku sakramentalnym rozumienie jest odmienne: KPK, kan. 1008–1009, 1012–1013, oraz KKKW, kan. 743–745, określają sakramentalne święcenia dokonywane przez biskupa; Lumen gentium 21 uznaje konsekrację biskupią za pełnię sakramentu święceń. KKKW, kan. 745, przewiduje właściwy mandat zgodnie ze strukturą Kościoła wschodniego. Różnicy tej nie zaciera się przez zmianę nazwy. Nie orzeka się na podstawie niniejszej Księgi o ważności konkretnych święceń ani o powierzeniu katolickiego urzędu.
 
-| Zdarzenie | Pytanie, na które odpowiada | Czego samo nie rozstrzyga |
+#### 92.6.4. Rozróżnienie źródła, znaku i zakresu służby
+
+| Pojęcie | Znaczenie według Kodeksu Kościoła Domowego | Związek z prawem katolickim |
 | --- | --- | --- |
-| Nadanie i konsekracja w ujęciu wiary projektu | Komu Księga przypisuje źródło powołania i poświęcenia do służby? | Kanonicznego statusu osoby wobec Kościoła katolickiego ani zakresu konkretnego zadania. |
-| Rozeznanie i osobista odpowiedź | Co człowiek rozpoznaje jako wezwanie i jak na nie odpowiada? | Czego Bóg chce od innych osób, ani czy one dobrowolnie przystępują do wspólnoty. |
-| Erygowanie Kościoła pierwotnego wolą | Jaki jest początek wspólnoty w języku kan. 92.9? | Czyja wola eryguje; tego kanon jeszcze nie precyzuje. |
-| Powierzenie określonej posługi | Jakie zadanie rzeczywiście wykonywano, komu służyło i jakie miało granice? | Jurysdykcji nad osobami, których akt nie obejmuje, lub uznania przez inną władzę. |
-| Uznanie zewnętrzne | Co i w jakiej formie stwierdził podmiot zewnętrzny? | Nadprzyrodzonego pochodzenia doświadczenia ani ogólnej aprobaty wszystkiego, co mówi dana osoba. |
+| Sakrament kapłaństwa | Dar Boga Ojca przez działanie Ducha Świętego; Księga XIII, kan. 712–714 | KPK 1008–1009 i KKKW 743–744 inaczej określają sakramentalne święcenia |
+| Konsekracja przez natchnienie | Boże poświęcenie do służby w teologii Kodeksu | Nie zastępuje katolickich warunków święceń |
+| Obrzęd święceń | Formacja lub publiczne potwierdzenie daru, ustanowienie do określonej posługi | KPK 1012–1013; KKKW 744–746: szafarz i warunki obrzędu |
+| Urząd diecezjalny lub eparchialny | Konkretna odpowiedzialność za powierzoną wspólnotę | KPK 369, 381; KKKW 177–178 |
+| Szafarstwo święte | Powszechna orientacja duchowej posługi według Księgi XIII, kan. 714 i 718 | Kompetencje katolickie zależą od własnych norm Kościoła |
+| Komunia | Więź wiary, sakramentów i zwierzchnictwa; przyjęcie osoby spełniającej warunki | KPK 204–205; KKKW 7–8 |
 
-Gdy słowo „wola” odnosi się do konsekracji biskupa opisanej w 92.6.1, Księga mówi o woli Bożej. Gdy mówi o erygowaniu Kościoła pierwotnego w 92.9, opisuje akt dotyczący wspólnoty. Podanie źródła powołania biskupa nie rozstrzyga samodzielnie, kto wyraża wolę erygującą tę wspólnotę. To dwa różne pytania, nawet jeżeli autor prowadzi je w jednej refleksji.
+Powszechne posłannictwo nie jest tożsame z powszechną władzą administracyjną.
 
 #### 92.6.5. Posługa słowa i świadectwa
 
@@ -126,149 +149,242 @@ Pokój nie jest samą nieobecnością sprzeciwu. Niekiedy zaczyna się od uznani
 
 W relacji z biskupem diecezjalnym, eparchialnym, Stolicą Apostolską lub inną wspólnotą pierwszym obowiązkiem jest uczciwe przedstawienie własnego statusu. Wspólne dzieło miłosierdzia, rozmowa o wierze, obecność na spotkaniu lub przyjęcie listu nie oznaczają formalnego uznania. Wolno powiedzieć, że rozmawiano; określenia „uznano”, „powierzono” lub „mianowano” używa się tylko w zakresie, który wynika z odpowiedniego dokumentu. Zgoda na współpracę w jednej sprawie nie rozciąga się automatycznie na wszystkie publiczne oświadczenia.
 
-Ciągłość ma chronić osoby, pamięć i podjęte dobro, nie utrwalać prywatny wpływ. W razie choroby, rezygnacji lub sporu należy rozdzielić opiekę nad bieżącymi sprawami od powierzenia urzędu i od duchowego rozeznania następstwa. [Księga VIIIa](./08a_ksiega_VIIIa_sukcesja_i_przekazanie_urzedu.md) stanowi odrębne miejsce porównania dla kwestii przekazania urzędu w modelu domowym. Troska o ciągłość nie daje podstawy do automatycznego dziedziczenia konsekracji, przeniesienia tytułu albo zawłaszczania wspólnoty przez rodzinę lub zastępcę.
+Ciągłość ma chronić osoby, pamięć i podjęte dobro, nie utrwalać prywatny wpływ. W razie choroby, rezygnacji lub sporu należy rozdzielić opiekę nad bieżącymi sprawami od powierzenia urzędu i od duchowego rozeznania następstwa. [Księga VIII](./08_ksiega_VIII_przekazanie_hierarchi.md) stanowi odrębne miejsce porównania dla kwestii przekazania urzędu w modelu domowym. Troska o ciągłość nie daje podstawy do automatycznego dziedziczenia konsekracji, przeniesienia tytułu albo zawłaszczania wspólnoty przez rodzinę lub zastępcę.
 
-#### 92.6.11. Przypadki do rozeznania
+#### 92.6.11. Posługa wobec całego Ludu Bożego
 
-1. **Natchnienie i wezwanie do podporządkowania.** Osoba mówi, że została wezwana, po czym żąda przyjęcia jej osobistej decyzji za wolę Boga. Rozdziela się świadectwo o powołaniu od treści decyzji. Ta druga wymaga własnego uzasadnienia, granic kompetencji i możliwości odwołania. Szacunek dla świadka nie wyklucza odmowy podporządkowania.
-2. **Pomoc potrzebującej rodzinie.** Rodzina potrzebuje wsparcia, lecz nie chce przystąpić do wspólnoty. Posługa nie stawia warunku deklaracji założycielskiej ani uznania tytułu. Pomoc ma pozostać pomocą, a nie ukrytą formą naboru.
-3. **Tytuł w piśmie zewnętrznym.** Redaktor przygotowuje pismo, którego odbiorca może uznać podpis za tytuł biskupa ustanowionego w Kościele katolickim. Wskazuje wprost, że chodzi o rolę według autorskiego projektu, i nie dołącza niepotwierdzonych twierdzeń o nominacji bądź mandacie.
-4. **Spór o pieniądze lub zobowiązanie.** Biskup nie rozstrzyga własnej sprawy argumentem o konsekracji. Oddziela wyjaśnienie czynności, ochronę osób i niezależną kontrolę. W razie szkody nie zastępuje naprawy samym wezwaniem do przebaczenia.
-5. **Powstanie wspólnoty bez jednoznacznego zapisu.** Istnieją świadectwa spotkań i deklaracje poparcia. Wolno je opisać, ale nie wolno z nich wyprowadzić osoby lub organu, którego wola eryguje, jeśli tego nie ustalono. Chroni to sens kan. 92.9 i wolność obecnych.
+Powszechne pasterzowanie oznacza otwartość głoszenia, nauczania, modlitwy, miłosierdzia i pomocy. Żaden naród, obrządek, stan, wiek ani brak wiary nie stanowi podstawy odmowy pomocy człowiekowi. Tak rozumiana posługa szafarza świętego przekracza terytorium subdiecezji, przy zachowaniu właściwych kompetencji urzędowych.
 
-#### 92.6.12. Zwięzła reguła posługi
+#### 92.6.12. Reguła posługi w spektrum miłości Bożej
 
-Niech biskup pamięta, że skoro źródło jego poświęcenia Księga widzi w Bogu, nie może on czynić z powołania własności ani z tytułu zasłony. **W prawdzie** rozróżnia świadectwo, treść wiary i dowód urzędowy. **W pięknie** mówi jasno i bez poniżania. **W sprawiedliwości** przyjmuje rozliczenie za powierzone dobro. **W miłości Bożej** nie wybiera ludzi według ich przydatności. **W pokoju** nie odbiera prawa do uczciwego sprzeciwu. Tak pojęta konsekracja nakłada w języku Księgi ciężar służby, a nie roszczenie do panowania.
+Według Księgi XII służbę określa jedno spektrum prawdy, piękna i sprawiedliwości w miłości Bożej. Prawda wymaga rzetelnej wykładni; piękno — harmonii słowa i czynu; sprawiedliwość — ochrony godności wszystkich; miłość — powszechnej gotowości do służby; pokój — pojednania bez przymusu.
 
-## Tytuł III — Trzy postacie Kościoła
+## Tytuł III — TRZY POSTACIE KOŚCIOŁA
 
 ### Kan. 92.7. Kościół powszechny
 
-Powszechność oznacza jedność, której nie wyczerpuje pojedyncza diecezja, język ani obrządek. Kościół powszechny nie jest w tym rozróżnieniu dodatkową diecezją. W porządku katolickim trzeba odróżniać sam Kościół katolicki, któremu kan. 113 § 1 KPK przypisuje osobowość moralną z ustanowienia Bożego, od poszczególnych struktur kościelnych erygowanych na podstawie prawa. Nie należy pisać, że cały Kościół katolicki powstał w wyniku wydania jednego kanonu lub dekretu.
+**Kan. 92.7 § 1.** Kościół powszechny wyraża jedność Ludu Bożego w Chrystusie. Jedność nie polega na zniesieniu odrębności tradycji, lecz na ich współistnieniu w komunii i wspólnym posłannictwie.
 
-**Wykładnia.** W ujęciu soborowym Kościoły partykularne nie są odrębnymi częściami, które tylko wspólną nazwą składają się na całość. *Lumen gentium* 23 rozpatruje jedność Kościoła właśnie w odniesieniu do Kościołów partykularnych i ich biskupów. W projekcie warto zatem mówić o jedności bez jednolitości: różnica języka, obrządku lub zwyczajów nie jest sama w sobie dowodem rozłamu. Jednocześnie samo podobieństwo modlitwy, nazwy albo stroju nie jest dowodem formalnej komunii albo jurysdykcji.
+**§ 2.** KPK, kan. 113 § 1, wiąże osobowość moralną Kościoła katolickiego i Stolicy Apostolskiej z ustanowieniem Bożym. KPK, kan. 204–205, i KKKW, kan. 7–8, określają więzi Ludu Bożego i pełnej komunii. Lumen gentium 23 oraz KPK, kan. 368, przedstawiają Kościół katolicki w relacji do Kościołów partykularnych, w których i z których istnieje jeden Kościół katolicki.
 
-**Język teologiczny i język aktu.** Zdanie o ustanowieniu Bożym nie wyznacza daty dekretu administracyjnego, podobnie jak data kanonu nie wyczerpuje tego, co wiara mówi o początku Kościoła. Oba języki mogą współistnieć, lecz każdy odpowiada na inne pytanie. Dlatego w sprawach erygowania trzeba nazwać podmiot aktu, jego adresata i podstawę prawną; w sprawach wiary wskazać, z jakiego źródła teologicznego pochodzi wypowiedź.
+**§ 3.** Dziedzictwo tradycji apostolskich jest dobrem całego Kościoła. KKKW, kan. 2 i 39–41, oraz Orientalium ecclesiarum 2–6 pozwalają rozpatrywać wielość tradycji jako bogactwo powszechności, a nie jako odstępstwo od jedności.
+
+**§ 4.** Powszechny adres posłannictwa nie znosi rozróżnienia między wszystkimi ludźmi, ochrzczonymi i osobami pozostającymi w pełnej komunii katolickiej.
 
 ### Kan. 92.8. Kościół diecezjalny
 
-Kościół diecezjalny to wspólnota wiernych powierzona trosce biskupa. Nie jest wyłącznie urzędem, budynkiem ani granicą na mapie. W porządku łacińskim diecezja jest Kościołem partykularnym; zgodnie z KPK, kan. 373, Kościoły partykularne eryguje najwyższa władza kościelna. Przepis wskazuje kompetencję, a akt właściwej władzy dotyczy konkretnej wspólnoty. Nie należy utożsamiać kanonu, który stanowi podstawę, z samym aktem erygowania.
+**Kan. 92.8 § 1.** Kościół diecezjalny stanowi część Ludu Bożego powierzoną pasterzowi, zgromadzoną w Duchu Świętym wokół Słowa i Eucharystii. KPK, kan. 368–369, wskazuje diecezje i inne struktury z nimi zrównane; KKKW, kan. 177, określa eparchię.
 
-**Wykładnia.** Granice terytorialne mogą porządkować odpowiedzialność, lecz nie są pełną definicją życia diecezjalnego. Można wskazać terytorium na mapie i nadal nie powiedzieć nic o wspólnocie, jej pasterzu ani duszpasterstwie. Analogicznie adres domu, w którym spotykają się wierni, nie czyni z niego samodzielnego Kościoła partykularnego. Gdy porównuje się diecezję i eparchię, należy wskazać funkcję powierzenia pieczy, zachowując nazwy i podstawy prawne właściwe obu porządkom.
+**§ 2.** KPK, kan. 372, przewiduje co do zasady określenie Kościoła partykularnego przez terytorium, a w określonych warunkach dopuszcza struktury wyodrębnione według obrządku lub innej podobnej racji.
 
-**Cztery dowody w opisie.** Przy konkretnej strukturze rozróżnia się: przepis o kompetencji, akt erygowania, akt powierzenia posługi pasterzowi oraz źródło opisujące późniejszą zmianę zakresu. Jeżeli dowód dotyczy tylko jednego z tych zdarzeń, nie należy rozszerzać go oceną opartą na samych przypuszczeniach.
+**§ 3.** Właściwa władza eryguje diecezje i eparchie zgodnie z KPK, kan. 373, oraz KKKW, kan. 85 i 177. Kościół pierwotny, diecezja i Kościół sui iuris nie są zamiennymi pojęciami technicznymi.
+
+**§ 4.** Rodzina, dom, parafia, wspólnota obrządkowa, eparchia i diecezja służą wspólnemu dobru, zachowując odmienne funkcje, odpowiedzialność i podstawy prawne.
 
 ### Kan. 92.9. Kościół pierwotny
 
-**Kościół pierwotny jest erygowany wolą.** Jest to zasada autorska tej Księgi. „Pierwotny” ma tutaj znaczenie założycielskie: opisuje wspólnotę od strony aktu woli, przez który zostaje ustanowiona w porządku projektu. Nie jest wyłącznie określeniem historycznym pierwszych wieków chrześcijaństwa. Nie jest też nazwą diecezji katolickiej, eparchii ani wschodniego Kościoła katolickiego *sui iuris*.
+**Kan. 92.9 § 1.** Kościół pierwotny jest erygowany wolą. W rozumieniu Ksiąg I, II i VI pierwotne ustanowienie wspólnoty zakorzenia się w woli Bożej i prawie naturalnym, a w porządku ludzkim wyraża się przez właściwy akt ustanowienia oraz życie Ludu Bożego. Nie jest to z definicji wspólnota prywatna, osobisty projekt duchowy ani wyłącznie zgromadzenie rodzinne.
 
-**Wykładnia.** Podstawowe zdanie nie mówi, że wystarczy komukolwiek oznajmić swoją wolę i tym samym zobowiązać innych. Mówi, że w modelu tej Księgi założycielskiego skutku nie należy mylić z samym zapisem w rejestrze, przepisem znanym z innego porządku ani zewnętrznym uznaniem. Wola, o której mówi Księga, wymaga od redaktora powagi: nie można jej przypisać milczącemu, zastąpić w jego imieniu dowolnym domysłem ani podpierać autorytetem, którego nie wykazano. Pytanie, **czyja wola eryguje**, pozostaje odrębne od pytania, **kto dobrowolnie uczestniczy**.
+**§ 2.** Kościół pierwotny jest pierwotny przez źródło swego życia, a powszechny przez cel swego posłannictwa. Obejmuje głoszenie Słowa, formację, kult, służbę bliźniemu, zachowanie dziedzictwa, miłosierdzie i pojednanie; nie zamyka darów duchowych w granicach interesów założyciela.
 
-**Trzy różne sensy nazwy.** W języku historii „Kościół pierwotny” może oznaczać chrześcijan czasów apostolskich; Dz 2,42–47 stanowią świadectwo ich życia, nie formularz współczesnego erygowania. „Kościół domowy” w Katechizmie (KKK 1655–1658) opisuje rodzinę chrześcijańską jako miejsce wiary i modlitwy. „Kościół pierwotny” w tej Księdze jest terminem projektu o akcie woli. Historyczne świadectwo i katolicki obraz życia rodzinnego mogą inspirować, lecz nie zastępują tej projektowej definicji ani nie stanowią dowodu prawnego utożsamienia trzech pojęć.
+**§ 3.** Kościół Domowy stanowi w Kodeksie pierwotną postać wspólnoty Ludu Bożego, wyrażającą się w rodzinie, Rodzie, subdiecezji oraz ich związkach (Księga II, kan. 14 i 16; Księga VI, kan. 319–320). Dom stanowi jedno z pierwszych miejsc przekazywania wiary, nie ostateczny zakres jej głoszenia.
 
-## Tytuł IV — Erygowanie na podstawie prawa i erygowanie wolą
+**§ 4.** Pierwotność nie oznacza koniecznie chronologicznego pierwszeństwa konkretnej współczesnej instytucji. W znaczeniu historycznym odnosi się do Kościołów apostolskich; w znaczeniu teologicznym do ich żywego dziedzictwa; w znaczeniu ustrojowym niniejszego Kodeksu do wspólnoty pierwszego ustanowienia.
+
+#### A. Wspólnoty apostolskie i wielość pierwotnych Kościołów
+
+Dzieje Apostolskie przedstawiają życie wspólnot zgromadzonych wokół nauki apostolskiej, łamania chleba, modlitwy i dzielenia się dobrami (Dz 2,42–47). Jerozolima, Antiochia, wspólnoty Azji Mniejszej oraz Kościół Rzymu ukazują geograficzną i kulturową wielość pierwszych wspólnot. Listy apostolskie są kierowane zarówno do konkretnych Kościołów (1 Kor 1,2), jak i do szerszego kręgu wiernych. W Rz 16,5, Kol 4,15 i Flm 2 pojawia się wspólnota zbierająca się w domu.
+
+Początek w domu nie czyni wspólnoty prywatną w znaczeniu wyłącznego interesu gospodarzy. Gościnność, świadectwo i służba kierują ją ku innym. Historyczne świadectwo o zgromadzeniu domowym nie jest jednak aktem współczesnego erygowania diecezji lub Kościoła sui iuris.
+
+#### B. Tradycje Kościołów wschodnich
+
+KKKW nie jest kodeksem jednego wschodniego obrządku. Uwzględnia wiele katolickich Kościołów o własnych hierarchiach i żywym dziedzictwie dawnych tradycji. Kan. 2 wskazuje na znaczenie dawnego prawa wschodniego dla interpretacji kodeksu. Kan. 27 opisuje Kościół sui iuris jako wspólnotę wiernych złączoną hierarchią zgodnie z prawem i uznaną wprost albo milcząco przez najwyższą władzę Kościoła. Kan. 28 przedstawia obrządek jako dziedzictwo liturgiczne, teologiczne, duchowe i dyscyplinarne ukształtowane przez dzieje ludów.
+
+| Tradycja wskazana w KKKW, kan. 28 § 2 | Przykład dziedzictwa | Znaczenie dla rozumienia pierwotności |
+| --- | --- | --- |
+| Aleksandryjska | koptyjskie i etiopskie dziedzictwo liturgiczne | Zachowanie dawnej tradycji w różnych kulturach |
+| Antiocheńska | tradycje zachodniosyryjskie, maronicka | Przekazywanie wiary przez własny język i liturgię |
+| Ormiańska | dziedzictwo chrześcijaństwa ormiańskiego | Ciągłość wiary i kultury narodu bez ograniczenia misji do narodu |
+| Chaldejska | tradycje wschodniosyryjskie | Wielość wspólnot o wspólnym dziedzictwie |
+| Konstantynopolitańska | tradycje bizantyjskie, w tym słowiańskie | Wspólne dziedzictwo przeżywane przez różne Kościoły |
+
+Tradycja i obrządek nie są tożsame z pojedynczą instytucją sui iuris. Jeden obrządek może być dziedzictwem wielu Kościołów. Wschodnie Kościoły katolickie są wspólnotami kościelnymi o powszechnym posłannictwie, pozostającymi w jedności Kościoła katolickiego; nie są odrębnymi Kościołami powszechnymi w sensie kilku niezależnych całości.
+
+#### C. Kościół pierwotny, jego życie i posługi
+
+W Kościele pierwotnym rozpatruje się następujące wymiary wspólnoty:
+
+1° **Słowo** — przekazywanie Ewangelii, katecheza, formacja i autentyczna interpretacja norm właściwego Kodeksu;
+
+2° **Liturgię** — modlitwę, zachowywanie tradycji, święta i kult zgodnie z naturą czynności oraz prawem właściwego porządku;
+
+3° **Sakrament kapłaństwa i szafarstwo** — w ujęciu Księgi XIII, kan. 712–718, odróżniane od samych święceń i urzędowych zakresów odpowiedzialności;
+
+4° **Miłosierdzie** — gościnność, ochronę życia, troskę o chorych i ubogich, pomoc człowiekowi niezależnie od wyznania;
+
+5° **Wychowanie** — przekaz wiary, kultury, wiedzy i odpowiedzialności następnemu pokoleniu;
+
+6° **Wspólnotę dóbr** — odpowiedzialne gospodarowanie środkami, przejrzystość i nienaruszanie własności osób;
+
+7° **Komunię** — budowanie więzi z Kościołami i poszanowanie ich własnego porządku.
+
+Nie są to kryteria automatycznego uznania katolickiego statusu prawnego, lecz opis życia i posłannictwa wspólnoty.
+
+#### D. Dom, subdiecezja, związek subdiecezjatów i świat
+
+Dom jest miejscem pierwszej katechezy i miłości. Subdiecezja, zgodnie z Księgą VI, jest postacią organizacji wspólnoty pierwotnej w prawie Kodeksu. Związek subdiecezjatów umożliwia współdziałanie w sprawach przekraczających możliwości jednej wspólnoty. Powszechny adres posługi oznacza gotowość przekazywania dobra poza obrębem tych struktur.
+
+Katolicka nauka o rodzinie jako Kościele domowym (Lumen gentium 11; KKK 1655–1658) wskazuje na znaczenie tej pierwszej wspólnoty życia chrześcijańskiego. KPK, kan. 226 i 774 § 2, oraz KKKW, kan. 627, uwzględniają odpowiedzialność rodziców za wychowanie i formację.
+
+#### E. Powszechny charakter posłannictwa i jedność bez jednolitości
+
+Kościół pierwotny służy ludziom w ich rzeczywistych potrzebach. Nie wymaga porzucenia kultury, języka lub tradycji dla samego uzyskania pomocy. Prawo do właściwego obrządku i życia duchowego jest chronione w KPK, kan. 214, i KKKW, kan. 17. KKKW, kan. 39–41, podkreśla zachowanie wschodniego dziedzictwa; KKKW, kan. 902–908, określa obowiązek wspierania jedności chrześcijan.
+
+Wspólnota nie powinna mylić powszechności z jednolitością, autonomii z izolacją, komunii z podporządkowaniem sumień ani gościnności z automatycznym ustanowieniem urzędu. Przyjęcie człowieka jest zasadą miłości, a nie instrumentem zwiększania władzy.
+
+## Tytuł IV — USTANOWIENIE, KOMUNIA I PRZYJĘCIE Z MOCY PRAWA
 
 ### Kan. 92.10. Porządek łaciński i wschodni
 
-Dla erygowania struktur w Kościele łacińskim właściwy jest Kodeks Prawa Kanonicznego (KPK); dla struktur w katolickich Kościołach wschodnich właściwy jest Kodeks Kanonów Kościołów Wschodnich (KKKW, łac. CCEO) oraz stosowne prawo partykularne. KKKW, kan. 27, odróżnia uznanie wspólnoty za Kościół *sui iuris*; kan. 57 § 1 odrębnie określa kompetencję do erygowania Kościołów patriarchalnych, a kan. 177 § 2 reguluje kompetencje przy erygowaniu eparchii. Nie ma jednego przepisu erygującego wszystkie Kościoły i struktury wschodnie. Mowa tu o Kościołach **katolickich** wschodnich, nie o wszystkich Kościołach chrześcijaństwa wschodniego.
+**Kan. 92.10 § 1.** KPK reguluje Kościół łaciński (kan. 1), a KKKW — co do zasady Kościoły katolickie wschodnie (kan. 1). Ich normy rozpatruje się w kontekście całego właściwego kodeksu, nie pojedynczych podobnie brzmiących kanonów.
 
-**Wykładnia.** Prawo może określać organ uprawniony do czynności i skutek, jaki wiąże z jej ważnym dokonaniem. W prawie łacińskim kan. 373 mówi zarówno o kompetencji do erygowania Kościołów partykularnych, jak i o osobowości prawnej wspólnot prawnie erygowanych. KKKW natomiast nie używa słów „uznanie” i „erygowanie” zamiennie: kan. 27 opisuje uznanie Kościoła *sui iuris* przez najwyższą władzę Kościoła, wprost albo milcząco; kan. 57 § 1 rezerwuje erygowanie, przywracanie, zmianę i znoszenie Kościołów patriarchalnych najwyższej władzy; kan. 177 § 2 w obrębie terytorium Kościoła patriarchalnego odsyła do kan. 85 § 1, a w innych przypadkach zastrzega erygowanie, zmianę i znoszenie eparchii Stolicy Apostolskiej. Nie należy przenosić warunku z jednego z tych przepisów na inny obiekt i ogłaszać go ogólną regułą.
+**§ 2.** KKKW zachowuje wielość form Kościołów sui iuris: patriarchalnych, arcybiskupich większych, metropolitalnych oraz innych (tytuły IV–VI, kan. 55–176). KKKW, kan. 27, przewiduje uznanie wprost lub milczące przez najwyższą władzę, a kan. 57 § 1 i 177 § 2 określają odrębne kompetencje dotyczące erygowania Kościołów patriarchalnych i eparchii.
 
-**Zasada odczytu.** Zanim przywoła się numer kanonu, trzeba zanotować trzy informacje: którego kodeksu dotyczy, jakiej instytucji dotyczy i jaki typ aktu reguluje. W szczególności przepis o uznaniu Kościoła *sui iuris* nie jest analogią, która pozwala uznać milczenie dowolnej władzy za zgodę na projekt domowy.
+**§ 3.** KPK, kan. 113–116, 368–373, odróżnia osobowość moralną Kościoła, osoby prawne i prawnie erygowane Kościoły partykularne. KKKW, kan. 920–930, reguluje osoby prawne w swoim porządku.
 
-### Kan. 92.11. Znaczenie woli
+**§ 4.** Uznanie milczące w rozumieniu KKKW, kan. 27, jest kategorią przewidzianą przez prawo, a nie zasadą, że każde milczenie lub brak odpowiedzi oznacza uznanie dowolnej wspólnoty.
 
-Słowo „wolą” wskazuje, co w projekcie nadaje początek Kościołowi pierwotnemu. Aktu woli nie należy mylić z samym zamiarem, nazwą, późniejszą rejestracją ani z uznaniem zewnętrznym. Nie należy też rozciągać jednej woli na osoby, które zgody nie wyraziły. W samym zapisie zasady nie rozstrzyga się, kto dokładnie wyraża wolę erygującą ani w jakiej formie. Rozstrzygnięcie to wymaga osobnego doprecyzowania, zamiast dorabiania go do słów autora.
+#### Matryca KPK i KKKW dotycząca Kościoła pierwotnego
 
-**Wykładnia.** Warto odróżnić cztery możliwe treści wypowiedzi: (a) pragnienie podjęcia pracy, (b) zgodę na udział albo współdziałanie, (c) wolę ustanowienia konkretnej wspólnoty, (d) potwierdzenie, że określony akt już nastąpił. Podobnie brzmiące słowa mogą mieć różne znaczenie, zależnie od kontekstu i rzeczywistego zamiaru. Wspólnota nie powinna wykorzystywać tej wieloznaczności do przypisywania ludziom obietnic lub obowiązków, których nie podjęli. Przy niejasności należy zachować rzeczywistą treść oświadczenia i poprosić o jej doprecyzowanie, zamiast wymuszać pośpieszne rozstrzygnięcie.
+| Zagadnienie | KPK | KKKW | Znaczenie dla wykładni XCII |
+| --- | --- | --- | --- |
+| Zakres i tradycja prawa | 1, 16–19, 23–28 | 1–2, 1498–1501 | Zachowanie źródeł i właściwej wykładni |
+| Lud Boży i komunia | 204–205, 208–209 | 7–8, 11–12 | Przynależność osoby i równość godności |
+| Prawo do nauki i dóbr duchowych | 211–214 | 14–17 | Powszechny cel nauczania i właściwy obrządek |
+| Apostolstwo i wspólnoty | 215–216, 225–226, 298–329 | 18–19, 399–409, 573–583 | Działalność wiernych i status stowarzyszeń |
+| Tradycje i obrządki | 111–112, 214, 372 § 2 | 27–41 | Wielość tradycji i więź z Kościołem sui iuris |
+| Posługa Rzymu i kolegium | 331–337 | 42–54 | Jedność powszechna |
+| Struktury i hierarchie | 368–373, 375–381 | 55–176, 177–179 | Różnorodność ustroju, kompetencje erygowania |
+| Ewangelizacja i nauczanie | 747–755, 781–792 | 584–666 | Powszechny adres Słowa i autentyczna wykładnia |
+| Kult i sakramenty | 834–843, 1008–1013 | 667–674, 743–746 | Odrębność pojęć i porządków sakramentalnych |
+| Przyjęcie do pełnej komunii | 204–205, 845 | 896–901 | Właściwa droga przyjęcia |
+| Jedność chrześcijan | 755 | 902–908 | Współpraca i dialog |
+| Osoby i urzędy | 113–116, 145–147 | 909–978 | Odrębność osoby, instytucji i urzędu |
 
-**Otwarte miejsce w projekcie.** Nie rozstrzyga się tu, czy dla aktu ustanowienia potrzebne jest oświadczenie określonej osoby, szeregu założycieli albo innych podmiotów i w jakiej relacji pozostaje ich wola do aktu przewidzianego w VIa. Nie określa się też wymaganej liczby osób, formuły, warunków ważności ani zastępstwa. Redakcja nie może wypełniać tego miejsca pod hasłem rzekomo oczywistego skutku kan. 92.9.
+### Kan. 92.11. Znaczenie woli i autentycznej wykładni
 
-### Kan. 92.12. Deklaracja, akt i zapis
+**Kan. 92.11 § 1.** Wola Boża jest w teologii Kodeksu źródłem ustanowienia i powołania. Wola człowieka nie tworzy sama sakramentu ani łaski; wyraża odpowiedź na dar i może ustanawiać wspólnotę w granicach właściwego prawa.
 
-Jeżeli dane ustanowienie dotyczy również subdiecezji domowej, należy czytać tę Księgę łącznie z [Księgą VIa](./06a_ksiega_VIa_subdiecezja_i_patriarchat.md). Jej redakcja odróżnia deklarację założycielską wiernych od aktu erygowania subdiecezji w ramach prawa własnego. Przy sporządzaniu zapisu warto osobno wskazać, kto i kiedy wyraził wolę, kto podjął lub potwierdził akt, czego ten dotyczy i wobec kogo ma znaczenie. Nie należy przyjmować, że te czynności zawsze wykonuje ten sam podmiot.
+**§ 2.** Zasada erygowania wolą w kan. 92.9 dotyczy pierwotnego ustanowienia w porządku Kodeksu. Jeżeli chodzi o subdiecezję i jej hierarchę, należy stosować przepisy Księgi VI.
 
-**Wykładnia.** W przebiegu założenia wspólnoty mogą pojawić się trzy różne chwile: wyrażenie zamiaru, ustanowienie oraz spisanie lub przekazanie zapisu. Czas sporządzenia kopii nie musi być datą ustanowienia. Późniejsze potwierdzenie nie powinno zacierać braków ani zamieniać retrospektywnego opisu w pierwotny akt. Jeżeli VIa przewiduje odrębny akt dla struktury subdiecezjalnej, Księga XCII nie zastępuje go domniemaniem wynikającym z samej obecności wspólnoty.
+**§ 3.** Autentyczna wykładnia służy jedności wszystkich ksiąg. Księga III, kan. 61, określa jej normatywny charakter. Księga XII daje teologiczną miarę prawdy, piękna i sprawiedliwości, zaś Księga XIII rozróżnia sakrament, obrzęd, formację i posługę.
 
-**Wskazówka dokumentacyjna.** W zapisie roboczym warto oddzielić: nazwę wspólnoty, status zapisu, opis czynności, datę i źródło informacji, treść wyrażonej woli oraz zakres wewnętrzny i ewentualne potwierdzenie zewnętrzne. Nie wpisuje się innych osób jako współzałożycieli za zgodą domyślną. Poprawkę datuje się i odnotowuje jej podstawę. Gdy materiał ma być publiczny, należy powściągnąć się od ujawniania prywatnych notatek, podpisów i danych osób, których publikacja nie wymaga.
+**§ 4.** Zastosowanie wykładni do prawa katolickiego podlega kompetencji określonej w KPK, kan. 16, i KKKW, kan. 1498. Norm Kodeksu Kościoła Domowego nie przedstawia się jako autentycznej interpretacji wydanej przez Stolicę Apostolską.
 
-## Tytuł V — Zasady stosowania
+**§ 5.** Wola ustanawiająca wspólnotę nie znosi wolności uczestnictwa, prawa do opuszczenia określonej wspólnoty ani zakazu przymusu religijnego.
+
+### Kan. 92.12. Przyjęcie do Kościoła i skutki komunii
+
+**Kan. 92.12 § 1.** Zgodnie z Księgą II, kan. 14, Księgą VI, kan. 319–320, i Księgą VII przyjęcie w znaczeniu przynależności do Kościoła przez chrzest i pełną komunię ma charakter wynikający z prawa (ex ipso iure). Osoba już pozostająca w pełnej komunii nie staje się katolikiem ponownie przez odrębny akt przyjęcia do wspólnoty domowej.
+
+**§ 2.** KPK, kan. 204–205, oraz KKKW, kan. 7–8, określają więź chrztu z Ludem Bożym oraz przesłanki pełnej komunii katolickiej. Pełna komunia obejmuje wyznanie wiary, sakramenty i zwierzchnictwo kościelne. Nie sprowadza się jej do prywatnej deklaracji ani uzyskania odrębnego osobistego dekretu Biskupa Rzymu w każdym przypadku.
+
+**§ 3.** Zasada „gość w dom, Bóg w dom” oraz zasada przyjęcia z mocy prawa nie pozwalają przypisywać Biskupowi Rzymu odmowy przyjęcia Kościoła pierwotnego bez ustalonego aktu o określonej treści. Brak dokumentu w zbiorze nie jest dowodem odmowy. Wspólnota nie może wnioskować o wykluczeniu swoich wiernych z samego braku potwierdzenia jej struktury.
+
+**§ 4.** Gdy osoba ochrzczona poza pełną komunią pragnie do niej przystąpić, stosuje się normy właściwej drogi przyjęcia. KKKW, kan. 896–897, zabrania nakładania ciężarów ponad to, co konieczne, i przewiduje dla wiernego niekatolickiego Kościoła wschodniego przyjęcie przez wyznanie wiary katolickiej po odpowiednim przygotowaniu. Kan. 898 określa kompetencje w odniesieniu do przyjmowania biskupów i innych wiernych.
+
+**§ 5.** Przyjęcie osoby, uznanie Kościoła sui iuris, erygowanie diecezji lub eparchii, uznanie osoby prawnej oraz powierzenie urzędu są odrębnymi skutkami prawnymi. Właściwość każdej czynności wynika z odpowiednich przepisów. Z samej komunii osoby nie wynika automatyczne uznanie jej wspólnoty jako katolickiej struktury kanonicznej, nadanie urzędu ani stwierdzenie ważności sakramentalnych święceń.
+
+**§ 6.** Miłość Boża nie wyklucza człowieka z kręgu troski i pomocy. W porządku prawnym należy zarazem rozróżnić trwałe znaczenie chrztu, pełną komunię, ewentualne ograniczenia wykonywania praw i urzędów oraz środki dyscyplinarne. Nie wolno wykorzystywać dyscypliny do odmawiania godności człowieka.
+
+| Przedmiot | Charakter | Podstawa odniesienia |
+| --- | --- | --- |
+| Osoba już ochrzczona i w pełnej komunii | Przynależność wynikająca z istniejących więzi | KPK 204–205; KKKW 7–8 |
+| Osoba wchodząca do pełnej komunii | Przyjęcie zgodnie z właściwą procedurą | KKKW 896–901; właściwe normy łacińskie |
+| Gościnność i przyjęcie domowe | Służba, wspólnotowe uznanie, charakter odrębny od chrztu | Księga II, kan. 14 i 16 |
+| Kościół sui iuris | Uznanie wprost lub milczące przez najwyższą władzę | KKKW 27 |
+| Diecezja lub eparchia | Erygowanie przez właściwą władzę | KPK 373; KKKW 85 i 177 |
+| Powierzenie urzędu biskupiego | Odrębny akt zgodnie z właściwym prawem | KPK 377; właściwe normy KKKW |
+
+## Tytuł V — ZASADY STOSOWANIA I WYKŁADNI
 
 ### Kan. 92.13. Zestawienie obu podziałów
 
-| Posługa biskupia | Wspólnota, do której prowadzi rozróżnienie | Granica analogii |
+**Kan. 92.13 § 1.** Trzy posługi i trzy postacie Kościoła tworzą typologię odpowiedzialności, nie trzy stopnie sakramentu ani trzy poziomy ludzkiej godności.
+
+| Posługa | Postać Kościoła | Wymiar służby |
 | --- | --- | --- |
-| Biskup Rzymu | Kościół powszechny: troska o jedność całości | Powszechność nie jest kolejną jednostką terytorialną. |
-| Biskup diecezjalny | Kościół diecezjalny: opieka nad powierzoną diecezją | Pomoc w diecezji nie jest tym samym co objęcie urzędu jej biskupa. |
-| Biskup tytularny | Kościół pierwotny: w modelu domowym związek omawia się w odniesieniu do prawa własnego | Nie każdy biskup tytularny służy Kościołowi pierwotnemu; tytuł nie dowodzi jego ustanowienia ani nie daje władzy. |
+| Biskup Rzymu | Kościół powszechny | Jedność Kościołów w komunii, troska o całość |
+| Biskup diecezjalny | Kościół diecezjalny lub eparchialny | Pasterzowanie konkretnej powierzonej części Ludu Bożego |
+| Biskup tytularny Kościoła pierwotnego w teologii Kodeksu | Kościół pierwotny, także w formie domowej i subdiecezjalnej | Szafarstwo święte i duchowe posłannictwo skierowane ku całemu Ludowi Bożemu |
 
-**Jak czytać zestawienie.** Tabela przedstawia analogie i granice, nie wykaz równoważnych urzędów. W szczególności projektowy związek posługi tytularnej z życiem Kościoła pierwotnego nie ustanawia koniecznej odpowiedniości jeden do jednego. Rozróżnienie może pomóc przypisać odpowiedzialność, ale nie wystarczy do wydania rozstrzygnięcia o konkretnej wspólnocie. W takim wypadku trzeba wrócić do znaczenia użytego tytułu, właściwej księgi i dokumentu, na który strona się powołuje.
+**§ 2.** Powszechny cel posłannictwa biskupa tytularnego nie znosi różnic między zakresem duchowej służby i kompetencjami urzędowymi.
 
-### Kan. 92.14. Przykłady wykładni
+**§ 3.** Wspólnota pierwotna nie istnieje wyłącznie dla swoich członków. Zachowuje własną tradycję, lecz jej dzieła miłości, prawdy, piękna i sprawiedliwości mogą służyć każdemu.
 
-1. Biskup z tytułem pomaga w diecezji na podstawie powierzonego zadania. Nie wynika z tego, że diecezję powierzono właśnie jemu.
-2. Wierni wyrażają wolę utworzenia wspólnoty i dokumentują ją w porządku domowym. Taki zapis nie jest dowodem erygowania katolickiej diecezji, eparchii ani uzyskania zewnętrznego uznania.
-3. Dokument wspomina wschodni Kościół katolicki. Najpierw należy ustalić, czy chodzi o uznanie Kościoła *sui iuris*, ustanowienie Kościoła patriarchalnego, czy erygowanie eparchii. Nazwy tych aktów nie są wymienne.
+### Kan. 92.14. Przykłady wykładni i działania
 
-**Dalsze przypadki i uzasadnienie.**
+**Kan. 92.14 § 1.** Wykładnia ma uwzględniać całość Kodeksu, naturę posługi oraz właściwe źródła prawa katolickiego. W szczególności:
 
-4. W protokole widnieją dwie daty: spotkania założycielskiego i podpisania protokołu. Należy zachować obie daty i opisać, co wydarzyło się każdego dnia. Nie wolno ich ujednolicić tylko po to, aby zapis wyglądał prościej.
-5. Grupa modli się w domu od lat, ale jej członkowie nie mówią jednym głosem o ustanowieniu nowej wspólnoty. Wspólną modlitwę można stwierdzić; aktu woli erygującej nie wolno wyprowadzić z samej frekwencji.
-6. Rodzina korzysta z nazwy „Kościół domowy” w katechetycznym sensie. Samo użycie nazwy nie przesądza, że wyraziła wolę w znaczeniu kan. 92.9 ani że przyjęła wewnętrzny ustrój opisany w Księdze VIa.
-7. Dwie osoby powołują się na to samo pismo, lecz jedna mówi o deklaracji, a druga o uznaniu. W porządku pokoju należy najpierw ustalić brzmienie i pochodzenie pisma, potem przedstawić obie interpretacje, a dalej wskazać, czego dokument bezspornie nie zawiera. Brak rozstrzygnięcia nie jest przyzwoleniem na oskarżanie drugiej strony o złą wolę.
-8. Notatka o zewnętrznym uznaniu pochodzi z relacji ustnej. Można odnotować, kto podał informację, ale przed publicznym oświadczeniem o statusie potrzebne jest źródło odpowiadające dokładnie za zakres twierdzenia. Trzeba zachować możliwość korekty bez zawstydzania osoby, która pomyliła życzliwe przyjęcie z formalnym uznaniem.
+1° rodzina żyjąca w wierze i komunii nie potrzebuje nowego chrztu ani indywidualnego aktu papieskiego dla każdego członka tylko dlatego, że nazywa swoją wspólnotę Kościołem domowym;
 
-### Kan. 92.15. Zakres obowiązywania projektu
+2° wspólnota zachowująca tradycję wschodnią ma odróżniać obrządek od struktury sui iuris; jej wielość kulturowa nie przeczy powszechności posłannictwa;
 
-Księga porządkuje język i propozycje autora. Nie ogłasza przepisów w imieniu Kościoła katolickiego, nie eryguje konkretnej wspólnoty, nikogo nie mianuje i nie potwierdza ważności święceń ani urzędu. Przy rozpatrywaniu relacji z innym porządkiem stosuje się jego własne przepisy i sprawdza jego własne dokumenty. Terminologię domową odczytuje się wspólnie z [Księgą VIa](./06a_ksiega_VIa_subdiecezja_i_patriarchat.md) i [Księgą XI](./11_ksiega_XI_odrebnosci_obrzadku.md).
+3° szafarstwo w rozumieniu Księgi XIII opisuje się przez sakrament kapłaństwa, powołanie, formację, posługę i odpowiedzialność, a nie przez samo odbycie obrzędu;
 
-**Pięć miar praktyki.** Prawda każe odróżnić to, co wykazano, od tego, czego dopiero się oczekuje. Piękno wymaga języka, który odsłania porządek rzeczy, zamiast zasłaniać go podniosłymi tytułami. Sprawiedliwość zabrania przypisywać innym obowiązków bez wskazania ich podstawy oraz rozstrzygać spraw bez wysłuchania człowieka, którego dotyczą. Miłość Boża stawia osobę przed pożytkiem sporu: służba nie wykorzystuje zależności ani czyjejś potrzeby przynależności. Pokój nie wymaga przemilczania różnic; wymaga, aby korygować błąd bez pogardy i pozostawić miejsce na prawdziwe porozumienie.
+4° brak dowodu uznania określonej instytucji nie dowodzi odrzucenia jej członków przez Kościół; nie stanowi też sam przez się dowodu uznania struktury;
 
-**Reguła lektury końcowej.** Księgę należy czytać razem z jej zastrzeżeniami, nie tylko przez efektowne zdanie wyrwane z kontekstu. Ma ułatwiać nazwanie tego, co jest wspólne, i tego, co się różni. Gdy tekst mówi o „erygowaniu wolą”, nie zastępuje katechezy o pochodzeniu Kościoła, prawa właściwego dla diecezji i eparchii ani uczciwego ustalenia, jaki akt rzeczywiście zaszedł.
+5° osoba potrzebująca pomocy, która nie wyznaje tej samej wiary, pozostaje adresatem miłości i posługi;
 
-## Aneks A — Matryca pojęć i ścieżka rozstrzygnięcia
+6° interpretację norm Kościoła Domowego odróżnia się od interpretacji KPK, KKKW i depozytu wiary katolickiej;
 
-| Pytanie | Potrzebny dowód lub rozróżnienie | Wniosek niedozwolony bez dalszych danych |
+7° wspólnota pierwotna organizująca katechezę, opiekę nad chorymi lub pomoc rodzinom realizuje powszechny cel służby również poza domem.
+
+### Kan. 92.15. Spójność Kodeksu i zasada powszechnej służby
+
+**Kan. 92.15 § 1.** Księgę XCII odczytuje się wspólnie z Księgami I, II, III, VI, VII, XI, XII i XIII. Rozwija ona ich zasady w odniesieniu do trzech postaci Kościoła i trzech posług biskupich.
+
+**§ 2.** W wykładni nie sprowadza się Objawienia do prywatnego interesu, Kościoła pierwotnego do zamkniętej grupy ani szafarza świętego do samej funkcji administracyjnej. Zarazem nie przedstawia się powszechnego adresu przekazu jako dowodu nowego Objawienia publicznego w katolickim rozumieniu ani jako potwierdzenia osobistego urzędu.
+
+**§ 3.** Nie przypisuje się Biskupowi Rzymu odrzucenia osoby lub Kościoła bez podstawy odnoszącej się do konkretnego aktu. Przyjęcie osób w pełnej komunii odróżnia się od uznawania struktur.
+
+**§ 4.** Podstawowym celem każdej postaci Kościoła jest służba: prawda bez fałszu, piękno bez pogardy, sprawiedliwość bez arbitralności, miłość bez warunkowania godności i pokój bez przymusu.
+
+## Aneks A — Konkordancja ksiąg i zakresu norm
+
+| Księga | Norma lub zakres | Znaczenie dla XCII |
 | --- | --- | --- |
-| Czy wspólnota żyje i działa? | Praktyka spotkań, służby i modlitwy, opisana z podaniem źródła. | Z samego istnienia wynika kanoniczne erygowanie. |
-| Czy wyrażono wolę ustanowienia? | Treść i okoliczności oświadczenia, z rozróżnieniem jego autora i osób obecnych. | Wszystkie osoby obecne lub wymienione w notatce stały się założycielami. |
-| Czy erygowano katolicką diecezję lub eparchię? | Właściwy porządek, podmiot kompetentny i akt odnoszący się do tej konkretnej struktury. | Sam zapis w projekcie domowym wykazuje taki skutek. |
-| Czy Kościół jest wschodnim katolickim Kościołem *sui iuris*? | Dowód uznania w znaczeniu właściwego prawa; nie tylko opis liturgii. | Użycie rytu, języka lub tytułu dowodzi formalnego uznania. |
-| Kim dana osoba jest dla wspólnoty? | Ustalenie tytułu, powierzonego urzędu, konkretnego zadania i granic zastępstwa. | Własna nazwa urzędu jest zewnętrznym mianowaniem. |
-| Czy redagowany tekst ma skutek wobec innego porządku? | Oddzielna weryfikacja dokumentu, kompetencji i konkretnego skutku. | Fakt poznania tekstu lub uprzejma odpowiedź oznacza jego aprobatę. |
+| [I — Normy ogólne](./01_ksiega_I_normy_ogolne.md) | kan. 8 | Biskup tytularny, Boże ustanowienie, powszechne posłannictwo |
+| [II — Lud Boży](./02_ksiega_II_lud_bozy.md) | kan. 14, 16 | Przyjęcie, chrzest, komunia, gościnność |
+| [III — Prawo kościelne](./03_ksiega_III_prawo_koscielne.md) | kan. 49, 61 | Prawo powszechne i autentyczna interpretacja |
+| [VI — Subdiecezja i hierarchia](./06_ksiega_VI_subdiecezja_i_patriarchat.md) | kan. 319–320 | Kościół pierwotny, biskup tytularny subdiecezjalny, relacje z diecezją i Rzymem |
+| [VII — Przyjęcie i oddalenie](./07_ksiega_VII_przyjecie_i_oddalenie.md) | zagadnienia przyjęcia; kan. 377 | Komunia, ochrona więzi, rozróżnienie kompetencji interpretacyjnych |
+| [XI — Odrębności obrządku](./11_ksiega_XI_odrebnosci_obrzadku.md) | kan. 496–502, 508, 513¹ | Obrządek domowy, posługi i sakramenty |
+| [XII — Objawienia](./12_ksiega_XII_objawienia.md) | preambuła i nauka o spektrum | Powszechny adres dobra, prawda, piękno, sprawiedliwość, miłość Boża |
+| [XIII — Sakramenty](./13_ksiega_XIII_sakramenty.md) | kan. 712–720 | Sakrament kapłaństwa, święcenia, konsekracja przez Ducha Świętego, szafarstwo |
+| [98 — Tradycja bizantyjsko-słowiańska](./98_tradycja_bizantyjsko_slowianska.md) | tradycja liturgiczna | Wschodnie dziedzictwo i wielość tradycji |
 
-**Ścieżka w pięciu krokach.** Najpierw nazwij rzecz: czy pytasz o wspólnotę, o jej pasterza, o początek czy o uznanie. Następnie zapisz porządek, do którego odnosisz pytanie. Później wskaż podmiot czynności i dowód jego działania, a dopiero potem określ skutek. Na końcu oddziel zdanie pewne od zdania warunkowego. Przykład: „Zachował się podpisany tekst deklaracji z dnia spotkania. Nie ustalono, czy i kiedy powstał odrębny akt ustanowienia subdiecezji”. Słowa te nie podważają wspólnoty ani nie ogłaszają tego, czego źródło nie potwierdza.
+Konkordancja nie zmienia numeracji ani treści pozostałych ksiąg. W razie różnicy terminologicznej stosuje się oznaczenie źródła, zgodnie ze [standardem identyfikacji kanonów](./standard_identyfikacji_kanonow.md).
 
-### Rejestr sprawy do użytku wewnętrznego
+## Aneks B — Źródła do pogłębienia i kontemplacji
 
-| Pole | Co należy zapisać |
-| --- | --- |
-| Przedmiot | Jedno zdanie: o co toczy się sprawa i czego nie rozstrzygamy. |
-| Porządek i podstawa | Księga projektu, KPK, KKKW lub inny właściwy dokument, zgodnie z kontekstem. |
-| Akt, autor i data | Co właściwie zrobiono, kto jest autorem, a kto świadkiem lub osobą sporządzającą zapis. |
-| Treść woli | Oświadczenie dotyczące przedmiotu, bez dopisywania intencji i bez przypisywania udziału innym. |
-| Dowód i jego ograniczenia | Oryginał, kopia, relacja, informacja niepełna lub status jeszcze niepotwierdzony. |
-| Skutek i następna czynność | Co wynika ze źródła i co trzeba jeszcze sprawdzić. Nie wpisuje się przyznania tytułu bez podstawy. |
-
-Formularz służy analizie sprawy, nie jest aktem erekcyjnym. Nie zastępuje wymogów przewidzianych dla czynności przez właściwe prawo. W kopii publicznej pozostawia się tylko informacje niezbędne do zrozumienia sprawy, a różnicę zdań opisuje się bez oceniania sumienia człowieka.
-
-## Aneks B — Czytanie źródeł i obraz do kontemplacji
-
-1. **Dz 2,42–47:** wynotuj praktyki, które budują wspólnotę. Oddziel świadectwo o jej życiu od późniejszych nazw struktur i czynności prawnych.
-2. **Lumen gentium 22–23:** wymień osobno prawdy wypowiedziane o następcy Piotra, kolegium biskupów i biskupie konkretnego Kościoła. Nie sprowadzaj ich do trzech stopni jednej drabiny.
-3. **Christus Dominus 11 oraz KPK, kan. 369 i 373:** odróżnij opis diecezji od wskazania właściwej władzy do jej erygowania. Obie informacje są potrzebne, lecz odpowiadają na inne pytania.
-4. **KKKW, kan. 27, 57, 85 i 177:** w osobnych rubrykach wpisz: uznanie Kościoła *sui iuris*, erygowanie Kościoła patriarchalnego i erygowanie eparchii. Nie mieszaj obrządku ze statusem danego Kościoła.
-5. **KKK 1655–1658 i kan. 92.9 tej Księgi:** nazwij, którą myśl objaśnia katolicki obraz życia rodzinnego, a która należy do autorskiego modelu erygowania wolą. Zbieżność języka może wzbogacać refleksję bez znoszenia różnic.
+1. Dz 2,42–47; Rz 16,5; 1 Kor 1,2: wielość wspólnot, Słowo, modlitwa, łamanie chleba i gościnność.
+2. KPK, kan. 204–205; KKKW, kan. 7–8, 896–901: chrzest, komunia i właściwa droga przyjęcia.
+3. KKKW, kan. 2, 27–41; Orientalium ecclesiarum 2–6: pierwotne tradycje, obrządek i jedność Kościołów.
+4. KPK, kan. 331, 368–376; KKKW, kan. 43–48, 177–179: zakres posług i odrębność struktur.
+5. Księga XIII, kan. 712–718; KPK, kan. 1008–1013; KKKW, kan. 743–746: porównanie rozumienia kapłaństwa i święceń.
+6. Księga III, kan. 61; KPK, kan. 16; KKKW, kan. 1498; Dei Verbum 4, 8–10: odróżnienie autentycznej interpretacji prawa od autentycznej interpretacji depozytu wiary.
 
 **Kontemplacja z obrazem.** [The Pentecost](https://www.metmuseum.org/art/collection/search/468566), twórca niewskazany, Florencja, XIV w.; haft z jedwabiu i nici metalowych na płótnie. The Metropolitan Museum of Art, The Cloisters Collection, 1960, nr 60.148.5. Muzeum oznacza reprodukcję jako *Public Domain*; zasady [Open Access (CC0)](https://www.metmuseum.org/hubs/open-access) sprawdzono 6 grudnia 2026 r. W księdze zachowano odnośnik, nie kopię obrazu. Jest to późniejsza interpretacja sceny Zesłania Ducha Świętego, nie świadectwo formy ustanawiania diecezji ani dokument z czasu apostołów.
 
-**Alternatywa tekstowa.** Nie trzeba otwierać obrazu, aby wykonać medytację. Punktem wyjścia jest wspólnota zgromadzona wokół wydarzenia, które odczytuje jako dar, a nie jako własną zasługę. W świetle Dz 2 zapytaj: które praktyki łączą ludzi mimo różnic i jak odróżnić tę jedność od wymuszonej zgody? Zestaw odpowiedź z zasadą erygowania wolą. Rozważ, jak wspólnota może uszanować osobę, która chce słuchać lub modlić się razem, ale nie deklaruje jeszcze swojej zgody na współzałożenie.
+**Alternatywa tekstowa.** Nie trzeba otwierać obrazu, aby wykonać medytację. Punktem wyjścia jest wspólnota zgromadzona wokół wydarzenia, które odczytuje jako dar, a nie jako własną zasługę. W świetle Dz 2 zapytaj: które praktyki łączą ludzi mimo różnic i jak odróżnić tę jedność od wymuszonej zgody? Rozważ, jak wspólnota pierwotna może służyć wszystkim ludziom, zachowując własną tradycję, komunię i wolność sumienia.
 
 ### Modlitwa końcowa
 
-Boże prawdy i pokoju, ucz nas nazywać rzeczy tak, jak się mają, i nie powoływać się na władzę, której nam nie powierzono. Niech piękno słowa służy zrozumieniu, sprawiedliwość broni wolności sumienia, a Twoja miłość prowadzi do służby, której nie mierzy się tytułem. Daj nam cierpliwość wysłuchać długo tego, z kim się nie zgadzamy, odwagę poprawić własny błąd i pokój, który nie potrzebuje przemilczenia prawdy. Amen.
+Boże Ojcze, źródło prawdy i pokoju, niech Duch Święty prowadzi wszystkie wspólnoty do służby całemu Ludowi Bożemu. Niech piękno słowa służy zrozumieniu, sprawiedliwość broni wolności sumienia, a Twoja miłość prowadzi do służby, której nie mierzy się tytułem. Daj nam cierpliwość wysłuchać długo tego, z kim się nie zgadzamy, odwagę poprawić własny błąd i pokój, który nie potrzebuje przemilczenia prawdy. Amen.
 
-## Źródła porównawcze
+## Źródła kanoniczne, soborowe i biblijne
 
 - [Kodeks Prawa Kanonicznego, kan. 113–114](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann96-123_en.html): osobowość moralna Kościoła katolickiego i Stolicy Apostolskiej; podstawy ustanawiania osób prawnych.
 - [Kodeks Prawa Kanonicznego, kan. 331](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html) oraz [kan. 368–369, 373, 376 i 381](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html): Biskup Rzymski, diecezja, erygowanie, biskupi diecezjalni i tytularni.
@@ -281,3 +397,13 @@ Boże prawdy i pokoju, ucz nas nazywać rzeczy tak, jak się mają, i nie powoł
 - [Sobór Watykański II, Lumen gentium, nr 12, 21 i 24](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html): rozeznanie charyzmatów, konsekracja biskupia i misja kanoniczna w nauczaniu katolickim.
 - [Kodeks Prawa Kanonicznego, kan. 1012–1014](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html): szafarz święceń i normy dotyczące konsekracji biskupiej.
 - [Kongregacja Nauki Wiary, Iuvenescit Ecclesia, nr 17–18](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20160516_iuvenescit-ecclesia_en.html): charyzmaty i kryteria ich rozeznawania w Kościele katolickim.
+- [KPK — pełny indeks kodeksu](https://www.vatican.va/archive/cod-iuris-canonici/cic_index_en.html).
+- [KPK, kan. 204–207](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann204-207_en.html): komunia.
+- [KKKW — pełny indeks tytułów i kanonów](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_index-codex-can-eccl-orient.html).
+- [KKKW — część I](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html): kan. 1–2, 7–8, 27–41, 42–54, 55–176, 177–179.
+- [KKKW — część II](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html): m.in. kan. 584–666, 743–746, 896–908.
+- [KKKW — część III](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-3.html): tytuł XXIX, w tym kan. 1498–1501.
+- [Orientalium ecclesiarum, 2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html): wielość Kościołów i dziedzictwo wschodnie.
+- [Dei Verbum, 4, 8–10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html): pełnia Objawienia w Chrystusie i interpretacja depozytu wiary.
+- [Omnium in mentem](https://www.vatican.va/content/benedict-xvi/en/apost_letters/documents/hf_ben-xvi_apl_20091026_codex-iuris-canonici.html): aktualizacja KPK, kan. 1008–1009.
+- [Archiwum kodeksów i zmian prawa kanonicznego](https://www.vatican.va/archive/cdc/index.htm): teksty kodeksów i późniejsze akty nowelizujące.
