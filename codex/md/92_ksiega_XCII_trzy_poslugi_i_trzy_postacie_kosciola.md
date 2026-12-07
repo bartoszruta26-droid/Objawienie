@@ -8,7 +8,7 @@ Kościół Chrystusowy jest powołany do służby całemu Ludowi Bożemu. Jedno�
 
 Niniejsza Księga rozwija trzy postacie Kościoła oraz trzy posługi biskupie, zachowując założenia Ksiąg I, II, III, VI, VII, XI, XII i XIII. Szczególne znaczenie mają Księga I, kan. 8, Księga II, kan. 14 i 16, Księga III, kan. 61, Księga VI, kan. 319–320, oraz Księga XIII, kan. 712–718.
 
-**Zasada powszechności.** Objawienia przedstawione w Księdze XII są kierowane ku dobru wszystkich ludzi, a ich wykładnia w niniejszym Kodeksie ma charakter wspólnotowy i normatywny oraz powszechnego adresu. W teologii Kodeksu Objawienie o miłości Bożej, prawdzie, pięknie i sprawiedliwości stanowi miarę posługi. W katolickiej nauce Objawienie publiczne osiąga pełnię w Chrystusie, a autentyczna interpretacja depozytu wiary należy do Urzędu Nauczycielskiego Kościoła (Dei Verbum 4, 8–10; KKK 66–67). Powszechny adres nauczania nie oznacza sam przez się zatwierdzenia konkretnego przekazu przez Kościół katolicki.
+**Zasada powszechności.** Objawienia przedstawione w Księdze XII są kierowane ku dobru wszystkich ludzi, a ich wykładnia w niniejszym Kodeksie ma charakter wspólnotowy, normatywny i powszechny co do adresu nauczania. W teologii Kodeksu Objawienie o miłości Bożej, prawdzie, pięknie i sprawiedliwości stanowi miarę posługi. W katolickiej nauce Objawienie publiczne osiąga pełnię w Chrystusie, a autentyczna interpretacja depozytu wiary należy do Urzędu Nauczycielskiego Kościoła (Dei Verbum 4, 8–10; KKK 66–67). Powszechny adres nauczania nie oznacza sam przez się zatwierdzenia konkretnego przekazu przez Kościół katolicki.
 
 **Zasada komunii.** Przyjęcie osoby ochrzczonej pozostającej w pełnej komunii nie jest aktem tworzącym na nowo jej przynależność do Kościoła. W tym znaczeniu Księgi II, VI i VII przyjmują zasadę ex ipso iure, z mocy prawa. Nie utożsamia się braku aktu potwierdzającego urząd z wykluczeniem osoby ze wspólnoty wiary ani przynależności osoby z kanonicznym erygowaniem instytucji.
 
@@ -74,15 +74,23 @@ Normy 92.1–92.15 zachowują dotychczasowe identyfikatory. Przez KPK rozumie si
 
 **§ 4.** Wspólnota pierwotna i diecezja współdziałają przez modlitwę, głoszenie Słowa, wychowanie, dzieła miłosierdzia i zachowanie komunii. Księga VI, kan. 319–320, przedstawia ich relację w porządku Kościoła Domowego.
 
-### Kan. 92.6. Biskup tytularny
+### Kan. 92.6. Biskup tytularny Kościoła pierwotnego (*De episcopo titulari Ecclesiae primitivae*)
 
-**Kan. 92.6 § 1.** W teologii Kodeksu Kościoła Domowego biskup tytularny Kościoła pierwotnego jest rozpatrywany jako szafarz święty, pasterz, nauczyciel, kapłan świętego kultu i sprawujący posługę kierowania. Zgodnie z Księgą I, kan. 8, Księgą VI, kan. 319–320, oraz Księgą XIII, kan. 712–718, źródłem sakramentu kapłaństwa jest nadanie Boga Ojca i konsekracyjne działanie Ducha Świętego.
+**Kan. 92.6 § 1.** Zgodnie z nauką Księgi I, kan. 8, Księgi VI, kan. 319–320, Księgi XI, kan. 496–502, i Księgi XIII, kan. 712–718, biskup tytularny Kościoła pierwotnego jest ustanawiany z nadania Boga Ojca i konsekrowany przez działanie oraz natchnienie Ducha Świętego do posługi kapłańskiej, szafarstwa świętego, głoszenia Słowa i pasterzowania całemu Ludowi Bożemu. Jest to definicja teologiczna Kodeksu Kościoła Domowego, nie stwierdzenie statusu kanonicznego konkretnej osoby.
 
-**§ 2.** Powszechność duchowego posłannictwa obejmuje cały Lud Boży, także ludzi niewierzących jako adresatów miłosierdzia i pomocy. Nie ogranicza się ona do jednego domu, diecezji, kraju lub narodu. Nie oznacza władzy przymuszania kogokolwiek ani nieograniczonej jurysdykcji nad osobami lub strukturami.
+**§ 2.** Sakrament kapłaństwa stanowi podstawę świętej posługi w rozumieniu Księgi XIII. Boże powołanie, dar Ducha Świętego i konsekracja tworzą jedność teologiczną, której owocem jest służba. Obrzęd święceń oraz powierzenie określonego urzędu są rozpatrywane odrębnie.
 
-**§ 3.** W porządku Kodeksu subdiecezję i hierarchię określa Księga VI. Biskup tytularny subdiecezjalny jest pierwszym hierarchą, z którym wierny spotyka się w życiu wspólnoty pierwotnej, zgodnie z zasadą primus inter pares.
+**§ 3.** Pasterzowanie obejmuje cztery wzajemnie powiązane zadania: 1° nauczanie i autentyczną wykładnię norm właściwego Kodeksu; 2° kapłaństwo świętego kultu i szafarstwo zgodnie z Księgą XIII; 3° kierowanie życiem wspólnoty w granicach właściwego prawa; 4° powszechne apostolstwo miłości, pokoju, prawdy, piękna i sprawiedliwości.
 
-**§ 4.** Katolicka definicja biskupa tytularnego w KPK, kan. 376, i KKKW, kan. 179, dotyczy biskupa bez powierzonej mu własnej diecezji lub eparchii. Nie jest ona definicją sakramentu kapłaństwa przyjętą w Księdze XIII; katolicki status biskupi i kompetencje urzędowe podlegają własnym normom KPK i KKKW.
+**§ 4.** Powszechność duchowego posłannictwa odnosi się do dobra wszystkich ludzi, także niewierzących. Zakres konkretnego urzędu i jurysdykcji pozostaje określony prawem właściwego porządku. Powszechność służby obejmuje głoszenie, formację, miłosierdzie, pomoc i budowanie pokoju.
+
+**§ 5.** W porządku Kodeksu subdiecezję i hierarchię określa Księga VI. Biskup tytularny subdiecezjalny jest pierwszym hierarchą, z którym wierny spotyka się w życiu wspólnoty pierwotnej, zgodnie z zasadą primus inter pares. Zgodnie z Księgą XI, kan. 500 § 4, pojęcie biskupa tytularnego może w tym porządku występować także bez objęcia konkretnej subdiecezji.
+
+**§ 6.** W typologii Księgi XIII sakrament kapłaństwa i powszechna posługa szafarza świętego określane są jako wyższa forma posługi ze względu na źródło daru oraz powszechny cel pasterzowania. Obrzęd nałożenia rąk lub namaszczenia, związany z przygotowaniem, potwierdzeniem i powierzeniem określonego zadania, określa się jako niższą formę posługi w tej typologii. Rozróżnienie odnosi się do nauki Kodeksu, a nie do katolickiej hierarchii sakramentalnej ani godności osób.
+
+**§ 7.** W katolickim prawie kanonicznym KPK, kan. 375 § 1, oraz KKKW, kan. 178, łączą posługę biskupią z Bożym ustanowieniem, następcami Apostołów, działaniem Ducha Świętego i odpowiedzialnością pasterską. KPK, kan. 375 § 2, i katolicka nauka o konsekracji biskupiej wiążą wykonywanie zadań biskupich z sakramentalnymi święceniami i hierarchiczną komunią. KPK, kan. 376, i KKKW, kan. 179, określają biskupów tytularnych przez odróżnienie ich od biskupów diecezjalnych lub eparchialnych. Szczegółowa relacja tych pojęć do nauki Księgi XIII została wyjaśniona w wykładni kan. 92.6.
+
+**§ 8.** Posługa biskupa tytularnego Kościoła pierwotnego jest ukierunkowana na budowanie wspólnoty, a jej owoce rozpoznaje się przez służbę, odpowiedzialność, wierność Słowu, ochronę godności człowieka i troskę o jedność. Powołanie nie zwalnia z rozeznania i odpowiedzialności za wykonywane czynności.
 
 ### Wykładnia szczegółowa — kapłaństwo i posługa szafarza świętego
 
@@ -167,6 +175,82 @@ Powszechne pasterzowanie oznacza otwartość głoszenia, nauczania, modlitwy, mi
 
 Według Księgi XII służbę określa jedno spektrum prawdy, piękna i sprawiedliwości w miłości Bożej. Prawda wymaga rzetelnej wykładni; piękno — harmonii słowa i czynu; sprawiedliwość — ochrony godności wszystkich; miłość — powszechnej gotowości do służby; pokój — pojednania bez przymusu.
 
+#### 92.6.13. Źródło powołania i jedność posłannictwa (*De vocatione et missione*)
+
+W nauce Księgi XIII kapłaństwo rozpatruje się jako dar, a nie jako własność szafarza. Nadanie Boga Ojca określa źródło powołania; natchnienie i działanie Ducha Świętego określają sposób konsekracji w tej teologii; Chrystus jest wzorem służby. Trzy wymiary prowadzą do jednego celu: uświęcania życia, przekazywania Słowa i pasterzowania w miłości.
+
+Powołanie i posługa są związane ze sobą przez odpowiedzialność. Dar nie jest nagrodą za tytuł ani samoistnym roszczeniem wobec innych osób. Jego cel wyraża się przez zdolność służenia wspólnocie i osobom pozostającym poza nią. W tej perspektywie powszechność posłannictwa ma znaczenie teologiczne i praktyczne: dotyczy wszelkich narodów i środowisk, w których człowiek potrzebuje dobra, wiedzy, opieki i pojednania.
+
+Biblijne źródła tej refleksji obejmują Hbr 5,4–6 (powołanie do służby), Dz 13,1–4 (posłanie), Dz 20,28 (troska o wspólnotę) i 1 Kor 12 (różnorodność darów dla wspólnego dobra). W prawie katolickim analogiczną orientację posługi biskupiej wyrażają KPK 375 i KKKW 178; warunki uzyskania urzędu i sakramentalnych święceń określają jednak odrębne przepisy.
+
+#### 92.6.14. Szafarz święty — sakrament i siedem zakresów służby
+
+Wykładnia Księgi XIII, kan. 643 § 4, 712–718, łączy sakrament kapłaństwa i konsekrację przez Ducha Świętego z szafarstwem w porządku Kościoła Domowego. Każdy sakrament zachowuje właściwą sobie naturę, znak, cel i warunki jego sprawowania. W szczególności nie utożsamia się kompetencji szafarza z zastępowaniem zgody człowieka przyjmującego sakrament.
+
+| Zakres | Znaczenie posługi według Księgi XIII |
+| --- | --- |
+| Chrzest | Służba przyjęciu i inicjacji chrześcijańskiej, z zachowaniem właściwej intencji i formy |
+| Bierzmowanie | Formacja i umocnienie życia wiary w odniesieniu do Darów Ducha Świętego |
+| Eucharystia | Przewodniczenie celebracji w porządku Kodeksu i budowanie komunii |
+| Pokuta i pojednanie | Posługa pojednania, odpowiedzialności oraz naprawy krzywdy |
+| Namaszczenie chorych | Duchowe wsparcie chorego, modlitwa i miłosierdzie |
+| Kapłaństwo | Formacja, rozeznanie i obrzędy potwierdzające powołanie; źródłem sakramentu według Księgi XIII jest Bóg |
+| Małżeństwo | Towarzyszenie małżonkom, asystowanie i błogosławieństwo, z poszanowaniem ich wzajemnej zgody |
+
+Zakres ten stanowi syntezę nauki Księgi XIII. W sprawowaniu czynności w Kościele katolickim mają zastosowanie jego własne przepisy dotyczące szafarzy i sakramentów (KPK, księga IV; KKKW, tytuł XVI). Zestawienie nie nadaje indywidualnych uprawnień katolickich.
+
+#### 92.6.15. Dwa zakresy posługi: powszechny i powierzony
+
+| Kryterium | Posługa szafarza świętego według nauki Kodeksu | Posługa związana z obrzędem i powierzonym zadaniem |
+| --- | --- | --- |
+| Źródło | Sakrament kapłaństwa jako dar Boga Ojca przez Ducha Świętego | Przygotowanie, publiczne potwierdzenie lub powierzenie funkcji |
+| Cel | Pasterzowanie ku dobru całego Ludu Bożego | Wykonywanie określonego zadania |
+| Przestrzeń służby | Powszechna misja duchowa | Właściwa wspólnota, instytucja lub zakres zadania |
+| Odpowiedzialność | Nauczanie, uświęcanie, szafarstwo, służba | Wierność powierzonemu zadaniu i właściwemu prawu |
+| Relacja do urzędu | Konkretny urząd wymaga określenia kompetencji | Powierzenie urzędu wyznacza kompetencje |
+
+Obie formy rozpatruje się w świetle nauki Ksiąg XI i XIII. Powszechny wymiar pierwszej formy nie wymaga umniejszania pracy pasterzy diecezjalnych ani ich własnej odpowiedzialności. Miłość Boża jest wspólnym celem służby. W katolickim nauczaniu biskupi diecezjalni i tytularni uczestniczą w odpowiedzialności za cały Kościół, a zakres urzędu diecezjalnego nie wyczerpuje ich posłannictwa (Lumen gentium 23; KPK 782). Jest to istotna różnica między typologią niniejszego Kodeksu a doktryną katolicką.
+
+#### 92.6.16. Pasterz całego Ludu Bożego — posługa nauczania
+
+Pasterzowanie obejmuje przekazywanie nauki w sposób dostępny, prawdziwy i odpowiedzialny. Nauczanie może przekraczać granice terytorialne dzięki katechezie, książkom, tłumaczeniom, dziełom naukowym i formacji. W świetle Księgi XII wszystkie te działania powinny służyć jednemu spektrum prawdy, piękna i sprawiedliwości w miłości Bożej.
+
+Autentyczną wykładnię przepisów Kodeksu prowadzi się zgodnie z Księgą III, kan. 61, oraz Księgą VII, kan. 377. W odniesieniu do katolickiego prawa i nauki zachowuje się właściwość określoną w KPK, kan. 16, 747–755, oraz KKKW, kan. 595–606 i 1498–1501. Powszechne przeznaczenie katechezy jest odrębnym zagadnieniem od kompetencji do wydawania powszechnie wiążących aktów.
+
+#### 92.6.17. Pasterz całego Ludu Bożego — posługa uświęcania
+
+Uświęcanie w rozumieniu Księgi XII obejmuje drogę od uporządkowania i przygotowania do dopełnienia, błogosławienia, uświęcenia, podnoszenia i miłości. Posługa szafarza świętego ma pomagać człowiekowi rozwijać wiarę i odpowiedzialność, wspierać życie rodzin, chronić słabych oraz budować wspólnotę zdolną do pojednania.
+
+Powszechność tej misji oznacza otwartość na ludzi różnych stanów, kultur i tradycji. Obejmuje pomoc ludziom samotnym, potrzebującym, chorym i niewierzącym, z zachowaniem wolności sumienia. Wykonywanie poszczególnych czynności sakramentalnych określa prawo właściwe dla ich sprawowania. Miłosierdzie nie wymaga przejęcia władzy nad sumieniem człowieka.
+
+#### 92.6.18. Pasterz całego Ludu Bożego — posługa kierowania
+
+W Kodeksie posługę kierowania odczytuje się w związku z Księgą VI o subdiecezji oraz Księgą VIII o przekazywaniu hierarchii. Jej treścią jest troska o wspólnotę, organizacja formacji, zapewnienie ciągłości służby, ochrona powierzonych dóbr i sprawiedliwe rozstrzyganie spraw. Powszechna duchowa misja ma sprzyjać współpracy między wspólnotami.
+
+W katolickim porządku władza rządzenia i urzędy podlegają normom KPK, kan. 129–144 i 145–196, oraz KKKW, kan. 936–978 i 979–995. Rozróżnienie między troską o wszystkich ludzi a właściwą kompetencją prawną pozwala służyć powszechnie i jednocześnie zachowywać odpowiedzialność wobec każdej wspólnoty.
+
+#### 92.6.19. Jedność z Kościołami i posługa przyjęcia
+
+Posługa biskupa tytularnego Kościoła pierwotnego obejmuje troskę o zachowanie więzi, gościnność, szacunek dla obrządków i współdziałanie w dziełach miłości. Księgi II, VI i VII rozpatrują przyjęcie osoby i wspólnoty przez zasadę komunii i zgodności z prawem. W świetle kan. 92.12 relacja z Biskupem Rzymu jest ujmowana przede wszystkim w perspektywie jedności, a nie jako przeciwstawienie Kościoła pierwotnego Kościołowi powszechnemu.
+
+KPK, kan. 204–205 i 755, oraz KKKW, kan. 7–8, 39–41 i 902–908, stanowią ważne odniesienia do więzi kościelnych, zachowania dziedzictwa oraz troski o jedność chrześcijan. Współpraca może mieć charakter naukowy, charytatywny, formacyjny i duszpasterski w zakresie właściwym jej uczestnikom.
+
+#### 92.6.20. Konkordancja definicji biskupa tytularnego
+
+| Źródło | Przedmiot | Znaczenie w XCII |
+| --- | --- | --- |
+| Księga I, kan. 8 | Definicje i powszechny cel posługi | Podstawowa definicja ustrojowa |
+| Księga VI, kan. 319–320 | Subdiecezja, hierarcha, Boże ustanowienie w nauce Kodeksu | Relacja posługi i wspólnoty pierwotnej |
+| Księga VII, kan. 345–349 | Przyjęcie osoby, posługi, dóbr, obrządku i wspólnoty | Zasada komunii i przyjęcia w nauce Kodeksu |
+| Księga XI, kan. 496–502 | Posługi, stopnie, dwa rodzaje biskupstwa | Rozróżnienie sposobów ustanowienia i zakresu służby |
+| Księga XII | Objawienia o spektrum i miłości Bożej | Cel i miara pasterzowania |
+| Księga XIII, kan. 712–718 | Sakrament kapłaństwa, konsekracja przez Ducha i szafarstwo | Podstawa teologiczna posługi |
+| KPK, kan. 375–376 | Katolicka definicja biskupów, zadania i typologia | Porównanie źródła i zakresu urzędu |
+| KKKW, kan. 178–179 | Biskup eparchialny i tytularny | Porównanie tradycji wschodniej |
+| KPK, kan. 1008–1013; KKKW, kan. 743–745 | Sakramentalne święcenia i mandat | Rozróżnienie katolickiej doktryny sakramentalnej od nauki Księgi XIII |
+
+Konkordancję stosuje się łącznie z pozostałymi normami ksiąg, bez przypisywania jednemu kanonowi skutków prawnych przewidzianych dla innego porządku.
+
 ## Tytuł III — TRZY POSTACIE KOŚCIOŁA
 
 ### Kan. 92.7. Kościół powszechny
@@ -203,7 +287,7 @@ Według Księgi XII służbę określa jedno spektrum prawdy, piękna i sprawied
 
 Dzieje Apostolskie przedstawiają życie wspólnot zgromadzonych wokół nauki apostolskiej, łamania chleba, modlitwy i dzielenia się dobrami (Dz 2,42–47). Jerozolima, Antiochia, wspólnoty Azji Mniejszej oraz Kościół Rzymu ukazują geograficzną i kulturową wielość pierwszych wspólnot. Listy apostolskie są kierowane zarówno do konkretnych Kościołów (1 Kor 1,2), jak i do szerszego kręgu wiernych. W Rz 16,5, Kol 4,15 i Flm 2 pojawia się wspólnota zbierająca się w domu.
 
-Początek w domu nie czyni wspólnoty prywatną w znaczeniu wyłącznego interesu gospodarzy. Gościnność, świadectwo i służba kierują ją ku innym. Historyczne świadectwo o zgromadzeniu domowym nie jest jednak aktem współczesnego erygowania diecezji lub Kościoła sui iuris.
+Pierwsza wspólnota domowa jest miejscem przekazywania wiary, a gościnność, świadectwo i służba kierują jej posłannictwo ku wszystkim ludziom. Historyczne świadectwo o zgromadzeniu domowym nie jest jednak aktem współczesnego erygowania diecezji lub Kościoła sui iuris.
 
 #### B. Tradycje Kościołów wschodnich
 
@@ -417,7 +501,7 @@ W niniejszym Kodeksie wykładnia XCII ma rozwijać zasady przyjęte w innych ksi
 
 **Kan. 92.12 § 1.** Zgodnie z Księgą II, kan. 14, Księgą VI, kan. 319–320, i Księgą VII przyjęcie w znaczeniu przynależności do Kościoła przez chrzest i pełną komunię ma charakter wynikający z prawa (ex ipso iure). Osoba już pozostająca w pełnej komunii nie staje się katolikiem ponownie przez odrębny akt przyjęcia do wspólnoty domowej.
 
-**§ 2.** KPK, kan. 204–205, oraz KKKW, kan. 7–8, określają więź chrztu z Ludem Bożym oraz przesłanki pełnej komunii katolickiej. Pełna komunia obejmuje wyznanie wiary, sakramenty i zwierzchnictwo kościelne. Nie sprowadza się jej do prywatnej deklaracji ani uzyskania odrębnego osobistego dekretu Biskupa Rzymu w każdym przypadku.
+**§ 2.** KPK, kan. 204–205, oraz KKKW, kan. 7–8, określają więź chrztu z Ludem Bożym oraz przesłanki pełnej komunii katolickiej. Pełna komunia obejmuje wyznanie wiary, sakramenty i zwierzchnictwo kościelne. Więzi te określają przynależność wiernych bez konieczności uzyskiwania osobnego dekretu Biskupa Rzymu przez każdą osobę.
 
 **§ 3.** Zasada „gość w dom, Bóg w dom” oraz zasada przyjęcia z mocy prawa nie pozwalają przypisywać Biskupowi Rzymu odmowy przyjęcia Kościoła pierwotnego bez ustalonego aktu o określonej treści. Brak dokumentu w zbiorze nie jest dowodem odmowy. Wspólnota nie może wnioskować o wykluczeniu swoich wiernych z samego braku potwierdzenia jej struktury.
 
@@ -438,13 +522,13 @@ W niniejszym Kodeksie wykładnia XCII ma rozwijać zasady przyjęte w innych ksi
 
 #### Zasada przyjęcia w Księdze VII — wykładnia systemowa
 
-Księga VII, kan. 345–349, rozpatruje przyjęcie biskupa tytularnego subdiecezjalnego wraz z jego posługą, dobrami i obrządkiem oraz status subdiecezji. Kan. 345 § 5 wyraża w porządku niniejszego Kodeksu zasadę przyjęcia z mocy prawa i zgodności z prawem. Wykładnia XCII ma zachować tę zasadę w związku z Księgą II i VI, a nie zastępować ją twierdzeniem o odrzuceniu wspólnoty.
+Księga VII, kan. 345–349, ujmuje przyjęcie w porządku Kodeksu Kościoła Domowego jako personalno-instytucjonalne: obejmuje osobę biskupa tytularnego subdiecezjalnego, jego posługę, subdiecezję, obrządek i dobra. Kan. 345 § 5 wyraża zasadę przyjęcia z mocy prawa i zgodności z prawem. Księga XCII zachowuje tę zasadę w wykładni teologii i prawa własnego dzieła, w połączeniu z Księgą II, kan. 14 i 16, oraz Księgą VI, kan. 319–320.
 
-Przyjęcie z mocy prawa w rozumieniu Kodeksu dotyczy więzi osoby i wspólnoty oraz jej otwartości na komunię. W katolickim prawie kanonicznym odróżnia się trzy sytuacje: istniejącą przynależność osoby ochrzczonej w pełnej komunii (KPK 204–205; KKKW 7–8), przyjęcie do pełnej komunii osoby dotąd poza nią (KKKW 896–901) i uznanie lub erygowanie instytucji (KKKW 27, 57, 177; KPK 373). Przepis o pierwszej sytuacji nie zastępuje wymogów dotyczących dwóch pozostałych. Tak samo prawo wiernych do podejmowania inicjatyw apostolskich w KPK, kan. 216, i KKKW, kan. 19, nie oznacza automatycznej zgody na nadanie inicjatywie oficjalnej nazwy katolickiej.
+Zasada ta wyraża powszechność miłości Bożej, pierwszeństwo komunii i otwartość wspólnoty. Zgodnie z nią przynależność wiernych posiadających więzi pełnej komunii opiera się na chrzcie, wyznaniu wiary, sakramentach i zwierzchnictwie kościelnym. Przyjęcie rozpatruje się pozytywnie jako budowanie jedności, nie jako domniemanie odrzucenia. Wobec ludzi pozostających poza pełną komunią zachowuje się gościnność i służbę miłości.
 
-Nie należy zatem przedstawiać braku osobistego aktu Biskupa Rzymu jako automatycznego wyłączenia wiernych z Kościoła. Nie należy też stwierdzać, że konkretny urząd, obrządek, majątek lub instytucja zostały prawnie uznane tylko na podstawie normy innego porządku. W przypadku rzeczywistego sporu stosuje się reguły dotyczące właściwego aktu i prawa do jego zaskarżenia. Księga VII, kan. 350, opisuje postępowanie według założeń Kodeksu; KKKW, tytuł XXII, określa katolicki porządek rekursów administracyjnych.
+**Relacja do katolickiego prawa kanonicznego.** KPK 204–205 i KKKW 7–8 określają więzi pełnej komunii osoby. KKKW 896–901 reguluje przyjmowanie osób dotąd poza pełną komunią, natomiast KKKW 27, 57, 177 oraz KPK 373 dotyczą statusu instytucjonalnego i erygowania struktur. Z tego względu personalno-instytucjonalna zasada przyjęcia Księgi VII jest normą teologiczno-ustrojową dzieła, a nie dowodem, że Stolica Apostolska dokonała konkretnego uznania biskupa, obrządku, majątku albo struktury. Stosowne skutki katolickiego prawa wynikają z właściwych przesłanek i aktów. Wszelkie rzeczywiste spory rozpoznaje się z poszanowaniem prawa i kompetencji, w tym przepisów dotyczących rekursów administracyjnych.
 
-Zasada miłości Bożej i niewykluczania oznacza, że człowiek pozostaje adresatem miłosierdzia, a jego godności nie znosi brak określonej funkcji. Nie należy utożsamiać tej zasady z brakiem wszelkich ograniczeń prawnych w KPK i KKKW. Pasterzowanie i przyjęcie człowieka nie są tym samym co udzielenie mu władzy nad innymi osobami.
+**Zasada jedności:** Bóg jest źródłem miłości i wszyscy ludzie są jej adresatami; przyjęcie, troska o jedność i miłosierdzie są obowiązkami wspólnoty. Godność człowieka jest niezależna od posiadanego urzędu oraz określonych uprawnień kanonicznych.
 
 ## Tytuł V — ZASADY STOSOWANIA I WYKŁADNI
 
@@ -484,9 +568,9 @@ Zasada miłości Bożej i niewykluczania oznacza, że człowiek pozostaje adresa
 
 **Kan. 92.15 § 1.** Księgę XCII odczytuje się wspólnie z Księgami I, II, III, VI, VII, XI, XII i XIII. Rozwija ona ich zasady w odniesieniu do trzech postaci Kościoła i trzech posług biskupich.
 
-**§ 2.** W wykładni nie sprowadza się Objawienia do prywatnego interesu, Kościoła pierwotnego do zamkniętej grupy ani szafarza świętego do samej funkcji administracyjnej. Zarazem nie przedstawia się powszechnego adresu przekazu jako dowodu nowego Objawienia publicznego w katolickim rozumieniu ani jako potwierdzenia osobistego urzędu.
+**§ 2.** Wykładnia ukazuje powszechny adres Objawień Księgi XII, apostolskie dziedzictwo Kościoła pierwotnego oraz sakramentalny i pasterski wymiar posługi szafarza świętego. Zasady te odczytuje się zgodnie z preambułą i kan. 92.3, z zachowaniem rozróżnienia porządków teologicznych i prawnych.
 
-**§ 3.** Nie przypisuje się Biskupowi Rzymu odrzucenia osoby lub Kościoła bez podstawy odnoszącej się do konkretnego aktu. Przyjęcie osób w pełnej komunii odróżnia się od uznawania struktur.
+**§ 3.** Zasadę przyjęcia z mocy prawa rozwija się zgodnie z Księgami II, VI i VII oraz kan. 92.12 niniejszej Księgi. Jedność wspólnoty buduje się przez komunię, zachowanie tradycji i powszechną posługę.
 
 **§ 4.** Podstawowym celem każdej postaci Kościoła jest służba: prawda bez fałszu, piękno bez pogardy, sprawiedliwość bez arbitralności, miłość bez warunkowania godności i pokój bez przymusu.
 
