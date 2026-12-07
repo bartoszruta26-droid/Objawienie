@@ -1,0 +1,5 @@
+id,material,status,co_zanotowac
+NP1,Film z istotnym sygnałem i napisami tylko do dialogu,brak ważnej informacji dźwiękowej,czas i znaczenie sygnału
+NP2,Pełna transkrypcja obok filmu bez napisów zsynchronizowanych,transkrypcja nie zastępuje napisów,brak napisów w odtwarzaczu i położenie transkrypcji
+NP3,Wyraźnie oznaczona alternatywa pełnej instrukcji,zweryfikuj warunki wyjątku 1.2.2,treść do porównania i miejsce etykiety
+NP4,Automatyczne napisy mylą mówców i są opóźnione,napisy trzeba poprawić,odcinek nagrania i skutek błędu

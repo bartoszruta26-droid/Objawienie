@@ -1296,6 +1296,7 @@
 - [26.1: podpowiedzi po najechaniu i fokusie](26_1_koncowy_projekt_organizacyjny.md#2929-czy-podpowiedź-da-się-przeczytać-i-zamknąć) · [Karta CSV](materialy/26_1_karta_podpowiedzi_po_fokusie.csv)
 - [26.1: kontrola automatycznego dźwięku](26_1_koncowy_projekt_organizacyjny.md#2930-czy-automatyczny-dźwięk-ma-własną-kontrolę) · [Karta CSV](materialy/26_1_karta_kontroli_automatycznego_dzwieku.csv)
 - [26.1: zachowanie sensu w kolejności odczytu](26_1_koncowy_projekt_organizacyjny.md#2931-czy-kolejność-odczytu-zachowuje-sens) · [Karta CSV](materialy/26_1_karta_kolejnosci_odczytu.csv)
+- [26.1: odbiór napisów do nagrania](26_1_koncowy_projekt_organizacyjny.md#2932-czy-napisy-przekazują-to-co-słychać-w-nagraniu) · [karta CSV](materialy/26_1_karta_napisow_nagrania.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

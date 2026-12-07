@@ -2527,6 +2527,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Jak zebrać dowód:** zanotuj wersję widoku, jego szerokość i dwie osobne obserwacje: kolejność odczytu treści oraz kolejność fokusu klawiatury. Wskaż konkretny skutek utraty sensu, np. przypisanie terminu do niewłaściwego warunku. W KO3 zmiana kolejności nie zakrywa żadnej z kart i nie zmienia ich znaczenia. Materiał do [ćwiczenia CSV](materialy/26_1_karta_kolejnosci_odczytu.csv); źródło: [objaśnienie W3C WAI do 1.3.2](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence), odczyt 7 XII 2026. Scenariusze są fikcyjne. Nie stanowią dowodu rzeczywistego odczytu przez czytnik, zgodności prawnej ani importu Moodle.
 
+### 29.32. Czy napisy przekazują to, co słychać w nagraniu?
+
+**Cel:** sprawdzić, czy osoba oglądająca nagraną wcześniej prezentację bez dźwięku może odczytać informacje podane ustnie i istotne sygnały dźwiękowe we właściwym momencie. [WCAG 2.2, pkt 1.2.2](https://www.w3.org/TR/WCAG22/#captions-prerecorded) dotyczy nagranego dźwięku w medium zsynchronizowanym. Napisy obejmują dialog, rozróżnienie mówiących tam, gdzie jest potrzebne, oraz dźwięki istotne dla zrozumienia treści. Nie trzeba opisywać każdego neutralnego szumu. Niezsynchronizowana transkrypcja jest pomocnym formatem dodatkowym, lecz sama nie zastępuje napisów w filmie objętym tym kryterium.
+
+| Karta | Materiał demonstracyjny | Co sprawdzić przed odbiorem |
+| --- | --- | --- |
+| NP1 | Film uczy, że po sygnale dźwiękowym należy przejść do następnego kroku; napisy zawierają wyłącznie dialog. | Uzupełnij istotny sygnał w chwili jego wystąpienia; sam dialog nie przekazuje całej potrzebnej informacji. |
+| NP2 | Obok filmu zamieszczono pełną transkrypcję, ale jest ona osobnym dokumentem, a odtwarzacz nie wyświetla napisów. | Sama transkrypcja pod filmem nie wystarcza do spełnienia 1.2.2. Zanotuj, że czytanie osobnego dokumentu nie synchronizuje wypowiedzi z obrazem. |
+| NP3 | Film nie zawiera nic ponad pełną instrukcję tekstową i jest wyraźnie oznaczony jako jej alternatywa. | Zweryfikuj brak nowych informacji i jasne oznaczenie, zanim zastosujesz wyjątek w 1.2.2. Nie rozciągaj go na wszystkie wymagania dostępności. |
+| NP4 | Napisy wygenerowano automatycznie; mylą dwóch mówców i opóźniają informację o zmianie terminu. | Porównaj napisy z nagraniem. Zapisz odcinek, pomyłkę i skutek; obecność pliku nie dowodzi poprawności. |
+
+**Próba odbiorowa:** uzupełnij [kartę napisów (CSV)](materialy/26_1_karta_napisow_nagrania.csv). Zapisz wersję odtwarzacza i nagrania, czas wybranego fragmentu oraz brakującą lub opóźnioną informację. W NP3 zapisz, gdzie odnaleziono oznaczenie i jak porównano treść filmu z tekstem. To fikcyjne przypadki; nie potwierdzają działania odtwarzacza ani zgodności całego kursu. Źródło: [objaśnienie W3C WAI do 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html), odczyt 7 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
