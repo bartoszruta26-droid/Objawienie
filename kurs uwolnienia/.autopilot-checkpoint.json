@@ -3,12 +3,12 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "04bb6f7598c14c0643dc0c84b3ffb72888478321",
-  "cycleUtc": "2026-12-07T16:24:00Z",
+  "verifiedContentHead": "b16d0224c737fe84438922389c22d1058dee43ca",
+  "cycleUtc": "2026-12-07T17:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.11",
   "verifiedCommits": [
-    "04bb6f7598c14c0643dc0c84b3ffb72888478321"
+    "b16d0224c737fe84438922389c22d1058dee43ca"
   ],
   "resume": [
     {
@@ -295,7 +295,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "fee8a87fd0183977e182887378355f33aa6fffd8",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "70f8c73542f791e4419c31109aea0c4e6ac8d779",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -309,7 +309,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "27c15286486c61ca7222fd3eedaae1f24a3a6abd",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "0ca6d764639bdcb37e9b15436f2f0f76c7e31b0d",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -389,7 +389,8 @@
     "kurs uwolnienia/materialy/26_1_karta_obrazy_tekstu.csv": "fe681c3ca8a1ca10a62f9026763b95161cb463c9",
     "kurs uwolnienia/materialy/26_1_karta_tytulu_strony.csv": "d56d497e8f332e82d60fc2625422ef458950b1d0",
     "kurs uwolnienia/materialy/26_1_karta_omijania_blokow.csv": "04cfb8f93d86696a201b38712e5d5b6a5ec77692",
-    "kurs uwolnienia/materialy/26_1_karta_opisowych_naglowkow.csv": "b232d605f5322eb01788be65f8820a9a0d957e54"
+    "kurs uwolnienia/materialy/26_1_karta_opisowych_naglowkow.csv": "b232d605f5322eb01788be65f8820a9a0d957e54",
+    "kurs uwolnienia/materialy/26_1_karta_dwoch_drog.csv": "c1f6930ba4c309df8814bf21d428908c1caf4e54"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -670,9 +671,10 @@
     "imagesOfTextExercise": "§29.37 · WCAG 2.2 1.4.5 AA · 4 fictional cases; Pandoc HTML anchor and 2 relative links; browser, independent review and Moodle not tested",
     "pageTitleExercise": "§29.38 · WCAG 2.2 2.4.2 · 4 fictional cases; Pandoc HTML anchor and 2 relative links; browser, independent review and Moodle not tested",
     "bypassBlocksExercise": "§29.39 · WCAG 2.2 2.4.1 · 4 fictional cases; Pandoc HTML anchor and 2 relative links; browser, independent review and Moodle not tested",
-    "descriptiveHeadingsExercise": "§29.40 · WCAG 2.2 2.4.6 · 4 fictional cases; Pandoc HTML anchor and 2 relative links; browser, independent review and Moodle not tested"
+    "descriptiveHeadingsExercise": "§29.40 · WCAG 2.2 2.4.6 · 4 fictional cases; Pandoc HTML anchor and 2 relative links; browser, independent review and Moodle not tested",
+    "multipleWaysExercise": "§29.41 · WCAG 2.2 2.4.5 · 4 fictional cases; Pandoc HTML anchor and 3 relative links; browser, independent review and Moodle not tested"
   },
-  "startedAtUtc": "2026-12-07T16:22:12.103Z",
-  "deadlineAtUtc": "2026-12-07T16:57:12.103Z",
-  "lastVerified": "2026-12-07T16:23:47.601Z"
+  "startedAtUtc": "2026-12-07T17:25:19.141Z",
+  "deadlineAtUtc": "2026-12-07T18:00:19.141Z",
+  "lastVerified": "2026-12-07T17:26:21.384Z"
 }
