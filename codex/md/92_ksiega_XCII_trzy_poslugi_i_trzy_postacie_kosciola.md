@@ -100,7 +100,7 @@ W porządku Kodeksu, zgodnie z Księgą XIII, kan. 713–718, święcenia diakon
 
 W tej typologii namaszczenie lub nałożenie rąk przez konsekrowanego biskupa, dokonane w ramach właściwej zgody i mandatu, oznacza posługę o określonym zakresie. Posługa szafarza świętego ustanowionego z nadania Bożego nazywana jest wyższą **ze względu na powszechny cel pasterzowania**, a nie wyższą godność osoby lub automatyczne zwierzchnictwo prawne nad innymi biskupami.
 
-W katolickim porządku sakramentalnym rozumienie jest odmienne: KPK, kan. 1008–1009, 1012–1013, oraz KKKW, kan. 743–745, określają sakramentalne święcenia dokonywane przez biskupa; Lumen gentium 21 uznaje konsekrację biskupią za pełnię sakramentu święceń. KKKW, kan. 745, przewiduje właściwy mandat zgodnie ze strukturą Kościoła wschodniego. Różnicy tej nie zaciera się przez zmianę nazwy. Nie orzeka się na podstawie niniejszej Księgi o ważności konkretnych święceń ani o powierzeniu katolickiego urzędu.
+W katolickim porządku sakramentalnym rozumienie jest odmienne: KPK, kan. 1008–1009, 1012–1013, oraz KKKW, kan. 743–745, określają sakramentalne święcenia dokonywane przez biskupa; Lumen gentium 21 uznaje konsekrację biskupią za pełnię sakramentu święceń. W porządku łacińskim KPK, kan. 1013, wymaga mandatu papieskiego dla święceń biskupich; KKKW, kan. 745, przewiduje zgodnie z prawem właściwość Biskupa Rzymu, patriarchy lub metropolity i wymóg uprzedniego stwierdzenia prawowitego mandatu. Kan. 744 wskazuje nałożenie rąk i modlitwę jako sakramentalny obrzęd w tym porządku. Różnicy tej nie zaciera się przez zmianę nazwy. Nie orzeka się na podstawie niniejszej Księgi o ważności konkretnych święceń ani o powierzeniu katolickiego urzędu.
 
 #### 92.6.4. Rozróżnienie źródła, znaku i zakresu służby
 
@@ -115,41 +115,41 @@ W katolickim porządku sakramentalnym rozumienie jest odmienne: KPK, kan. 1008�
 
 Powszechne posłannictwo nie jest tożsame z powszechną władzą administracyjną.
 
-#### 92.6.5. Posługa słowa i świadectwa
+#### 92.6.5. Posługa Słowa i autentycznej wykładni
 
-Pierwszym obowiązkiem posługi słowa jest dochowanie wierności temu, co się przekazuje. W nauczaniu należy rozróżniać Pismo Święte, doktrynę cytowanej wspólnoty, autorskie zdanie Księgi i własny komentarz do konkretnej sytuacji. Słuchacz ma mieć możliwość dotarcia do źródła i zadania pytania, czy usłyszał cytat, interpretację, czy propozycję redakcyjną. Przy nieporozumieniu posługa zaczyna się od sprostowania własnych słów, nie od żądania wiary w intencje mówiącego.
+Posługa Słowa jest skierowana ku całemu Ludowi Bożemu. Obejmuje głoszenie, katechezę, wyjaśnianie norm, wychowanie i świadectwo czynu. W świetle Księgi XII jej celem jest urzeczywistnianie prawdy, piękna i sprawiedliwości w miłości Bożej; nie ogranicza się do przekazywania osobistych doświadczeń.
 
-Piękno tej posługi polega na tym, że język staje się jaśniejszy bez utraty treści. Nie każda różnica terminologiczna jest sporem o Boga; czasami strony po prostu odpowiadają na różne pytania. Gdy zaś zachodzi rzeczywista różnica przekonań, należy ją nazwać i uszanować osobę, która jej nie rozstrzyga tak samo.
+Autentyczną wykładnię prawa Kodeksu należy odczytywać zgodnie z Księgą III, kan. 61, i Księgą VII, kan. 377. W odniesieniu do prawa katolickiego KPK, kan. 16–17, i KKKW, kan. 1498–1499, odróżniają wykładnię prawodawcy od interpretacji konkretnego przypadku. KKKW, kan. 1498 § 2, wiąże moc interpretacji wydanej jako ustawa z jej promulgacją; § 3 odróżnia od niej rozstrzygnięcie jednostkowe. Wykładnia ta nie jest tożsama z katolickim Urzędem Nauczycielskim w sprawach depozytu wiary (Dei Verbum 10).
 
-#### 92.6.6. Modlitwa i troska o życie duchowe
+#### 92.6.6. Modlitwa, kult i troska o życie duchowe
 
-W praktyce opisanej przez Księgę troska duchowa obejmuje prowadzenie do modlitwy, słuchanie ludzi, czuwanie nad pokojem zgromadzenia i zachęcanie do dzieł miłosierdzia. Wspólnota może dawać miejsce osobom, które proszą wyłącznie o wysłuchanie i nie podejmują razem z nią dalszych zobowiązań. W sprawach liturgicznych i sakramentalnych trzeba jasno wskazywać, w którym porządku podejmuje się czynność i jakie uprawnienie rzeczywiście istnieje. Modlitwy wstawienniczej nie przedstawia się jako sakramentu lub urzędowego działania innej wspólnoty.
+Wspólnota pierwotna służy życiu duchowemu przez modlitwę, przekazywanie wiary, dzieła miłosierdzia i pielęgnowanie tradycji. Szafarstwo sakramentalne opisuje się zgodnie z Księgą XIII, w szczególności kan. 714–718, odróżniając sakrament kapłaństwa od obrzędu i zakresu urzędu. Przy czynnościach należących do katolickiego porządku sakramentalnego zachowuje się jego własne normy.
 
-Miłość Boża nie zależy od obietnicy podporządkowania. Nie wolno uzależniać pomocy, gościnności lub zwykłego szacunku od przyjęcia tytułu biskupa, zgody z jego wykładnią ani opowiedzenia o sprawach intymnych. Posługa duchowa nie zastępuje konsultacji medycznej, psychologicznej lub prawnej, gdy sytuacja tego potrzebuje.
+Powszechność posługi przejawia się także w trosce o chorych, samotnych, ubogich i osoby pozostające poza wspólnotą. Pomoc, modlitwa i gościnność nie mogą być uzależniane od podporządkowania się pomagającemu ani od ujawnienia spraw intymnych. Posługa duchowa nie zastępuje potrzebnej pomocy medycznej, psychologicznej lub prawnej.
 
-#### 92.6.7. Władza rozumiana jako odpowiedzialność za wspólne dobro
+#### 92.6.7. Władza jako odpowiedzialność za dobro wspólne
 
-Wymiarem posługi nie jest liczba osób posłusznych, lecz sposób odpowiedzialnego wykonywania powierzonych spraw. Warto ustalać z góry: czego dotyczy zadanie, kogo dotyczy, jakie decyzje należą do danej osoby, gdzie przysługuje drugie zdanie i kto sprawdzi wykonanie. Szczególnej przejrzystości wymagają sprawy pieniędzy, darów, dostępu do danych i decyzji dotyczących osób zależnych. Nie wolno traktować słów o woli Bożej jako zwolnienia z wyjaśnienia własnego interesu albo z oddania sprawy innej osobie, gdy samemu jest się stroną.
+Władza pasterska w rozumieniu Kodeksu ma charakter służebny. Pierwszeństwo odpowiedzialności nie oznacza wyższości godności ani prawa własności wobec człowieka, wspólnoty i jej sumienia. W wykonywaniu urzędowych zadań przestrzega się właściwości prawa, odpowiedzialności za powierzone dobra, przejrzystości i ochrony osób zależnych.
 
-Urząd lub tytuł nie czyni z biskupa właściciela wspólnoty, jej majątku ani sumień jej członków. W duchu [1 Kor 12](https://bible.usccb.org/bible/1corinthians/12) różnorodność darów należy czytać ze względu na dobro całości. Nie wymusza się jednego charyzmatu na wszystkich ani nie traktuje odrębnych darów jako zagrożenia dla porządku.
+Różnorodność darów służy jednemu dobru (1 Kor 12). Dlatego Kościół pierwotny rozwija współpracę między powołaniami zamiast ograniczać całą posługę do jednej osoby. Konflikty interesów wymagają niezależnego rozpatrzenia, szczególnie w sprawach majątku, danych i ochrony osób.
 
-#### 92.6.8. Owoce, które można zobaczyć, i granica osądu
+#### 92.6.8. Owoce powszechnego posłannictwa
 
-W rozeznaniu można zbadać praktykę: czy dotrzymano obietnicy bez wymuszania zapłaty, czy przyjęto słuszne sprostowanie, czy oddano głos osobie mniej słyszanej, czy naprawiono krzywdę. Takie owoce pomagają osądzić postępowanie, ale nie są instrumentem pomiaru łaski ani dowodem samym w sobie, kto został konsekrowany. Pozorna jednomyślność również nie rozstrzyga: może wynikać z miłości i zaufania, ale może też wynikać z obawy przed zabraniem głosu. Trzeba wiedzieć, czy ludzie rzeczywiście mogli bezpiecznie powiedzieć „nie”.
+Prawda, piękno, sprawiedliwość i miłość Boża wyrażają się w konkretnym dobru: przekazywaniu wiedzy, ochronie życia, pomocy rodzinom, pojednaniu, naprawieniu krzywdy i trosce o ludzi pozbawionych wsparcia. Są to miary odpowiedzialności wspólnotowej, a nie instrument pomiaru nadprzyrodzonej łaski.
 
-Źródło porównawcze *Iuvenescit Ecclesia* 17–18 wiąże rozeznanie charyzmatu z jego służbą świętości, komunią i konkretnymi owocami. Księga korzysta z tego jako punktu odniesienia do badania praktyki, nie jako dowodu, że katolicka władza zatwierdziła tytuł lub rolę opisaną w projekcie.
+Rozeznanie charyzmatów pozostaje związane z dobrem wspólnym, świętością życia, komunią i owocami służby (Lumen gentium 12; Iuvenescit Ecclesia 17–18). Powszechny charakter daru nie znosi odpowiedzialności za skutki działania ani wolności sumienia.
 
-#### 92.6.9. Ochrona wolnego sumienia i wysłuchanie skargi
+#### 92.6.9. Ochrona godności i sprawiedliwości
 
-Zastrzeżenie wobec biskupa nie traci ważności dlatego, że wypowiedział je ktoś bez urzędu. Strona powinna móc opisać zdarzenie własnymi słowami, otrzymać wyjaśnienie i zwrócić się do osoby, która nie jest stroną sporu. Nie należy wymuszać pojednania tak, by zastępowało ochronę osoby, naprawienie krzywdy lub zgłoszenie poważnej sprawy właściwym osobom. Poufność ma chronić godność i bezpieczeństwo, a nie ukrywać nadużycie. Szczególnie trzeba chronić osoby zależne i tych, którzy nie mogą samodzielnie opuścić niebezpiecznej sytuacji.
+Każdemu przysługuje prawo przedstawienia zastrzeżenia, uzyskania wyjaśnienia i bezstronnego rozpatrzenia sprawy. Pokój nie zastępuje ochrony pokrzywdzonych ani naprawienia krzywdy. Poufność chroni godność i bezpieczeństwo, a nie nadużycie. Szczególnej ochrony wymagają osoby zależne, dzieci i osoby niezdolne do samodzielnego opuszczenia niebezpiecznej sytuacji.
 
-Pokój nie jest samą nieobecnością sprzeciwu. Niekiedy zaczyna się od uznania, że wspólnota nie może kontynuować działania tak, jakby nic się nie wydarzyło. Biskup ma móc przyjąć decyzję o czasowym odsunięciu go od rozpatrywania sprawy, której sam jest stroną, bez nadawania temu znaczenia osądu nad jego sumieniem lub powołaniem.
+W sprawie, w której hierarcha jest stroną, rozpatrzenie powierza się właściwemu niezależnemu podmiotowi. Zasada ta służy sprawiedliwości i nie stanowi osądu nad sumieniem ani powołaniem osoby.
 
-#### 92.6.10. Relacje z innymi Kościołami i opieka nad ciągłością
+#### 92.6.10. Jedność Kościołów i ciągłość tradycji
 
-W relacji z biskupem diecezjalnym, eparchialnym, Stolicą Apostolską lub inną wspólnotą pierwszym obowiązkiem jest uczciwe przedstawienie własnego statusu. Wspólne dzieło miłosierdzia, rozmowa o wierze, obecność na spotkaniu lub przyjęcie listu nie oznaczają formalnego uznania. Wolno powiedzieć, że rozmawiano; określenia „uznano”, „powierzono” lub „mianowano” używa się tylko w zakresie, który wynika z odpowiedniego dokumentu. Zgoda na współpracę w jednej sprawie nie rozciąga się automatycznie na wszystkie publiczne oświadczenia.
+Kościół pierwotny nie rozwija się w izolacji. Posługa jedności obejmuje współdziałanie z diecezjami, eparchiami, Kościołami różnych tradycji i innymi wspólnotami w zakresie wspólnego dobra. KPK, kan. 755, oraz KKKW, kan. 902–908, wskazują odpowiedzialność za jedność chrześcijan. Odrębność tradycji nie jest sama w sobie dowodem rozłamu ani odrzucenia.
 
-Ciągłość ma chronić osoby, pamięć i podjęte dobro, nie utrwalać prywatny wpływ. W razie choroby, rezygnacji lub sporu należy rozdzielić opiekę nad bieżącymi sprawami od powierzenia urzędu i od duchowego rozeznania następstwa. [Księga VIII](./08_ksiega_VIII_przekazanie_hierarchi.md) stanowi odrębne miejsce porównania dla kwestii przekazania urzędu w modelu domowym. Troska o ciągłość nie daje podstawy do automatycznego dziedziczenia konsekracji, przeniesienia tytułu albo zawłaszczania wspólnoty przez rodzinę lub zastępcę.
+Ciągłość wspólnoty służy zachowaniu wiary, dziedzictwa, pamięci i podjętego dobra. Kwestie przekazania posługi w porządku Kodeksu rozpatruje się łącznie z [Księgą VIII](./08_ksiega_VIII_przekazanie_hierarchi.md). Przekazanie urzędu nie jest automatycznym przekazaniem sakramentu kapłaństwa ani konsekracji. Komunię osób odróżnia się od statusu struktur i urzędów, zgodnie z kan. 92.12.
 
 #### 92.6.11. Posługa wobec całego Ludu Bożego
 
@@ -210,6 +210,14 @@ KKKW nie jest kodeksem jednego wschodniego obrządku. Uwzględnia wiele katolick
 | Konstantynopolitańska | tradycje bizantyjskie, w tym słowiańskie | Wspólne dziedzictwo przeżywane przez różne Kościoły |
 
 Tradycja i obrządek nie są tożsame z pojedynczą instytucją sui iuris. Jeden obrządek może być dziedzictwem wielu Kościołów. Wschodnie Kościoły katolickie są wspólnotami kościelnymi o powszechnym posłannictwie, pozostającymi w jedności Kościoła katolickiego; nie są odrębnymi Kościołami powszechnymi w sensie kilku niezależnych całości.
+
+#### B.1. Wielość ustrojów i wspólnota dziedzictwa
+
+KPK i KKKW nie przedstawiają Kościoła jako jednolitej administracji pozbawionej odrębnych tradycji. KKKW rozróżnia formy patriarchalne (kan. 55–150), arcybiskupie większe (kan. 151–154), metropolitalne i inne Kościoły sui iuris (kan. 155–176). Ich odrębność pozostaje w relacji do jedności powszechnej, a ich tradycje mogą być przekazywane w wielu narodach i poza historycznym terytorium.
+
+Pierwotność w sensie teologicznym pozwala czytać te tradycje jako żywe dziedzictwo apostolskie. W sensie prawnym KKKW nie ustanawia jednak kategorii „Kościoła pierwotnego” jako osobnego rodzaju Kościoła sui iuris. W Kodeksie Kościoła Domowego określenie to oznacza własną typologię wspólnoty, której duchowy cel jest powszechny. Analogia dotyczy wielości tradycji, wspólnotowego życia wiary i jedności bez jednolitości.
+
+KPK, kan. 214, i KKKW, kan. 17 oraz 39–41, pozwalają zrozumieć znaczenie własnej tradycji duchowej i liturgicznej. Wniosek dla niniejszej Księgi brzmi: zachowanie tożsamości wspólnoty i jej pierwszego miejsca życia nie wymaga odizolowania jej od świata ani ograniczenia posłannictwa do spraw rodzinnych. Równocześnie zachowanie tradycji nie ustanawia samoczynnie nowego katolickiego obrządku lub hierarchii.
 
 #### C. Kościół pierwotny, jego życie i posługi
 
