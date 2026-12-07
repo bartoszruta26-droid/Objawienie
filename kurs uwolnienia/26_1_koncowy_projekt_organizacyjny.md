@@ -2618,6 +2618,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** w szkoleniowej kopii otwórz dwie strony i w [karcie tytułu strony (CSV)](materialy/26_1_karta_tytulu_strony.csv) zapisz widoczny tytuł, oczekiwany temat i wynik. Przy aplikacji zmieniającej widok bez przeładowania sprawdź też powrót do poprzedniego widoku. Używaj fikcyjnych nazw, nie umieszczaj danych uczestników w tytule karty. Sprawdzenie tytułu nie zastępuje oceny nagłówków, technologii asystujących ani całej zgodności. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/page-titled.html), odczyt 7 XII 2026.
 
+### 29.39. Czy da się ominąć powtarzalne bloki?
+
+**Cel:** sprawdzić, czy żądana czynność może zacząć się bez ponownego przechodzenia przez bloki wspólne dla wielu stron. [WCAG 2.2, pkt 2.4.1](https://www.w3.org/TR/WCAG22/#bypass-blocks) wymaga mechanizmu omijania takich bloków. Odsyłacz do głównej treści jest jednym ze sposobów. To nie jest ta sama kontrola co poprawna kolejność fokusu w obrębie formularza.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić? |
+| --- | --- | --- |
+| OB1 | Przed treścią każdej lekcji występuje długie menu, a sprawdzona klawiaturą droga do treści przechodzi przez wszystkie jego odsyłacze. | W kopii szkoleniowej poszukaj skutecznego sposobu ominięcia menu. Brak użytecznego mechanizmu zapisz jako problem. |
+| OB2 | Widoczny po uzyskaniu fokusu odsyłacz «Przejdź do treści» działa. Kolejny krok klawiaturą przechodzi do pierwszej kontrolki lekcji. | Zapisz, że w badanym widoku pominięto blok. Nie rozszerzaj wyniku na strony, których nie sprawdzono. |
+| OB3 | Kliknięcie odsyłacza przewija ekran, ale kolejny Tab nadal prowadzi przez powtarzalne menu. | Samo przewinięcie nie potwierdza ominięcia bloku klawiaturą. Zanotuj miejsce następnego fokusu. |
+| OB4 | Menu pojawia się na wielu stronach, ale w badanej technice można je zwinąć przed przejściem do treści i rzeczywiście ominąć odsyłacze. | Oceń działanie mechanizmu, nie jego nazwę. Kryterium nie wymaga zawsze tego samego rozwiązania. |
+
+**Próba odbiorowa:** otwórz dwie strony szkoleniowe, znajdź powtarzalny blok i przejdź do właściwej treści klawiaturą. W [karcie omijania bloków (CSV)](materialy/26_1_karta_omijania_blokow.csv) wpisz mechanizm, miejsce po jego użyciu i kolejny fokus. Samo istnienie odsyłacza w kodzie lub przewinięcie widoku nie wystarczą. Zapis dotyczy konkretnej próby, nie całej zgodności. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html), odczyt 7 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
