@@ -1,0 +1,5 @@
+"karta","sytuacja","kontrola"
+"TS1","W dwóch kartach widać różne strony («Zapisy» i «Potwierdzenie»), ale obie mają tytuł «Kurs».","Dopisz opis celu każdej strony w tytule dokumentu, żeby można je było odróżnić bez otwierania."
+"TS2","Na stronie jest czytelny nagłówek «Kontakt», lecz tytuł karty to «Nowa strona».","Nagłówek w treści nie zastępuje tytułu dokumentu. Popraw tytuł i odczytaj go po przeładowaniu."
+"TS3","Przełączanie widoku w aplikacji nie wymaga przeładowania. Po otwarciu widoku potwierdzenia tytuł nadal mówi «Formularz zgłoszenia».","Sprawdź, czy zasadniczo odmienny widok aktualizuje tytuł w zwykłej nawigacji i po powrocie."
+"TS4","Tytuł brzmi «Terminy spotkań – kurs», a nagłówek «Najbliższe spotkania».","Tytuł i nagłówek nie muszą być identyczne. Sprawdź, czy tytuł trafnie opisuje temat albo cel."

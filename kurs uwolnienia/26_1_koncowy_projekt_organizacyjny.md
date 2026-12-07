@@ -2605,6 +2605,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** sprawdź jedną instrukcję zgłoszeń i jedną ilustrację w kopii szkoleniowej. W [karcie obrazów tekstu (CSV)](materialy/26_1_karta_obrazy_tekstu.csv) zapisz, gdzie tekst jest rzeczywiście dostępny, jaki wyjątek zaproponowano i jak można go sprawdzić. Sam tekst alternatywny nie sprawia, że znaki w obrazie da się zmieniać w taki sam sposób jak tekst strony. Z kolei zdjęcie wydarzenia, na którym przypadkowo widać napis, nie jest automatycznie obrazem tekstu w rozumieniu tego kryterium. Ocenę znaczącej ilustracji i jej alternatywy prowadź osobno. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html), odczyt 7 XII 2026.
 
+### 29.38. Czy tytuł karty opisuje stronę?
+
+**Cel:** sprawdzić, czy tytuł dokumentu pozwala rozpoznać temat albo cel strony. [WCAG 2.2, pkt 2.4.2](https://www.w3.org/TR/WCAG22/#page-titled) dotyczy tytułu strony, widocznego m.in. na karcie przeglądarki. Nie jest to ten sam element co nagłówek w głównej treści. Opisowy tytuł pomaga odróżnić otwarte widoki lub rozpoznać stronę w historii.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić? |
+| --- | --- | --- |
+| TS1 | W dwóch kartach widać różne strony («Zapisy» i «Potwierdzenie»), ale obie mają tytuł «Kurs». | Dopisz opis celu każdej strony w tytule dokumentu, żeby można je było odróżnić bez otwierania. |
+| TS2 | Na stronie jest czytelny nagłówek «Kontakt», lecz tytuł karty to «Nowa strona». | Nagłówek w treści nie zastępuje tytułu dokumentu. Popraw tytuł i odczytaj go po przeładowaniu. |
+| TS3 | Przełączanie widoku w aplikacji nie wymaga przeładowania. Po otwarciu widoku potwierdzenia tytuł nadal mówi «Formularz zgłoszenia». | Sprawdź, czy zasadniczo odmienny widok aktualizuje tytuł w zwykłej nawigacji i po powrocie. |
+| TS4 | Tytuł brzmi «Terminy spotkań – kurs», a nagłówek «Najbliższe spotkania». | Tytuł i nagłówek nie muszą być identyczne. Sprawdź, czy tytuł trafnie opisuje temat albo cel. |
+
+**Próba odbiorowa:** w szkoleniowej kopii otwórz dwie strony i w [karcie tytułu strony (CSV)](materialy/26_1_karta_tytulu_strony.csv) zapisz widoczny tytuł, oczekiwany temat i wynik. Przy aplikacji zmieniającej widok bez przeładowania sprawdź też powrót do poprzedniego widoku. Używaj fikcyjnych nazw, nie umieszczaj danych uczestników w tytule karty. Sprawdzenie tytułu nie zastępuje oceny nagłówków, technologii asystujących ani całej zgodności. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/page-titled.html), odczyt 7 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

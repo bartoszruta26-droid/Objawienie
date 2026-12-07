@@ -1302,6 +1302,7 @@
 - [26.1: odsłuch audiodeskrypcji](26_1_koncowy_projekt_organizacyjny.md#2935-czy-audiodeskrypcję-można-rzeczywiście-odsłuchać) · [Karta CSV](materialy/26_1_karta_dostepnosci_audiodeskrypcji.csv)
 - [26.1: powiększanie tekstu bez utraty treści](26_1_koncowy_projekt_organizacyjny.md#2936-czy-tekst-można-powiększyć-bez-utraty-treści) · [Karta CSV](materialy/26_1_karta_powiekszenia_tekstu.csv)
 - [26.1: tekst zamiast obrazu tekstu](26_1_koncowy_projekt_organizacyjny.md#2937-czy-obraz-tekstu-można-zastąpić-prawdziwym-tekstem) · [Karta CSV](materialy/26_1_karta_obrazy_tekstu.csv)
+- [26.1: tytuł strony](26_1_koncowy_projekt_organizacyjny.md#2938-czy-tytuł-karty-opisuje-stronę) · [Karta CSV](materialy/26_1_karta_tytulu_strony.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
