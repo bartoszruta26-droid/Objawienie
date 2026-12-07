@@ -1,0 +1,5 @@
+id,material,kontrolka,przebieg_proby,stan_do_sprawdzenia
+AN1,fikcyjny,Archiwizuj szkic,Naciśnięcie przed zwolnieniem,Czy zmieniono zapis zanim można było anulować
+AN2,fikcyjny,Usuń z listy,Zwolnienie poza kontrolką,Lista bez zmian
+AN3,fikcyjny,Tymczasowy podgląd,Naciśnięcie i zwolnienie,Podgląd znika bez zapisu
+AN4,fikcyjny,Cofnij,Aktywacja i cofnięcie przed ponownym otwarciem,Rekord przywrócony także po ponownym odczycie

@@ -2424,6 +2424,21 @@ Jeśli cel jest mniejszy, nie rozstrzygaj na podstawie samego wymiaru. Według [
 
 **Ćwiczenie:** na [karcie rozmiaru celu (CSV)](materialy/26_1_karta_rozmiaru_celu.csv) zapisz rzeczywisty aktywny obszar, położenie sąsiadów i podstawę decyzji. Oblicz dla RC2, o ile odległość środków jest mniejsza od średnicy okręgów. To odbiór jednego aspektu fikcyjnych makiet, nie certyfikat zgodności WCAG ani wynik testu na produkcyjnym formularzu.
 
+### 29.25. Sprawdź czy można anulować kliknięcie
+
+**Cel:** sprawdzić, czy przypadkowe naciśnięcie kontrolki od razu powoduje rzeczywistą zmianę. Przy badaniu myszą albo dotykiem rozróżnij początek naciśnięcia, opuszczenie obszaru kontrolki i zwolnienie wskaźnika. Sam efekt wizualny naciśnięcia nie jest dowodem zapisu w systemie. Sprawdzaj stan roboczy po próbie, z użyciem fikcyjnego rekordu i bez wysyłania powiadomień.
+
+[WCAG 2.2, pkt 2.5.2](https://www.w3.org/TR/wcag/#pointer-cancellation) przewiduje alternatywne rozwiązania: brak wykonania funkcji przy naciśnięciu, możliwość przerwania lub cofnięcia przy dokończeniu działania na zwolnieniu, odwrócenie wcześniejszego działania przy zwolnieniu albo konieczność wykonania funkcji na naciśnięciu, jeśli jest to istotą tej funkcji. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html) opisuje m.in. zwolnienie wskaźnika poza kontrolką. Kryterium dotyczy obsługi pojedynczym wskaźnikiem, nie zastępuje odrębnej kontroli klawiatury ani zabezpieczeń ważnego zgłoszenia z §29.17.
+
+| Karta | Fikcyjna sytuacja | Próba odbiorowa |
+| --- | --- | --- |
+| AN1 | „Archiwizuj szkic” wykonuje zapis już po dotknięciu, zanim osoba zwolni palec; aplikacja nie odwraca działania przy zwolnieniu. | W fikcyjnej próbie sprawdź stan pomiędzy naciśnięciem i zwolnieniem. Zapis, który już nastąpił, nie jest tylko podświetleniem. Nie ma podstawy do wyjątku w tym scenariuszu. |
+| AN2 | „Usuń z listy” działa po zwolnieniu nad przyciskiem; zwolnienie poza nim ma pozostawić listę bez zmian. | Naciśnij, przesuń wskaźnik poza kontrolkę i zwolnij; porównaj stan listy przed próbą i po niej. Osobno sprawdź zwykłą aktywację. |
+| AN3 | Naciśnięcie pokazuje tymczasowy podgląd, a zwolnienie zamyka go i nie zapisuje zmian. | Sprawdź, czy podgląd znika i czy stan zapisany jest identyczny. To inny mechanizm niż zapis przy naciśnięciu bez odwrócenia. |
+| AN4 | Po zwykłym kliknięciu pojawia się „Cofnij”, ale nie wiadomo, czy przywraca rekord po przeładowaniu. | Na fikcyjnym rekordzie sprawdź cofnięcie i stan po ponownym otwarciu. Sama obecność napisu „Cofnij” nie dowodzi skutecznego przywrócenia. |
+
+**Ćwiczenie:** [karta anulowania kliknięcia (CSV)](materialy/26_1_karta_anulowania_klikniecia.csv). Zapisz osobno bodziec, moment wykonania, wynik anulowania i końcowy stan rekordu. Ćwiczenie nie jest deklaracją zgodności całego formularza ani testem produkcyjnego systemu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
