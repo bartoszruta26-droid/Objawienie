@@ -2469,6 +2469,21 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Ćwiczenie:** [karta odstępów tekstu (CSV)](materialy/26_1_karta_odstepow_tekstu.csv). Dla OF1 opisz, którego fragmentu nie da się już odczytać. Dla OF2 podaj, czego nie da się zrobić mimo widocznej kontrolki. W OF3 ogranicz wniosek do jednej próby; w OF4 nazwij brakujące właściwości. To fikcyjne przypadki i instrukcja do pilotażu, a nie audyt wdrożonego serwisu.
 
+### 29.28. Kontrast potrzebnej wskazówki, nie każdej krawędzi
+
+**Cel:** sprawdzić, czy potrzebny obrys, ikona lub oznaczenie stanu pozostaje dostrzegalne względem sąsiedniego koloru. [WCAG 2.2, pkt 1.4.11](https://www.w3.org/TR/WCAG22/#non-text-contrast) ustala próg **3:1** dla informacji wizualnej potrzebnej do rozpoznania elementu interfejsu lub jego stanu oraz dla istotnych części grafiki. To nie jest próg dla tekstu ani dla dowolnej ozdobnej krawędzi. Wśród wyjątków są kontrolki nieaktywne i wygląd nadany przez przeglądarkę bez modyfikacji autora. Szczegóły są w [objaśnieniu W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html).
+
+| Karta | Co trzeba rozpoznać? | Para kolorów i wynik obliczenia | Wniosek |
+| --- | --- | --- | --- |
+| KTN1 | Obrys jest jedyną wskazówką pozwalającą dostrzec aktywne pole | `#949494` na `#FFFFFF`: około 3,033470:1 | Powyżej 3:1 dla badanej pary; nie rozstrzyga pozostałych kryteriów. |
+| KTN2 | Wskaźnik zaznaczenia jest jedyną widoczną informacją o stanie aktywnego pola | `#959595` na `#FFFFFF`: około 2,995346:1 | Poniżej 3:1. Zaokrąglenie na ekranie do 3,00 nie oznacza spełnienia progu. |
+| KTN3 | Jasna kreska tylko dekoruje widoczną listę; nie identyfikuje kontrolki ani stanu | Próg nie jest tu oceniany. | Nie oceniaj dekoracji jako wymaganej informacji. Nadal sprawdź potrzebne oznaczenia. |
+| KTN4 | Przycisk jest faktycznie wyłączony i nie można go aktywować | Próg nie jest tu oceniany. | Wyjątek dla nieaktywnych kontrolek; po włączeniu trzeba ocenić potrzebną wskazówkę. |
+
+**Jak zebrać dowód:** zanotuj, co oznacza badana wskazówka, z jakim kolorem sąsiaduje w rzeczywistym stanie oraz jaki wynik daje porównanie bez zaokrąglania do progu. W KTN1 i KTN2 podano jednolite, nieprzezroczyste kolory sRGB. Zastosuj luminancję względną i iloraz kontrastu według definicji WCAG. Druga para może wyglądać na „3,00” przy wyświetleniu dwóch miejsc po przecinku, ale zachowaj wartość obliczoną. Nie wnioskuj o całym interfejsie z jednej pary.
+
+**Ćwiczenie:** [karta kontrastu nietekstowego (CSV)](materialy/26_1_karta_kontrastu_nietekstowego.csv). Porównaj KTN1 z KTN2, po czym wskaż, dlaczego KTN3 i KTN4 nie wymagają tego samego pomiaru dla opisanej wskazówki. Osobno zaznacz, że zmiana stanu kontrolki może wymagać nowego pomiaru. Karty są fikcyjne; nie potwierdzają zgodności rzeczywistego formularza.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

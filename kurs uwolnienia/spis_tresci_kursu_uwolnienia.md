@@ -1292,6 +1292,7 @@
 - [26.1: anulowanie kliknięcia](26_1_koncowy_projekt_organizacyjny.md#2925-sprawdź-czy-można-anulować-kliknięcie) · [Karta CSV](materialy/26_1_karta_anulowania_klikniecia.csv)
 - [26.1: etykieta w nazwie dostępnej](26_1_koncowy_projekt_organizacyjny.md#2926-czy-widoczna-etykieta-jest-w-nazwie-dostępnej) · [Karta CSV](materialy/26_1_karta_etykiety_w_nazwie.csv)
 - [26.1: odstępy tekstu](26_1_koncowy_projekt_organizacyjny.md#2927-sprawdź-odstępy-tekstu-bez-utraty-treści) · [Karta CSV](materialy/26_1_karta_odstepow_tekstu.csv)
+- [26.1: kontrast wskazówki nietekstowej](26_1_koncowy_projekt_organizacyjny.md#2928-kontrast-potrzebnej-wskazówki-nie-każdej-krawędzi) · [Karta CSV](materialy/26_1_karta_kontrastu_nietekstowego.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

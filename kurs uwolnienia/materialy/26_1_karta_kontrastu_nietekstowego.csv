@@ -1,0 +1,5 @@
+"karta","zakres","wskazówka","tło","kontrast","wniosek"
+"KTN1","Obrys jest jedyną wskazówką pozwalającą dostrzec aktywne pole","#949494","#FFFFFF","3,033470","Powyżej 3:1 dla badanej pary; nie rozstrzyga pozostałych kryteriów."
+"KTN2","Wskaźnik zaznaczenia jest jedyną widoczną informacją o stanie aktywnego pola","#959595","#FFFFFF","2,995346","Poniżej 3:1. Zaokrąglenie na ekranie do 3,00 nie oznacza spełnienia progu."
+"KTN3","Jasna kreska tylko dekoruje widoczną listę; nie identyfikuje kontrolki ani stanu","","","","Nie oceniaj dekoracji jako wymaganej informacji. Nadal sprawdź potrzebne oznaczenia."
+"KTN4","Przycisk jest faktycznie wyłączony i nie można go aktywować","","","","Wyjątek dla nieaktywnych kontrolek; po włączeniu trzeba ocenić potrzebną wskazówkę."
