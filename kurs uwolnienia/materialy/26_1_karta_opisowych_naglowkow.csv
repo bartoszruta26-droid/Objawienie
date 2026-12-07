@@ -1,0 +1,5 @@
+"karta","sytuacja","kontrola"
+"NE1","Nagłówek w spisie i w treści brzmi «Informacje», choć zawiera tylko wykaz dokumentów potrzebnych do zgłoszenia.","Użyj nagłówka opisującego temat, np. «Dokumenty do zgłoszenia»."
+"NE2","Dwa pola mają widoczną etykietę «Data». Jedno dotyczy zgłoszenia, drugie pierwszego spotkania.","W kontekście formularza rozróżnij etykiety, aby nie pomylić terminów."
+"NE3","Napis «Zasady odwołania spotkania» jest opisowy, lecz w HTML zapisano go jako zwykły akapit pogrubiony.","Trafne brzmienie i poprawna struktura to dwa sprawdzenia. Odnotuj oba wyniki osobno."
+"NE4","Panel ma krótki nagłówek «Kontakt» i zawiera wyłącznie adresy i godziny kontaktu.","Krótki opis wystarcza, jeśli trafnie nazywa temat. Nie rozbudowuj go dla samej długości."

@@ -2631,6 +2631,19 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Próba odbiorowa:** otwórz dwie strony szkoleniowe, znajdź powtarzalny blok i przejdź do właściwej treści klawiaturą. W [karcie omijania bloków (CSV)](materialy/26_1_karta_omijania_blokow.csv) wpisz mechanizm, miejsce po jego użyciu i kolejny fokus. Samo istnienie odsyłacza w kodzie lub przewinięcie widoku nie wystarczą. Zapis dotyczy konkretnej próby, nie całej zgodności. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html), odczyt 7 XII 2026.
 
+### 29.40. Czy nagłówek lub etykieta mówi czego dotyczy?
+
+**Cel:** sprawdzić, czy nagłówki i etykiety opisują temat albo przeznaczenie elementu. [WCAG 2.2, pkt 2.4.6](https://www.w3.org/TR/WCAG22/#headings-and-labels) dotyczy opisowego brzmienia, a nie liczby słów. To osobne pytanie od tego, czy nagłówek zapisano jako nagłówek lub etykietę powiązano z polem w kodzie. Dobry tekst nie wyrównuje braku struktury, a dobry kod nie naprawia niejasnego opisu.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić? |
+| --- | --- | --- |
+| NE1 | Nagłówek w spisie i w treści brzmi «Informacje», choć zawiera tylko wykaz dokumentów potrzebnych do zgłoszenia. | Użyj nagłówka opisującego temat, np. «Dokumenty do zgłoszenia». |
+| NE2 | Dwa pola mają widoczną etykietę «Data». Jedno dotyczy zgłoszenia, drugie pierwszego spotkania. | W kontekście formularza rozróżnij etykiety, aby nie pomylić terminów. |
+| NE3 | Napis «Zasady odwołania spotkania» jest opisowy, lecz w HTML zapisano go jako zwykły akapit pogrubiony. | Trafne brzmienie i poprawna struktura to dwa sprawdzenia. Odnotuj oba wyniki osobno. |
+| NE4 | Panel ma krótki nagłówek «Kontakt» i zawiera wyłącznie adresy i godziny kontaktu. | Krótki opis wystarcza, jeśli trafnie nazywa temat. Nie rozbudowuj go dla samej długości. |
+
+**Próba odbiorowa:** przeczytaj listę nagłówków i etykiety przykładowego formularza. W [karcie opisowych nagłówków i etykiet (CSV)](materialy/26_1_karta_opisowych_naglowkow.csv) zapisz: treść, oczekiwany temat lub cel i wynik. Osobno zaznacz, czy sprawdzono strukturę i powiązania. Nie wyciągaj wniosków o całej zgodności na podstawie jednej karty. [Objaśnienie W3C WAI](https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html), odczyt 7 XII 2026.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
