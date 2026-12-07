@@ -2484,6 +2484,21 @@ W próbie zastosuj jednocześnie cztery wartości odniesienia do **rozmiaru pism
 
 **Ćwiczenie:** [karta kontrastu nietekstowego (CSV)](materialy/26_1_karta_kontrastu_nietekstowego.csv). Porównaj KTN1 z KTN2, po czym wskaż, dlaczego KTN3 i KTN4 nie wymagają tego samego pomiaru dla opisanej wskazówki. Osobno zaznacz, że zmiana stanu kontrolki może wymagać nowego pomiaru. Karty są fikcyjne; nie potwierdzają zgodności rzeczywistego formularza.
 
+### 29.29. Czy podpowiedź da się przeczytać i zamknąć?
+
+**Cel:** sprawdzić dodatkową treść, która pojawia się po najechaniu albo po uzyskaniu fokusu klawiaturą. [WCAG 2.2, pkt 1.4.13](https://www.w3.org/TR/WCAG22/#content-on-hover-or-focus) rozdziela trzy właściwości: możliwość zamknięcia bez zmiany położenia kursora lub fokusu, możliwość przejścia kursorem na treść wywołaną najechaniem oraz zachowanie widoczności do odejścia, zamknięcia lub utraty aktualności. Dla zamykania istnieje wyjątek, gdy treść sygnalizuje błąd wpisu albo nie zasłania i nie zastępuje innych treści. Nie jest to wyjątek od pozostałych właściwości. Osobny wyjątek dotyczy prezentacji kontrolowanej przez przeglądarkę i niezmienionej przez autora.
+
+| Karta | Fikcyjna sytuacja | Co zanotować w odbiorze |
+| --- | --- | --- |
+| PNF1 | Własna podpowiedź zasłania instrukcję i znika dopiero po przesunięciu wskaźnika albo utracie fokusu. | Zapewnij sposób zamknięcia bez odejścia od miejsca, np. Escape przy fokusie po sprawdzeniu tego zachowania. |
+| PNF2 | Dodatkowy panel widać po najechaniu. Znika przy próbie najechania na sam panel. | Wskaźnik powinien móc przejść na treść bez jej utraty. |
+| PNF3 | Podpowiedź znika po dwóch sekundach, choć fokus pozostał na kontrolce, a informacja jest aktualna. | Odnotuj samoistne zniknięcie; nie uznawaj limitu czasu za działanie użytkownika. |
+| PNF4 | Wskazówka jest domyślną podpowiedzią przeglądarki z atrybutu title; autor nie zmienił jej prezentacji. | Ten przypadek podlega wyjątkowi 1.4.13; nie rozciągaj wyjątku na własny zamiennik i nie wnioskuj o całej dostępności. |
+
+**Jak zebrać dowód:** zanotuj, co odsłania panel, co panel zasłania, oraz co dzieje się po przeniesieniu wskaźnika, po próbie zamknięcia i przy nieruchomym fokusie. Zamknięcie to nie to samo co utrata fokusu. Jeżeli wejście na samą podpowiedź powoduje jej zniknięcie, możliwość odczytania tekstu w powiększeniu może być ograniczona, nawet jeśli podpowiedź da się wywołać klawiaturą. Ocenę klawiatury i wskaźnika zapisuj oddzielnie. Źródło i objaśnienia: [W3C WAI, 1.4.13](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus), odczyt 7 XII 2026.
+
+**Ćwiczenie:** [karta podpowiedzi po fokusie (CSV)](materialy/26_1_karta_podpowiedzi_po_fokusie.csv). W PNF1 wpisz oczekiwany sposób zamknięcia i element, na którym ma pozostać fokus. Porównaj PNF2 z PNF3: jedna sytuacja dotyczy przejścia wskaźnika, druga czasu utrzymania treści. Karty są fikcyjne, bez testu rzeczywistej przeglądarki lub Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1,0 +1,5 @@
+"karta","sytuacja","kryterium","oczekiwany_zapis"
+"PNF1","Własna podpowiedź zasłania instrukcję i znika dopiero po przesunięciu wskaźnika albo utracie fokusu.","ZAMKNIECIE","Zapewnij sposób zamknięcia bez odejścia od miejsca, np. Escape przy fokusie po sprawdzeniu tego zachowania."
+"PNF2","Dodatkowy panel widać po najechaniu. Znika przy próbie najechania na sam panel.","NAJECHANIE_NA_PANEL","Wskaźnik powinien móc przejść na treść bez jej utraty."
+"PNF3","Podpowiedź znika po dwóch sekundach, choć fokus pozostał na kontrolce, a informacja jest aktualna.","UTRZYMANIE","Odnotuj samoistne zniknięcie; nie uznawaj limitu czasu za działanie użytkownika."
+"PNF4","Wskazówka jest domyślną podpowiedzią przeglądarki z atrybutu title; autor nie zmienił jej prezentacji.","WYJATEK_PRZEGLADARKI","Ten przypadek podlega wyjątkowi 1.4.13; nie rozciągaj wyjątku na własny zamiennik i nie wnioskuj o całej dostępności."
