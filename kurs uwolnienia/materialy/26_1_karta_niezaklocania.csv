@@ -1,0 +1,5 @@
+"karta","sytuacja","kryterium","notatka"
+"DNS1","Opcjonalny panel ankiety nie jest potrzebny do zgłoszenia. Po wejściu do niego klawiaturą nie da się wrócić klawiaturą do formularza.","2.1.2","Opcjonalność nie usuwa pułapki. Osobno sprawdź sposób wyjścia i powrót do formularza."
+"DNS2","Odtwarzacz dodatku uruchamia osiem sekund dźwięku bez możliwości zatrzymania albo niezależnej regulacji. Obok jest transkrypt.","1.4.2","Transkrypt nie zatrzymuje dźwięku. Osobno sprawdź własne sterowanie odtwarzacza."
+"DNS3","Boczna lista partnerów odświeża się automatycznie obok formularza. Zmiany nie są niezbędne, a nie można ich zatrzymać, ukryć ani zmienić częstotliwości.","2.2.2","Automatyczne aktualizacje ocenia się odrębnie od ruchu trwającego ponad pięć sekund. Sprawdź mechanizm kontroli, nie tylko czas pojedynczej zmiany."
+"DNS4","Dokumentacja opisuje migający baner bez danych o liczbie błysków w dowolnej sekundzie i bez oceny ich progów. Dostępny jest osobny tekst oferty.","2.3.1","Brak danych nie jest ani zaliczeniem, ani potwierdzonym naruszeniem. Nie odtwarzaj efektu uczestnikom; odnotuj brak potrzebnej oceny albo usuń efekt przed próbą."

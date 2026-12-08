@@ -1350,6 +1350,7 @@
 - [26.1: Błyski: próg z poziomu A nie zastępuje wymogu AAA](26_1_koncowy_projekt_organizacyjny.md#blyski-a-prog) · [Karta BLP (CSV)](materialy/26_1_karta_blyskow_i_progu.csv)
 - [26.1: Ruch po działaniu użytkownika: czy można go wyłączyć?](26_1_koncowy_projekt_organizacyjny.md#ruch-po-interakcji) · [Karta RPI (CSV)](materialy/26_1_karta_ruchu_po_interakcji.csv)
 - [26.1: próba całego procesu](26_1_koncowy_projekt_organizacyjny.md#kompletna-proba-odbiorowa) · [Karta KOP (CSV)](materialy/26_1_karta_kompletnego_odbioru.csv) · [Pytania GIFT](materialy/26_1_kompletny_odbior.gift)
+- [26.1: dodatek nie może blokować strony](26_1_koncowy_projekt_organizacyjny.md#dodatek-nie-blokuje-strony) · [Karta DNS (CSV)](materialy/26_1_karta_niezaklocania.csv) · [Pytania GIFT](materialy/26_1_niezaklocanie.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

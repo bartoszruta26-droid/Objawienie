@@ -3335,6 +3335,21 @@ W [WCAG 2.2, pkt 3.1.5 (AAA)](https://www.w3.org/TR/WCAG22/#reading-level) spraw
 
 **Praca własna:** [karta KOP (CSV)](materialy/26_1_karta_kompletnego_odbioru.csv) i [dwa pytania GIFT](materialy/26_1_kompletny_odbior.gift). W scenariuszu KOP3 oddziel potwierdzenie, czego dotyczył odczyt, od deklaracji, że poprawka działa. W KOP4 dopisz zdanie, które nie wykracza poza to, co sprawdzono. Etykiety są dydaktyczne, nie są formalnymi wynikami audytu. Źródła W3C sprawdzono 8 XII 2026. Nie przeprowadzono próby z uczestnikami, przeglądarką ani Moodle.
 
+<a id="dodatek-nie-blokuje-strony"></a>
+
+### 29.87. Dodatek na stronie nie może blokować dostępu do reszty
+
+**Cel:** sprawdź stronę z opcjonalnym dodatkiem, nie tylko obowiązkową część procesu. [WCAG 2.2, pkt 5.2.5](https://www.w3.org/TR/WCAG22/#cc5) wymaga, aby użycie niedostępnej technologii lub użycie niezgodne z WCAG nie blokowało dostępu do pozostałej części strony. Cztery wskazane w tym punkcie kryteria dotyczą także treści, na których nie opieramy deklaracji zgodności: [sterowanie dźwiękiem 1.4.2](https://www.w3.org/TR/WCAG22/#audio-control), [brak pułapki klawiatury 2.1.2](https://www.w3.org/TR/WCAG22/#no-keyboard-trap), [błyski 2.3.1](https://www.w3.org/TR/WCAG22/#three-flashes-or-below-threshold) oraz [wstrzymanie, zatrzymanie lub ukrycie 2.2.2](https://www.w3.org/TR/WCAG22/#pause-stop-hide). Dostępna alternatywa przekazująca treść to nie dowód, że pierwotny dodatek nie przeszkadza w korzystaniu ze strony.
+
+| Karta | Fikcyjna sytuacja | Kryterium | Co zanotować |
+|---|---|---|---|
+| DNS1 | Opcjonalny panel ankiety nie jest potrzebny do zgłoszenia. Po wejściu do niego klawiaturą nie da się wrócić klawiaturą do formularza. | 2.1.2 | Opcjonalność nie usuwa pułapki. Osobno sprawdź sposób wyjścia i powrót do formularza. |
+| DNS2 | Odtwarzacz dodatku uruchamia osiem sekund dźwięku bez możliwości zatrzymania albo niezależnej regulacji. Obok jest transkrypt. | 1.4.2 | Transkrypt nie zatrzymuje dźwięku. Osobno sprawdź własne sterowanie odtwarzacza. |
+| DNS3 | Boczna lista partnerów odświeża się automatycznie obok formularza. Zmiany nie są niezbędne, a nie można ich zatrzymać, ukryć ani zmienić częstotliwości. | 2.2.2 | Automatyczne aktualizacje ocenia się odrębnie od ruchu trwającego ponad pięć sekund. Sprawdź mechanizm kontroli, nie tylko czas pojedynczej zmiany. |
+| DNS4 | Dokumentacja opisuje migający baner bez danych o liczbie błysków w dowolnej sekundzie i bez oceny ich progów. Dostępny jest osobny tekst oferty. | 2.3.1 | Brak danych nie jest ani zaliczeniem, ani potwierdzonym naruszeniem. Nie odtwarzaj efektu uczestnikom; odnotuj brak potrzebnej oceny albo usuń efekt przed próbą. |
+
+**Praca własna:** [karta DNS (CSV)](materialy/26_1_karta_niezaklocania.csv) i [dwa pytania GIFT](materialy/26_1_niezaklocanie.gift). Oddziel problem dodatku od stanu formularza: w DNS1 opisz, dokąd nie da się wrócić, a w DNS4 nazwij brakujący dowód. W każdym przypadku zapisz wersję strony, badany dodatek i to, czego próba nie rozstrzyga. To ćwiczenie papierowe, nie raport zgodności; nie uruchamiano błysków ani dźwięku. Źródło: World Wide Web Consortium. Web Content Accessibility Guidelines (WCAG) 2.2 [Internet]. W3C Recommendation; pkt 5.2.5 [dostęp: 8 XII 2026].
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

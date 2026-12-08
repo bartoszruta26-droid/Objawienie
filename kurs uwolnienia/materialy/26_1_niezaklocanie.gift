@@ -1,0 +1,11 @@
+::UW_26_1_DNS_01 Opcjonalny element::Czy można pominąć opcjonalny panel który zatrzymuje użytkownika klawiatury na stronie? {
+=Nie. Brak pułapki klawiatury dotyczy także opcjonalnego panelu.#Panel może zablokować dostęp do pozostałej strony.
+~Tak. Panel nie jest wymagany do zgłoszenia.#Opcjonalność nie usuwa istniejącej bariery.
+~Tak. Wystarczy dostępny opis treści panelu.#Opis nie gwarantuje wyjścia z panelu.
+}
+
+::UW_26_1_DNS_02 Brak dowodu::Opis banera nie podaje liczby błysków ani danych o progach. Co zapisać? {
+=Brak podstaw do oceny tej próby bez odtwarzania efektu uczestnikom.#Brak danych nie przesądza wyniku.
+~Spełniono kryterium bo istnieje alternatywa tekstowa.#Tekst nie usuwa efektu z tej samej strony.
+~Niespełnione wyłącznie dlatego że baner opisano jako migający.#Taki opis nie wystarcza do ustalenia częstotliwości lub progów.
+}
