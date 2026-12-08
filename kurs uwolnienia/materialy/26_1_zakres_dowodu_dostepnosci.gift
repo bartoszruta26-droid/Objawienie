@@ -1,0 +1,11 @@
+::UW_26_1_OPS_01 Eksport a strona::Co wynika z pozytywnej próby osobnego eksportu formularza? {
+=Potwierdzono wynik dla zbadanego eksportu. Pełną stronę trzeba sprawdzić osobno.#Eksport nie obejmuje menu i innych elementów docelowego widoku.
+~Cała strona jest zgodna także w układzie wąskim.#Wniosku nie można przenieść na niebadany wariant strony.
+~Panel dostawcy można pominąć bez wpływu na deklarację pełnej zgodności.#Zakres deklaracji obejmuje pełną stronę.
+}
+
+::UW_26_1_DWS_01 Informacja a czynność::Spis punktów wymienia te same miejsca co mapa. Tylko mapa pozwala zapisać wybór. Co należy sprawdzić? {
+=Czy wspierany sposób pozwala także wybrać i zapisać punkt.#Równoważność informacji nie przesądza o równoważności funkcji.
+~Jedynie czy oba widoki zawierają tyle samo punktów.#Sama liczba nie dowodzi możliwości wykonania zadania.
+~Jedynie czy w kodzie mapy występuje ARIA.#Sam zapis w kodzie nie jest dowodem działania funkcji.
+}

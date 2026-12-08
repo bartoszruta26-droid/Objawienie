@@ -1,0 +1,5 @@
+id,dowod,wniosek
+"OPS1","Oceniono eksport samego formularza. Wersja osadzona w portalu zawiera także nagłówek i menu.","Dowód dotyczy eksportu, nie pełnej strony portalu. Sprawdzić docelowy widok z formularzem."
+"OPS2","Sprawdzono szeroki układ. Układ wąski automatycznie chowa objaśnienia pod inną kontrolką.","Ująć układ wąski w próbie; zapisać osobno działanie kontrolki i dostęp do objaśnień."
+"OPS3","Odnośnik pod nagraniem prowadzi bezpośrednio do pełnego opisu. Opis sprawdzono, ale nie odtwarzacz.","Opis należy do zakresu. Nie przenosić wyniku na odtwarzacz ani na całą stronę."
+"OPS4","Na stronie widoczny jest panel zewnętrznego dostawcy. Protokół po prostu pomija go w ocenie.","Nie ogłaszać pełnej zgodności na podstawie takiego protokołu. Ustalić zakres kontroli i oddzielnie rozważyć, czy spełniono warunki oświadczenia o częściowej zgodności."

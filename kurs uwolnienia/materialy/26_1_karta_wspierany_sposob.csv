@@ -1,0 +1,5 @@
+id,dowod,wniosek
+"DWS1","Lista terminów ma atrybuty ARIA w kodzie; brak obserwacji zmiany wartości w używanej przeglądarce i czytniku.","Odnotować brak dowodu, a nie brak wsparcia. W próbie sprawdzić nazwę, stan i wynik wyboru."
+"DWS2","W przewidzianym zestawie czytnika i przeglądarki wykresu nie można odczytać. Dostępna na stronie tabela ma te same dane i zakres, a ten odczyt sprawdzono w zadaniu.","Oprzeć dostęp do danych na sprawdzonej tabeli. Nie rozciągać dowodu na obsługę wykresu ani na zgodność całej strony."
+"DWS3","Interaktywna mapa jest jedynym miejscem wyboru punktu. Tekstowy spis wymienia punkty, lecz nie pozwala ich wybrać.","Informacja zastępcza nie zastępuje funkcji. Sprawdzić równoważny wybór, zapis i potwierdzenie."
+"DWS4","Zespół wykonał próbę z rzeczywistym czytnikiem na jednym zestawie przeglądarki i systemu. Protokół nie podaje wersji ani przebiegu.","Zawęzić wniosek do obserwacji, odnotować brak danych o środowisku i uzupełnić próbę na używanych zestawach."

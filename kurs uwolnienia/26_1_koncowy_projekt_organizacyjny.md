@@ -3350,6 +3350,38 @@ W [WCAG 2.2, pkt 3.1.5 (AAA)](https://www.w3.org/TR/WCAG22/#reading-level) spraw
 
 **Praca własna:** [karta DNS (CSV)](materialy/26_1_karta_niezaklocania.csv) i [dwa pytania GIFT](materialy/26_1_niezaklocanie.gift). Oddziel problem dodatku od stanu formularza: w DNS1 opisz, dokąd nie da się wrócić, a w DNS4 nazwij brakujący dowód. W każdym przypadku zapisz wersję strony, badany dodatek i to, czego próba nie rozstrzyga. To ćwiczenie papierowe, nie raport zgodności; nie uruchamiano błysków ani dźwięku. Źródło: World Wide Web Consortium. Web Content Accessibility Guidelines (WCAG) 2.2 [Internet]. W3C Recommendation; pkt 5.2.5 [dostęp: 8 XII 2026].
 
+<a id="odbior-pelnej-strony"></a>
+
+### 29.88. Odbiór obejmuje pełną stronę, nie tylko formularz
+
+W § 5.2.2 WCAG 2.2 zgodność dotyczy pełnej strony. Sprawdzenie samego formularza w osobnym pliku nie uzasadnia wniosku o stronie, na której działa on razem z menu i dodatkami. Do pełnej strony należą też warianty wyświetlane automatycznie przy różnych szerokościach. Alternatywa treści, do której prowadzi odnośnik bezpośrednio ze strony, może należeć do badanego zakresu; jej obecność sama w sobie nie dowodzi zgodności.
+
+| Karta | Dowód w fikcyjnym protokole | Wniosek do sprawdzenia |
+| --- | --- | --- |
+| OPS1 | Oceniono eksport samego formularza. Wersja osadzona w portalu zawiera także nagłówek i menu. | Dowód dotyczy eksportu, nie pełnej strony portalu. Sprawdzić docelowy widok z formularzem. |
+| OPS2 | Sprawdzono szeroki układ. Układ wąski automatycznie chowa objaśnienia pod inną kontrolką. | Ująć układ wąski w próbie; zapisać osobno działanie kontrolki i dostęp do objaśnień. |
+| OPS3 | Odnośnik pod nagraniem prowadzi bezpośrednio do pełnego opisu. Opis sprawdzono, ale nie odtwarzacz. | Opis należy do zakresu. Nie przenosić wyniku na odtwarzacz ani na całą stronę. |
+| OPS4 | Na stronie widoczny jest panel zewnętrznego dostawcy. Protokół po prostu pomija go w ocenie. | Nie ogłaszać pełnej zgodności na podstawie takiego protokołu. Ustalić zakres kontroli i oddzielnie rozważyć, czy spełniono warunki oświadczenia o częściowej zgodności. |
+
+**Praca własna:** [karta OPS (CSV)](materialy/26_1_karta_pelna_strona.csv). Dla OPS1 i OPS2 zapisz osobno, co rzeczywiście zbadano i co pozostaje do sprawdzenia. Porównaj z §29.86: tutaj jednostką jest pełna strona i jej warianty, nie kolejność stron procesu. [WCAG 2.2, § 5.2.2 (W3C)](https://www.w3.org/TR/WCAG22/#full-pages); odczyt 8 grudnia 2026 r. To próba na papierze, nie test witryny ani deklaracja jej zgodności.
+
+<a id="odbior-dostepnosciowo-wspieranego-sposobu"></a>
+
+### 29.89. Dowód dotyczy sposobu użycia technologii, nie jej nazwy
+
+W § 5.2.4 WCAG 2.2 podstawą spełnienia kryteriów mogą być tylko takie sposoby użycia technologii, które mają wsparcie dostępności. Liczy się konkretne użycie oraz jego współpraca z technologiami asystującymi i funkcjami dostępności, dostępnymi dla odbiorców. Gdy sposób nie jest wspierany, tę samą informację lub funkcję trzeba udostępnić także sposobem wspieranym. Sama obecność znacznika, pojedynczy zrzut lub deklaracja dostawcy nie potwierdzają tego dla każdego środowiska.
+
+| Karta | Dowód w fikcyjnym protokole | Wniosek do sprawdzenia |
+| --- | --- | --- |
+| DWS1 | Lista terminów ma atrybuty ARIA w kodzie; brak obserwacji zmiany wartości w używanej przeglądarce i czytniku. | Odnotować brak dowodu, a nie brak wsparcia. W próbie sprawdzić nazwę, stan i wynik wyboru. |
+| DWS2 | W przewidzianym zestawie czytnika i przeglądarki wykresu nie można odczytać. Dostępna na stronie tabela ma te same dane i zakres, a ten odczyt sprawdzono w zadaniu. | Oprzeć dostęp do danych na sprawdzonej tabeli. Nie rozciągać dowodu na obsługę wykresu ani na zgodność całej strony. |
+| DWS3 | Interaktywna mapa jest jedynym miejscem wyboru punktu. Tekstowy spis wymienia punkty, lecz nie pozwala ich wybrać. | Informacja zastępcza nie zastępuje funkcji. Sprawdzić równoważny wybór, zapis i potwierdzenie. |
+| DWS4 | Zespół wykonał próbę z rzeczywistym czytnikiem na jednym zestawie przeglądarki i systemu. Protokół nie podaje wersji ani przebiegu. | Zawęzić wniosek do obserwacji, odnotować brak danych o środowisku i uzupełnić próbę na używanych zestawach. |
+
+**Praca własna:** [karta DWS (CSV)](materialy/26_1_karta_wspierany_sposob.csv). Dla DWS2 i DWS3 rozpisz osobno informację oraz czynność, którą trzeba wykonać. Zapisz oczekiwany efekt i co faktycznie potwierdził test. Sprawdzenie niezakłócania reszty strony z §29.87 pozostaje osobne. [WCAG 2.2, § 5.2.4 (W3C)](https://www.w3.org/TR/WCAG22/#only-accessibility-supported-ways-of-using-technologies); odczyt 8 grudnia 2026 r. To próba na papierze, nie test witryny ani deklaracja jej zgodności.
+
+[Samokontrola: dwa pytania GIFT](materialy/26_1_zakres_dowodu_dostepnosci.gift).
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
