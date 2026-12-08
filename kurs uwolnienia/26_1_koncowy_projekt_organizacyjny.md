@@ -3017,6 +3017,36 @@ W [karcie CSV](materialy/26_1_karta_celu_pol_uzytkownika.csv) odnotuj, czy pole 
 
 **Próba odbiorowa:** Zapisz, czy w obu orientacjach da się otworzyć zadanie, wprowadzić fikcyjny wpis i go zapisać. Zaznacz, gdzie test nie był możliwy i kto narzucił ograniczenie. Uzupełnij [kartę CSV](materialy/26_1_karta_orientacji_ekranu.csv) wyłącznie fikcyjnymi zapisami i wskazaniem dowodu. Karta nie zastępuje testu na urządzeniu, sprawdzenia technologii asystującej ani próby w Moodle.
 
+<a id="instrukcje-bez-cech-sensorycznych"></a>
+
+### 29.66. Czy instrukcja wskazuje czynność bez polegania na zmyśle?
+
+W [WCAG 2.2, pkt 1.3.3 (A)](https://www.w3.org/TR/WCAG22/#sensory-characteristics) ocenia się instrukcje rozumienia lub obsługi treści. Położenie, wielkość, kształt, kolor i dźwięk mogą być pomocne, ale instrukcja nie może polegać wyłącznie na takiej wskazówce. Najpierw sprawdź, czy podana nazwa lub opis rzeczywiście identyfikuje właściwy element. Nie dopisuj nazwy, której nie ma w używanym interfejsie. Wskazówka „poniżej” może być zrozumiała, jeśli kieruje do jednoznacznego miejsca w kolejności czytania, nie tylko na ekranie. Zob. [objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/sensory-characteristics.html).
+
+| Karta | Fikcyjna instrukcja | Co sprawdzić |
+|---|---|---|
+| ICS1 | „Aby zapisać kartę dyżuru, kliknij okrągły przycisk po prawej”. | Użyj rzeczywistej etykiety, np. „Zapisz kartę”. Sprawdź, czy można znaleźć przycisk bez znajomości położenia. |
+| ICS2 | „Po dźwięku przejdź do sekcji przekazania dyżuru”. | Jeśli dźwięk informuje o gotowości, znajdź także tekstowy stan i jednoznaczną nazwę następnego działania. |
+| ICS3 | „Wybierz niebieski przycisk «Sprawdź wpis»”. | Nazwa może wystarczyć nawet po pominięciu koloru. Sprawdź, czy nie ma kilku nierozróżnialnych przycisków. |
+| ICS4 | „Otwórz jeden z dwóch linków poniżej”, bezpośrednio przed listą zawierającą dokładnie dwa nazwane linki. | Powiązanie może być jasne w kolejności czytania. Nie zakładaj naruszenia z powodu jednego słowa. |
+
+**Próba odbiorowa:** przepisz dwie instrukcje z [karty CSV](materialy/26_1_karta_cech_sensorycznych.csv) i sprawdź, czy inna osoba może wskazać właściwe działanie, czytając samą instrukcję i listę nazw kontrolek lub sekcji. Nie uznawaj tej próby za test dostępności całego interfejsu.
+
+<a id="relacje-dostepne-w-tresci"></a>
+
+### 29.67. Czy struktura i powiązania pozostają czytelne bez wyglądu?
+
+[WCAG 2.2, pkt 1.3.1 (A)](https://www.w3.org/TR/WCAG22/#info-and-relationships) dotyczy informacji, struktury i relacji przekazywanych przez sposób prezentacji. Powinny być możliwe do odczytania programowo lub dostępne w tekście. Widok bez stylów jest użyteczną kontrolą wstępną, ale nie dowodzi, jakie powiązania otrzyma technologia asystująca. W aktualnej wersji kursu oddziel kontrolę źródłowego Markdown, wynik HTML i treść po zapisie w edytorze Moodle. Zob. [objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html).
+
+| Karta | Fikcyjny przykład | Co sprawdzić |
+|---|---|---|
+| SRP1 | „Zmiana nocna” wygląda jak nagłówek, lecz po eksporcie jest zwykłym pogrubionym akapitem. | Sprawdź semantyczny nagłówek i poziom odpowiadający strukturze materiału. |
+| SRP2 | W kolumnach są dni, w wierszach dyżury; w tabeli brakuje rozpoznawalnych nagłówków wierszy. | Dla wybranej komórki ustal programowo dzień i dyżur. Sama obecność nagłówka kolumny nie wystarcza do ustalenia wiersza. |
+| SRP3 | Wizualna ramka wydziela opcje „Sposób kontaktu”; w tekście lista nie ma przypisanej nazwy grupy. | Sprawdź, czy opcje da się odczytać z pytaniem, którego dotyczą, np. przez właściwe grupowanie formularza. |
+| SRP4 | Skrót „W” w grafiku wskazuje stan „Wymaga potwierdzenia”; tekst tuż przed grafikiem to wyjaśnia. | Sprawdź, czy klucz jest dostępny również przy czytaniu sekwencyjnym, osobno od powiązań wierszy i kolumn. |
+
+**Próba odbiorowa:** w [karcie CSV](materialy/26_1_karta_relacji_w_tresci.csv) zapisz relację w postaci „element → informacja potrzebna do zrozumienia” i wskaż dowód albo brak próby. Przykłady nie zawierają danych beneficjentów. Nie zastępują testu w Moodle, na urządzeniu ani z czytnikiem ekranu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

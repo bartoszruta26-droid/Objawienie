@@ -1,0 +1,5 @@
+id;wskazowka;ryzyko;sprawdzenie
+ICS1;Okrągły przycisk po prawej;Brak identyfikacji bez kształtu i położenia;Potwierdź nazwę Zapisz kartę
+ICS2;Po dźwięku przejdź dalej;Brak wiadomości o gotowości bez dźwięku;Sprawdź tekstowy stan i nazwę działania
+ICS3;Niebieski przycisk Sprawdź wpis;Kolor może być jedynie pomocniczy;Sprawdź jednoznaczność etykiety
+ICS4;Dwa linki poniżej;Znaczenie zależy od kolejności czytania;Sprawdź bezpośrednią kolejność listy i nazw

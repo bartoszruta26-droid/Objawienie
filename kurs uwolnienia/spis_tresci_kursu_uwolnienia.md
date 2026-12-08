@@ -1330,6 +1330,8 @@
 - [26.1: cel pól danych użytkownika](26_1_koncowy_projekt_organizacyjny.md#cel-pol-danych-uzytkownika) · [Karta CSV](materialy/26_1_karta_celu_pol_uzytkownika.csv)
 - [26.1: cel przycisku, ikony i obszaru](26_1_koncowy_projekt_organizacyjny.md#cel-elementow-interfejsu) · [Karta CSV](materialy/26_1_karta_celu_elementow_interfejsu.csv)
 - [26.1: orientacja ekranu bez blokady](26_1_koncowy_projekt_organizacyjny.md#orientacja-ekranu-bez-blokady) · [Karta CSV](materialy/26_1_karta_orientacji_ekranu.csv)
+- [26.1: instrukcje bez polegania na cechach sensorycznych](26_1_koncowy_projekt_organizacyjny.md#instrukcje-bez-cech-sensorycznych) · [Karta CSV](materialy/26_1_karta_cech_sensorycznych.csv)
+- [26.1: struktura i relacje dostępne bez stylów](26_1_koncowy_projekt_organizacyjny.md#relacje-dostepne-w-tresci) · [Karta CSV](materialy/26_1_karta_relacji_w_tresci.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

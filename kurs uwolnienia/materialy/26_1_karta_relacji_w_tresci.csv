@@ -1,0 +1,5 @@
+id;element;relacja;sprawdzenie
+SRP1;Zmiana nocna;Tytuł sekcji i jej miejsce w hierarchii;Sprawdź rodzaj i poziom nagłówka
+SRP2;Komórka grafiku;Dzień i typ dyżuru;Sprawdź powiązania z nagłówkami obu osi
+SRP3;Wybór kanału;Opcja odpowiada na pytanie o sposób kontaktu;Sprawdź nazwę grupy i przypisanie opcji
+SRP4;W w grafiku;Wymaga potwierdzenia;Sprawdź odczyt tekstowej legendy i powiązania tabeli
