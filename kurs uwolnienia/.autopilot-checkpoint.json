@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "659cb74338c1b5ed04207ea086e64655aff50a18",
-  "cycleUtc": "2026-12-08T01:24:00.000Z",
+  "verifiedContentHead": "999d9fd516228dbe5a25fb7baf38f6fa5d4a970f",
+  "cycleUtc": "2026-12-08T02:24:00.000Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.11",
   "verifiedCommits": [
@@ -12,7 +12,8 @@
     "d8de79692ee5d77879d37d5b43acec93748004eb",
     "8abfa3315127171147d682266315c579b622c533",
     "3e45dde78d140ba05f28acf1059bc77a639debcb",
-    "659cb74338c1b5ed04207ea086e64655aff50a18"
+    "659cb74338c1b5ed04207ea086e64655aff50a18",
+    "999d9fd516228dbe5a25fb7baf38f6fa5d4a970f"
   ],
   "resume": [
     {
@@ -299,7 +300,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "36c64a13d422ccdfb0e323bf8b6326354f6326e9",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "cec4e6b5f9cfaa8c416477448d0a46f2b8e85c49",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -313,7 +314,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "098c84bf67e0ef98c4948977c1bb99d65568d0ee",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "0ee9d90de04a8438742cd65daebbe51178b93682",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -405,7 +406,9 @@
     "kurs uwolnienia/materialy/26_1_karta_aktywacji_ruchem.csv": "5f71608154bfa5713b6a1d31e690a64486aafd77",
     "kurs uwolnienia/materialy/26_1_karta_gestow_wskaznika.csv": "5b73b53d7ccb87b71ac494a5c8876cde6ef11433",
     "kurs uwolnienia/materialy/26_1_karta_skrotow_znakowych.csv": "088145198507e8e717aa469cc6553acde709630f",
-    "kurs uwolnienia/materialy/26_1_karta_wyjscia_klawiatura.csv": "48a744ada8701e29521bb8fa004f9d9d18a7e319"
+    "kurs uwolnienia/materialy/26_1_karta_wyjscia_klawiatura.csv": "48a744ada8701e29521bb8fa004f9d9d18a7e319",
+    "kurs uwolnienia/materialy/26_1_karta_limitu_czasu.csv": "4e636a90133a4ba1208b255677dbe2fcc891b109",
+    "kurs uwolnienia/materialy/26_1_karta_pauzy_ruchu.csv": "cd7fb7e76290e874e9c2a24b368e69926779e331"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -695,9 +698,10 @@
     "targetSizeEnhancedExercise": "§29.46 · WCAG 2.2 2.5.5 AAA a 2.5.8 AA · 4 przypadki CSV. Pandoc: kotwica i odsyłacze; bez przeglądarki, testu dotyku, Moodle i niezależnej recenzji.",
     "inputSwitchAndMotionExercise": "§§29.47–29.48 · WCAG 2.2 2.5.6 AAA i 2.5.4 A; Pandoc HTML, 2 kotwice, 4 linki lokalne, 4 źródłowe i 8 fikcyjnych wierszy CSV. Bez urządzeń, AT, Moodle i niezależnej recenzji.",
     "pointerGesturesExercise": "§29.49 · WCAG 2.2 2.5.1 A; 4 przypadki CSV, HTML i odsyłacze. Bez próby urządzenia, AT, Moodle lub niezależnej recenzji.",
-    "keyboardInteraction": "§§29.50–29.51 · WCAG 2.2 2.1.4 A i 2.1.2 A; Pandoc HTML, 2 kotwice, 4 odsyłacze względne oraz 8 przypadków w 2 CSV. Przeglądarka, AT, Moodle i niezależna recenzja: NOT_RUN."
+    "keyboardInteraction": "§§29.50–29.51 · WCAG 2.2 2.1.4 A i 2.1.2 A; Pandoc HTML, 2 kotwice, 4 odsyłacze względne oraz 8 przypadków w 2 CSV. Przeglądarka, AT, Moodle i niezależna recenzja: NOT_RUN.",
+    "timingAndPause": "§§29.52–29.53 · WCAG 2.2 2.2.1 i 2.2.2; 8 przypadków, HTML i odsyłacze CSV sprawdzone. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle."
   },
-  "startedAtUtc": "2026-12-08T01:27:15.760Z",
-  "deadlineAtUtc": "2026-12-08T02:02:15.760Z",
-  "lastVerified": "2026-12-08T01:28:23.418Z"
+  "startedAtUtc": "2026-12-08T02:24:35.065Z",
+  "deadlineAtUtc": "2026-12-08T02:59:35.065Z",
+  "lastVerified": "2026-12-08T02:28:05.716Z"
 }
