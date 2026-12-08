@@ -3,10 +3,10 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "cc8f0a451b3bd800d4930e4ae7ab7069a88f9b39",
-  "cycleUtc": "2026-12-08T17:24:00Z",
-  "mode": "NATIVE",
-  "autopilot": "0.43.3-6.11",
+  "verifiedContentHead": "969a2cc21e682c64fe8de4ceb5aea0ff13bf8318",
+  "cycleUtc": "2026-12-08T18:24:00Z",
+  "mode": "DIRECT_GITHUB",
+  "autopilot": null,
   "verifiedCommits": [
     "d8de79692ee5d77879d37d5b43acec93748004eb",
     "8abfa3315127171147d682266315c579b622c533",
@@ -27,7 +27,8 @@
     "87550a47c6b41d2229e27a19f75c2ddd537dfd1e",
     "62172aa901429b30f1f1679d9d3cc0bb387bce44",
     "56402f984d7155dde5cb962f0483f5a9b434ae56",
-    "cc8f0a451b3bd800d4930e4ae7ab7069a88f9b39"
+    "cc8f0a451b3bd800d4930e4ae7ab7069a88f9b39",
+    "969a2cc21e682c64fe8de4ceb5aea0ff13bf8318"
   ],
   "resume": [
     {
@@ -314,7 +315,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "12b94a51f4a7256273f37ddd20ae80e7fe8ca5df",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "052a9121a85f0027c24019b38d6dcb4849698455",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -328,7 +329,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "a04da1d737accb050a6c6dd0ed1eb9149afbe9b2",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "c241431c32b819b5c0bc4039d0918545f73a8838",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -450,7 +451,9 @@
     "kurs uwolnienia/materialy/26_1_karta_rozwiniecia_skrotow.csv": "12043b7754e6450d5ada857a2a04b8a4d17099c9",
     "kurs uwolnienia/materialy/26_1_karta_wymowy_i_znaczenia.csv": "e66a3734b866f8e42e0d668a14a05ba6779e7260",
     "kurs uwolnienia/materialy/26_1_karta_poziomu_czytania.csv": "1d63807a59f98968e46df710d29b546fce38f73d",
-    "kurs uwolnienia/materialy/26_1_karta_nazwy_roli_stanu.csv": "cd93368fd42a2fb409ad0c0342c3c62a53ddf864"
+    "kurs uwolnienia/materialy/26_1_karta_nazwy_roli_stanu.csv": "cd93368fd42a2fb409ad0c0342c3c62a53ddf864",
+    "kurs uwolnienia/materialy/26_1_karta_uwierzytelniania_minimum.csv": "954e00ccd044ab3254e628d6ef8a4db15fd0d697",
+    "kurs uwolnienia/materialy/26_1_karta_uwierzytelniania_rozszerzonego.csv": "7361261505e1a36a621c4e171ea8b6e5d1e84cd1"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -756,9 +759,10 @@
     "blockTextVisualPresentation": "§29.75 · WCAG 2.2 1.4.8 AAA; cztery fikcyjne przypadki CSV, HTML×2, kotwica i linki; bez próby w przeglądarce, AT, niezależnej recenzji i Moodle.",
     "textContrastAndDefinitions": "§§29.76–29.77 · WCAG 2.2 1.4.3 AA/1.4.6 AAA, 3.1.3 AAA; osiem fikcyjnych przypadków, HTML×2 i 4 linki CSV, progi bez zaokrąglania. Przeglądarka, AT, niezależna recenzja i Moodle: NOT_RUN.",
     "abbreviationsAndPronunciation": "§§29.78–29.79 · WCAG 2.2 3.1.4 i 3.1.6 AAA; osiem fikcyjnych przypadków, HTML×2, odsyłacze oraz zapis wymowy /riːd/ i /red/ potwierdzone. Synteza mowy, niezależna recenzja i Moodle: NOT_RUN.",
-    "readingLevelAndControlState": "§§29.80–29.81 · WCAG 2.2 3.1.5 AAA i 4.1.2 A; osiem fikcyjnych przypadków, HTML×2, odsyłacze potwierdzone. Formalna ocena poziomu czytania, przeglądarka, AT, niezależna recenzja i Moodle: NOT_RUN."
+    "readingLevelAndControlState": "§§29.80–29.81 · WCAG 2.2 3.1.5 AAA i 4.1.2 A; osiem fikcyjnych przypadków, HTML×2, odsyłacze potwierdzone. Formalna ocena poziomu czytania, przeglądarka, AT, niezależna recenzja i Moodle: NOT_RUN.",
+    "accessibleAuthentication": "§§29.82–29.83 · WCAG 2.2 3.3.8 AA i 3.3.9 AAA; osiem fikcyjnych przypadków, HTML×2, odsyłacze potwierdzone. Próby logowania, AT, niezależna recenzja i Moodle: NOT_RUN."
   },
-  "startedAtUtc": "2026-12-08T17:28:44.376Z",
-  "deadlineAtUtc": "2026-12-08T18:03:44.376Z",
-  "lastVerified": "2026-12-08T17:31:05.339Z"
+  "startedAtUtc": "2026-12-08T18:23:09.969Z",
+  "deadlineAtUtc": "2026-12-08T18:58:09.969Z",
+  "lastVerified": "2026-12-08T18:25:25.160Z"
 }
