@@ -3137,6 +3137,21 @@ W [WCAG 2.2, pkt 1.3.3 (A)](https://www.w3.org/TR/WCAG22/#sensory-characteristic
 
 **Próba odbiorowa:** [karta RAK](materialy/26_1_karta_rozszerzonej_audiodeskrypcji.csv) pomaga zapisać istotną informację wizualną, miejsce i warunek użycia pauzy. Próba wymaga sprawdzenia gotowego nagrania z dźwiękiem i wznowieniem. Nie poświadczają jej statyczne ćwiczenia ani sam import pliku.
 
+<a id="alternatywa-tekstowa-dla-gotowego-nagrania"></a>
+
+### 29.74. Pełna alternatywa tekstowa dla gotowego nagrania
+
+[WCAG 2.2, pkt 1.2.8 (AAA)](https://www.w3.org/TR/WCAG22/#media-alternative-prerecorded) dotyczy nagranych multimediów zsynchronizowanych oraz nagranego wideo bez ścieżki dźwiękowej. Zgodnie z [objaśnieniem W3C](https://www.w3.org/WAI/WCAG22/Understanding/media-alternative-prerecorded.html), alternatywa powinna przekazywać informacje wizualne i dźwiękowe we właściwej kolejności oraz zapewniać sposób uzyskania efektów interakcji osadzonych w czasie. Pełna transkrypcja samych wypowiedzi nie wystarcza, jeśli zmiana planszy, czynność wykonana bez słów albo dźwięk niesie informację. W §29.34 alternatywa i audiodeskrypcja występują w zakresie podstawowego kryterium 1.2.3; tu sprawdzamy pełną alternatywę tekstową w zakresie 1.2.8. Nie zastępuje ona osobnej oceny innych kryteriów, np. napisów.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| PAN1 | Film pokazuje kolejność zaznaczenia pól, a transkrypcja zawiera wyłącznie dialog. | Dodaj pominiętą kolejność i znaczące zmiany na ekranie w miejscach odpowiadających filmowi. |
+| PAN2 | Wersja bez ścieżki audio pokazuje trzy stany organizacji dyżuru, ale opis podaje tylko wynik końcowy. | Opisz istotne stany w kolejności; wideo bez audio również mieści się w tym kryterium. |
+| PAN3 | Film wstrzymuje się i prosi o decyzję; alternatywa zawiera opis obrazu oraz dźwięku, lecz nie pozwala dojść do wyniku ćwiczenia. | Udostępnij równoważne tekstowe zadanie, wybór i odpowiadającą mu informację zwrotną. |
+| PAN4 | Obok filmu umieszczono niepoprawiony scenariusz, a w zmontowanej wersji zmieniono kolejność demonstracji. | Sprawdź gotowy materiał i popraw kolejność w alternatywie; podpisz odnośnik, by było jasne, do którego nagrania się odnosi. |
+
+**Próba odbiorowa:** uzupełnij [kartę PAN (CSV)](materialy/26_1_karta_pelnej_alternatywy_nagrania.csv) i wskaż, co odbiorca może zrobić bez włączania filmu. Rozdziel porównanie treści z gotowym materiałem, wykonanie równoważnego zadania i możliwość znalezienia odnośnika. Próby na karcie nie potwierdzają dostępności żadnego opublikowanego nagrania.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1338,6 +1338,7 @@
 - [26.1: równoważny tekst dla audio na żywo](26_1_koncowy_projekt_organizacyjny.md#tekst-dla-audio-na-zywo) · [Karta TAZ (CSV)](materialy/26_1_karta_audio_na_zywo.csv)
 - [26.1: tłumaczenie migowe w nagraniu](26_1_koncowy_projekt_organizacyjny.md#jezyk-migowy-w-nagraniu) · [Karta JMG (CSV)](materialy/26_1_karta_jezyka_migowego.csv)
 - [26.1: rozszerzona audiodeskrypcja](26_1_koncowy_projekt_organizacyjny.md#rozszerzona-audiodeskrypcja-nagrania) · [Karta RAK (CSV)](materialy/26_1_karta_rozszerzonej_audiodeskrypcji.csv)
+- [26.1: pełna alternatywa tekstowa nagrania](26_1_koncowy_projekt_organizacyjny.md#alternatywa-tekstowa-dla-gotowego-nagrania) · [Karta PAN (CSV)](materialy/26_1_karta_pelnej_alternatywy_nagrania.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
