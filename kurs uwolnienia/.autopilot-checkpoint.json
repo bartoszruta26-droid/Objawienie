@@ -3,12 +3,11 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "e9520d26399242b911635eb3a3d07a7508b05d81",
-  "cycleUtc": "2026-12-08T06:24:00Z",
+  "verifiedContentHead": "6645ca6dc79cb3f5ebcd4a34ac74f1c92817ef75",
+  "cycleUtc": "2026-12-08T07:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.11",
   "verifiedCommits": [
-    "5067c2ce043ff5ae5a4553acca4f60f018bf0828",
     "d8de79692ee5d77879d37d5b43acec93748004eb",
     "8abfa3315127171147d682266315c579b622c533",
     "3e45dde78d140ba05f28acf1059bc77a639debcb",
@@ -17,7 +16,8 @@
     "c7826c1a755551b3a3b0dfaf1c06d3b5f9ffb59f",
     "02257fcd0d2edb904f2ea762be9b44d8d03c4388",
     "34cc9ff4d5efc2fa1685a467fb9c2404cddc34bc",
-    "e9520d26399242b911635eb3a3d07a7508b05d81"
+    "e9520d26399242b911635eb3a3d07a7508b05d81",
+    "6645ca6dc79cb3f5ebcd4a34ac74f1c92817ef75"
   ],
   "resume": [
     {
@@ -304,7 +304,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "bcf45b939ba62b854c78526d886fbc00ce4da190",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "996c5d50924a88604409ef5ac131020d5ec85c36",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -318,7 +318,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "4cb58f213f141a7956ebf4afe07f70084297aa30",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "f3323f73a6dbbadc3b8141d83e78063022113c92",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -420,7 +420,9 @@
     "kurs uwolnienia/materialy/26_1_karta_pelnej_widocznosci_fokusu.csv": "a0273b0fdef002608f8276297458ef44e903579d",
     "kurs uwolnienia/materialy/26_1_karta_zadania_bez_limitu.csv": "40d590e838071cc4f6286143813e2b1d26c2a506",
     "kurs uwolnienia/materialy/26_1_karta_zmiany_na_zadanie.csv": "5c24da180b9b1637226ed90f1e181c6d0fa488c2",
-    "kurs uwolnienia/materialy/26_1_karta_pomocy_kontekstowej.csv": "edeb8bdadd6613a48c55d963a0a84173f2c4d150"
+    "kurs uwolnienia/materialy/26_1_karta_pomocy_kontekstowej.csv": "edeb8bdadd6613a48c55d963a0a84173f2c4d150",
+    "kurs uwolnienia/materialy/26_1_karta_ochrony_wszystkich_formularzy.csv": "edaba3fcbe3768210e5ee844815041767228b015",
+    "kurs uwolnienia/materialy/26_1_karta_celu_pol_uzytkownika.csv": "0836b28c9d403265b140ff2c49af0d30927dae5a"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -715,9 +717,10 @@
     "reauthAndInactivity": "§§29.54–29.55 · WCAG 2.2 2.2.5/2.2.6 AAA; 8 przypadków, HTML i 4 linki CSV sprawdzone. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle.",
     "keyboardAndInterruptions": "§§29.56–29.57 · WCAG 2.2 2.1.1 A/2.2.4 AAA; 8 przypadków, HTML i 4 linki CSV sprawdzone. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle.",
     "focusAndNoTiming": "§§29.58–29.59 · WCAG 2.2 2.4.11 AA, 2.4.12 i 2.2.3 AAA; 8 przypadków, HTML i 4 linki CSV sprawdzone. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle.",
-    "changeOnRequestAndHelp": "§§29.60–29.61 · WCAG 2.2 3.2.5/3.3.5 AAA; 8 przypadków, HTML i 4 linki CSV sprawdzone. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle."
+    "changeOnRequestAndHelp": "§§29.60–29.61 · WCAG 2.2 3.2.5/3.3.5 AAA; 8 przypadków, HTML i 4 linki CSV sprawdzone. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle.",
+    "errorPreventionAllAndInputPurpose": "§§29.62–29.63 · WCAG 2.2 3.3.6 AAA / 1.3.5 AA; 8 fikcyjnych przypadków, HTML, 2 kotwice i 4 linki CSV. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle."
   },
-  "startedAtUtc": "2026-12-08T06:24:27.246Z",
-  "deadlineAtUtc": "2026-12-08T06:59:27.246Z",
-  "lastVerified": "2026-12-08T06:25:48.225Z"
+  "startedAtUtc": "2026-12-08T07:25:39.761Z",
+  "deadlineAtUtc": "2026-12-08T08:00:39.761Z",
+  "lastVerified": "2026-12-08T07:27:05.426Z"
 }
