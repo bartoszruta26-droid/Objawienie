@@ -1,0 +1,5 @@
+id;obserwacja;sprawdzenie;granica
+RAK1;Ważna demonstracja podczas ciągłej rozmowy;Sprawdź pauzę, opis i powrót;Nie nakładaj opisu na istotną wypowiedź
+RAK2;Istnieje wystarczająca przerwa;Potwierdź zwykłą audiodeskrypcję;Dodatkowa pauza nie zawsze jest potrzebna
+RAK3;Główna ścieżka przekazuje ważne wartości;Porównaj treść obrazu z dźwiękiem;Nie dodawaj zbędnych powtórzeń
+RAK4;Opis i ważna wypowiedź nakładają się;Sprawdź dostępność obu informacji i kolejność;Etykieta rozszerzona nie jest wynikiem próby

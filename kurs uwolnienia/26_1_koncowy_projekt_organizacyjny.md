@@ -3107,6 +3107,36 @@ W [WCAG 2.2, pkt 1.3.3 (A)](https://www.w3.org/TR/WCAG22/#sensory-characteristic
 
 **Próba odbiorowa:** w [karcie TAZ](materialy/26_1_karta_audio_na_zywo.csv) wskaż informację konieczną, miejsce jej zapisu i brakujący dowód. Podane przykłady nie poświadczają działania usługi napisów, odtwarzacza ani importu do Moodle.
 
+<a id="jezyk-migowy-w-nagraniu"></a>
+
+### 29.72. Tłumaczenie migowe w nagranym materiale zsynchronizowanym
+
+[WCAG 2.2, pkt 1.2.6 (AAA)](https://www.w3.org/TR/WCAG22/#sign-language-prerecorded) dotyczy tłumaczenia migowego nagranej treści dźwiękowej w multimediach zsynchronizowanych. Napisy i tłumaczenie migowe są różnymi sposobami dostępu: napisów nie należy odnotowywać jako dowodu tłumaczenia. Określ, jaki język migowy jest potrzebny odbiorcom, i sprawdź, czy tłumaczenie obejmuje istotną treść dźwiękową, jest dostępne w odpowiednim czasie oraz pozwala widzieć gesty i mimikę. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/sign-language-prerecorded.html) pokazuje m.in. tłumaczenie wkomponowane w obraz i odrębny zsynchronizowany strumień wideo. To nie jest kryterium napisów podczas transmisji z §29.70.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| JMG1 | Nagranie ma poprawne napisy, ale nie ma tłumaczenia migowego. | Odnotuj napisy osobno. Nie są dowodem spełnienia tego kryterium. |
+| JMG2 | Tłumacz jest widoczny, ale kadrowanie odcina dłonie podczas ważnego fragmentu. | Sprawdź dostępność całego tłumaczenia w docelowym widoku, a nie samą obecność okna. |
+| JMG3 | Dołączono osobny materiał z tłumaczeniem. Widz nie może odnaleźć w nim fragmentu odpowiadającego demonstracji. | Sprawdź, czy sposób prezentacji łączy właściwe fragmenty w czasie; sam link nie dowodzi synchronizacji. |
+| JMG4 | W opisie podano „wersja migowa”, ale nie ustalono języka i zakresu treści. | Oznacz niepotwierdzone metadane. Poproś o weryfikację języka i równoważności przez kompetentnego odbiorcę. |
+
+**Próba odbiorowa:** w [karcie JMG](materialy/26_1_karta_jezyka_migowego.csv) wskaż fragment, język i obserwację. Zanotuj osobno inspekcję odtwarzacza oraz ocenę tłumaczenia; karty nie potwierdzają żadnej z nich.
+
+<a id="rozszerzona-audiodeskrypcja-nagrania"></a>
+
+### 29.73. Rozszerzona audiodeskrypcja, kiedy w przerwach brakuje miejsca
+
+[WCAG 2.2, pkt 1.2.7 (AAA)](https://www.w3.org/TR/WCAG22/#extended-audio-description-prerecorded) dotyczy nagranego wideo w multimediach zsynchronizowanych wtedy, gdy przerwy w głównej ścieżce nie pozwalają przekazać sensu obrazu. W rozszerzonym wariancie obraz zatrzymuje się na czas dodatkowego opisu, a następnie przekaz jest wznawiany. To nie to samo co coraz szybsza narracja, zagłuszanie wypowiedzi czy automatyczna pauza bez opisu. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/extended-audio-description-prerecorded.html) odróżnia ten wariant od zwykłego opisu osadzonego w istniejących przerwach. Jeżeli informacje wizualne są już zawarte w głównej ścieżce, nie dodawaj powtórzeń tylko dla osiągnięcia liczby opisów.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| RAK1 | W czasie ciągłej rozmowy demonstrator bez słów pokazuje kolejność dwóch czynności. Bez tego nie da się wykonać zadania. | Sprawdź osobny wariant, który zatrzymuje obraz, przekazuje kolejność i wraca do właściwego miejsca. |
+| RAK2 | Kluczową planszę można w całości opisać w dostatecznie długiej przerwie. | Najpierw potwierdź zwykły opis. Nie oznaczaj dodatkowej pauzy jako koniecznej tylko dlatego, że to nagranie wideo. |
+| RAK3 | Prowadzący sam odczytuje wszystkie ważne wartości z ekranu i wyjaśnia ich kolejność. | W tym fragmencie nie wykazano brakującej informacji wizualnej. Oceń ważność, a nie liczbę dodanych opisów. |
+| RAK4 | Wersja „rozszerzona” nakłada opis na ważną wypowiedź i nie zatrzymuje obrazu. | Sprawdź, czy użytkownik ma dostęp do obu informacji we właściwym porządku; etykieta nie zastępuje testu. |
+
+**Próba odbiorowa:** [karta RAK](materialy/26_1_karta_rozszerzonej_audiodeskrypcji.csv) pomaga zapisać istotną informację wizualną, miejsce i warunek użycia pauzy. Próba wymaga sprawdzenia gotowego nagrania z dźwiękiem i wznowieniem. Nie poświadczają jej statyczne ćwiczenia ani sam import pliku.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
