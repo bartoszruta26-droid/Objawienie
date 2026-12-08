@@ -2801,6 +2801,36 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Próba odbiorowa:** zapisz element przed wejściem, użyte klawisze, osiągalny element po wyjściu i miejsce, w którym podano instrukcję. Użyj [karty wyjścia klawiaturą (CSV)](materialy/26_1_karta_wyjscia_klawiatura.csv). Sprawdź osadzony komponent w rzeczywistym widoku kursu, zanim zaliczysz próbę.
 
+<a id="regulacja-limitu-czasu"></a>
+
+### 29.52. Czy uczestnik może dostosować limit czasu?
+
+[WCAG 2.2, pkt 2.2.1 (A)](https://www.w3.org/TR/WCAG22/#timing-adjustable) rozpatruje każdy limit narzucony przez treść. W zwykłym przypadku użytkownik powinien móc wyłączyć limit przed jego rozpoczęciem, odpowiednio zwiększyć go przed rozpoczęciem albo przed upływem dostać ostrzeżenie z możliwością prostego przedłużenia. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html) wyjaśnia m.in., że zakres regulacji ma sięgać co najmniej dziesięciokrotności wartości domyślnej, a w wariancie przedłużania ostrzeżenie musi pozostawiać co najmniej 20 sekund na reakcję i pozwolić przedłużyć limit co najmniej dziesięć razy. Wyjątki, np. niezbędny element wydarzenia w czasie rzeczywistym bez alternatywy, trzeba uzasadnić warunkami danego zadania, nie samym istnieniem zegara.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| LCZ1 | Ćwiczenie domyślnie trwa 5 minut, ale uczestnik może przed startem wybrać także 50 minut. | Sprawdź dostęp do ustawienia przed startem i czy wybór naprawdę zmienia limit dla tej próby. |
+| LCZ2 | Ostrzeżenie pojawia się 15 sekund przed końcem i pozwala dodać czas tylko raz; nie ma innych ustawień. | Sam komunikat nie spełnia wariantu przedłużania. Zmierz dostępny czas reakcji i liczbę przedłużeń. |
+| LCZ3 | Samokontrola daje wybór „bez limitu” przed startem. W podsumowaniu jest osobny limit na odczyt uwag. | Wyłączenie pierwszego limitu nie rozwiązuje drugiego. Sprawdź osobno samokontrolę i odczyt informacji zwrotnej. |
+| LCZ4 | Nabór wymaga obserwacji transmisji na żywo, ale materiały ćwiczeniowe można uzupełnić później. | Nie przenoś uzasadnienia limitu wydarzenia na zadania niewymagające jednoczesności. |
+
+**Próba odbiorowa:** w [karcie limitu czasu (CSV)](materialy/26_1_karta_limitu_czasu.csv) zapisz ustawienie domyślne, moment pojawienia się ostrzeżenia, sposób przedłużenia i liczbę działających prób. Sprawdź również, czy po przedłużeniu można kontynuować rozpoczętą czynność.
+
+<a id="pauza-ruch-i-aktualizacja"></a>
+
+### 29.53. Czy można zatrzymać ruch i automatyczne aktualizacje?
+
+[WCAG 2.2, pkt 2.2.2 (A)](https://www.w3.org/TR/WCAG22/#pause-stop-hide) osobno traktuje ruch, migotanie i przewijanie, a osobno automatyczne aktualizacje. Gdy niezbędność nie uzasadnia wyjątku, automatyczny ruch pokazywany obok innych treści i trwający dłużej niż pięć sekund wymaga możliwości wstrzymania, zatrzymania albo ukrycia. Automatyczne aktualizacje obok innych treści nie mają tego progu czasu; można też dać użytkownikowi kontrolę nad częstotliwością. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html) rozdziela te przypadki.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| PRA1 | Obok instrukcji samoistnie działa kilkunastosekundowa przewijana galeria. | Sprawdź, czy można ją zatrzymać lub ukryć i nadal czytać instrukcję. |
+| PRA2 | Obok źródeł wyświetlany jest automatycznie aktualizowany licznik. Każda zmiana trwa krócej niż sekundę. | Krótkość pojedynczej zmiany nie zwalnia z kontroli automatycznych aktualizacji. |
+| PRA3 | Przewijanie ustaje tylko, gdy fokus pozostaje na karuzeli, i wraca po przejściu do tekstu. | Sprawdź pauzę pozwalającą użyć reszty strony. Samo zatrzymanie podczas fokusu nie daje tej możliwości. |
+| PRA4 | Zespół może zmienić częstość odświeżania tablicy, a transmisja po wznowieniu pokazuje aktualny stan, nie historię. | Oddziel kontrolę częstotliwości od archiwizacji. Brak odtworzenia danych utraconych w czasie pauzy nie rozstrzyga samodzielnie o kryterium. |
+
+**Próba odbiorowa:** w [karcie pauzy i aktualizacji (CSV)](materialy/26_1_karta_pauzy_ruchu.csv) zapisz moment startu, obecność innych treści, czas trwania ruchu i dostępne sterowanie. Sprawdź stan po przejściu fokusem do innej części strony. Dla błysków stosuje się odrębne kryteria.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

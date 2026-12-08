@@ -1,0 +1,5 @@
+id,scenariusz,proba,wynik_obserwowany
+PRA1,Ruch przez kilkanaście sekund obok instrukcji,Sprawdź niezależną kontrolę,
+PRA2,Szybko zmieniający się licznik obok treści,Sprawdź pauzę lub częstość aktualizacji,
+PRA3,Pauza tylko na fokusie,Przejdź do instrukcji bez wznawiania ruchu,
+PRA4,Tablica czasu rzeczywistego,Sprawdź częstość i stan po wznowieniu,

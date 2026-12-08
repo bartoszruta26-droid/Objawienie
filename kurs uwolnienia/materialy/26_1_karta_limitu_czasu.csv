@@ -1,0 +1,5 @@
+id,scenariusz,proba,wynik_obserwowany
+LCZ1,Limit 5 i 50 minut,Sprawdź zakres i zastosowanie przed startem,
+LCZ2,Ostrzeżenie 15 sekund i jedno przedłużenie,Sprawdź czas i powtórzenia,
+LCZ3,Ćwiczenie bez limitu oraz ograniczony odczyt uwag,Sprawdź oba limity osobno,
+LCZ4,Transmisja i zadanie asynchroniczne,Oceń warunki wyjątku osobno,
