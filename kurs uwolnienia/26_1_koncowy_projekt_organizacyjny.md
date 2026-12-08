@@ -3288,6 +3288,36 @@ W [WCAG 2.2, pkt 3.1.5 (AAA)](https://www.w3.org/TR/WCAG22/#reading-level) spraw
 **Próba odbiorowa na papierze:** [karta UAR (CSV)](materialy/26_1_karta_uwierzytelniania_rozszerzonego.csv). Dla każdej sytuacji opisz osobno wynik dla 3.3.8 i 3.3.9 w zakresie dostępnego dowodu. Nie utożsamiaj dwóch spełnionych kryteriów z audytem całej usługi. Źródła W3C odczytano 8 XII 2026; nie wykonywano prób logowania ani testu technicznego zabezpieczeń.
 
 
+<a id="blyski-a-prog"></a>
+
+### 29.84. Błyski: próg z poziomu A nie zastępuje wymogu AAA
+
+[WCAG 2.2, pkt 2.3.1 (A)](https://www.w3.org/TR/WCAG22/#three-flashes-or-below-threshold) pozwala na ścieżkę opartą na liczbie błysków w dowolnym oknie jednej sekundy lub na potwierdzeniu odpowiednich progów dla błysków ogólnych i czerwonych. [Pkt 2.3.2 (AAA)](https://www.w3.org/TR/WCAG22/#three-flashes) nie pozwala zastąpić limitu trzech błysków analizą obszaru czy jasności. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes.html) rozróżnia oba kryteria. Poniżej podano fikcyjne wnioski z kontroli, bez animacji i bez odtwarzania bodźców.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| BLP1 | Specjalistyczny raport potwierdza najwyżej trzy błyski w każdym badanym oknie jednej sekundy; objął całą sprawdzaną sekwencję. | Dla tej sekwencji liczba spełnia warunek obu kryteriów; nie jest to ocena całej strony. |
+| BLP2 | Raport potwierdza cztery błyski w jednym oknie sekundy, ale wynik pozostaje poniżej odpowiednich progów z 2.3.1. | Może spełnić 2.3.1, ale przekracza limit 2.3.2; nie przenoś wyniku A na AAA. |
+| BLP3 | Zespół podaje wyłącznie średnią dwóch błysków na sekundę w całym materiale. | Średnia nie określa maksimum w dowolnym oknie jednej sekundy. |
+| BLP4 | Dane mówią o czterech błyskach w jednej sekundzie; brak potwierdzenia progów 2.3.1. | Warunek liczby dla AAA jest niespełniony. Dla A droga oparta na progach pozostaje niezweryfikowana. |
+
+**Próba odbiorowa na papierze:** [karta BLP (CSV)](materialy/26_1_karta_blyskow_i_progu.csv). Zapisz zakres dowodu, element niezweryfikowany i następną kontrolę. W źródłach sprawdzono angielską specyfikację i objaśnienia W3C 8 XII 2026. Nie odtwarzano materiału, nie wykonywano testu urządzenia ani oceny zgodności całej usługi.
+
+<a id="ruch-po-interakcji"></a>
+
+### 29.85. Ruch po działaniu użytkownika: czy można go wyłączyć?
+
+[WCAG 2.2, pkt 2.3.3 (AAA)](https://www.w3.org/TR/WCAG22/#animation-from-interactions) dotyczy animacji ruchu wywołanej interakcją. Nieistotną animację trzeba móc wyłączyć. Wyjątek dotyczy ruchu niezbędnego dla funkcji lub przekazywanej informacji. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html) odróżnia zwykłe przewijanie od dodanego efektu paralaksy, a ruch wywołany interakcją od ruchu rozpoczynającego się automatycznie (§29.53).
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| RPI1 | Przejście do następnego kroku powoduje ozdobny przesuw całej karty; nie można go wyłączyć. | Sprawdź, czy krok działa bez efektu. Jeśli tak i ruchu nie można wyłączyć, opis nie spełnia 2.3.3. |
+| RPI2 | Po wybraniu ograniczenia ruchu w systemie przycisk otwiera tę samą kartę bez przesuwu. | To dowód wyłączenia dla tej interakcji. Sprawdź pozostałe ścieżki i zachowanie informacji. |
+| RPI3 | Przewijanie przesuwa dokument i dodatkowo porusza ozdobnym tłem. | Oceń osobno zwykłe przesuwanie treści i opcjonalny ruch tła. |
+| RPI4 | Animowany baner zaczyna się sam, bez działania użytkownika. | Sam ten opis nie wykazuje animacji uruchamianej interakcją. Sprawdź warunki automatycznego ruchu odrębnie. |
+
+**Próba odbiorowa na papierze:** [karta RPI (CSV)](materialy/26_1_karta_ruchu_po_interakcji.csv). Zapisz zakres dowodu, element niezweryfikowany i następną kontrolę. W źródłach sprawdzono angielską specyfikację i objaśnienia W3C 8 XII 2026. Nie odtwarzano materiału, nie wykonywano testu urządzenia ani oceny zgodności całej usługi.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

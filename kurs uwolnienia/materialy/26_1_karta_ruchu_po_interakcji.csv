@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","granica_wniosku"
+"RPI1","Przejście do następnego kroku powoduje ozdobny przesuw całej karty; nie można go wyłączyć.","Sprawdź, czy krok działa bez efektu. Jeśli tak i ruchu nie można wyłączyć, opis nie spełnia 2.3.3."
+"RPI2","Po wybraniu ograniczenia ruchu w systemie przycisk otwiera tę samą kartę bez przesuwu.","To dowód wyłączenia dla tej interakcji. Sprawdź pozostałe ścieżki i zachowanie informacji."
+"RPI3","Przewijanie przesuwa dokument i dodatkowo porusza ozdobnym tłem.","Oceń osobno zwykłe przesuwanie treści i opcjonalny ruch tła."
+"RPI4","Animowany baner zaczyna się sam, bez działania użytkownika.","Sam ten opis nie wykazuje animacji uruchamianej interakcją. Sprawdź warunki automatycznego ruchu odrębnie."

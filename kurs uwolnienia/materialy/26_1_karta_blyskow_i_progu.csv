@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","granica_wniosku"
+"BLP1","Specjalistyczny raport potwierdza najwyżej trzy błyski w każdym badanym oknie jednej sekundy; objął całą sprawdzaną sekwencję.","Dla tej sekwencji liczba spełnia warunek obu kryteriów; nie jest to ocena całej strony."
+"BLP2","Raport potwierdza cztery błyski w jednym oknie sekundy, ale wynik pozostaje poniżej odpowiednich progów z 2.3.1.","Może spełnić 2.3.1, ale przekracza limit 2.3.2; nie przenoś wyniku A na AAA."
+"BLP3","Zespół podaje wyłącznie średnią dwóch błysków na sekundę w całym materiale.","Średnia nie określa maksimum w dowolnym oknie jednej sekundy."
+"BLP4","Dane mówią o czterech błyskach w jednej sekundzie; brak potwierdzenia progów 2.3.1.","Warunek liczby dla AAA jest niespełniony. Dla A droga oparta na progach pozostaje niezweryfikowana."
