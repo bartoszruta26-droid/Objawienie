@@ -1,0 +1,5 @@
+"id","sytuacja","oczekiwane_sprawdzenie"
+"PCW1","Instrukcja ma długi tytuł programu. Treść kroków jest krótka i jednoznaczna.","Nie klasyfikuj trudności tylko na podstawie tytułu; przeczytaj kroki i warunki."
+"PCW2","Tekst dla organizatorów zawiera termin, wyjątek i osobę odpowiedzialną. Wersja prostsza pomija wyjątek.","Uzupełnij wyjątek: w przeciwnym razie wersja prostsza poprowadzi część odbiorców do innego działania."
+"PCW3","Wariant wspomagający jest na osobnej stronie, do której pierwotna instrukcja nie prowadzi.","Zadbaj o jasną ścieżkę dojścia z miejsca decyzji i sprawdź, czy da się wrócić do instrukcji."
+"PCW4","Automatyczny wskaźnik ocenił tekst jako łatwy, ale osoba próbująca wykonać zadanie nie potrafi wskazać kolejności kroków.","Zweryfikuj rozumienie warunków i działań, zamiast uznawać sam wynik automatu za rozstrzygnięcie."

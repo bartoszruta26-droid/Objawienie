@@ -3227,6 +3227,36 @@ W [WCAG 2.2, pkt 1.4.3 (AA)](https://www.w3.org/TR/WCAG22/#contrast-minimum) pro
 
 **Próba odbiorowa:** [karta WZS (CSV)](materialy/26_1_karta_wymowy_i_znaczenia.csv). Daj recenzentowi cytat i jego docelowe otoczenie. Poproś, by wskazał, czy niejednoznaczność utrzymuje się i gdzie znajdzie wskazówkę. Próba redakcyjna nie zastępuje testu syntezy mowy ani sprawdzenia opublikowanej lekcji.
 
+<a id="poziom-czytania-i-wariant-prostszy"></a>
+
+### 29.80. Poziom czytania: prostszy wariant nie może zgubić warunku
+
+W [WCAG 2.2, pkt 3.1.5 (AAA)](https://www.w3.org/TR/WCAG22/#reading-level) sprawdza się trudność tekstu po pominięciu nazw własnych i tytułów. Jeżeli tekst wymaga umiejętności powyżej poziomu niższego szkolnictwa średniego, należy udostępnić materiał wspomagający zrozumienie albo wersję niewymagającą tego wyższego poziomu. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/reading-level.html) opisuje tę granicę według międzynarodowej klasyfikacji edukacji. Nie wyznaczaj jej wyłącznie liczbą słów ani długością zdań.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| PCW1 | Instrukcja ma długi tytuł programu. Treść kroków jest krótka i jednoznaczna. | Nie klasyfikuj trudności tylko na podstawie tytułu; przeczytaj kroki i warunki. |
+| PCW2 | Tekst dla organizatorów zawiera termin, wyjątek i osobę odpowiedzialną. Wersja prostsza pomija wyjątek. | Uzupełnij wyjątek: w przeciwnym razie wersja prostsza poprowadzi część odbiorców do innego działania. |
+| PCW3 | Wariant wspomagający jest na osobnej stronie, do której pierwotna instrukcja nie prowadzi. | Zadbaj o jasną ścieżkę dojścia z miejsca decyzji i sprawdź, czy da się wrócić do instrukcji. |
+| PCW4 | Automatyczny wskaźnik ocenił tekst jako łatwy, ale osoba próbująca wykonać zadanie nie potrafi wskazać kolejności kroków. | Zweryfikuj rozumienie warunków i działań, zamiast uznawać sam wynik automatu za rozstrzygnięcie. |
+
+**Próba odbiorowa:** [karta PCW (CSV)](materialy/26_1_karta_poziomu_czytania.csv). Poproś recenzenta, by oddzielnie wskazał czynność, termin, osobę oraz wyjątek. To próba redakcyjna, nie formalne ustalenie poziomu czytania.
+
+<a id="nazwa-rola-i-stan-kontrolki"></a>
+
+### 29.81. Nazwa, rola i stan kontrolki: sprawdź zmianę, nie tylko początek
+
+[WCAG 2.2, pkt 4.1.2 (A)](https://www.w3.org/TR/WCAG22/#name-role-value) dotyczy programowo dostępnej nazwy i roli kontrolek, możliwości ustawiania przez użytkownika właściwych stanów lub wartości oraz dostępności informacji o zmianach dla technologii asystujących. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html) odróżnia standardowe kontrolki od elementów z zachowaniem dopisanym skryptem. Widoczny stan i stan przekazywany przez interfejs dostępności powinny opisywać to samo działanie.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| NRS1 | Ikona otwiera okno, a narzędzie do inspekcji nie pokazuje nazwy przycisku. | Zapewnij zrozumiałą nazwę odpowiadającą działaniu; odróżnij ją od opisu dekoracyjnego symbolu. |
+| NRS2 | Element wyglądający jak przycisk nie przekazuje roli dostępności. | Rozważ natywny przycisk. W próbie osobno odczytaj nazwę i rolę; sam wygląd nie jest dowodem. |
+| NRS3 | Panel wizualnie się otwiera, ale kontrolka nadal zgłasza stan zwinięty. | Sprawdź stan po otwarciu i zamknięciu, np. zgodność wartości aria-expanded we właściwej kontrolce. |
+| NRS4 | Suwak zmienia widoczną liczbę, lecz udostępniona programowo wartość pozostaje stała. | Sprawdź zmianę zarówno przy ustawieniu niższym, jak i wyższym. Poprawny stan startowy nie zalicza obu prób. |
+
+**Próba odbiorowa:** [karta NRS (CSV)](materialy/26_1_karta_nazwy_roli_stanu.csv). W karcie zanotuj oczekiwany oraz rzeczywiście dostępny stan przed czynnością i po niej. Nie uznawaj analizy opisu za test przeglądarki, drzewa dostępności ani czytnika.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

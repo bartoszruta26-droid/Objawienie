@@ -1,0 +1,5 @@
+"id","sytuacja","oczekiwane_sprawdzenie"
+"NRS1","Ikona otwiera okno, a narzędzie do inspekcji nie pokazuje nazwy przycisku.","Zapewnij zrozumiałą nazwę odpowiadającą działaniu; odróżnij ją od opisu dekoracyjnego symbolu."
+"NRS2","Element wyglądający jak przycisk nie przekazuje roli dostępności.","Rozważ natywny przycisk. W próbie osobno odczytaj nazwę i rolę; sam wygląd nie jest dowodem."
+"NRS3","Panel wizualnie się otwiera, ale kontrolka nadal zgłasza stan zwinięty.","Sprawdź stan po otwarciu i zamknięciu, np. zgodność wartości aria-expanded we właściwej kontrolce."
+"NRS4","Suwak zmienia widoczną liczbę, lecz udostępniona programowo wartość pozostaje stała.","Sprawdź zmianę zarówno przy ustawieniu niższym, jak i wyższym. Poprawny stan startowy nie zalicza obu prób."
