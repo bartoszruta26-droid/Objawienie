@@ -2953,6 +2953,40 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Próba odbiorowa:** uzupełnij [kartę pomocy kontekstowej (CSV)](materialy/26_1_karta_pomocy_kontekstowej.csv). Zapisz czynność, brakującą informację, sposób dotarcia do pomocy i to, czy odpowiedź pasuje do problemu. Nie oceniaj zgodności całego systemu po jednym formularzu.
 
+<a id="ochrona-przed-bledem-we-wszystkich-formularzach"></a>
+
+### 29.62. Ochrona przed błędem także w zwykłym formularzu
+
+**Cel:** odróżnij zakres [WCAG 2.2, 3.3.6 AAA](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-all.html) od opisanego w §29.17 kryterium 3.3.4 AA. Kryterium AAA obejmuje strony wymagające przesłania informacji także wtedy, gdy zgłoszenie nie należy do zakresu 3.3.4. Sprawdź co najmniej jedną z dróg: odwrócenie przesłania, wykrycie błędów wejściowych z możliwością poprawy albo przegląd i poprawę przed finalizacją. Nie wymagaj wszystkich trzech jednocześnie.
+
+W [karcie CSV](materialy/26_1_karta_ochrony_wszystkich_formularzy.csv) zapisz czynność, moment jej skutku i dostępny sposób poprawy. Przypadki są fikcyjne.
+
+| Karta | Scena | Co sprawdzić |
+|---|---|---|
+| OAF1 | Krótką ankietę szkoleniową wysyła się jednym kliknięciem; brak kontroli, podglądu i cofnięcia. | Niska stawka sama nie wyłącza próby dotyczącej 3.3.6. Sprawdź każdą z trzech dróg; tu nie widać żadnej. |
+| OAF2 | Formularz blokuje wysyłkę przy brakującym wymaganym wyborze i pozwala go uzupełnić bez utraty treści. | Oceń drogę kontroli błędów i poprawy. Nie żądaj dodatkowego ekranu tylko dlatego, że go nie ma. |
+| OAF3 | Okno „Czy wysłać?” nie pokazuje wypełnionych pól, a po wysłaniu nie można nic zmienić. | Samo pytanie nie jest mechanizmem przeglądu i poprawy danych. Sprawdź, czy istnieje inna droga. |
+| OAF4 | Po wysłaniu fikcyjnej deklaracji uczestnik może cofnąć przesłanie; szkoleniowy system udostępnia potwierdzenie skutku cofnięcia. | Oddziel rzeczywistą odwracalność operacji od samej możliwości wysłania nowej deklaracji. |
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 3.3.6 Error Prevention (All), objaśnienie informacyjne, EN; odczyt 8 XII 2026.
+
+<a id="cel-pol-danych-uzytkownika"></a>
+
+### 29.63. Czy oprogramowanie rozpoznaje cel pola danych użytkownika?
+
+**Cel:** oddziel etykietę zrozumiałą dla człowieka od oznaczenia, które pozwala oprogramowaniu ustalić przeznaczenie pola. [WCAG 2.2, 1.3.5 AA](https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose.html) dotyczy pól zbierających informacje o użytkowniku, jeśli ich przeznaczenie znajduje się na liście standardu i zastosowana technologia potrafi je ujawnić. W HTML jednym ze sposobów jest właściwy token `autocomplete`, np. `email` dla pola adresu e-mail użytkownika. Nie zastępuje on etykiety, a wyłączona preferencja autouzupełniania nie dowodzi braku semantyki w kodzie.
+
+W [karcie CSV](materialy/26_1_karta_celu_pol_uzytkownika.csv) odnotuj, czy pole dotyczy użytkownika, jaki jest jego cel oraz skąd oprogramowanie ma go rozpoznać.
+
+| Karta | Scena | Co sprawdzić |
+|---|---|---|
+| CPU1 | Pole „Twój e-mail” ma poprawną etykietę i `type="email"`, ale brak innego oznaczenia przeznaczenia. | Typ pola wskazuje format adresu, nie rozstrzyga, czyj adres jest oczekiwany. Sprawdź, czy cel otrzymał właściwe oznaczenie, np. `autocomplete="email"`. |
+| CPU2 | Pole „Twoje nazwisko” ma oznaczenie `autocomplete="given-name"`. | Token wskazuje imię, nie nazwisko; dla nazwiska właściwe jest `family-name`. Sama obecność atrybutu nie wystarcza. |
+| CPU3 | Pole tekstowe dotyczy wyłącznie statystycznej liczby osób w grupie. | Nie przypisuj tokenu danych osobowych polu o innym celu. Nadal potrzebna jest czytelna etykieta. |
+| CPU4 | Pole adresu użytkownika ma poprawne oznaczenie, lecz w profilu testowym nic nie zostało zapisane do autouzupełnienia. | Sprawdź semantykę pola oddzielnie. Pusty profil nie jest dowodem, że oznaczenie nie działa. |
+
+Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 1.3.5 Identify Input Purpose, objaśnienie informacyjne, EN; odczyt 8 XII 2026. Ćwiczenie nie wymaga wpisywania prawdziwych danych ani twierdzenia o zgodności całego formularza.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

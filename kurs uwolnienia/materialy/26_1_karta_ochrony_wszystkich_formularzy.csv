@@ -1,0 +1,5 @@
+id,scena_fikcyjna,sprawdz,wynik_proby
+OAF1,Ankieta bez poprawy lub cofnięcia,Zakres wszystkich formularzy wymagających przesłania,
+OAF2,Błąd blokuje wysłanie i pozwala poprawić,Kontrola błędu i zachowanie danych,
+OAF3,Pytanie o wysyłkę bez widoku danych,Czy można przejrzeć i poprawić przed finalizacją,
+OAF4,Cofnięcie ze sprawdzalnym skutkiem,Odwracalność operacji a nowe przesłanie,

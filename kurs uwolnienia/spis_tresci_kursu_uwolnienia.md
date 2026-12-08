@@ -1326,6 +1326,8 @@
 - [26.1: zadanie bez limitu czasu](26_1_koncowy_projekt_organizacyjny.md#zadanie-bez-limitu-czasu) · [Karta CSV](materialy/26_1_karta_zadania_bez_limitu.csv)
 - [26.1: zmiana kontekstu na żądanie](26_1_koncowy_projekt_organizacyjny.md#zmiana-kontekstu-na-zadanie) · [Karta CSV](materialy/26_1_karta_zmiany_na_zadanie.csv)
 - [26.1: pomoc kontekstowa](26_1_koncowy_projekt_organizacyjny.md#pomoc-kontekstowa-w-formularzu) · [Karta CSV](materialy/26_1_karta_pomocy_kontekstowej.csv)
+- [26.1: ochrona w zwykłym formularzu](26_1_koncowy_projekt_organizacyjny.md#ochrona-przed-bledem-we-wszystkich-formularzach) · [Karta CSV](materialy/26_1_karta_ochrony_wszystkich_formularzy.csv)
+- [26.1: cel pól danych użytkownika](26_1_koncowy_projekt_organizacyjny.md#cel-pol-danych-uzytkownika) · [Karta CSV](materialy/26_1_karta_celu_pol_uzytkownika.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

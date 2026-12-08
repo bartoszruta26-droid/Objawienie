@@ -1,0 +1,5 @@
+id,scena_fikcyjna,sprawdz,wynik_proby
+CPU1,Pole własnego e-maila z typem email,Format a programowe oznaczenie celu,
+CPU2,Pole nazwiska z tokenem imienia,Zgodność tokenu z celem,
+CPU3,Liczba osób w grupie,Czy jest to pole danych użytkownika,
+CPU4,Prawidłowy token i pusty profil,Semantyka a preferencje i dane przeglądarki,
