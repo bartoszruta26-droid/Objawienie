@@ -2771,6 +2771,36 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Próba odbiorowa:** bez klawiatury i bez drugiego palca sprawdź, czy prostymi wskazaniami można osiągnąć ten sam stan co przy geście, włącznie z granicami funkcji. W [karcie gestów wskaźnika (CSV)](materialy/26_1_karta_gestow_wskaznika.csv) zapisz czynność, warunki i różnicę w rezultacie. Braku testu na urządzeniu nie zapisuj jako zgodności.
 
+<a id="skroty-znakowe-a-gotowosc-fokusu"></a>
+
+### 29.50. Kiedy skrót znakowy może uruchomić się przypadkiem?
+
+[WCAG 2.2, pkt 2.1.4 (A)](https://www.w3.org/TR/WCAG22/#character-key-shortcuts) dotyczy skrótów w treści złożonych wyłącznie ze znaków drukowalnych. Wystarczy jedno z trzech zabezpieczeń: użytkownik może skrót wyłączyć, zmienić go tak, by wymagał klawisza niedrukowalnego (np. Ctrl), albo skrót działa wyłącznie przy fokusie właściwego komponentu. Liczy się znak, a nie liczba fizycznych naciśnięć potrzebnych do jego wpisania. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html) uwzględnia także sekwencje znaków i ryzyko przypadkowego uruchomienia akcji przy obsłudze głosowej.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| SKZ1 | Globalne `N` przechodzi do następnego tematu, także podczas uzupełniania notatki. | Sprawdź, czy uczestnik może wyłączyć skrót. Upewnij się, że przycisk „Następny temat” nadal działa. |
+| SKZ2 | Znak `?` otwiera globalnie pomoc. Do wpisania go w używanym układzie potrzebny jest Shift. | To wciąż skrót znakowy. Zmiana na kombinację wymagającą klawisza niedrukowalnego różni się od zwykłego wpisywania znaku. |
+| SKZ3 | Sekwencja `g`, a potem `p` przenosi do pulpitu i działa także poza panelem. | Sekwencja samych znaków nadal podlega kryterium; sprawdź możliwość wyłączenia lub odpowiedniej zmiany skrótu. |
+| SKZ4 | `M` wycisza odtwarzacz tylko wtedy, gdy fokus znajduje się na tym komponencie. | Porównaj wynik na odtwarzaczu i po przeniesieniu fokusu do notatki. Samo wskazanie myszą nie powinno aktywować skrótu. |
+
+**Próba odbiorowa:** wpisz te same znaki w polu tekstowym, przy fokusie komponentu i poza nim. Sprawdź ponownie po zmianie ustawień. W [karcie skrótów znakowych (CSV)](materialy/26_1_karta_skrotow_znakowych.csv) zapisz układ klawiatury, miejsce fokusu, ustawienie i zaobserwowany wynik. Próba klawiaturą nie potwierdza samodzielnie działania konkretnego sterowania głosem.
+
+<a id="opuszczanie-komponentu-klawiatura"></a>
+
+### 29.51. Czy da się opuścić komponent samą klawiaturą?
+
+[WCAG 2.2, pkt 2.1.2 (A)](https://www.w3.org/TR/WCAG22/#no-keyboard-trap) wymaga możliwości opuszczenia fokusem każdego komponentu, do którego można wejść klawiaturą. Jeżeli wyjście wymaga metody innej niż zwykłe Tab, strzałki lub równoważna standardowa metoda w danym środowisku, użytkownik musi dowiedzieć się, jak wyjść. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html) odróżnia rzeczywistą pułapkę od tymczasowego ograniczenia fokusu w oknie modalnym, które można zamknąć klawiaturą.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| WYK1 | Okno podglądu zatrzymuje Tab wewnątrz, ale dostępny klawiaturą przycisk „Zamknij” oddaje fokus do strony. | Wewnętrzna pętla w otwartym oknie sama nie świadczy o pułapce. Sprawdź przejście do przycisku i wyjście. |
+| WYK2 | Odtwarzacz przechwytuje Tab i strzałki; zamknąć go można wyłącznie myszą. | Wejdź klawiaturą i zweryfikuj, czy jakakolwiek dostępna klawiaturowo metoda prowadzi do następnego elementu. |
+| WYK3 | Osadzony edytor używa Tab do wcięć. Nietypowa kombinacja opuszcza edytor i jest podana przed wejściem. | Wykonaj kombinację i sprawdź, gdzie trafia fokus oraz czy da się kontynuować zadanie. |
+| WYK4 | Ten sam edytor podaje nietypowy skrót tylko w pomocy widocznej po najechaniu myszą. | Sama działająca kombinacja nie zastępuje dostępnego powiadomienia o niestandardowej metodzie wyjścia. |
+
+**Próba odbiorowa:** zapisz element przed wejściem, użyte klawisze, osiągalny element po wyjściu i miejsce, w którym podano instrukcję. Użyj [karty wyjścia klawiaturą (CSV)](materialy/26_1_karta_wyjscia_klawiatura.csv). Sprawdź osadzony komponent w rzeczywistym widoku kursu, zanim zaliczysz próbę.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

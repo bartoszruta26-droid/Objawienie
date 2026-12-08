@@ -1,0 +1,5 @@
+id,scenariusz,proba,wniosek,wynik_obserwowany
+SKZ1,Globalne N,Wyłącz skrót i sprawdź przycisk,Sprawdź rzeczywiste wyłączenie,
+SKZ2,Pomoc pod znakiem zapytania,Porównaj znak z kombinacją wymagającą Ctrl,Shift użyty do wpisania znaku nie wyłącza kryterium,
+SKZ3,Sekwencja g i p,Wciśnij sekwencję poza panelem i z wyłączonym skrótem,Sekwencja znaków podlega kryterium,
+SKZ4,Skrót M odtwarzacza,Przenieś fokus do odtwarzacza i poza niego,Skrót działa tylko na właściwym komponencie,

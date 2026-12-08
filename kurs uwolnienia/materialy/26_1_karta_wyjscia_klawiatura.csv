@@ -1,0 +1,5 @@
+id,scenariusz,proba,wniosek,wynik_obserwowany
+WYK1,Okno modalne,Tab do przycisku Zamknij i aktywuj klawiaturą,Zamknięcie weryfikuje drogę wyjścia,
+WYK2,Odtwarzacz bez klawiaturowego wyjścia,Wypróbuj dostępne klawisze opuszczenia,Brak wyjścia oznacza pułapkę,
+WYK3,Edytor z instrukcją niestandardowego skrótu,Znajdź instrukcję i wykonaj skrót przed wznowieniem zadania,Potwierdź instrukcję i dalszy fokus,
+WYK4,Instrukcja tylko po najechaniu myszą,Szukaj instrukcji bez wskaźnika,Sam skrót nie wystarczy przy braku dostępnej podpowiedzi,
