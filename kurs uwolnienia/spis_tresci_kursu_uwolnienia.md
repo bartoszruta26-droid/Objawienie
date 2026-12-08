@@ -1345,6 +1345,8 @@
 - [26.1: wymowa zmieniająca znaczenie](26_1_koncowy_projekt_organizacyjny.md#wymowa-a-znaczenie-slowa) · [Karta WZS (CSV)](materialy/26_1_karta_wymowy_i_znaczenia.csv)
 - [26.1: poziom czytania i prostszy wariant](26_1_koncowy_projekt_organizacyjny.md#poziom-czytania-i-wariant-prostszy) · [Karta PCW (CSV)](materialy/26_1_karta_poziomu_czytania.csv)
 - [26.1: nazwa, rola i stan kontrolki](26_1_koncowy_projekt_organizacyjny.md#nazwa-rola-i-stan-kontrolki) · [Karta NRS (CSV)](materialy/26_1_karta_nazwy_roli_stanu.csv)
+- [26.1: uwierzytelnianie na poziomie AA](26_1_koncowy_projekt_organizacyjny.md#uwierzytelnianie-minimum) · [Karta UAM (CSV)](materialy/26_1_karta_uwierzytelniania_minimum.csv)
+- [26.1: uwierzytelnianie na poziomie AAA](26_1_koncowy_projekt_organizacyjny.md#uwierzytelnianie-rozszerzone) · [Karta UAR (CSV)](materialy/26_1_karta_uwierzytelniania_rozszerzonego.csv)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

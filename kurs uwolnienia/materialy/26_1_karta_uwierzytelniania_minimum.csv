@@ -1,0 +1,5 @@
+id;scenariusz;wniosek_dydaktyczny;granica
+UAM1;Obsługiwany menedżer wypełnia hasło;Mechanizm wspiera krok hasła;Nie oceniano pozostałych kroków
+UAM2;Drugi krok wymaga ręcznego przepisania kodu bez alternatywy;W opisanym wariancie drugi krok nie spełnia warunku;Wynik pierwszego kroku nie przechodzi na drugi
+UAM3;Rozpoznanie obiektów i obowiązkowe obliczenie;Wyjątek nie obejmuje obliczenia;Nie oceniano pozostałych kryteriów
+UAM4;Jest tylko zrzut i deklaracja;Do sprawdzenia;Nie dowiedziono powodzenia ani błędu

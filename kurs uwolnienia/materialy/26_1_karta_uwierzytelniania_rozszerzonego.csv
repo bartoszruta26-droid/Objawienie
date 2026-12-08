@@ -1,0 +1,5 @@
+id;scenariusz;ocena_338;ocena_339
+UAR1;Samo rozpoznanie obiektu bez alternatywy;Możliwy wyjątek dla kroku;Brak tego wyjątku
+UAR2;Rozpoznanie własnego wcześniejszego nagrania;Możliwy wyjątek dla kroku;Brak tego wyjątku
+UAR3;Dostępna alternatywa bez testu poznawczego;Warunek alternatywy dla kroku;Warunek alternatywy dla kroku
+UAR4;Brak dowodu dla obowiązkowego kroku warunkowego;Wariant niezweryfikowany;Wariant niezweryfikowany

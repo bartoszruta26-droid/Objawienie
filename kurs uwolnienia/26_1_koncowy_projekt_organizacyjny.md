@@ -3257,6 +3257,37 @@ W [WCAG 2.2, pkt 3.1.5 (AAA)](https://www.w3.org/TR/WCAG22/#reading-level) spraw
 
 **Próba odbiorowa:** [karta NRS (CSV)](materialy/26_1_karta_nazwy_roli_stanu.csv). W karcie zanotuj oczekiwany oraz rzeczywiście dostępny stan przed czynnością i po niej. Nie uznawaj analizy opisu za test przeglądarki, drzewa dostępności ani czytnika.
 
+<a id="uwierzytelnianie-minimum"></a>
+
+### 29.82. Uwierzytelnianie dostępne na poziomie AA: co wspiera użytkownika w danym kroku
+
+[WCAG 2.2, pkt 3.3.8](https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum) dotyczy testów poznawczych w uwierzytelnianiu. Według [objaśnienia W3C](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html) w danym kroku nie powinno być obowiązkowego testu pamięci, przepisywania lub rozwiązywania łamigłówki bez odpowiedniej alternatywy, mechanizmu wsparcia albo jednego z dwóch wąskich wyjątków. Wyjątki obejmują rozpoznanie obiektów i identyfikację nietekstowej treści wcześniej dostarczonej przez użytkownika. Nie uprawniają do stwierdzenia, że cały formularz spełnia WCAG. Rozdziel wymaganie dostępności od decyzji o zabezpieczeniach i nie usuwaj zabezpieczeń w ramach ćwiczenia.
+
+| Karta | Fikcyjna sytuacja | Decyzja dla badanego kroku |
+|---|---|---|
+| UAM1 | Hasło można wpisać przez obsługiwany menedżer; szkoleniowy opis potwierdza jego poprawne wypełnienie pola. | Zapisz mechanizm wsparcia. Nie przenoś wyniku na kolejny krok. |
+| UAM2 | Następny krok wymaga ręcznego przepisania kodu, w opisie nie działa wklejenie i nie ma innej metody ani wsparcia. | Sam wynik z pola hasła nie wystarcza. Obowiązkowy drugi krok nie spełnia opisanego warunku. |
+| UAM3 | Zadanie wymaga obliczenia wyniku z liczby rozpoznanych obiektów. Nie ma alternatywy ani pomocy. | Nie zaliczaj go jako samego rozpoznania obiektu: wymagane jest też obliczenie. |
+| UAM4 | Oceniający ma zrzut z polem hasła i deklarację, że działa menedżer, ale nie ma dowodu wykonania. | Zapisz „do sprawdzenia”, nie „działa” ani „nie działa”. |
+
+**Próba odbiorowa na papierze:** w [karcie UAM (CSV)](materialy/26_1_karta_uwierzytelniania_minimum.csv) wskaż najpierw wymagany krok, a potem dowód albo limit dowodu. Używaj tylko fikcyjnych przypadków, nie wpisuj haseł, kodów, danych kont lub rzeczywistych nagrań.
+
+<a id="uwierzytelnianie-rozszerzone"></a>
+
+### 29.83. Uwierzytelnianie na poziomie AAA: wyjątek z AA nie przechodzi automatycznie
+
+[WCAG 2.2, pkt 3.3.9](https://www.w3.org/TR/WCAG22/#accessible-authentication-enhanced) zachowuje alternatywną metodę bez testu poznawczego oraz mechanizm wspierający ukończenie testu. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-enhanced.html) nie przenosi tu wyjątków dla rozpoznania obiektów ani własnej nietekstowej treści. Oceniaj pełną drogę, w tym obowiązkowy krok, który pojawia się tylko w określonym wariancie. Samo odnotowanie istnienia alternatywy nie dowodzi, że można z niej skorzystać w danym scenariuszu.
+
+| Karta | Fikcyjna sytuacja | Granica wniosku |
+|---|---|---|
+| UAR1 | W danym kroku wymaga się wyłącznie rozpoznania obiektu, bez innej drogi i pomocy. | Może zachodzić wyjątek z 3.3.8, lecz sam wyjątek nie wystarcza dla 3.3.9. |
+| UAR2 | W danym kroku użytkownik wybiera spośród nagrań jedno, które wcześniej sam udostępnił; nie ma alternatywy. | To przykład nietekstowej treści z 3.3.8. Nie daje takiego wyjątku w 3.3.9. |
+| UAR3 | Do scenariusza dodano dostępną na tym samym etapie alternatywną metodę uwierzytelnienia bez testu poznawczego. | Może spełnić warunek alternatywy dla tego kroku; sprawdź też pozostałe wymagane kroki. |
+| UAR4 | Zespół potwierdził wsparcie w typowym logowaniu, ale tylko część osób napotyka dodatkowy obowiązkowy krok, którego nie sprawdzono. | Nie potwierdzaj 3.3.9 dla całej drogi. Odróżnij zaliczoną próbę od niewykonanego wariantu. |
+
+**Próba odbiorowa na papierze:** [karta UAR (CSV)](materialy/26_1_karta_uwierzytelniania_rozszerzonego.csv). Dla każdej sytuacji opisz osobno wynik dla 3.3.8 i 3.3.9 w zakresie dostępnego dowodu. Nie utożsamiaj dwóch spełnionych kryteriów z audytem całej usługi. Źródła W3C odczytano 8 XII 2026; nie wykonywano prób logowania ani testu technicznego zabezpieczeń.
+
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
