@@ -1,0 +1,5 @@
+id;obserwacja;sprawdzenie;granica
+NTZ1;Zmiana mówiącego poza kadrem;Sprawdź identyfikację w napisie;Sama obecność ścieżki nie wystarcza
+NTZ2;Znaczący sygnał końca zadania;Porównaj dźwięk z informacją w napisie;Oceniaj treść i moment osobno
+NTZ3;Zapis po wydarzeniu i brak napisów w relacji;Odróżnij materiał późniejszy od napisów na żywo;Nie uznawaj automatycznie wykonania 1.2.4
+NTZ4;Widoczny przełącznik bez próby na żywo;Sprawdź działanie w rzeczywistej relacji;Widoczność przycisku to nie test napisów

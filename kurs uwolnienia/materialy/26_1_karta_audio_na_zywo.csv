@@ -1,0 +1,5 @@
+id;obserwacja;sprawdzenie;granica
+TAZ1;Pełny skrypt i odczyt bez odstępstw;Porównaj całość tekstu z przekazem;Publikacja skryptu sama nie jest dowodem
+TAZ2;Przekaz zmienia lokalizację zbiórki;Porównaj aktualne miejsce ze skryptem;Dawny skrypt nie jest równoważny
+TAZ3;Pominięto znaczący sygnał;Sprawdź jego rolę i kolejność w narracji;Same wypowiedzi mogą nie pokrywać treści
+TAZ4;Program nie zawiera pytań i odpowiedzi;Sprawdź równoważność tekstu podczas sesji;Zapowiedź nie zastępuje treści

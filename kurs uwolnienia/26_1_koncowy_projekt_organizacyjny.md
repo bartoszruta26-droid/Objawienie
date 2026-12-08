@@ -3077,6 +3077,36 @@ W [WCAG 2.2, pkt 1.3.3 (A)](https://www.w3.org/TR/WCAG22/#sensory-characteristic
 
 **Próba odbiorowa:** uzupełnij [kartę CSV](materialy/26_1_karta_tla_nagrania.csv). Rozdziel „odsłuch potwierdzony”, „działanie przełącznika sprawdzone” i „pomiar osobnych sygnałów”; nie zapisuj ich jako jednego wyniku. Te karty nie potwierdzają działania odtwarzacza, zgodności kursu ani importu do Moodle.
 
+<a id="napisy-w-transmisji-na-zywo"></a>
+
+### 29.70. Napisy podczas transmisji zsynchronizowanej
+
+[WCAG 2.2, pkt 1.2.4 (AA)](https://www.w3.org/TR/WCAG22/#captions-live) dotyczy treści dźwiękowej w zsynchronizowanym przekazie na żywo. W relacji audio-wideo tekst slajdów lub streszczenie wypowiedzi nie wystarczy, jeżeli pomija część informacji niesionej przez dźwięk. Dobre napisy obejmują dialog, identyfikację mówiących tam, gdzie jest potrzebna, i znaczące dźwięki, których widz nie może wywnioskować z obrazu. Tekst opublikowany po zakończeniu wydarzenia nie zapewnia dostępu w trakcie transmisji. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/captions-live.html) odróżnia publiczną transmisję od ogólnego wymogu, aby każdą prywatną dwustronną rozmowę w aplikacji wyposażono w napisy.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| NTZ1 | W webinarze napis „prowadzący” nie zmienia się, choć odpowiedź pada od drugiej osoby poza kadrem. | Wybierz fragment z istotną zmianą mówiącego i sprawdź, czy napisy pozwalają ją rozpoznać. |
+| NTZ2 | W trakcie pokazu sygnał dźwiękowy oznacza koniec zadania, ale słychać go wyłącznie w ścieżce audio. | Sprawdź, czy informacja o sygnale i jego znaczeniu jest dostępna w odpowiednim momencie. |
+| NTZ3 | Po spotkaniu udostępniono pełny zapis, ale podczas transmisji napisów nie było. | Zapis po wydarzeniu jest osobnym materiałem i nie potwierdza napisów na żywo. |
+| NTZ4 | Próba techniczna potwierdziła istnienie przełącznika napisów, ale nie sprawdzono jego działania w przekazie na żywo. | Status „funkcja widoczna” nie równa się „napisy działają”; udokumentuj odrębną próbę. |
+
+**Próba odbiorowa:** w [karcie NTZ](materialy/26_1_karta_napisow_na_zywo.csv) wpisz czas fikcyjnej obserwacji, element dźwięku oraz treść napisu. Rozdziel dostępność funkcji, jakość treści i zgodność czasu. Nie oceniaj zgodności rzeczywistej transmisji na podstawie tych kart.
+
+<a id="tekst-dla-audio-na-zywo"></a>
+
+### 29.71. Dźwięk na żywo bez obrazu: czy tekst przekazuje to samo?
+
+[WCAG 2.2, pkt 1.2.9 (AAA)](https://www.w3.org/TR/WCAG22/#audio-only-live) dotyczy przekazu wyłącznie dźwiękowego na żywo. Potrzebna jest alternatywa przekazująca równoważne informacje, a nie sam tytuł, program wystąpienia albo lista zaproszonych osób. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/audio-only-live.html) wskazuje m.in. tekst śledzący wydarzenie w czasie rzeczywistym i dopuszcza udostępnienie skryptu, jeżeli wydarzenie rzeczywiście się go trzyma. Z chwilą istotnego odstępstwa sam skrypt nie opisuje już tego samego przekazu. Nie jest to kryterium napisów dla zsynchronizowanej transmisji audio-wideo z §29.70.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| TAZ1 | Komunikat radiowy odczytano zgodnie z udostępnionym pełnym tekstem, bez dodatkowych informacji dźwiękowych. | Porównaj skrypt i przekaz; sam fakt publikacji skryptu nie jest dowodem równoważności. |
+| TAZ2 | Prowadząca sesję audio podaje z pamięci nową lokalizację zbiórki. Skrypt zachował tylko starą. | Zapisz konkretną różnicę. Tekst musi odzwierciedlać rzeczywisty komunikat, nie sam scenariusz. |
+| TAZ3 | W reportażu sygnał i następująca po nim reakcja stanowią część narracji. Tekst zawiera wypowiedzi, pomija sygnał. | Ustal, czy pominięto informację potrzebną do zrozumienia przebiegu, i dopisz ją w odpowiednim miejscu. |
+| TAZ4 | Obok odtwarzacza audio jest opis programu. Bieżące pytania i odpowiedzi nie pojawiają się w tekście. | Opis programu nie jest równoważny z treścią sesji; sprawdź dostępną alternatywę podczas wydarzenia. |
+
+**Próba odbiorowa:** w [karcie TAZ](materialy/26_1_karta_audio_na_zywo.csv) wskaż informację konieczną, miejsce jej zapisu i brakujący dowód. Podane przykłady nie poświadczają działania usługi napisów, odtwarzacza ani importu do Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

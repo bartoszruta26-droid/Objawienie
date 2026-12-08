@@ -1334,6 +1334,8 @@
 - [26.1: struktura i relacje dostępne bez stylów](26_1_koncowy_projekt_organizacyjny.md#relacje-dostepne-w-tresci) · [Karta CSV](materialy/26_1_karta_relacji_w_tresci.csv)
 - [26.1: równoważna alternatywa dla audio lub wideo](26_1_koncowy_projekt_organizacyjny.md#alternatywa-audio-lub-wideo) · [Karta CSV](materialy/26_1_karta_alternatywy_jednego_kanalu.csv)
 - [26.1: tło nagrania a słyszalność mowy](26_1_koncowy_projekt_organizacyjny.md#tlo-nagrania-a-mowa) · [Karta CSV](materialy/26_1_karta_tla_nagrania.csv)
+- [26.1: napisy podczas transmisji na żywo](26_1_koncowy_projekt_organizacyjny.md#napisy-w-transmisji-na-zywo) · [Karta NTZ (CSV)](materialy/26_1_karta_napisow_na_zywo.csv)
+- [26.1: równoważny tekst dla audio na żywo](26_1_koncowy_projekt_organizacyjny.md#tekst-dla-audio-na-zywo) · [Karta TAZ (CSV)](materialy/26_1_karta_audio_na_zywo.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
