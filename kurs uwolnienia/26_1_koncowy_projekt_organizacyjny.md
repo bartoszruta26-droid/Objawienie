@@ -3382,6 +3382,21 @@ W § 5.2.4 WCAG 2.2 podstawą spełnienia kryteriów mogą być tylko takie spos
 
 [Samokontrola: dwa pytania GIFT](materialy/26_1_zakres_dowodu_dostepnosci.gift).
 
+<a id="zgodna-wersja-alternatywna"></a>
+
+### 29.90. Zgodna wersja alternatywna to nie sam dodatkowy opis
+
+**Cel:** sprawdź, czy druga wersja rzeczywiście zastępuje pierwszą. [WCAG 2.2, definicja zgodnej wersji alternatywnej](https://www.w3.org/TR/WCAG22/#dfn-conforming-alternate-version) wymaga zgodności na wskazanym poziomie, tych samych informacji i funkcji w tym samym języku oraz tej samej aktualności. Dla tej definicji znaczenie ma również droga dotarcia: może to być dostępny mechanizm na stronie niezgodnej albo jedna z dwóch opisanych w standardzie ścieżek, które ograniczają dotarcie do niezgodnej wersji. Druga wersja nie musi odwzorowywać układu strona po stronie. Zwykły opis jednego elementu może pomóc, ale nie jest tym samym co zgodna wersja alternatywna całości.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić przed przyjęciem |
+|---|---|---|
+| WAL1 | Polskojęzyczny formularz ma drugą wersję z tym samym opisem, ale bez funkcji wysyłki. | Sprawdź równoważność funkcji. Sama możliwość przeczytania instrukcji nie zastępuje przesłania zgłoszenia. |
+| WAL2 | Druga wersja pozwala wysłać zgłoszenie, lecz pokazuje termin zamknięcia sprzed korekty. | Sprawdź aktualność. Zgodna technicznie ścieżka nie zastępuje aktualnej informacji o terminie. |
+| WAL3 | Pełna druga wersja zgłoszenia po angielsku zastępuje polską stronę, ale nie ma polskiego odpowiednika. | Sprawdź język. Wersja w innym języku może być pomocą, ale nie zastępuje polskiej wersji według tej definicji. |
+| WAL4 | Kompletna, aktualna polska wersja istnieje. Z podstawowej strony można przejść do niej tylko gestem, którego dostępności nie potwierdzono; nie ma innej potwierdzonej ścieżki wejścia. | Nie uznawaj istnienia adresu za dowód dostępnego dotarcia. Sprawdź mechanizm wejścia w odpowiednim środowisku i inne dopuszczalne ścieżki. |
+
+**Ćwiczenie:** [karta WAL (CSV)](materialy/26_1_karta_wersji_alternatywnej.csv) i [dwa pytania GIFT](materialy/26_1_wersja_alternatywna.gift). W WAL2 wskaż, które pola powinny być jednakowo aktualne, a w WAL4 rozpocznij plan próby od punktu wejścia, nie od otwartej już alternatywy. Zapisz osobno informację, czynność do wykonania, język, aktualność i dowód dotarcia. To ćwiczenie z lektury standardu, nie deklaracja zgodności portalu ani próba w rzeczywistej przeglądarce. Źródło odczytano 9 XII 2026 czasu polskiego.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

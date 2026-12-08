@@ -1,0 +1,11 @@
+::UW_26_1_WAL_01 Dostęp do funkcji::Polska wersja zastępcza pokazuje instrukcję zgłoszenia, ale nie pozwala go wysłać. Który warunek nie jest spełniony? {
+=Równoważność funkcji.#W tym scenariuszu nie można wykonać tej samej czynności.
+~Ten sam język.#Obie wersje są po polsku.
+~Układ odtworzony strona po stronie.#Definicja nie wymaga identycznego układu.
+}
+
+::UW_26_1_WAL_02 Droga wejścia::Pełny adres alternatywy znają testerzy. Na stronie nie ma potwierdzonej dostępnej drogi do niej. Co zapisać? {
+=Nie potwierdzono warunku dotarcia do zgodnej alternatywy.#Znajomość adresu przez testerów nie dowodzi dostępnej ścieżki dla użytkowników.
+~Warunek dotarcia spełniony, bo tester wpisał adres.#W próbie pominięto drogę z perspektywy użytkownika.
+~Alternatywa musi zniknąć, skoro jest na innym adresie.#O dopuszczalności nie przesądza sam adres.
+}

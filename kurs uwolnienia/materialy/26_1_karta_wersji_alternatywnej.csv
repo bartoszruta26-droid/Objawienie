@@ -1,0 +1,5 @@
+id,sytuacja,zapis
+"WAL1","Polskojęzyczny formularz ma drugą wersję z tym samym opisem, ale bez funkcji wysyłki.","Sprawdź równoważność funkcji. Sama możliwość przeczytania instrukcji nie zastępuje przesłania zgłoszenia."
+"WAL2","Druga wersja pozwala wysłać zgłoszenie, lecz pokazuje termin zamknięcia sprzed korekty.","Sprawdź aktualność. Zgodna technicznie ścieżka nie zastępuje aktualnej informacji o terminie."
+"WAL3","Pełna druga wersja zgłoszenia po angielsku zastępuje polską stronę, ale nie ma polskiego odpowiednika.","Sprawdź język. Wersja w innym języku może być pomocą, ale nie zastępuje polskiej wersji według tej definicji."
+"WAL4","Kompletna, aktualna polska wersja istnieje. Z podstawowej strony można przejść do niej tylko gestem, którego dostępności nie potwierdzono; nie ma innej potwierdzonej ścieżki wejścia.","Nie uznawaj istnienia adresu za dowód dostępnego dotarcia. Sprawdź mechanizm wejścia w odpowiednim środowisku i inne dopuszczalne ścieżki."

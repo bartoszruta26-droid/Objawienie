@@ -1353,6 +1353,7 @@
 - [26.1: dodatek nie może blokować strony](26_1_koncowy_projekt_organizacyjny.md#dodatek-nie-blokuje-strony) · [Karta DNS (CSV)](materialy/26_1_karta_niezaklocania.csv) · [Pytania GIFT](materialy/26_1_niezaklocanie.gift)
 - [26.1: Odbiór obejmuje pełną stronę, nie tylko formularz ](26_1_koncowy_projekt_organizacyjny.md#odbior-pelnej-strony) · [Karta OPS (CSV)](materialy/26_1_karta_pelna_strona.csv)
 - [26.1: Dowód dotyczy sposobu użycia technologii, nie jej nazwy ](26_1_koncowy_projekt_organizacyjny.md#odbior-dostepnosciowo-wspieranego-sposobu) · [Karta DWS (CSV)](materialy/26_1_karta_wspierany_sposob.csv) · [Pytania GIFT](materialy/26_1_zakres_dowodu_dostepnosci.gift)
+- [26.1: zgodna wersja alternatywna](26_1_koncowy_projekt_organizacyjny.md#zgodna-wersja-alternatywna) · [Karta WAL (CSV)](materialy/26_1_karta_wersji_alternatywnej.csv) · [Pytania GIFT](materialy/26_1_wersja_alternatywna.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
