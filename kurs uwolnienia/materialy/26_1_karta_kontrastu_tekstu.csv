@@ -1,0 +1,5 @@
+id;typ;kontrast_bez_zaokraglenia;prog_AA;prog_AAA;ocena
+KTW1;zwykly;7.000;4.5;7;AA i AAA
+KTW2;zwykly;6.999;4.5;7;AA bez AAA
+KTW3;duzy;4.500;3;4.5;AA i AAA dla nagłówka nie dla sąsiedniej zwykłej instrukcji
+KTW4;logotyp_obok_tekstu;;;;Oceń instrukcję osobno od logotypu

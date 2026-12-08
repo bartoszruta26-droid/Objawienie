@@ -3167,6 +3167,36 @@ W [WCAG 2.2, pkt 1.3.3 (A)](https://www.w3.org/TR/WCAG22/#sensory-characteristic
 
 **Próba odbiorowa:** uzupełnij [kartę PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv). Wskaż mechanizm, ustawienia testu i to, czego dowodzi obserwacja. Pomiar liczby znaków w źródłowym Markdown nie zastępuje odczytu linii po wyrenderowaniu. Karta przygotowuje próbę, nie poświadcza zgodności gotowego kursu.
 
+<a id="wzmocniony-kontrast-tekstu"></a>
+
+### 29.76. Kontrast tekstu: minimalny a wzmocniony
+
+W [WCAG 2.2, pkt 1.4.3 (AA)](https://www.w3.org/TR/WCAG22/#contrast-minimum) progi kontrastu tekstu wynoszą 4,5:1 dla zwykłego tekstu i 3:1 dla dużego. [Pkt 1.4.6 (AAA)](https://www.w3.org/TR/WCAG22/#contrast-enhanced) zwiększa te progi odpowiednio do 7:1 i 4,5:1. Duży tekst to co do zasady co najmniej 18 pt lub 14 pt przy pogrubieniu, z uwzględnieniem definicji rodzaju pisma. Progi dotyczą też obrazów użytych zamiast tekstu, z wyjątkiem m.in. logotypów oraz treści czysto ozdobnych. Nie przenoś na zwykły tekst progu kontrastu nietekstowego z §29.28. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced.html) wskazuje, żeby do porównania z progiem nie zaokrąglać wyniku.
+
+| Karta | Fikcyjna sytuacja | Wynik do zapisania |
+|---|---|---|
+| KTW1 | Zwykła instrukcja: dokładny kontrast 7,000:1. | Spełnia próg AA i próg AAA dla tej pary tekst–tło. To nie ocena całej strony. |
+| KTW2 | Zwykła instrukcja: 6,999:1; narzędzie pokazuje 7,00 w skrócie. | Spełnia próg AA, ale nie AAA. Rozstrzyga wartość przed zaokrągleniem. |
+| KTW3 | Duży nagłówek: 4,500:1; sąsiednia zwykła instrukcja używa tych samych barw. | Nagłówek osiąga próg AAA. Zwykła instrukcja osiąga AA, nie AAA. |
+| KTW4 | Znak firmowy nie osiąga progu; obok jest zwykła informacja o terminie. | Wyjątek dotyczący logotypu nie obejmuje informacji o terminie. Zbadaj ją osobno. |
+
+**Próba odbiorowa:** [karta KTW (CSV)](materialy/26_1_karta_kontrastu_tekstu.csv). Zapisz kategorię tekstu, rzeczywistą parę kolorów w danym stanie, wartość bez zaokrąglania i oceniany poziom. Na złożonym tle sprawdź miejsca, w których tekst rzeczywiście się pojawia. Ćwiczenie nie poświadcza kontrastu działającej strony.
+
+<a id="definicje-slow-w-kontekscie"></a>
+
+### 29.77. Nietypowe słowa: definicja ma odpowiadać użyciu
+
+[WCAG 2.2, pkt 3.1.3 (AAA)](https://www.w3.org/TR/WCAG22/#unusual-words) wymaga mechanizmu ustalenia konkretnego znaczenia słowa lub zwrotu użytego nietypowo lub w ograniczonym znaczeniu, w tym żargonu i idiomów. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html) pokazuje m.in. definicję w tekście lub odsyłacz do odpowiedniej pozycji słownika. Uwzględnij odbiorcę, ale nie zakładaj, że zna znaczenie nadane słowu w kursie. Nie kieruj do hasła opisującego inne znaczenie.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| DKK1 | „Zamknięcie tury” może oznaczać dostarczenie zadań albo zamknięcie naboru. | Rozwiń zwrot obok zdania lub skieruj bezpośrednio do definicji tej wersji procedury. |
+| DKK2 | W karcie „próg” oznacza warunek włączenia wyniku do prezentacji. Słownik podaje próg budynku. | Nie zaliczaj próby. Istnieje hasło, ale nie wyjaśnia sensu w instrukcji. |
+| DKK3 | Instrukcja mówi „odłóż sprawę na półkę”, nie podając, kiedy można do niej wrócić. | Zastąp idiom jednoznacznym działaniem albo wyjaśnij użyte tu znaczenie i warunek powrotu. |
+| DKK4 | Kod „17” ma w dwóch instrukcjach różne znaczenie. Obie odsyłają do początku wspólnego słownika. | Ustal znaczenie w każdej instrukcji; kieruj do właściwej pozycji i odróżnij ją od drugiego wpisu. |
+
+**Próba odbiorowa:** [karta DKK (CSV)](materialy/26_1_karta_definicji_w_kontekscie.csv). Poproś recenzenta, by bez podpowiedzi wskazał miejsce definicji i własnymi słowami opisał działanie, które wynika ze zdania. Brak próby czytelnika nie jest dowodem, że opublikowana instrukcja została zrozumiana.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1,0 +1,5 @@
+id;termin;mechanizm;co_sprawdzic
+DKK1;zamknięcie tury;definicja obok lub link;Właściwa wersja procedury
+DKK2;próg;słownik;Właściwe znaczenie zamiast progu budynku
+DKK3;odłóż na półkę;jednoznaczne działanie;Warunek powrotu do sprawy
+DKK4;kod 17;odnośnik do właściwej pozycji;Porównaj znaczenia w obu instrukcjach
