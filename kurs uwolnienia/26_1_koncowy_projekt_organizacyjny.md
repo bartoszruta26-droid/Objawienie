@@ -3152,6 +3152,21 @@ W [WCAG 2.2, pkt 1.3.3 (A)](https://www.w3.org/TR/WCAG22/#sensory-characteristic
 
 **Próba odbiorowa:** uzupełnij [kartę PAN (CSV)](materialy/26_1_karta_pelnej_alternatywy_nagrania.csv) i wskaż, co odbiorca może zrobić bez włączania filmu. Rozdziel porównanie treści z gotowym materiałem, wykonanie równoważnego zadania i możliwość znalezienia odnośnika. Próby na karcie nie potwierdzają dostępności żadnego opublikowanego nagrania.
 
+<a id="regulacja-prezentacji-blokow-tekstu"></a>
+
+### 29.75. Prezentacja bloków tekstu: co czytelnik może dostosować?
+
+[WCAG 2.2, pkt 1.4.8 (AAA)](https://www.w3.org/TR/WCAG22/#visual-presentation) dotyczy możliwości osiągnięcia określonej prezentacji bloków tekstu, nie obowiązku narzucenia jednego wyglądu wszystkim. [W3C objaśnia](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation), że trzeba uwzględnić dobór barw tekstu i tła przez odbiorcę, szerokość linii do 80 znaków lub glifów (40 dla pism CJK), brak wyrównania do obu marginesów, odstępy oraz powiększenie do 200% bez poziomego przewijania, aby odczytać pojedynczą linię w pełnoekranowym oknie. Dla odstępów sprawdź co najmniej półtorakrotną interlinię i przerwę między akapitami wynoszącą co najmniej 1,5 wartości interlinii. Nie utożsamiaj tej próby z zachowaniem treści po zmianie odstępów z §29.27 ani z osobnym testem przewijania przy wąskim widoku.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| PTB1 | Tekst i tło można przełączyć tylko razem, między dwoma gotowymi zestawami. | Sprawdź, czy przeglądarka lub inny dostępny mechanizm pozwala odbiorcy osiągnąć potrzebną kombinację. Dwa motywy nie dowodzą, że obie barwy można wybrać. |
+| PTB2 | Akapit po zwężeniu nadal jest wyrównany do obu marginesów; nie wykazano trybu wyłączającego justowanie. | Oddziel szerokość wiersza od wyrównania. Sprawdź mechanizm pozwalający czytać tekst bez justowania. |
+| PTB3 | Przy 200% powiększenia część pojedynczego wiersza w pełnoekranowym oknie jest poza widokiem. | Sprawdź, czy można odczytać całe linie bez przewijania w poziomie. Samo wyświetlenie 200% w ustawieniach nie wystarcza. |
+| PTB4 | Prowadzący weryfikuje odstępy w akapicie, ale nie odstęp między akapitami. | Ujmij oba warunki osobno: interlinia i przerwa między akapitami mogą zachowywać się inaczej. |
+
+**Próba odbiorowa:** uzupełnij [kartę PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv). Wskaż mechanizm, ustawienia testu i to, czego dowodzi obserwacja. Pomiar liczby znaków w źródłowym Markdown nie zastępuje odczytu linii po wyrenderowaniu. Karta przygotowuje próbę, nie poświadcza zgodności gotowego kursu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

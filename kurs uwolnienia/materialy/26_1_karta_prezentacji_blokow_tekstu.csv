@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","sprawdzenie"
+"PTB1","Tekst i tło można przełączyć tylko razem, między dwoma gotowymi zestawami.","Sprawdź, czy przeglądarka lub inny dostępny mechanizm pozwala odbiorcy osiągnąć potrzebną kombinację. Dwa motywy nie dowodzą, że obie barwy można wybrać."
+"PTB2","Akapit po zwężeniu nadal jest wyrównany do obu marginesów; nie wykazano trybu wyłączającego justowanie.","Oddziel szerokość wiersza od wyrównania. Sprawdź mechanizm pozwalający czytać tekst bez justowania."
+"PTB3","Przy 200% powiększenia część pojedynczego wiersza w pełnoekranowym oknie jest poza widokiem.","Sprawdź, czy można odczytać całe linie bez przewijania w poziomie. Samo wyświetlenie 200% w ustawieniach nie wystarcza."
+"PTB4","Prowadzący weryfikuje odstępy w akapicie, ale nie odstęp między akapitami.","Ujmij oba warunki osobno: interlinia i przerwa między akapitami mogą zachowywać się inaczej."
