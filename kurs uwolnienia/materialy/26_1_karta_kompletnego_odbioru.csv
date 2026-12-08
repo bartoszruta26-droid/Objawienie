@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","etykieta","dalszy_krok"
+"KOP1","Zaproszenie i wprowadzenie z fikcyjnego kursu sprawdzono na wersji S2. Nie sprawdzono obowiązkowego potwierdzenia po zgłoszeniu.","NIEPEŁNY_ZAKRES","Dodaj ostatni krok do planu. Wynik dwóch ekranów nie potwierdza pełnego procesu."
+"KOP2","Zgłoszenie jest wykonalne standardową ścieżką. Obowiązkowa korekta błędu nie pozwala dokończyć procesu klawiaturą w sprawdzonej wersji.","STWIERDZONO_BARIERĘ","Zapisz konkretny krok, wejście i efekt. Nie zgłaszaj zgodności całego procesu."
+"KOP3","Autor mówi, że potwierdzenie tekstowe działa już na wersji S3, ale demonstracja i notatka recenzenta dotyczą S2.","DEKLARACJA_BEZ_DOWODU_S3","Zachowaj dowód dla S2 i wpisz odrębną próbę S3. Nie przypisuj wyniku nowszej wersji."
+"KOP4","Na tej samej wersji sprawdzono zaproszenie, formularz, korektę fikcyjnego błędu i potwierdzenie. Odnotowano warunki i wyniki dla ustalonego scenariusza.","WYNIK_OGRANICZONEJ_PRÓBY","Wskaż zakres i metodę próby. Nie zamieniaj wyniku tego scenariusza w certyfikat serwisu."

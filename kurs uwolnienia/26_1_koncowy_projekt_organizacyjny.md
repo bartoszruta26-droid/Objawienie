@@ -3318,6 +3318,23 @@ W [WCAG 2.2, pkt 3.1.5 (AAA)](https://www.w3.org/TR/WCAG22/#reading-level) spraw
 
 **Próba odbiorowa na papierze:** [karta RPI (CSV)](materialy/26_1_karta_ruchu_po_interakcji.csv). Zapisz zakres dowodu, element niezweryfikowany i następną kontrolę. W źródłach sprawdzono angielską specyfikację i objaśnienia W3C 8 XII 2026. Nie odtwarzano materiału, nie wykonywano testu urządzenia ani oceny zgodności całej usługi.
 
+<a id="kompletna-proba-odbiorowa"></a>
+
+### 29.86. Próba odbiorowa: czy dowód obejmuje cały proces?
+
+**Cel:** sprawdź, czy dowody o dostępności odnoszą się do wszystkich obowiązkowych kroków, właściwej wersji i warunków próby. [WCAG 2.2, pkt 5.2.3](https://www.w3.org/TR/WCAG22/#cc3) wymaga, aby strony należące do tego samego procesu spełniały zadeklarowany poziom. [W3C: przegląd WCAG-EM](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/) pokazuje, jak określić zakres, wybrać próbkę, ocenić ją i zapisać ustalenia. W tym ćwiczeniu nie wykonujemy pełnej oceny zgodności.
+
+**Fikcyjna ścieżka:** otwórz zaproszenie → wypełnij formularz zgłoszenia na szkolenie → jeżeli pojawia się komunikat błędu, popraw pole i ponów → odczytaj potwierdzenie. Krok obsługi błędu jest potrzebny w wariancie, w którym błąd występuje. Zaproszenie i potwierdzenie oceniaj także wtedy, gdy są na innych stronach. Dla każdej próby zapisz wersję, warunki (np. klawiatura), czynność, obserwowany wynik i to, czego nie sprawdzono.
+
+| Karta | Fikcyjna sytuacja | Etykieta ćwiczenia | Dalszy krok |
+|---|---|---|---|
+| KOP1 | Zaproszenie i wprowadzenie z fikcyjnego kursu sprawdzono na wersji S2. Nie sprawdzono obowiązkowego potwierdzenia po zgłoszeniu. | NIEPEŁNY_ZAKRES | Dodaj ostatni krok do planu. Wynik dwóch ekranów nie potwierdza pełnego procesu. |
+| KOP2 | Zgłoszenie jest wykonalne standardową ścieżką. Obowiązkowa korekta błędu nie pozwala dokończyć procesu klawiaturą w sprawdzonej wersji. | STWIERDZONO_BARIERĘ | Zapisz konkretny krok, wejście i efekt. Nie zgłaszaj zgodności całego procesu. |
+| KOP3 | Autor mówi, że potwierdzenie tekstowe działa już na wersji S3, ale demonstracja i notatka recenzenta dotyczą S2. | DEKLARACJA_BEZ_DOWODU_S3 | Zachowaj dowód dla S2 i wpisz odrębną próbę S3. Nie przypisuj wyniku nowszej wersji. |
+| KOP4 | Na tej samej wersji sprawdzono zaproszenie, formularz, korektę fikcyjnego błędu i potwierdzenie. Odnotowano warunki i wyniki dla ustalonego scenariusza. | WYNIK_OGRANICZONEJ_PRÓBY | Wskaż zakres i metodę próby. Nie zamieniaj wyniku tego scenariusza w certyfikat serwisu. |
+
+**Praca własna:** [karta KOP (CSV)](materialy/26_1_karta_kompletnego_odbioru.csv) i [dwa pytania GIFT](materialy/26_1_kompletny_odbior.gift). W scenariuszu KOP3 oddziel potwierdzenie, czego dotyczył odczyt, od deklaracji, że poprawka działa. W KOP4 dopisz zdanie, które nie wykracza poza to, co sprawdzono. Etykiety są dydaktyczne, nie są formalnymi wynikami audytu. Źródła W3C sprawdzono 8 XII 2026. Nie przeprowadzono próby z uczestnikami, przeglądarką ani Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

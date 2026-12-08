@@ -1,0 +1,11 @@
+::UW_26_1_KOP_01 Pominięty krok::Nie sprawdzono obowiązkowego potwierdzenia po formularzu. Co wynika ze sprawdzenia wcześniejszych ekranów? {
+=Dowód obejmuje sprawdzone kroki, nie cały proces.#Potwierdzenie należy do ścieżki.
+~Cały proces jest zaliczony, bo formularz dało się wypełnić.#Brakuje wyniku obowiązkowego kroku.
+~Potwierdzono brak dostępności niesprawdzonego ekranu.#Brak wyniku nie jest dowodem bariery.
+}
+
+::UW_26_1_KOP_02 Wersja dowodu::Notatka dokumentuje próbę S2, autor deklaruje poprawkę S3. Jak odnotować stan? {
+=Oddzielić wynik S2 od deklaracji S3 i zaplanować próbę S3.#Nie można przenieść wyniku bez sprawdzenia wersji.
+~Zaliczyć S3 na podstawie notatki S2.#Notatka dotyczy dawnej wersji.
+~Usunąć notatkę S2 jako bezwartościową.#Nadal dokumentuje wcześniejszy stan.
+}
