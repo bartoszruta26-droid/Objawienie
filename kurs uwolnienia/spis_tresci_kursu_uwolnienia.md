@@ -1324,6 +1324,8 @@
 - [26.1: odkładanie przerwań](26_1_koncowy_projekt_organizacyjny.md#odkladanie-przerwan) · [Karta CSV](materialy/26_1_karta_odkladania_przerwan.csv)
 - [26.1: pełna widoczność elementu z fokusem](26_1_koncowy_projekt_organizacyjny.md#pelna-widocznosc-elementu-z-fokusem) · [Karta CSV](materialy/26_1_karta_pelnej_widocznosci_fokusu.csv)
 - [26.1: zadanie bez limitu czasu](26_1_koncowy_projekt_organizacyjny.md#zadanie-bez-limitu-czasu) · [Karta CSV](materialy/26_1_karta_zadania_bez_limitu.csv)
+- [26.1: zmiana kontekstu na żądanie](26_1_koncowy_projekt_organizacyjny.md#zmiana-kontekstu-na-zadanie) · [Karta CSV](materialy/26_1_karta_zmiany_na_zadanie.csv)
+- [26.1: pomoc kontekstowa](26_1_koncowy_projekt_organizacyjny.md#pomoc-kontekstowa-w-formularzu) · [Karta CSV](materialy/26_1_karta_pomocy_kontekstowej.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

@@ -2922,6 +2922,37 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Próba odbiorowa:** uzupełnij [kartę zadania bez limitu (CSV)](materialy/26_1_karta_zadania_bez_limitu.csv). Opisz co użytkownik traci po upływie czasu i czy ten skutek jest potrzebny do celu. Przykłady nie oceniają zgodności rzeczywistej platformy.
 
+
+<a id="zmiana-kontekstu-na-zadanie"></a>
+
+### 29.60. Żądanie otwarcia treści nie oznacza żądania nowej karty
+
+[WCAG 2.2, pkt 3.2.5 (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/change-on-request.html) dotyczy zmian kontekstu: użytkownik je inicjuje albo ma mechanizm wyłączenia zmian automatycznych. W3C wskazuje, że jedno działanie może powodować kilka zmian, np. przejście do dokumentu i otwarcie nowej karty. Sprawdź każdą z nich osobno. To kryterium szersze niż zmiana po ustawieniu fokusu (§29.43) lub po zmianie wartości pola (§29.22).
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| ZNZ1 | Odsyłacz „Regulamin” otwiera dokument i nieoczekiwanie tworzy nową kartę. | Kliknięcie dotyczyło dokumentu, ale nie musi oznaczać żądania nowej karty. Zapisz oba skutki osobno. |
+| ZNZ2 | Użytkownik wybiera osobne działanie „Otwórz regulamin w nowej karcie”. | Sprawdź, czy etykieta odpowiada rzeczywistemu skutkowi. Tutaj wybór jawnie obejmuje nową kartę. |
+| ZNZ3 | Strona samoczynnie przechodzi do następnego ekranu, lecz ustawienie „Wyłącz automatyczne przejścia” zatrzymuje tę zmianę. | Zweryfikuj działanie przełącznika w kolejnych krokach, nie tylko obecność opcji. |
+| ZNZ4 | Obok pola pojawia się objaśnienie; nie zmienia się strona, fokus ani sens bieżącego zadania. | Samo dopisanie treści nie przesądza o zmianie kontekstu. Zapisz, czy zmienił się któryś jego element. |
+
+**Próba odbiorowa:** uzupełnij [kartę zmiany na żądanie (CSV)](materialy/26_1_karta_zmiany_na_zadanie.csv). Jeżeli działanie ma dwa skutki, dopisz osobno, którego wyniku oczekuje użytkownik i czy może wyłączyć drugi.
+
+<a id="pomoc-kontekstowa-w-formularzu"></a>
+
+### 29.61. Pomoc powinna dotyczyć pola lub czynności, przy której powstała wątpliwość
+
+[WCAG 2.2, pkt 3.3.5 (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/help.html) dotyczy dostępności pomocy kontekstowej. Objaśnienie W3C wskazuje, że potrzeba pomocy zależy od tego, czy sama etykieta wyjaśnia działanie. Sprawdź, czy użytkownik może znaleźć potrzebne objaśnienie przed popełnieniem błędu i rozpoznać, którego kroku dotyczy. To co innego niż stałe położenie ogólnego kontaktu do pomocy (§29.19).
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| PKF1 | Pole „Okres rozliczenia” przyjmuje miesiąc lub kwartał tylko w zależności od wybranego trybu, ale nigdzie tego nie wyjaśniono. | Poszukaj pomocy dla tego pola, uwzględniającej aktywny tryb, zamiast polegać na samej ogólnej etykiecie. |
+| PKF2 | Pole „Adres e-mail do kontaktu” ma jasną funkcję i nie ma nietypowych wymagań. | Nie wymagaj dodatkowej instrukcji tylko dla zapełnienia listy kontrolnej. Sprawdź całą funkcję pola i ewentualne warunki. |
+| PKF3 | Przy kroku jest link opisany „Jak podać okres?”. Pomoc pokazuje fikcyjny przykład dla tego formularza, a powrót nie usuwa wpisów. | Sprawdź dostęp i treść. Zapamiętanie wpisów pomaga kontynuować, lecz nie zastępuje użytecznego objaśnienia. |
+| PKF4 | Stopka zawiera numer wsparcia, a użytkownik potrzebuje wyjaśnienia, do czego służy konkretne pole. | Sam kontakt nie dowodzi dostępności pomocy dla tego pola. Odróżnij miejsce kontaktu od treści wyjaśnienia. |
+
+**Próba odbiorowa:** uzupełnij [kartę pomocy kontekstowej (CSV)](materialy/26_1_karta_pomocy_kontekstowej.csv). Zapisz czynność, brakującą informację, sposób dotarcia do pomocy i to, czy odpowiedź pasuje do problemu. Nie oceniaj zgodności całego systemu po jednym formularzu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,co_zanotowac,wynik
+ZNZ1,Regulamin otwiera się w nieoczekiwanej karcie,Przejście do treści a nowe okno lub karta,
+ZNZ2,Jawny wybór otwarcia regulaminu w nowej karcie,Etykieta i faktyczny skutek,
+ZNZ3,Automatyczne przejście z opcją wyłączenia,Skutek ustawienia w kolejnych krokach,
+ZNZ4,Dopisanie objaśnienia obok pola,Fokus i zmiana kontekstu osobno,
