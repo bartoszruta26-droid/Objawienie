@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,co_zanotowac,wynik
+PWF1,Stopka zakrywa dolną część pola,Położenie i odrębne wyniki AA i AAA,
+PWF2,Plansza półprzezroczysta nad kontrolką,Zasłonięcie i kontrast wskaźnika,
+PWF3,Widoczny przycisk bez widocznego zewnętrznego obrysu,Element a wskaźnik fokusu,
+PWF4,Pole w całości nad stopką po przewinięciu,Rozmiar okna i sprawdzony element,

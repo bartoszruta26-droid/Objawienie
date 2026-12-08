@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,co_zanotowac,wynik
+ZBL1,Odliczanie zamyka zwykły quiz,Cel i skutek upływu czasu,
+ZBL2,Zegar nie wpływa na ukończenie ćwiczenia,Zachowanie po dłuższej przerwie,
+ZBL3,Transmisja na żywo i oddzielny formularz,Który element wymaga czasu rzeczywistego,
+ZBL4,Nagranie i wymagane kliknięcie w konkretnym momencie,Zsynchronizowane media a osobna interakcja,

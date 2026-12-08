@@ -2891,6 +2891,37 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Próba odbiorowa:** uzupełnij [kartę odkładania przerwań (CSV)](materialy/26_1_karta_odkladania_przerwan.csv). Porównaj stan przed i po ustawieniu, zdarzenie wyzwalające oraz możliwość kontynuacji. Fikcyjna próba nie jest poleceniem wyłączenia prawdziwych alarmów.
 
+
+<a id="pelna-widocznosc-elementu-z-fokusem"></a>
+
+### 29.58. Częściowo widoczny element: odróżnij wymaganie AA od AAA
+
+[WCAG 2.2, pkt 2.4.11 (AA)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html) dotyczy całkowitego zasłonięcia elementu z fokusem klawiatury przez treść dodaną przez autora. [Pkt 2.4.12 (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-enhanced.html) wymaga, by taka treść nie zasłaniała żadnej części elementu. Zapisz osobno widoczność samego elementu i jego zewnętrznego wskaźnika fokusu. To test konkretnego stanu widoku, nie deklaracja zgodności całej strony.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| PWF1 | Przyklejona stopka zasłania tylko dolną część aktywnego pola. | Zapisz częściowe zasłonięcie. W opisanym stanie nie jest ono całkowitym zasłonięciem z 2.4.11, ale narusza 2.4.12. |
+| PWF2 | Półprzezroczysta plansza przyciemnia całą kontrolkę, lecz jej kształt pozostaje rozpoznawalny. | Odrębnie oceń zasłonięcie według 2.4.12 i kontrast potrzebnego wskaźnika. Samo rozpoznanie kształtu nie wystarcza do wyniku AAA. |
+| PWF3 | Pasek zasłania cały zewnętrzny obrys fokusu, lecz nie zakrywa przycisku. | Nie utożsamiaj tego z zasłonięciem samej kontrolki. Sprawdź widoczność fokusu osobno według 2.4.7. |
+| PWF4 | Po ustawieniu fokusu na polu widok przewija się tak, że pole mieści się w całości nad stopką. | Odnotuj pozytywny wynik tej próby i sprawdź ponownie w mniejszym oknie. Nie rozszerzaj wniosku na pozostałe pola. |
+
+**Próba odbiorowa:** uzupełnij [kartę pełnej widoczności fokusu (CSV)](materialy/26_1_karta_pelnej_widocznosci_fokusu.csv). Zapisz element, treść zasłaniającą, stan widoku i różnicę między kryteriami.
+
+<a id="zadanie-bez-limitu-czasu"></a>
+
+### 29.59. Gdy czas nie jest celem, sprawdź zadanie bez odliczania
+
+[WCAG 2.2, pkt 2.2.3 (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/no-timing.html) dotyczy zadań, w których czas nie powinien warunkować wykonania. Nie jest to ten sam test co możliwość dostosowania limitu z §29.52. Zanim uznasz czas za niezbędny, nazwij cechę zadania, której nie da się zachować w inny sposób. Odróżnij też zdarzenie naprawdę odbywające się w czasie rzeczywistym oraz nieinteraktywne multimedia zsynchronizowane od zwykłego zadania formularzowego.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| ZBL1 | W quizie celem jest rozpoznanie właściwej procedury. Po upływie ustawionego czasu odpowiedzi przepadają, nawet jeśli czasu jest dużo. | Sprawdź rozwiązanie, w którym ukończenie i ocena nie zależą od odliczania. Sam dłuższy limit nie potwierdza spełnienia 2.2.3. |
+| ZBL2 | Zegar pokazuje czas spędzony w ćwiczeniu, lecz niczego nie zamyka, nie zmienia punktów ani nie wymaga reakcji. | Sprawdź rzeczywiste zachowanie po długiej przerwie. Obecność zegara nie oznacza sama w sobie limitu. |
+| ZBL3 | Kurs prowadzi transmisję rzeczywistego spotkania, a pod nią umieszcza osobny formularz do późniejszego uzupełnienia. | Oceniaj transmisję i formularz osobno. Wyjątku związanego z wydarzeniem na żywo nie przenoś automatycznie na zadanie po wydarzeniu. |
+| ZBL4 | Nagranie z napisami odtwarza zapisaną sekwencję; zaliczenie wymaga osobnego kliknięcia w określonym momencie. | Oddziel odtwarzanie nagrania od interaktywnego warunku zaliczenia. Sprawdź, jaki cel wymaga kliknięcia właśnie w tej chwili. |
+
+**Próba odbiorowa:** uzupełnij [kartę zadania bez limitu (CSV)](materialy/26_1_karta_zadania_bez_limitu.csv). Opisz co użytkownik traci po upływie czasu i czy ten skutek jest potrzebny do celu. Przykłady nie oceniają zgodności rzeczywistej platformy.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
