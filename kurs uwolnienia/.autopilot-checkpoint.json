@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "1a600e6ab10f9000f89072fbf460e4723a620c5a",
-  "cycleUtc": "2026-12-08T12:24:00Z",
+  "verifiedContentHead": "3eb3e6d7598cd8b02138b602d3421bdae106f90a",
+  "cycleUtc": "2026-12-08T13:24:00Z",
   "mode": "NATIVE",
   "autopilot": "0.43.3-6.11",
   "verifiedCommits": [
@@ -22,7 +22,8 @@
     "ecf0d64ab8534dac69a916ec1e3108ceceba92e0",
     "cf395c7674c6a7c1dbae0a39a415a2c70431d121",
     "0828ef6131b3a12cf8a33481981d52d2739ce6fc",
-    "1a600e6ab10f9000f89072fbf460e4723a620c5a"
+    "1a600e6ab10f9000f89072fbf460e4723a620c5a",
+    "3eb3e6d7598cd8b02138b602d3421bdae106f90a"
   ],
   "resume": [
     {
@@ -309,7 +310,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "e113ca779f7255f2e786f2305170871da6cf9887",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "1ddc6cfa49f00ac486a19c61e38ce6e975f7482f",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -323,7 +324,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "f3b0c66281c4279aa89e6cb9dcc010cfcd3fd9ad",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "480a9b781fa2a0ecdf9bc9d68d19de067c8d9a3c",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -437,7 +438,8 @@
     "kurs uwolnienia/materialy/26_1_karta_napisow_na_zywo.csv": "fa2bd71c696f2d04ac952c35cee46dfcf6bd8383",
     "kurs uwolnienia/materialy/26_1_karta_audio_na_zywo.csv": "7dc169e8d8d7fd7717f8e2a24b6c50c024787e37",
     "kurs uwolnienia/materialy/26_1_karta_jezyka_migowego.csv": "a2e64c999667ff81f56dec16677fa74317f337a2",
-    "kurs uwolnienia/materialy/26_1_karta_rozszerzonej_audiodeskrypcji.csv": "8d2d2807fb59a708f2bfd99d78a572498ae9ccd3"
+    "kurs uwolnienia/materialy/26_1_karta_rozszerzonej_audiodeskrypcji.csv": "8d2d2807fb59a708f2bfd99d78a572498ae9ccd3",
+    "kurs uwolnienia/materialy/26_1_karta_pelnej_alternatywy_nagrania.csv": "ca7986b0bf77de1f927b165668a4648afbc358d0"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -738,9 +740,10 @@
     "sensoryCharacteristicsAndRelationships": "§§29.66–29.67 · WCAG 2.2 1.3.3/1.3.1 A; 8 fikcyjnych przypadków, HTML×2, 2 kotwice i 4 linki źródłowe. Bez próby w aplikacji, AT, niezależnej recenzji i Moodle.",
     "singleMediaAlternativesAndBackgroundAudio": "§§29.68–29.69 · WCAG 2.2 1.2.1 A/1.4.7 AAA; 8 fikcyjnych przypadków, HTML×2, 2 kotwice i 4 linki źródłowe. Bez odsłuchu, urządzeń, AT, niezależnej recenzji i Moodle.",
     "liveCaptionsAndAudioEquivalent": "§§29.70–29.71 · WCAG 2.2 1.2.4 AA/1.2.9 AAA; osiem fikcyjnych przypadków, HTML×2, dwie kotwice i linki źródłowe. Bez transmisji na żywo, AT, niezależnej recenzji i Moodle.",
-    "signLanguageAndExtendedDescription": "§§29.72–29.73 · WCAG 2.2 1.2.6/1.2.7 AAA; osiem fikcyjnych przypadków, HTML×2, dwie kotwice i linki źródłowe. Bez odsłuchu, AT, niezależnej recenzji i Moodle."
+    "signLanguageAndExtendedDescription": "§§29.72–29.73 · WCAG 2.2 1.2.6/1.2.7 AAA; osiem fikcyjnych przypadków, HTML×2, dwie kotwice i linki źródłowe. Bez odsłuchu, AT, niezależnej recenzji i Moodle.",
+    "fullRecordedMediaAlternative": "§29.74 · WCAG 2.2 1.2.8 AAA; cztery fikcyjne przypadki, HTML×2 i linki; bez odtwarzania, AT, niezależnej recenzji i Moodle."
   },
-  "startedAtUtc": "2026-12-08T12:27:55.505Z",
-  "deadlineAtUtc": "2026-12-08T13:02:55.505Z",
-  "lastVerified": "2026-12-08T12:29:30.648Z"
+  "startedAtUtc": "2026-12-08T13:28:31.786Z",
+  "deadlineAtUtc": "2026-12-08T14:03:31.786Z",
+  "lastVerified": "2026-12-08T13:30:46.644Z"
 }
