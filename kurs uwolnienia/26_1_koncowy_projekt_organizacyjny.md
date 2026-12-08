@@ -3197,6 +3197,36 @@ W [WCAG 2.2, pkt 1.4.3 (AA)](https://www.w3.org/TR/WCAG22/#contrast-minimum) pro
 
 **Próba odbiorowa:** [karta DKK (CSV)](materialy/26_1_karta_definicji_w_kontekscie.csv). Poproś recenzenta, by bez podpowiedzi wskazał miejsce definicji i własnymi słowami opisał działanie, które wynika ze zdania. Brak próby czytelnika nie jest dowodem, że opublikowana instrukcja została zrozumiana.
 
+<a id="rozwiniecie-skrotu-w-kontekscie"></a>
+
+### 29.78. Skrót rozwijaj zgodnie z kontekstem
+
+[WCAG 2.2, pkt 3.1.4 (AAA)](https://www.w3.org/TR/WCAG22/#abbreviations) wymaga dostępu do rozwinięcia lub znaczenia skrótu. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/abbreviations.html) pokazuje np. rozwinięcie przy pierwszym użyciu lub odsyłacz do słownika; zwraca też uwagę, że ten sam skrót może mieć kilka znaczeń. W widoku, na który uczestnik może wejść bez czytania poprzedniej lekcji, sprawdź, czy rozwinięcie nadal da się znaleźć. Częste użycie skrótu w zespole nie wystarcza do pominięcia objaśnienia.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| RSK1 | Na stronie występuje „Karta odbioru (KO)”; dalej użyto już tylko „KO”. | Sprawdź, czy przy pierwszym użyciu w docelowej wersji widać oba zapisy. |
+| RSK2 | W harmonogramie „KO” to karta odbioru, a w innym dziale to koordynator organizacyjny. | Każdą instrukcję połącz z właściwym znaczeniem, także po bezpośrednim wejściu do jej sekcji. |
+| RSK3 | Eksport lekcji zachował skrót „ZP”, ale usunął objaśnienie pokazywane wyłącznie po najechaniu wskaźnikiem. | Przywróć znaczenie w dostępnym tekście lub przy działającym odsyłaczu; sprawdź opublikowaną wersję bez myszy. |
+| RSK4 | W arkuszu mówią „EO”; słownik podaje „etap odbioru” i „ewidencja obserwacji” bez informacji, który wpis dotyczy arkusza. | Dopisz rozwinięcie do nagłówka albo skieruj od skrótu prosto do właściwego znaczenia. |
+
+**Próba odbiorowa:** [karta RSK (CSV)](materialy/26_1_karta_rozwiniecia_skrotow.csv). Uczestnik wchodzi bezpośrednio do wskazanej lekcji, odnajduje rozwinięcie i wskazuje, do jakiej rzeczy lub osoby odnosi się skrót. Sprawdź każdy kontekst osobno.
+
+<a id="wymowa-a-znaczenie-slowa"></a>
+
+### 29.79. Wymowa: najpierw sprawdź, czy kontekst rozstrzyga znaczenie
+
+[WCAG 2.2, pkt 3.1.6 (AAA)](https://www.w3.org/TR/WCAG22/#pronunciation) dotyczy słów, których znaczenie pozostaje niejasne w danym kontekście bez właściwej wymowy. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/pronunciation.html) odróżnia takie sytuacje od zdań, w których sens wynika już z otoczenia słowa. To nie jest nakaz oznaczania wymowy każdego wyrazu obcego. Zapis /riːd/ (teraźniejszość) i /red/ (przeszłość) sprawdzono w [Cambridge Dictionary, „read”](https://dictionary.cambridge.org/pronunciation/english/read); poniższe zdania są fikcyjne.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| WZS1 | Samodzielny komunikat „I read the note” ma potwierdzić czynność wykonaną, ale bez daty obie formy są możliwe. | Dodaj kontekst, np. „I read the note yesterday”, albo wskaż wprost wymowę /red/ i objaśnij, że chodzi o przeszłość. |
+| WZS2 | Zdanie „I read the notes every Friday” jest zdaniem o stałym zwyczaju, bez narracji historycznej. | Sens i forma teraźniejsza wynikają z kontekstu. Nie kwalifikuj przykładu jako braku tylko dlatego, że istnieje druga wymowa. |
+| WZS3 | Lekcja jest o dwóch znaczeniach słowa, ale link prowadzi do hasła z obiema wymowami i nie określa, która dotyczy cytatu. | Wskaż wymowę dla konkretnego użycia; lista dwóch wariantów bez rozróżnienia nie rozwiązuje tej próby. |
+| WZS4 | Zapis wymowy przy cytacie odróżnia warianty, lecz w wersji eksportowanej został tylko niepodpisany symbol głośnika. | Nie zaliczaj wersji wyeksportowanej bez dowodu dostępu do właściwej wymowy. Przywróć czytelny zapis lub opisany i sprawdzony odnośnik. |
+
+**Próba odbiorowa:** [karta WZS (CSV)](materialy/26_1_karta_wymowy_i_znaczenia.csv). Daj recenzentowi cytat i jego docelowe otoczenie. Poproś, by wskazał, czy niejednoznaczność utrzymuje się i gdzie znajdzie wskazówkę. Próba redakcyjna nie zastępuje testu syntezy mowy ani sprawdzenia opublikowanej lekcji.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

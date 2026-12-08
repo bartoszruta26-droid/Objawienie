@@ -1,0 +1,5 @@
+"id","sytuacja","oczekiwane_sprawdzenie"
+"RSK1","Na stronie występuje „Karta odbioru (KO)”; dalej użyto już tylko „KO”.","Sprawdź, czy przy pierwszym użyciu w docelowej wersji widać oba zapisy."
+"RSK2","W harmonogramie „KO” to karta odbioru, a w innym dziale to koordynator organizacyjny.","Każdą instrukcję połącz z właściwym znaczeniem, także po bezpośrednim wejściu do jej sekcji."
+"RSK3","Eksport lekcji zachował skrót „ZP”, ale usunął objaśnienie pokazywane wyłącznie po najechaniu wskaźnikiem.","Przywróć znaczenie w dostępnym tekście lub przy działającym odsyłaczu; sprawdź opublikowaną wersję bez myszy."
+"RSK4","W arkuszu mówią „EO”; słownik podaje „etap odbioru” i „ewidencja obserwacji” bez informacji, który wpis dotyczy arkusza.","Dopisz rozwinięcie do nagłówka albo skieruj od skrótu prosto do właściwego znaczenia."

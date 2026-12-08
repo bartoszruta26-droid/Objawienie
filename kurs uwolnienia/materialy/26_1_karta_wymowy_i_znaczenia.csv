@@ -1,0 +1,5 @@
+"id","sytuacja","oczekiwane_sprawdzenie"
+"WZS1","Samodzielny komunikat „I read the note” ma potwierdzić czynność wykonaną, ale bez daty obie formy są możliwe.","Dodaj kontekst, np. „I read the note yesterday”, albo wskaż wprost wymowę /red/ i objaśnij, że chodzi o przeszłość."
+"WZS2","Zdanie „I read the notes every Friday” jest zdaniem o stałym zwyczaju, bez narracji historycznej.","Sens i forma teraźniejsza wynikają z kontekstu. Nie kwalifikuj przykładu jako braku tylko dlatego, że istnieje druga wymowa."
+"WZS3","Lekcja jest o dwóch znaczeniach słowa, ale link prowadzi do hasła z obiema wymowami i nie określa, która dotyczy cytatu.","Wskaż wymowę dla konkretnego użycia; lista dwóch wariantów bez rozróżnienia nie rozwiązuje tej próby."
+"WZS4","Zapis wymowy przy cytacie odróżnia warianty, lecz w wersji eksportowanej został tylko niepodpisany symbol głośnika.","Nie zaliczaj wersji wyeksportowanej bez dowodu dostępu do właściwej wymowy. Przywróć czytelny zapis lub opisany i sprawdzony odnośnik."
