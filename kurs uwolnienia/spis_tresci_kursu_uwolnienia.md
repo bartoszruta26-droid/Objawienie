@@ -1313,6 +1313,7 @@
 - [26.1: większy obszar aktywacji](26_1_koncowy_projekt_organizacyjny.md#2946-większy-obszar-aktywacji-kiedy-24-piksele-nie-wystarczą) · [Karta CSV](materialy/26_1_karta_rozmiaru_celu_aaa.csv)
 - [26.1: zmiana sposobu obsługi](26_1_koncowy_projekt_organizacyjny.md#czy-mozna-zmienic-sposob-obslugi-w-polowie-zadania) · [Karta CSV](materialy/26_1_karta_zmiany_sposobu_obslugi.csv)
 - [26.1: alternatywa dla ruchu](26_1_koncowy_projekt_organizacyjny.md#czy-ruch-mozna-zastapic-i-wylaczyc) · [Karta CSV](materialy/26_1_karta_aktywacji_ruchem.csv)
+- [26.1: alternatywa dla gestu wielopunktowego](26_1_koncowy_projekt_organizacyjny.md#gest-wielopunktowy-a-pojedynczy-wskaznik) · [Karta CSV](materialy/26_1_karta_gestow_wskaznika.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

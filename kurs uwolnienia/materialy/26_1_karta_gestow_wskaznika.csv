@@ -1,0 +1,5 @@
+id,sytuacja_fikcyjna,oczekiwany_sposob_sprawdzenia,zaobserwowany_stan,dowod
+"GWS1","Galeria przechodzi dalej tylko po szybkim poziomym przesunięciu palca.","To gest zależny od toru. Sprawdź przyciski dalej i wstecz dostępne bez przeciągania, także na końcach galerii.","",""
+"GWS2","Własna mapa kursu przybliża tylko po geście dwoma palcami; obok są przyciski plus i minus, ale nie mają pełnego zakresu gestu.","Przetestuj ten sam zakres i końcowy poziom. Częściowy zamiennik nie obejmuje całej funkcji.","",""
+"GWS3","Uczestnik przenosi zadanie z jednej strefy do drugiej bez względu na drogę, jaką przebywa wskaźnik.","Nie utożsamiaj tego automatycznie z gestem zależnym od toru. Nadal rozpatrz osobno wymaganie alternatywy dla przeciągania.","",""
+"GWS4","Podczas próby użytkownik powiększa stronę gestem obsługiwanym przez przeglądarkę; sama strona nie dodaje swojej reakcji.","Zapisz, które oprogramowanie rozpoznaje gest. Nie stosuj do funkcji przeglądarki wyniku oceny własnego interfejsu kursu.","",""

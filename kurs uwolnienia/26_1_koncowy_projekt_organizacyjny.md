@@ -2756,6 +2756,21 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Zakres sprawdzenia:** obie próby dotyczą jednego scenariusza szkoleniowego; statyczna karta nie świadczy o zgodności całego interfejsu ani o działaniu na Moodle.
 
+<a id="gest-wielopunktowy-a-pojedynczy-wskaznik"></a>
+
+### 29.49. Czy gest wielopunktowy ma pełną alternatywę?
+
+[WCAG 2.2, pkt 2.5.1 (A)](https://www.w3.org/TR/WCAG22/#pointer-gestures) dotyczy funkcji treści obsługiwanych za pomocą wielopunktowego gestu lub ruchu po określonym torze. O ile taki gest nie stanowi istoty funkcji, tę samą czynność trzeba móc wykonać jednym wskaźnikiem bez wymaganego toru. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html) odróżnia gest rozpoznawany przez treść od mechanizmu przeglądarki lub technologii asystującej. Jeżeli przy przenoszeniu znaczenie mają tylko punkty początkowy i końcowy, osobno sprawdź kryterium przeciągania opisane w §29.23.
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| GWS1 | Galeria przechodzi dalej tylko po szybkim poziomym przesunięciu palca. | To gest zależny od toru. Sprawdź przyciski dalej i wstecz dostępne bez przeciągania, także na końcach galerii. |
+| GWS2 | Własna mapa kursu przybliża tylko po geście dwoma palcami; obok są przyciski plus i minus, ale nie mają pełnego zakresu gestu. | Przetestuj ten sam zakres i końcowy poziom. Częściowy zamiennik nie obejmuje całej funkcji. |
+| GWS3 | Uczestnik przenosi zadanie z jednej strefy do drugiej bez względu na drogę, jaką przebywa wskaźnik. | Nie utożsamiaj tego automatycznie z gestem zależnym od toru. Nadal rozpatrz osobno wymaganie alternatywy dla przeciągania. |
+| GWS4 | Podczas próby użytkownik powiększa stronę gestem obsługiwanym przez przeglądarkę; sama strona nie dodaje swojej reakcji. | Zapisz, które oprogramowanie rozpoznaje gest. Nie stosuj do funkcji przeglądarki wyniku oceny własnego interfejsu kursu. |
+
+**Próba odbiorowa:** bez klawiatury i bez drugiego palca sprawdź, czy prostymi wskazaniami można osiągnąć ten sam stan co przy geście, włącznie z granicami funkcji. W [karcie gestów wskaźnika (CSV)](materialy/26_1_karta_gestow_wskaznika.csv) zapisz czynność, warunki i różnicę w rezultacie. Braku testu na urządzeniu nie zapisuj jako zgodności.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
