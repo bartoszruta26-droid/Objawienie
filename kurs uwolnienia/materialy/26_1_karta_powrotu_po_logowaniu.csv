@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_sprawdzic,wniosek_czytelnika
+PLO1,Po logowaniu ten sam krok i dane,Kontynuacja procesu,
+PLO2,Ekran przywrócony z pustymi polami,Porównanie treści,
+PLO3,Szkic na liście bez wskazówki,Dostęp i wznowienie,
+PLO4,Przedłużenie dostępne lecz po wygaśnięciu utrata,Przedłużenie a odzyskanie,

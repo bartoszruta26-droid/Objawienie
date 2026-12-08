@@ -2831,6 +2831,36 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Próba odbiorowa:** w [karcie pauzy i aktualizacji (CSV)](materialy/26_1_karta_pauzy_ruchu.csv) zapisz moment startu, obecność innych treści, czas trwania ruchu i dostępne sterowanie. Sprawdź stan po przejściu fokusem do innej części strony. Dla błysków stosuje się odrębne kryteria.
 
+<a id="powrot-po-logowaniu"></a>
+
+### 29.54. Czy po ponownym zalogowaniu można dokończyć formularz?
+
+[WCAG 2.2, pkt 2.2.5 (AAA)](https://www.w3.org/TR/WCAG22/#re-authenticating) dotyczy kontynuacji rozpoczętej pracy bez utraty danych po wygaśnięciu uwierzytelnionej sesji i ponownym zalogowaniu. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/re-authenticating.html) rozdziela zachowanie pracy od samego przedłużenia sesji. Prawidłowe logowanie nie jest dowodem odzyskania treści. Nie wyłączaj uwierzytelniania, aby przejść próbę.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| PLO1 | Po zalogowaniu wraca ten sam krok formularza i wszystkie fikcyjne odpowiedzi. | Porównaj stan przed i po oraz sprawdź, czy można dokończyć czynność. |
+| PLO2 | Po zalogowaniu wyświetla się ten sam ekran, lecz pola są puste. | Widok został przywrócony, ale wpisane dane nie. |
+| PLO3 | Szkic pozostał dostępny z listy, lecz bez informacji o jego przywróceniu użytkownik trafia do nowego formularza. | Sprawdź, czy rzeczywiście może odnaleźć szkic i wznowić pracę oraz czy zachowano informacje, które już podał. |
+| PLO4 | Użytkownik może przedłużyć sesję. Jeśli tego nie zrobi, stan jest tracony mimo poprawnego ponownego logowania. | Opcja przedłużenia to inna kontrola. Odnotuj brak odzyskania danych po wygaśnięciu. |
+
+**Próba odbiorowa:** w [karcie powrotu po logowaniu (CSV)](materialy/26_1_karta_powrotu_po_logowaniu.csv) rozdziel wynik logowania, dane przed i po oraz możliwość kontynuacji. Pracuj na fikcyjnym formularzu, bez prawdziwych danych i bez zmiany ochrony sesji.
+
+<a id="ostrzezenie-o-bezczynnosci"></a>
+
+### 29.55. Czy wiadomo, po jakim czasie bezczynności można stracić dane?
+
+[WCAG 2.2, pkt 2.2.6 (AAA)](https://www.w3.org/TR/WCAG22/#timeouts) dotyczy uprzedzenia o długości nieprzerwanej bezczynności, która może doprowadzić do utraty danych. Nie jest to sam komunikat o końcu sesji. Kryterium przewiduje wyjątek, gdy dane pozostają zachowane przez ponad 20 godzin bez działania użytkownika. Nie zakładaj tego na podstawie deklaracji „zapis automatyczny”. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/timeouts) jako jedną technikę podaje ostrzeżenie już na początku procesu. To kryterium nie nakazuje przechowywania wrażliwych danych; sposób ochrony szkicu ocenia się odrębnie.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| OBC1 | Instrukcja przed pierwszym polem podaje, że po 30 minutach bez działania niezapisane odpowiedzi mogą zniknąć. | Sprawdź, czy informacja jest dostępna przy rozpoczęciu procesu, i czy opisany czas odpowiada zachowaniu formularza. |
+| OBC2 | Widnieje jedynie komunikat „Sesja może wygasnąć”, a odpowiedzi mogą zniknąć. | Brakuje informacji o długości bezczynności prowadzącej do utraty danych. |
+| OBC3 | Sesja wygasa po 15 minutach; fikcyjny szkic można odzyskać po 24 godzinach bez działania. | Nie utożsamiaj końca sesji z utratą danych. Udokumentuj możliwość odzyskania danych, zanim zastosujesz wyjątek. |
+| OBC4 | Dokumentacja mówi o automatycznym zapisie, ale nie wiadomo, jak długo dostępny jest szkic. | Nie uznawaj wyjątku. Sprawdź retencję i możliwość odzyskania lub treść uprzedzenia. |
+
+**Próba odbiorowa:** uzupełnij [kartę ostrzeżenia o bezczynności (CSV)](materialy/26_1_karta_ostrzezenia_o_bezczynnosci.csv). Sprawdź osobno: próg bezczynności, ryzyko utraty, treść uprzedzenia i ewentualne odtworzenie danych. Próba nie zastępuje testu w Moodle ani audytu zgodności całej usługi.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

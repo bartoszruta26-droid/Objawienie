@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_sprawdzic,wniosek_czytelnika
+OBC1,Uprzedzenie o 30 minutach przed pierwszym polem,Miejsce i rzeczywisty próg,
+OBC2,Ostrzeżenie bez podania czasu,Długość bezczynności,
+OBC3,Wygaśnięcie sesji po 15 minutach i odzyskanie szkicu po 24 godzinach,Czas dostępności danych,
+OBC4,Automatyczny zapis bez potwierdzenia retencji,Odzyskanie lub treść uprzedzenia,
