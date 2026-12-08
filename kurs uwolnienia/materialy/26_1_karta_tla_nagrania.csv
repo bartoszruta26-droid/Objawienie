@@ -1,0 +1,5 @@
+id;material;dowod;sprawdzenie
+TAN1;Nagranie mowy;Brak warstwy tła według montażysty;Potwierdź wersję i rzeczywistą zawartość
+TAN2;Mowa i muzyka;Osobny przełącznik tła;Wyłącz tło pozostawiając mowę
+TAN3;Mowa i ciągłe tło;-15 dB / -30 dB w tej samej skali;Różnica 15 dB nie spełnia wariantu 20 dB
+TAN4;Mowa i powtarzany sygnał;Efekt długości 1 s;Sprawdź okazjonalność w całym nagraniu

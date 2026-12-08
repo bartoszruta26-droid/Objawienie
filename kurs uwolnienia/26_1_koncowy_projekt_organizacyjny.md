@@ -3047,6 +3047,36 @@ W [WCAG 2.2, pkt 1.3.3 (A)](https://www.w3.org/TR/WCAG22/#sensory-characteristic
 
 **Próba odbiorowa:** w [karcie CSV](materialy/26_1_karta_relacji_w_tresci.csv) zapisz relację w postaci „element → informacja potrzebna do zrozumienia” i wskaż dowód albo brak próby. Przykłady nie zawierają danych beneficjentów. Nie zastępują testu w Moodle, na urządzeniu ani z czytnikiem ekranu.
 
+<a id="alternatywa-audio-lub-wideo"></a>
+
+### 29.68. Czy sam dźwięk lub sam obraz ma równoważną alternatywę?
+
+[WCAG 2.2, pkt 1.2.1 (A)](https://www.w3.org/TR/WCAG22/#audio-only-and-video-only-prerecorded) rozróżnia dwa rodzaje nagrań. Dla wcześniejszego nagrania zawierającego wyłącznie dźwięk zapewnij alternatywę przekazującą równoważną informację, np. tekst obejmujący wypowiedzi i istotne sygnały. Dla wcześniejszego nagrania zawierającego wyłącznie obraz można dać równoważny opis lub równoważną ścieżkę audio. Jeżeli nagranie jest już wyraźnie oznaczoną alternatywą dla tekstu i nie dodaje informacji, sprawdź przesłankę wyjątku. To nie jest kryterium napisów do filmu z dźwiękiem. Zob. [objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/audio-only-and-video-only-prerecorded.html).
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| AJK1 | Samo audio przedstawia przekazanie dyżuru; różne osoby mówią o różnych godzinach, a krótki sygnał oznacza przejście do następnego etapu. | Tekst ma zachować istotne wypowiedzi, ich przypisanie lub kontekst i znaczenie sygnału, jeśli jest potrzebne. |
+| AJK2 | Niemy film pokazuje dwie kolejno używane kontrolki formularza, lecz opis pod filmem to tylko „Zobacz demonstrację”. | Odtwórz działanie z opisu albo osobnej ścieżki audio. Sam tytuł nie przekazuje etapów. |
+| AJK3 | Nagranie czyta opublikowaną obok instrukcję bez nowych informacji i jest opisane jako jej wersja dźwiękowa. | Porównaj oba przekazy i oznaczenie, zanim przyjmiesz wyjątek. |
+| AJK4 | Autor nazwał nagranie „wersją audio tekstu”, ale w dźwięku dodał zmianę daty. | Oznaczenie nie wystarcza: uzupełnij równoważną alternatywę o zmianę daty. |
+
+**Próba odbiorowa:** w [karcie CSV](materialy/26_1_karta_alternatywy_jednego_kanalu.csv) zapisz nośnik, kolejność informacji, równoważną alternatywę i miejsce jej odnalezienia. Nie przypisuj nagraniu równoważności bez porównania treści.
+
+<a id="tlo-nagrania-a-mowa"></a>
+
+### 29.69. Czy tło w nagraniu mowy można wyłączyć albo odróżnić od głosu?
+
+[WCAG 2.2, pkt 1.4.7 (AAA)](https://www.w3.org/TR/WCAG22/#low-or-no-background-audio) dotyczy nagranego wcześniej materiału wyłącznie dźwiękowego, w którym na pierwszym planie jest głównie mowa, z wyjątkami dla dźwiękowych CAPTCHA, sygnałów identyfikacyjnych i wykonania przede wszystkim muzycznego. Jedną z możliwości jest brak tła, inną możliwość niezależnego wyłączenia tła. Trzecia to poziom tła co najmniej o 20 dB niższy od mowy z wyjątkiem okazjonalnych krótkich dźwięków trwających jedną lub dwie sekundy. Wyciszenie całego nagrania nie pozwala słuchać mowy bez tła. Pomiar głośności całego pliku bez rozdzielenia źródeł nie pokazuje różnicy poziomów mowy i tła. Zob. [objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/low-or-no-background-audio.html).
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie |
+|---|---|---|
+| TAN1 | Instrukcja jest nagrana głosem bez warstwy muzycznej lub efektów. | Sprawdź nagranie, nie tylko opis „bez muzyki”, bo tłem może być również inny dźwięk. |
+| TAN2 | Podczas narracji gra muzyka, ale osobny przełącznik pozwala słuchać samej mowy. | Sprawdź, czy przełącznik faktycznie wyłącza tylko tło i nie usuwa wypowiedzi. |
+| TAN3 | W dokumentacji próbki mowa ma −15 dB, a ciągłe tło −30 dB w tej samej skali; brak osobnego wyłącznika. | Różnica 15 dB nie potwierdza wariantu 20 dB. Nie zastępuj jej poziomem całego miksu. |
+| TAN4 | Jedyny wykazany rezultat to skrócenie efektu do jednej sekundy, ale efekt powtarza się bez przerwy. | Krótki czas pojedynczego efektu nie dowodzi, że dźwięk jest okazjonalny. Sprawdź cały przebieg. |
+
+**Próba odbiorowa:** uzupełnij [kartę CSV](materialy/26_1_karta_tla_nagrania.csv). Rozdziel „odsłuch potwierdzony”, „działanie przełącznika sprawdzone” i „pomiar osobnych sygnałów”; nie zapisuj ich jako jednego wyniku. Te karty nie potwierdzają działania odtwarzacza, zgodności kursu ani importu do Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

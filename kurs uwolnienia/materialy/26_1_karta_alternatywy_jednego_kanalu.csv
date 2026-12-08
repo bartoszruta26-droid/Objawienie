@@ -1,0 +1,5 @@
+id;nosnik;brak_lub_cecha;sprawdzenie
+AJK1;Sam dźwięk;Sygnał i głosy niosą informację;Zachowaj treść i istotny sygnał w tekście
+AJK2;Sam obraz;Opis nie wymienia działań;Sprawdź równoważny opis lub ścieżkę audio
+AJK3;Wersja dźwiękowa tekstu;Oznaczenie i brak nowych treści;Sprawdź obie przesłanki wyjątku
+AJK4;Wersja dźwiękowa tekstu;Dodano zmianę daty;Uzupełnij alternatywę o nową informację
