@@ -2861,6 +2861,36 @@ Kryterium 2.5.4 (A) dotyczy między innymi obsługi przez potrząśnięcie urzą
 
 **Próba odbiorowa:** uzupełnij [kartę ostrzeżenia o bezczynności (CSV)](materialy/26_1_karta_ostrzezenia_o_bezczynnosci.csv). Sprawdź osobno: próg bezczynności, ryzyko utraty, treść uprzedzenia i ewentualne odtworzenie danych. Próba nie zastępuje testu w Moodle ani audytu zgodności całej usługi.
 
+<a id="operowanie-funkcja-klawiatura"></a>
+
+### 29.56. Czy klawiatura pozwala wykonać zadanie, a nie tylko je otworzyć?
+
+[WCAG 2.2, pkt 2.1.1 (A)](https://www.w3.org/TR/WCAG22/#keyboard) dotyczy wykonania funkcji przez interfejs klawiaturowy bez wymogu konkretnego tempa naciskania klawiszy. Sam fokus na kontrolce nie dowodzi, że można wykonać działanie. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html) wiąże wyjątek z naturą samego zadania, jeśli istotny jest tor ruchu, nie z tym, że projektant wybrał wejście wskaźnikowe.
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| OFK1 | Tab przenosi fokus do „Dodaj pozycję”, lecz działa wyłącznie kliknięcie. | Sprawdź wynik aktywacji klawiaturą. Osiągalny fokus nie zastępuje dostępu do funkcji. |
+| OFK2 | Użytkownik może użyć klawiszy dopiero wtedy, gdy dwa naciśnięcia nastąpią w bardzo krótkim odstępie. | Poszukaj pełnej obsługi bez wymagania szybkiej sekwencji. |
+| OFK3 | Notatkę przyjmuje pole pisma odręcznego, ale ten sam tekst można wpisać edytowalnym polem i wysłać klawiaturą. | Pismo odręczne jest metodą wejścia. Sprawdź, czy alternatywna droga rzeczywiście zapisuje ten sam rodzaj treści. |
+| OFK4 | Zadaniem jest tworzenie swobodnej linii, której kształt jest częścią wyniku. Obok znajdują się przyciski anulowania i pobrania. | Oceniaj wyjątek tylko dla rysowania linii. Anulowanie i pobranie nie zależą od toru i nadal wymagają obsługi klawiaturą. |
+
+**Próba odbiorowa:** uzupełnij [kartę obsługi funkcji klawiaturą (CSV)](materialy/26_1_karta_obslugi_funkcji_klawiatura.csv). Zapisz oczekiwany wynik, kroki klawiaturą i wynik końcowy. Próbę przeprowadza się w środowisku testowym bez prawdziwych danych.
+
+<a id="odkladanie-przerwan"></a>
+
+### 29.57. Czy zwykłe przerwanie można odłożyć lub wyłączyć?
+
+[WCAG 2.2, pkt 2.2.4 (AAA)](https://www.w3.org/TR/WCAG22/#interruptions) dotyczy możliwości odroczenia lub wyłączenia przerwań przez użytkownika, z wyjątkiem sytuacji awaryjnych. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/interruptions) opisuje odróżnienie zwykłych powiadomień od komunikatów o rzeczywistym zagrożeniu. To inne pytanie niż zgłaszanie zmiany bez przejmowania fokusu (§29.18) czy pauza automatycznych aktualizacji (§29.53).
+
+| Karta | Fikcyjna sytuacja | Co sprawdzić |
+|---|---|---|
+| OPR1 | W czasie wypełniania formularza pojawia się okno promujące nowy kurs. Można je zamknąć dopiero po przerwaniu pracy. | Sprawdź, czy użytkownik może wcześniej odroczyć lub wyłączyć tego rodzaju komunikaty, a nie tylko usunąć już wyświetlone okno. |
+| OPR2 | Uczestnik włącza wyciszenie zwykłych aktualizacji do końca sesji. | W próbie sprawdź, czy powiadomienia rzeczywiście nie przerywają zadania w tym czasie. |
+| OPR3 | Pilny komunikat ostrzega o rzeczywistym ryzyku utraty niezapisanych danych. | Uzasadnij zastosowanie wyjątku konkretnym ryzykiem i odróżnij go od rutynowej informacji o nowej funkcji. |
+| OPR4 | Ustawienie wycisza zwykłe komunikaty, lecz jeden z nich wciąż automatycznie otwiera okno nad formularzem. | Zapisz typ komunikatu, obiecany zakres ustawienia i obserwowane zachowanie. Nie uznawaj ustawienia na podstawie samej nazwy. |
+
+**Próba odbiorowa:** uzupełnij [kartę odkładania przerwań (CSV)](materialy/26_1_karta_odkladania_przerwan.csv). Porównaj stan przed i po ustawieniu, zdarzenie wyzwalające oraz możliwość kontynuacji. Fikcyjna próba nie jest poleceniem wyłączenia prawdziwych alarmów.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

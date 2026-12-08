@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_sprawdzic,wniosek_czytelnika
+OPR1,Rutynowa promocja otwiera okno,Odroczenie przed wyświetleniem,
+OPR2,Wyciszenie zwykłych informacji do końca sesji,Skutek ustawienia,
+OPR3,Ostrzeżenie przed rzeczywistą utratą danych,Uzasadnienie wyjątku,
+OPR4,Rutynowe okno mimo wyciszenia,Zakres ustawienia a obserwacja,

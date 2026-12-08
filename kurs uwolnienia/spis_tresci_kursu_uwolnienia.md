@@ -1320,6 +1320,8 @@
 - [26.1: pauza ruchu i aktualizacji](26_1_koncowy_projekt_organizacyjny.md#pauza-ruch-i-aktualizacja) · [Karta CSV](materialy/26_1_karta_pauzy_ruchu.csv)
 - [26.1: powrót po ponownym zalogowaniu](26_1_koncowy_projekt_organizacyjny.md#powrot-po-logowaniu) · [Karta CSV](materialy/26_1_karta_powrotu_po_logowaniu.csv)
 - [26.1: ostrzeżenie o bezczynności](26_1_koncowy_projekt_organizacyjny.md#ostrzezenie-o-bezczynnosci) · [Karta CSV](materialy/26_1_karta_ostrzezenia_o_bezczynnosci.csv)
+- [26.1: wykonanie funkcji klawiaturą](26_1_koncowy_projekt_organizacyjny.md#operowanie-funkcja-klawiatura) · [Karta CSV](materialy/26_1_karta_obslugi_funkcji_klawiatura.csv)
+- [26.1: odkładanie przerwań](26_1_koncowy_projekt_organizacyjny.md#odkladanie-przerwan) · [Karta CSV](materialy/26_1_karta_odkladania_przerwan.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

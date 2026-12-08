@@ -1,0 +1,5 @@
+id,zapis_fikcyjny,co_sprawdzic,wniosek_czytelnika
+OFK1,Przycisk osiągalny klawiaturą ale reagujący tylko na kliknięcie,Uruchomienie funkcji,
+OFK2,Wymagana szybka sekwencja,Droga bez limitu tempa,
+OFK3,Wpisanie tej samej notatki zamiast pisma odręcznego,Równoważny zapis,
+OFK4,Rysowanie swobodne a anulowanie i pobranie,Zakres wyjątku,
