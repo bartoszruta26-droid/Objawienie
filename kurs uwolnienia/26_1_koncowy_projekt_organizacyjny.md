@@ -2987,6 +2987,36 @@ W [karcie CSV](materialy/26_1_karta_celu_pol_uzytkownika.csv) odnotuj, czy pole 
 
 Źródło: World Wide Web Consortium, Web Accessibility Initiative. WCAG 2.2 Understanding, 1.3.5 Identify Input Purpose, objaśnienie informacyjne, EN; odczyt 8 XII 2026. Ćwiczenie nie wymaga wpisywania prawdziwych danych ani twierdzenia o zgodności całego formularza.
 
+<a id="cel-elementow-interfejsu"></a>
+
+### 29.64. Czy oprogramowanie rozpoznaje cel przycisku, ikony lub obszaru?
+
+[WCAG 2.2, pkt 1.3.6 (AAA)](https://www.w3.org/TR/WCAG22/#identify-purpose) dotyczy celu elementów interfejsu, ikon i obszarów w treści opracowanej w językach znaczników. Odróżnij typ elementu (np. odsyłacz) od jego przeznaczenia (np. powrót do strony głównej). Etykieta widoczna dla człowieka i sama rola nie dowodzą, że technologia potrafi rozpoznać przeznaczenie i dostosować sposób prezentacji. Dobieraj semantykę lub metadane wspierane w danym środowisku; nieobserwowany efekt pozostaw jako nieweryfikowany. To inny zakres niż cel pól danych użytkownika w §29.63. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/identify-purpose.html).
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| CEI1 | Widzisz symbol domu; w próbie ustalono aktywację odsyłacza, ale nie odczytano jego celu dla oprogramowania. | Sprawdź, czy cel powrotu do strony głównej można ustalić ze struktury lub metadanych wspieranych przez używaną technologię. |
+| CEI2 | Treść główna wygląda jak odrębna kolumna, ale nie jest oznaczona jako główny obszar strony. | Sprawdź, czy program rozróżnia główny obszar od menu, niezależnie od układu kolumn. |
+| CEI3 | Znaczek obok przycisku jest dekoracją, a przycisk ma tekst „Pomoc”. | Oddziel dekorację od celu funkcji. Sprawdź mechanizm rozpoznawania przeznaczenia przycisku; nie dubluj opisu dekoracji. |
+| CEI4 | W kodzie jest własny atrybut określający cel. Żadne używane narzędzie nie zostało sprawdzone. | Brak dowodu użyteczności atrybutu; porównaj jego deklarację z danymi dostępnymi dla wybranego narzędzia. |
+
+**Próba odbiorowa:** Porównaj widoczną nazwę, rolę i programowo rozpoznawalny cel. Oddziel oględziny kodu od tego, co odczytało wybrane narzędzie. Uzupełnij [kartę CSV](materialy/26_1_karta_celu_elementow_interfejsu.csv) wyłącznie fikcyjnymi zapisami i wskazaniem dowodu. Karta nie zastępuje testu na urządzeniu, sprawdzenia technologii asystującej ani próby w Moodle.
+
+<a id="orientacja-ekranu-bez-blokady"></a>
+
+### 29.65. Czy formularz można obsłużyć bez obracania urządzenia?
+
+[WCAG 2.2, pkt 1.3.4 (AA)](https://www.w3.org/TR/WCAG22/#orientation) dotyczy ograniczenia wyświetlania i działania do jednej orientacji, chyba że jest ona niezbędna. Inny układ elementów po zmianie szerokości ekranu nie dowodzi blokady; to odrębna kwestia. Ustawienie systemowe użytkownika nie jest tym samym, co blokada narzucona przez treść. [Objaśnienie W3C](https://www.w3.org/WAI/WCAG22/Understanding/orientation.html).
+
+| Karta | Fikcyjna sytuacja | Sprawdzenie lub wniosek |
+|---|---|---|
+| OBL1 | Czytelnik ma tablet na uchwycie w pionie, a kurs pokazuje ekran „Obróć urządzenie”, zasłaniając formularz. | Sprawdź, czy cały formularz można wyświetlić i obsłużyć w pionie; udany zapis w poziomie nie zamyka próby. |
+| OBL2 | W pionie przyciski są pod treścią, w poziomie obok. W obu układach są dostępne. | Zmiana położenia nie jest blokadą. Porównaj wykonanie tego samego zadania bez wymuszania orientacji. |
+| OBL3 | System operacyjny jest zablokowany w pionie, ale kurs nie wyświetla żądania obrotu. | Ustawienia systemu zapisz oddzielnie. Drugą orientację sprawdź na przygotowanym urządzeniu, nie oznaczaj jej jako zaliczonej bez próby. |
+| OBL4 | Symulacja klawiatury instrumentu wymaga konkretnej orientacji, ale narrację i powrót również zablokowano. | Oceniaj, czy wyjątek jest istotny dla samej funkcji. Nie rozciągaj go automatycznie na polecenia i wyjście. |
+
+**Próba odbiorowa:** Zapisz, czy w obu orientacjach da się otworzyć zadanie, wprowadzić fikcyjny wpis i go zapisać. Zaznacz, gdzie test nie był możliwy i kto narzucił ograniczenie. Uzupełnij [kartę CSV](materialy/26_1_karta_orientacji_ekranu.csv) wyłącznie fikcyjnymi zapisami i wskazaniem dowodu. Karta nie zastępuje testu na urządzeniu, sprawdzenia technologii asystującej ani próby w Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

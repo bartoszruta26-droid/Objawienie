@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","oczekiwany_sposob_sprawdzenia","zaobserwowany_stan","dowod"
+"OBL1","Czytelnik ma tablet na uchwycie w pionie, a kurs pokazuje ekran „Obróć urządzenie”, zasłaniając formularz.","Sprawdź, czy cały formularz można wyświetlić i obsłużyć w pionie; udany zapis w poziomie nie zamyka próby.","",""
+"OBL2","W pionie przyciski są pod treścią, w poziomie obok. W obu układach są dostępne.","Zmiana położenia nie jest blokadą. Porównaj wykonanie tego samego zadania bez wymuszania orientacji.","",""
+"OBL3","System operacyjny jest zablokowany w pionie, ale kurs nie wyświetla żądania obrotu.","Ustawienia systemu zapisz oddzielnie. Drugą orientację sprawdź na przygotowanym urządzeniu, nie oznaczaj jej jako zaliczonej bez próby.","",""
+"OBL4","Symulacja klawiatury instrumentu wymaga konkretnej orientacji, ale narrację i powrót również zablokowano.","Oceniaj, czy wyjątek jest istotny dla samej funkcji. Nie rozciągaj go automatycznie na polecenia i wyjście.","",""

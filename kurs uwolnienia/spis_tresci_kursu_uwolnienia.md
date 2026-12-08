@@ -1328,6 +1328,8 @@
 - [26.1: pomoc kontekstowa](26_1_koncowy_projekt_organizacyjny.md#pomoc-kontekstowa-w-formularzu) · [Karta CSV](materialy/26_1_karta_pomocy_kontekstowej.csv)
 - [26.1: ochrona w zwykłym formularzu](26_1_koncowy_projekt_organizacyjny.md#ochrona-przed-bledem-we-wszystkich-formularzach) · [Karta CSV](materialy/26_1_karta_ochrony_wszystkich_formularzy.csv)
 - [26.1: cel pól danych użytkownika](26_1_koncowy_projekt_organizacyjny.md#cel-pol-danych-uzytkownika) · [Karta CSV](materialy/26_1_karta_celu_pol_uzytkownika.csv)
+- [26.1: cel przycisku, ikony i obszaru](26_1_koncowy_projekt_organizacyjny.md#cel-elementow-interfejsu) · [Karta CSV](materialy/26_1_karta_celu_elementow_interfejsu.csv)
+- [26.1: orientacja ekranu bez blokady](26_1_koncowy_projekt_organizacyjny.md#orientacja-ekranu-bez-blokady) · [Karta CSV](materialy/26_1_karta_orientacji_ekranu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
 Uczestnik opracowuje kompletny model działalności organizacji obejmujący:

@@ -1,0 +1,5 @@
+"id","sytuacja_fikcyjna","oczekiwany_sposob_sprawdzenia","zaobserwowany_stan","dowod"
+"CEI1","Widzisz symbol domu; w próbie ustalono aktywację odsyłacza, ale nie odczytano jego celu dla oprogramowania.","Sprawdź, czy cel powrotu do strony głównej można ustalić ze struktury lub metadanych wspieranych przez używaną technologię.","",""
+"CEI2","Treść główna wygląda jak odrębna kolumna, ale nie jest oznaczona jako główny obszar strony.","Sprawdź, czy program rozróżnia główny obszar od menu, niezależnie od układu kolumn.","",""
+"CEI3","Znaczek obok przycisku jest dekoracją, a przycisk ma tekst „Pomoc”.","Oddziel dekorację od celu funkcji. Sprawdź mechanizm rozpoznawania przeznaczenia przycisku; nie dubluj opisu dekoracji.","",""
+"CEI4","W kodzie jest własny atrybut określający cel. Żadne używane narzędzie nie zostało sprawdzone.","Brak dowodu użyteczności atrybutu; porównaj jego deklarację z danymi dostępnymi dla wybranego narzędzia.","",""
