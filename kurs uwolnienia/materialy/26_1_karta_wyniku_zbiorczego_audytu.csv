@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"WZA1","Raport A podaje 18 z 20 sprawdzeń zakończonych wynikiem pozytywnym. Pięć innych zaplanowanych sprawdzeń nie wykonano.","Jeśli wskaźnik opisano jako 90% wykonanych sprawdzeń, pokaż też osobno pięć niewykonanych. Nie poprawiaj nimi licznika i nie ogłaszaj zgodności."
+"WZA2","Raport B wykazuje 49 z 50 sprawdzeń pozytywnych. W jedynym negatywnym przypadku nie można ukończyć zgłoszenia klawiaturą.","Opisz barierę, jej wpływ na cały proces i dowód z próby. Wysoki odsetek nie usuwa usterki ani nie nadaje poziomu AA."
+"WZA3","Ocena z listopada ma 18/20, a grudniowa 27/30. Zmieniono próbkę, zestaw narzędzi i oceniane stany.","Oba odsetki to 90%, lecz bez porównywalnego zakresu nie oznacza to stałej dostępności. Podaj różnice w metodzie i zbiorze prób."
+"WZA4","Dwie ekipy zgłaszają 80%. Pierwsza liczy sprawdzenia, druga widoki, które spełniły własną listę kontrolną.","Ujawnij jednostkę, mianownik i regułę agregacji. Nie zestawiaj tych liczb jako jednej porównywalnej skali."
+"WZA5","Po poprawce jedno wcześniej niezaliczone sprawdzenie przeprowadzono ponownie. Reszty procesu nie sprawdzano.","Udokumentuj wersję i zakres ponowienia. Pomyślny wynik jednego sprawdzenia nie stanowi ponownego audytu całego procesu."

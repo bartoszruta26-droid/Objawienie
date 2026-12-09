@@ -1,0 +1,11 @@
+::UW26_WZA1::W raporcie jest 18 pozytywnych z 20 wykonanych sprawdzeń, a pięciu innych nie wykonano. Co napisać? {
+=Pokazać osobno wynik wykonanych sprawdzeń i liczbę niewykonanych.#Tak. Niewykonane sprawdzenia nie są potwierdzeniem dostępności.
+~Napisać, że cały produkt jest zgodny w 90 procentach.#Odsetek wykonanych prób nie jest poziomem zgodności.
+~Zaliczyć pięć niewykonanych sprawdzeń jako pozytywne.#Braku pomiaru nie należy zmieniać w wynik pozytywny.
+}
+
+::UW26_WZA2::Wynik zbiorczy jest wysoki, ale w sprawdzonym przypadku nie można ukończyć zgłoszenia klawiaturą. Co ma znaleźć się w raporcie? {
+=Opis zaobserwowanej bariery, jej wpływu na proces i granic wyniku zbiorczego.#Tak. Wskaźnik nie zastępuje dowodów z próby.
+~Tylko liczba podsumowująca.#Ukryłaby barierę blokującą cały proces.
+~Poziom AA wyznaczony przez sam odsetek.#WCAG nie przyznaje poziomu zgodności z sumy punktów.
+}

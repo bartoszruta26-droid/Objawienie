@@ -3622,6 +3622,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 **[Arkusze czterech ocen (CSV)](materialy/26_1_kalibracja_oceny.csv).** Najpierw przelicz osiem składników i porównaj je z kartą kryteriów. Potem odczytaj wartość kontrolną 0–5 z osobnej kolumny i sprawdź status krytyczny, nie zmieniając sumy. Przykład K04: poproś o brakujący dowód, nie o „dopisanie wyniku pozytywnego”. W realnej działalności ocena szkoleniowa nie oznacza zatwierdzenia procedury, uruchomienia projektu ani prawa do działania.
 
 
+<a id="wcag-em-wynik-zbiorczy-a-dowody"></a>
+
+### 30.2. Wynik zbiorczy audytu nie zastępuje dowodów
+
+**Cel stacji:** przedstawić wynik zbiorczy tak, aby odbiorca wiedział, co zbadano, co pominięto i jaka bariera nadal utrudnia działanie. [W3C WCAG-EM 2.0, kroki 5.1 i 5.4](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) rozróżnia dokumentację wyników oceny od opcjonalnej liczby podsumowującej. Jeżeli podajesz wskaźnik, objaśnij metodę jego obliczenia. WCAG 2 nie przypisuje poziomów A, AA i AAA według odsetka punktów. W stacji stosujemy udokumentowaną, przykładową jednostkę „sprawdzenie w określonym widoku i stanie”. To pomoc dydaktyczna, nie nowa reguła metodologii ani zmiana progów oceny kursanta z §30.1.
+
+| ID | Fikcyjna sytuacja | Klucz do raportu |
+|---|---|---|
+| WZA1 | Raport A podaje 18 z 20 sprawdzeń zakończonych wynikiem pozytywnym. Pięć innych zaplanowanych sprawdzeń nie wykonano. | Jeśli wskaźnik opisano jako 90% wykonanych sprawdzeń, pokaż też osobno pięć niewykonanych. Nie poprawiaj nimi licznika i nie ogłaszaj zgodności. |
+| WZA2 | Raport B wykazuje 49 z 50 sprawdzeń pozytywnych. W jedynym negatywnym przypadku nie można ukończyć zgłoszenia klawiaturą. | Opisz barierę, jej wpływ na cały proces i dowód z próby. Wysoki odsetek nie usuwa usterki ani nie nadaje poziomu AA. |
+| WZA3 | Ocena z listopada ma 18/20, a grudniowa 27/30. Zmieniono próbkę, zestaw narzędzi i oceniane stany. | Oba odsetki to 90%, lecz bez porównywalnego zakresu nie oznacza to stałej dostępności. Podaj różnice w metodzie i zbiorze prób. |
+| WZA4 | Dwie ekipy zgłaszają 80%. Pierwsza liczy sprawdzenia, druga widoki, które spełniły własną listę kontrolną. | Ujawnij jednostkę, mianownik i regułę agregacji. Nie zestawiaj tych liczb jako jednej porównywalnej skali. |
+| WZA5 | Po poprawce jedno wcześniej niezaliczone sprawdzenie przeprowadzono ponownie. Reszty procesu nie sprawdzano. | Udokumentuj wersję i zakres ponowienia. Pomyślny wynik jednego sprawdzenia nie stanowi ponownego audytu całego procesu. |
+
+**Praca własna:** [karta WZA (CSV)](materialy/26_1_karta_wyniku_zbiorczego_audytu.csv) i [dwa pytania GIFT](materialy/26_1_wynik_zbiorczy_audytu.gift). Dla WZA1 zapisz razem trzy liczby: 18 pozytywnych z 20 wykonanych i 5 niewykonanych. Dla WZA2 dodaj osobne zdanie o barierze, a dla WZA3 wyjaśnij, czemu równe odsetki nie uzasadniają wniosku o braku zmian. W końcowym raporcie oddziel zakres od wyniku, udokumentowaną barierę od braku pomiaru, a obserwację od następnej czynności. Materiał nie jest oceną dostępności działającego serwisu. Źródło odczytano 9 XII 2026.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.
