@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"WZA1","Opis kroku zawiera rolę konta testowego i niepotrzebny fragment cudzego profilu.","W raporcie wystarczy rola i fikcyjny wariant. Przed przekazaniem usuń zbędny fragment."
+"WZA2","Wynik można wyjaśnić zanonimizowanym opisem, a pełny zrzut zawiera treść korespondencji.","Użyj bezpiecznego opisu. Nie dołączaj pełnego zrzutu tylko po to, żeby raport był bardziej szczegółowy."
+"WZA3","Uzgodniono przekazanie raportu, ale nie uzgodniono przekazania wewnętrznego archiwum.","Nie traktuj zgody na raport jako zgody na całe archiwum. Odnotuj dostępny i niedostępny materiał."
+"WZA4","Zapis pozwala odtworzyć fikcyjną ścieżkę, ale odbiorca jeszcze nie powtórzył próby.","Oznacz instrukcję jako gotową, a wynik powtórzenia jako niepotwierdzony."

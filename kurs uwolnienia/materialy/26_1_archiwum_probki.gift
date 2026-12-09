@@ -1,0 +1,11 @@
+::PPO01:: Archiwum zawiera sam kod wejściowy. Czego potrzeba dla stanu po filtrze? {
+=Ustawień i działań prowadzących do stanu.#Kod wejściowy nie dowodzi późniejszego stanu.
+~Wyłącznie tego samego adresu.#Adres bywa wspólny dla obu stanów.
+~Wystarczy nazwa testera.#Nie opisuje przebiegu.
+}
+
+::PPO02:: Co oznacza zrzut z widocznym błędem bez dowodu z czytnika? {
+=Potwierdzenie wyglądu w danym stanie, nie wyniku z czytnika.#Dowody odpowiadają na różne pytania.
+~Błąd na pewno został ogłoszony.#Tego nie zaobserwowano.
+~Czytnik na pewno nie działał.#Brak zapisu nie rozstrzyga wyniku.
+}

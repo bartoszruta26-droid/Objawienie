@@ -3980,6 +3980,40 @@ Dokumentacja szablonu nie rozstrzyga, czy konkretne wystąpienie wygląda lub dz
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 4.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
 
+<a id="wcag-em-archiwum-probki-a-srodowisko"></a>
+
+### 30.23. Archiwum próbki nie zastępuje zapisu środowiska próby
+
+W opcjonalnym kroku 5.2 WCAG-EM oddziela zachowanie ocenianego widoku od zapisu sposobu jego sprawdzenia. W aplikacji dynamicznej ten sam adres może oznaczać inny stan po wybraniu opcji lub wykonaniu kroku. Zachowaj wersję, warunki wejścia, kolejność działań i rzeczywiście użyte narzędzia. Zrzut obrazu lub zapis DOM może pomóc odtworzyć część informacji, lecz nie potwierdza samodzielnie wyniku próby z technologią asystującą.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| PPO1 | W archiwum jest adres i kod wejściowy, ale bez stanu rozwijanego panelu widzianego po wybraniu filtra. | Dopisz ścieżkę i ustawienia. Kod wejściowy nie dowodzi stanu dynamicznego widoku. |
+| PPO2 | Zrzut pokazuje błąd w polu, ale nie wiadomo, w jakiej przeglądarce ani czym sprawdzano jego ogłoszenie. | Zrzut potwierdza widoczny stan. Zapis narzędzi i metody jest odrębnym dowodem. |
+| PPO3 | We wszystkich kartach jest ta sama konfiguracja domyślna, ale jedną próbę wykonano w innym czytniku. | Wpisz domyślną konfigurację wspólnie, a wyjątek przypisz do konkretnej próby. |
+| PPO4 | Plik HTML zachowano przed wykonaniem kroku, a zrzut po wykonaniu kroku. | Oznacz dwa różne stany i momenty zebrania. Nie przypisuj obu temu samemu dowodowi. |
+
+**Praca własna:** [karta PPO (CSV)](materialy/26_1_karta_archiwum_probki.csv) i [dwa pytania GIFT](materialy/26_1_archiwum_probki.gift). To ćwiczenie papierowe, nie raport z badania rzeczywistej usługi.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.2 (opcjonalny)](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 grudnia 2026 r.
+
+<a id="wcag-em-wewnetrzny-zapis-a-raport"></a>
+
+### 30.24. Wewnętrzny zapis próby i raport z wynikami mają różne cele
+
+WCAG-EM rozróżnia wyniki i dodatkowy, zwykle wewnętrzny zapis szczegółów oceny. W projekcie ćwiczeniowym zamieszczaj wyłącznie fikcyjne dane, a w przekazywanym raporcie podawaj tyle informacji, ile trzeba, żeby zrozumieć problem i ograniczenia dowodu. Gdy ponowna próba wymaga kontrolowanego dostępu, odnotuj właściwą rolę i sposób uzyskania dostępu zatwierdzonym kanałem, nie wpisuj hasła do raportu ani repozytorium. Samo przygotowanie wezwania do kolejnej próby nie oznacza, że ją wykonano.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| WZA1 | Opis kroku zawiera rolę konta testowego i niepotrzebny fragment cudzego profilu. | W raporcie wystarczy rola i fikcyjny wariant. Przed przekazaniem usuń zbędny fragment. |
+| WZA2 | Wynik można wyjaśnić zanonimizowanym opisem, a pełny zrzut zawiera treść korespondencji. | Użyj bezpiecznego opisu. Nie dołączaj pełnego zrzutu tylko po to, żeby raport był bardziej szczegółowy. |
+| WZA3 | Uzgodniono przekazanie raportu, ale nie uzgodniono przekazania wewnętrznego archiwum. | Nie traktuj zgody na raport jako zgody na całe archiwum. Odnotuj dostępny i niedostępny materiał. |
+| WZA4 | Zapis pozwala odtworzyć fikcyjną ścieżkę, ale odbiorca jeszcze nie powtórzył próby. | Oznacz instrukcję jako gotową, a wynik powtórzenia jako niepotwierdzony. |
+
+**Praca własna:** [karta WZA (CSV)](materialy/26_1_karta_wewnetrzny_zapis_a_raport.csv) i [dwa pytania GIFT](materialy/26_1_wewnetrzny_zapis_a_raport.gift). To ćwiczenie papierowe, nie raport z badania rzeczywistej usługi.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.2 (opcjonalny)](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 grudnia 2026 r.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

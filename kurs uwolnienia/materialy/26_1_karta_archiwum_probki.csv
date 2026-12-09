@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"PPO1","W archiwum jest adres i kod wejściowy, ale bez stanu rozwijanego panelu widzianego po wybraniu filtra.","Dopisz ścieżkę i ustawienia. Kod wejściowy nie dowodzi stanu dynamicznego widoku."
+"PPO2","Zrzut pokazuje błąd w polu, ale nie wiadomo, w jakiej przeglądarce ani czym sprawdzano jego ogłoszenie.","Zrzut potwierdza widoczny stan. Zapis narzędzi i metody jest odrębnym dowodem."
+"PPO3","We wszystkich kartach jest ta sama konfiguracja domyślna, ale jedną próbę wykonano w innym czytniku.","Wpisz domyślną konfigurację wspólnie, a wyjątek przypisz do konkretnej próby."
+"PPO4","Plik HTML zachowano przed wykonaniem kroku, a zrzut po wykonaniu kroku.","Oznacz dwa różne stany i momenty zebrania. Nie przypisuj obu temu samemu dowodowi."

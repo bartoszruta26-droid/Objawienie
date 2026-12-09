@@ -1382,6 +1382,8 @@
 - [Próbka obejmuje również ewentualną wersję alternatywną](26_1_koncowy_projekt_organizacyjny.md#wcag-em-wersja-alternatywna-w-probie) · [Karty WAP (CSV)](materialy/26_1_karta_wersja_alternatywna_proby.csv) · [Pytania GIFT](materialy/26_1_wersja_alternatywna_proby.gift)
 - [Kiedy można ponownie wykorzystać dowód dotyczący wspólnego komponentu](26_1_koncowy_projekt_organizacyjny.md#wcag-em-ponowne-uzycie-dowodu) · [Karty PKM (CSV)](materialy/26_1_karta_powtarzalny_komponent.csv) · [Pytania GIFT](materialy/26_1_powtarzalny_komponent.gift)
 - [Kiedy sprawdzić kolejne wystąpienie komponentu](26_1_koncowy_projekt_organizacyjny.md#wcag-em-komponent-zmieniony-lub-dodatkowy-zakres) · [Karty OOK (CSV)](materialy/26_1_karta_osobna_ocena_komponentu.csv) · [Pytania GIFT](materialy/26_1_osobna_ocena_komponentu.gift)
+- [26.1: Archiwum próbki nie zastępuje zapisu środowiska próby](26_1_koncowy_projekt_organizacyjny.md#wcag-em-archiwum-probki-a-srodowisko) · [Karta PPO (CSV)](materialy/26_1_karta_archiwum_probki.csv) · [Pytania GIFT](materialy/26_1_archiwum_probki.gift)
+- [26.1: Wewnętrzny zapis próby i raport z wynikami mają różne cele](26_1_koncowy_projekt_organizacyjny.md#wcag-em-wewnetrzny-zapis-a-raport) · [Karta WZA (CSV)](materialy/26_1_karta_wewnetrzny_zapis_a_raport.csv) · [Pytania GIFT](materialy/26_1_wewnetrzny_zapis_a_raport.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

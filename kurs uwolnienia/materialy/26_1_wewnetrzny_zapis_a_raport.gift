@@ -1,0 +1,11 @@
+::WZA01:: Odbiorca zaakceptował przekazanie raportu wyników. Co z wewnętrznym archiwum? {
+=Zakres udostępnienia ustala się oddzielnie.#Raport i archiwum mogą mieć inną zawartość.
+~Całe archiwum automatycznie jest publiczne.#Nie ma takiej reguły.
+~Usuwamy wszystkie ustalenia z raportu.#Bezpieczny opis wyniku nadal jest potrzebny.
+}
+
+::WZA02:: Jak opisać dostęp do fikcyjnej próby wymagającej konta? {
+=Podać potrzebną rolę i uzgodniony sposób uzyskania dostępu.#Hasło nie powinno trafiać do raportu.
+~Dodać hasło do publicznego folderu.#To nie jest bezpieczny sposób.
+~Uznać, że próba jest już powtórzona.#Opis warunków nie jest wynikiem próby.
+}
