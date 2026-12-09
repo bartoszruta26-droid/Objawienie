@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "d631394d45adcf36a1ab2a24c2f309d2ad420b87",
-  "cycleUtc": "2026-12-09T22:24:00Z",
+  "verifiedContentHead": "73141e39d609462f5e052ddeed18858b72bd3967",
+  "cycleUtc": "2026-12-09T23:24:00Z",
   "mode": "DIRECT_GITHUB",
   "autopilot": null,
   "verifiedCommits": [
@@ -56,7 +56,8 @@
     "a6e00bc22176d113562036f26a3f0026b3387e7d",
     "40b987c84a3db9236cc0a9374fdb3e76fb311931",
     "2becb2850767ee76ef56d1791512e40e0d74dad1",
-    "d631394d45adcf36a1ab2a24c2f309d2ad420b87"
+    "d631394d45adcf36a1ab2a24c2f309d2ad420b87",
+    "73141e39d609462f5e052ddeed18858b72bd3967"
   ],
   "resume": [
     {
@@ -343,7 +344,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "dfc7d62838d13e72c90ef0141b460dc2894ce434",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "b088195dbfcef7b46a2f476c296b989003b1ce04",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -357,7 +358,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "5abc82679067bd4af9ee8770c3f0e5fb0760ba03",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "041abdf3ac5b87134054160dc2321662acc778e6",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -555,7 +556,8 @@
     "kurs uwolnienia/materialy/26_1_karta_wewnetrzny_zapis_a_raport.csv": "f887cae1a2ee1105418592977aa1e278448c72e6",
     "kurs uwolnienia/materialy/26_1_wewnetrzny_zapis_a_raport.gift": "e68526b28c0de8049f0f3cc239658f577cb86bc4",
     "kurs uwolnienia/materialy/26_1_karta_porownanie_metody_punktacji.csv": "4579e8c3346156d68821bb6f0db10d10e6a7289e",
-    "kurs uwolnienia/materialy/26_1_karta_wynik_i_gotowosc_procesu.csv": "db2bf3e3a1035f311dbe8a8adbdb5208b2360ca1"
+    "kurs uwolnienia/materialy/26_1_karta_wynik_i_gotowosc_procesu.csv": "db2bf3e3a1035f311dbe8a8adbdb5208b2360ca1",
+    "kurs uwolnienia/materialy/26_1_karta_utrzymania_oswiadczenia.csv": "a9ebd3c542897f758e02f9f84d40a9018a34bd34"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -1029,9 +1031,14 @@
       "source": "W3C WCAG-EM 2.0 step 5.4",
       "independentReview": "NOT_RUN",
       "moodleImport": "NOT_RUN"
+    },
+    "maintainEvaluationStatement": {
+      "section": "30.27",
+      "cases": 4,
+      "scope": "Markdown, kotwica HTML, CSV. Bez zewnętrznej recenzji, próby AT i importu Moodle."
     }
   },
-  "startedAtUtc": "2026-12-09T22:27:42.288Z",
-  "deadlineAtUtc": "2026-12-09T23:02:42.288Z",
-  "lastVerified": "2026-12-09T22:28:28.883Z"
+  "startedAtUtc": "2026-12-09T23:28:06.169Z",
+  "deadlineAtUtc": "2026-12-10T00:03:06.169Z",
+  "lastVerified": "2026-12-09T23:29:16.587Z"
 }
