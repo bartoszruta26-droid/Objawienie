@@ -1,0 +1,11 @@
+::UW26_DSW1::Formularz i błąd mają jeden adres. Co dołączyć, by druga osoba mogła odtworzyć stan? {
+=Kolejność działań, ustawienia i opis widocznego stanu, bez danych osobowych.#Tak. Adres sam nie wskazuje warunku pojawienia się błędu.
+~Sam adres bez opisu.#Nie wiadomo, co wywołuje błąd.
+~Hasło konta rzeczywistego uczestnika.#Dane dostępowe nie są częścią tego raportu.
+}
+
+::UW26_DSW2::Jest tylko zrzut ekranu z komunikatem. Czego on nie potwierdza? {
+=Że czytnik ekranu ogłosił komunikat.#Tak. Potrzebny jest wynik odpowiedniej próby.
+~Że komunikat był widoczny na zrzucie.#To zrzut może dokumentować.
+~Że raport opisuje stan po interakcji, jeśli stan opisano obok.#Opis stanu może być osobną, udokumentowaną informacją.
+}

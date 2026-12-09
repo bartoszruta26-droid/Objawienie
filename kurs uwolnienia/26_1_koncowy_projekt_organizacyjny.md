@@ -3638,6 +3638,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta WZA (CSV)](materialy/26_1_karta_wyniku_zbiorczego_audytu.csv) i [dwa pytania GIFT](materialy/26_1_wynik_zbiorczy_audytu.gift). Dla WZA1 zapisz razem trzy liczby: 18 pozytywnych z 20 wykonanych i 5 niewykonanych. Dla WZA2 dodaj osobne zdanie o barierze, a dla WZA3 wyjaśnij, czemu równe odsetki nie uzasadniają wniosku o braku zmian. W końcowym raporcie oddziel zakres od wyniku, udokumentowaną barierę od braku pomiaru, a obserwację od następnej czynności. Materiał nie jest oceną dostępności działającego serwisu. Źródło odczytano 9 XII 2026.
 
+<a id="wcag-em-dowod-stanu-widoku"></a>
+
+### 30.3. Jak udokumentować stan ocenianego widoku
+
+**Cel stacji:** przekazać dowód tak, aby druga osoba mogła odnaleźć ten sam stan i odróżnić obserwację od wniosku. [W3C WCAG-EM 2.0, krok 5.2](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) opisuje opcjonalne zapisy szczegółów oceny: kopię ocenianej próbki, ustawienia, ścieżkę dojścia, narzędzia lub zastosowaną metodę. Nie utożsamiaj tej dokumentacji pomocniczej z obowiązkiem dokumentowania wyników etapów z kroku 5.1. Na potrzeby stacji wpisz wersję makiety, rolę testową, kolejność czynności, obserwację oraz granicę dowodu. Gdy stan powstaje po interakcji, plik źródłowy i aktualna reprezentacja dokumentu w przeglądarce (DOM) mogą się różnić. Nie kopiuj danych, które nie są potrzebne do ustalenia stanu.
+
+| ID | Fikcyjna sytuacja | Klucz do raportu |
+|---|---|---|
+| DSW1 | Formularz i komunikat błędu mają ten sam adres. W raporcie jest tylko odsyłacz do formularza bez opisu czynności. | Zapisz czynność, ustawienie i stan, w którym pojawił się komunikat. Sam adres nie pozwala odtworzyć próby. |
+| DSW2 | Zapisano plik źródłowy strony, a oceniany komunikat pojawiał się dopiero po użyciu przycisku. | Porównaj źródło ze stanem po interakcji. Zapis DOM z właściwego momentu może pomóc zidentyfikować badaną treść; nie dowodzi sam, jak odczytał ją czytnik. |
+| DSW3 | Jest zrzut ekranu z potwierdzeniem zgłoszenia. Nie wykonano próby z czytnikiem ani nie opisano jego reakcji. | Zrzut dokumentuje warstwę wzrokową w danym stanie. Nie przedstawiaj go jako dowodu, że czytnik zakomunikował potwierdzenie. |
+| DSW4 | Makieta raportu ma zawierać dowód usterki widocznej w zgłoszeniu z danymi osobowymi. | Odtwórz scenkę na danych fikcyjnych albo ogranicz zakres i zanonimizuj dowód. Nie dołączaj danych, haseł ani kopii całego zgłoszenia do raportu. |
+| DSW5 | Druga osoba nie może osiągnąć zapisanego widoku, bo brakuje informacji o roli testowej i ustawieniu powiększenia. | Dopisz rolę bez danych dostępowych, ustawienie i kolejność czynności. Jeśli stanu nie można potwierdzić, nie uznawaj próby za odtworzoną. |
+
+**Praca własna:** [karta DSW (CSV)](materialy/26_1_karta_dowodu_stanu_widoku.csv) i [dwa pytania GIFT](materialy/26_1_dowod_stanu_widoku.gift). Dla DSW1 zapisz krótką ścieżkę czynności zakończoną nazwą stanu, nie rzeczywiste wartości pól. Dla DSW2 i DSW3 nazwij dowód, którego brakuje, zamiast wnioskować o obsłudze technologii asystującej. Ćwiczenie nie zmienia progów kursu ani nie zastępuje testu działającego serwisu. Źródło odczytano 9 XII 2026.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

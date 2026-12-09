@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"DSW1","Formularz i komunikat błędu mają ten sam adres. W raporcie jest tylko odsyłacz do formularza bez opisu czynności.","Zapisz czynność, ustawienie i stan, w którym pojawił się komunikat. Sam adres nie pozwala odtworzyć próby."
+"DSW2","Zapisano plik źródłowy strony, a oceniany komunikat pojawiał się dopiero po użyciu przycisku.","Porównaj źródło ze stanem po interakcji. Zapis DOM z właściwego momentu może pomóc zidentyfikować badaną treść; nie dowodzi sam, jak odczytał ją czytnik."
+"DSW3","Jest zrzut ekranu z potwierdzeniem zgłoszenia. Nie wykonano próby z czytnikiem ani nie opisano jego reakcji.","Zrzut dokumentuje warstwę wzrokową w danym stanie. Nie przedstawiaj go jako dowodu, że czytnik zakomunikował potwierdzenie."
+"DSW4","Makieta raportu ma zawierać dowód usterki widocznej w zgłoszeniu z danymi osobowymi.","Odtwórz scenkę na danych fikcyjnych albo ogranicz zakres i zanonimizuj dowód. Nie dołączaj danych, haseł ani kopii całego zgłoszenia do raportu."
+"DSW5","Druga osoba nie może osiągnąć zapisanego widoku, bo brakuje informacji o roli testowej i ustawieniu powiększenia.","Dopisz rolę bez danych dostępowych, ustawienie i kolejność czynności. Jeśli stanu nie można potwierdzić, nie uznawaj próby za odtworzoną."

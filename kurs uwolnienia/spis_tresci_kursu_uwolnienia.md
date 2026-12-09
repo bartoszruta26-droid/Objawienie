@@ -1362,6 +1362,7 @@
 - [Próba celowa i losowa w ocenie dostępności](26_1_koncowy_projekt_organizacyjny.md#wcag-em-proba-ustrukturyzowana-i-losowa) · [Karty PWL (CSV)](materialy/26_1_karta_proby_wcag_em.csv) · [Pytania GIFT](materialy/26_1_proba_wcag_em.gift)
 - [Istotna funkcja i typowy widok w planie audytu](26_1_koncowy_projekt_organizacyjny.md#wcag-em-funkcja-i-widok) · [Karty FWW (CSV)](materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv) · [Pytania GIFT](materialy/26_1_funkcja_i_widok_wcag_em.gift)
 - [Wynik zbiorczy audytu i dowody](26_1_koncowy_projekt_organizacyjny.md#wcag-em-wynik-zbiorczy-a-dowody) · [Karty WZA (CSV)](materialy/26_1_karta_wyniku_zbiorczego_audytu.csv) · [Pytania GIFT](materialy/26_1_wynik_zbiorczy_audytu.gift)
+- [Dowód stanu ocenianego widoku](26_1_koncowy_projekt_organizacyjny.md#wcag-em-dowod-stanu-widoku) · [Karty DSW (CSV)](materialy/26_1_karta_dowodu_stanu_widoku.csv) · [Pytania GIFT](materialy/26_1_dowod_stanu_widoku.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
