@@ -1,0 +1,11 @@
+::UW26_PWL1::Próba ustrukturyzowana zawiera 40 elementów, a pula pozwala dobrać nowe. Jak zastosować regułę WCAG-EM w ćwiczeniu? {
+=Dodać cztery różne elementy losowane spoza pierwszej próby.#Tak. Jest to dodatkowe 10 procent próby ustrukturyzowanej.
+~Usunąć cztery elementy z próby i zastąpić je losowymi.#Próba losowa jest dodatkowa.
+~Zliczyć powtórzenia jako nowe elementy.#Nowa próba nie powtarza wcześniej dobranych elementów.
+}
+
+::UW26_PWL2::W próbie losowej zauważono typ zawartości nieobjęty próbą ustrukturyzowaną. Co odnotować? {
+=Sprawdzić pokrycie próby i udokumentować jego uzupełnienie.#Tak. Nowy typ treści pokazuje lukę w doborze.
+~Pominąć nowy typ, ponieważ pojawił się po losowaniu.#Takie pominięcie ukryłoby lukę w pokryciu.
+~Uznać cały serwis za bezpośrednio sprawdzony.#Próba nie zastępuje przeglądu wszystkich stron.
+}

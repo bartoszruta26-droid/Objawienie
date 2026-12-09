@@ -3510,6 +3510,22 @@ Normatywną podstawą oceny są kryteria i wymagania wskazanej wersji WCAG. [Wpr
 
 **Praca własna:** [karty KTW (CSV)](materialy/26_1_karta_kryterium_i_techniki.csv) oraz [dwa pytania GIFT](materialy/26_1_kryterium_i_technika.gift). W KTW4 i KTW5 rozdziel etykietę narzędzia od zaobserwowanego skutku. Źródła odczytano 9 XII 2026. Te karty nie są oceną działającej strony ani deklaracją dostępności.
 
+<a id="wcag-em-proba-ustrukturyzowana-i-losowa"></a>
+
+### 29.98. Próba celowa i losowa służą różnym sprawdzeniom
+
+[WCAG-EM 2.0, kroki 3.1–3.3 i 4.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) opisuje ocenę na dwóch zbiorach. W doborze ustrukturyzowanym ustal, czy badane przykłady reprezentują rozpoznane widoki, istotne funkcje, typy treści i technologie. Dobór losowy pomaga sprawdzić pokrycie pierwszej próby: metodologia przewiduje dodatkową próbę w liczbie 10% pierwszej, bez powtarzania już dobranych elementów. Zapisz sposób losowania i granice zbioru. Pojawienie się nowego typu treści w próbie losowej jest powodem do ponownego sprawdzenia pokrycia. Obowiązkowych kroków procesu nie zastępuje się losowaniem. Jest to metoda oceny opisana w informacyjnej nocie grupy W3C, a nie nowe kryterium WCAG.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| PWL1 | Do oceny dobrano tylko często odwiedzane widoki. Samodzielny formularz zapisów ma inną funkcję i nie trafił do wykazu. | Uzupełnij próbę celową o istotną funkcję. Popularność nie zastępuje kryteriów doboru. |
+| PWL2 | Próba ustrukturyzowana zawiera 40 elementów. W puli produktu wystarczającej do losowania są także elementy spoza tej próby. | Według kroku 3.2 dobierz cztery różne elementy spoza pierwszej próby. To 44 elementy łącznie, nie cztery zamiany. |
+| PWL3 | W losowaniu znalazły się trzy elementy z próby ustrukturyzowanej i jeden spoza niej. | Nie licz powtórek jako elementów dodatkowych. Udokumentuj wybór czterech unikatowych elementów spoza próby celowej. |
+| PWL4 | W części losowej pojawił się nowy rodzaj treści, którego nie było w próbie ustrukturyzowanej. | Wróć do rozpoznania zakresu, popraw pokrycie próby i udokumentuj zmianę zamiast pomijać wynik. |
+| PWL5 | W sprawdzonych widokach nie wykryto rozbieżności. Raport ogłasza, że każdy widok serwisu zbadano bezpośrednio. | Zapisz zakres badanej próby. Zgodność obu zbiorów nie jest dowodem sprawdzenia każdej strony. |
+
+**Praca własna:** [karty PWL (CSV)](materialy/26_1_karta_proby_wcag_em.csv) oraz [dwa pytania GIFT](materialy/26_1_proba_wcag_em.gift). Wyjaśnij różnicę między zakresem produktu, doborem próbki i zakresem bezpośredniego sprawdzenia. Źródło odczytano 9 XII 2026. Nie przeprowadzano audytu żywego serwisu, testu technologii asystujących ani próby Moodle.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

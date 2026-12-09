@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"PWL1","Do oceny dobrano tylko często odwiedzane widoki. Samodzielny formularz zapisów ma inną funkcję i nie trafił do wykazu.","Uzupełnij próbę celową o istotną funkcję. Popularność nie zastępuje kryteriów doboru."
+"PWL2","Próba ustrukturyzowana zawiera 40 elementów. W puli produktu wystarczającej do losowania są także elementy spoza tej próby.","Według kroku 3.2 dobierz cztery różne elementy spoza pierwszej próby. To 44 elementy łącznie, nie cztery zamiany."
+"PWL3","W losowaniu znalazły się trzy elementy z próby ustrukturyzowanej i jeden spoza niej.","Nie licz powtórek jako elementów dodatkowych. Udokumentuj wybór czterech unikatowych elementów spoza próby celowej."
+"PWL4","W części losowej pojawił się nowy rodzaj treści, którego nie było w próbie ustrukturyzowanej.","Wróć do rozpoznania zakresu, popraw pokrycie próby i udokumentuj zmianę zamiast pomijać wynik."
+"PWL5","W sprawdzonych widokach nie wykryto rozbieżności. Raport ogłasza, że każdy widok serwisu zbadano bezpośrednio.","Zapisz zakres badanej próby. Zgodność obu zbiorów nie jest dowodem sprawdzenia każdej strony."
