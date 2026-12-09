@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "3bf70e6faaf15b4147bee9587a8419a04d8a9ef6",
-  "cycleUtc": "2026-12-09T14:24:00Z",
+  "verifiedContentHead": "e771e398f3d8ac27959d33b74bf7e3fa633cc9f9",
+  "cycleUtc": "2026-12-09T15:24:00Z",
   "mode": "DIRECT_GITHUB",
   "autopilot": null,
   "verifiedCommits": [
@@ -48,7 +48,8 @@
     "64b2354db292371a4a6c5dfc25ee8484381af72c",
     "48767d67e6c2132c2c9a4a954b2e07c24312e37e",
     "cc88f9d040594d43d23d63c8c508d7516c90f5d9",
-    "3bf70e6faaf15b4147bee9587a8419a04d8a9ef6"
+    "3bf70e6faaf15b4147bee9587a8419a04d8a9ef6",
+    "e771e398f3d8ac27959d33b74bf7e3fa633cc9f9"
   ],
   "resume": [
     {
@@ -498,8 +499,8 @@
     "kurs uwolnienia/materialy/26_1_proba_wcag_em.gift": "df60491853cb883d1dbac549e1c0f34be368cf67",
     "kurs uwolnienia/materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv": "a9d19b2269334ae8a13d63b92db3af15adbef2f5",
     "kurs uwolnienia/materialy/26_1_funkcja_i_widok_wcag_em.gift": "b81facc13f986b3a92b95d0dd26de121b6b86b12",
-    "26_1_koncowy_projekt_organizacyjny.md": "e52bf97d34e58282e19ee3f0cf275980a1ab6401",
-    "spis_tresci_kursu_uwolnienia.md": "4b9e4615eaba2d4d7a9bebcc56e99e61faf75f5e",
+    "26_1_koncowy_projekt_organizacyjny.md": "c0847c89c50ea6c455e8c9d18e0544ca6c05a3c6",
+    "spis_tresci_kursu_uwolnienia.md": "be65604fcc84ef6dd329e863ad02bb32801754a9",
     "materialy/26_1_karta_wyniku_zbiorczego_audytu.csv": "67d8eac66bce1669ef63d76cc8551253c32f8ce9",
     "materialy/26_1_wynik_zbiorczy_audytu.gift": "dd5eaf23afad79626d2cf3eb498af26043336a98",
     "materialy/26_1_karta_dowodu_stanu_widoku.csv": "8c00590b43d74bfa94c1c16a1052195f64bb4bb3",
@@ -517,7 +518,11 @@
     "materialy/26_1_dodatkowe_wymagania_audytu.gift": "c4787b4fac6e8e507c4f9a06869653a41366ba98",
     "materialy/26_1_karta_dodatkowych_wymagan_audytu.csv": "4eb277f2135abbd2dc4b859535dc55dc11bb3b4d",
     "materialy/26_1_granice_produktu.gift": "5bf5406477c46e485fce93295ce0c13b2fb93351",
-    "materialy/26_1_karta_granic_produktu.csv": "624bcff87e6629faa3facb236f7a58d8bc2059fb"
+    "materialy/26_1_karta_granic_produktu.csv": "624bcff87e6629faa3facb236f7a58d8bc2059fb",
+    "materialy/26_1_karta_zaleznosci_technologiczne.csv": "c076bc5217047ebad1e90e3f4e85909e8d8d3edf",
+    "materialy/26_1_zaleznosci_technologiczne.gift": "1d0b68bea5ee6a1e58b49ddd6aaedfaa0fb79004",
+    "materialy/26_1_karta_istotne_probki.csv": "1f8a9577e26f60d82eae757c92a175c094bbd5e7",
+    "materialy/26_1_istotne_probki.gift": "83c3f2dbfd914120cbe4e71a7cc56a7a19690099"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -883,9 +888,23 @@
       "moodleXmlFeedback": 6,
       "independentReview": "PENDING",
       "moodle": "NOT_RUN"
+    },
+    "wcagTechnologiesAndOtherSamples": {
+      "sections": [
+        "30.11",
+        "30.12"
+      ],
+      "cases": 10,
+      "html": "PASS",
+      "csv": "PASS",
+      "giftQuestions": 4,
+      "moodleXmlFeedback": 12,
+      "independentReview": "PENDING",
+      "browserAT": "NOT_RUN",
+      "moodle": "NOT_RUN"
     }
   },
-  "startedAtUtc": "2026-12-09T14:23:50.282Z",
-  "deadlineAtUtc": "2026-12-09T14:58:50.282Z",
-  "lastVerified": "2026-12-09T14:24:59.988Z"
+  "startedAtUtc": "2026-12-09T15:22:08.809Z",
+  "deadlineAtUtc": "2026-12-09T15:57:08.809Z",
+  "lastVerified": "2026-12-09T15:24:03.279Z"
 }
