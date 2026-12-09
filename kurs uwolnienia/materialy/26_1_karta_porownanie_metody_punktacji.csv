@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"ZMP1","W obu turach zaliczono jeden z dwóch tych samych testów. W pierwszej każdy ma wagę 1; w drugiej zaliczony ma wagę 3, niezaliczony 1.","Wynik zmienia się z 50% na 75% wskutek wag, nie zmiany testów."
+"ZMP2","Zespół zmienił sposób punktacji i podał tylko nową liczbę oraz starą liczbę z poprzedniego raportu.","Zapisz przerwę w porównywalności albo przelicz obie tury wyraźnie opisaną wspólną metodą."
+"ZMP3","Dwa wyniki po zaokrągleniu mają 90%, chociaż wartości niezaokrąglone różnią się.","Nie twierdź, że wartości były identyczne; odnotuj precyzję i podstawę porównania."
+"ZMP4","Oceny wykonano tą samą metodą, lecz inny zestaw urządzeń wpłynął na liczbę potwierdzonych przypadków.","Zachowaj oddzielnie zgodność metody i różnicę warunków; nie przypisuj zmiany samemu produktowi."

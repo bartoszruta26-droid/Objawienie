@@ -1384,6 +1384,8 @@
 - [Kiedy sprawdzić kolejne wystąpienie komponentu](26_1_koncowy_projekt_organizacyjny.md#wcag-em-komponent-zmieniony-lub-dodatkowy-zakres) · [Karty OOK (CSV)](materialy/26_1_karta_osobna_ocena_komponentu.csv) · [Pytania GIFT](materialy/26_1_osobna_ocena_komponentu.gift)
 - [26.1: Archiwum próbki nie zastępuje zapisu środowiska próby](26_1_koncowy_projekt_organizacyjny.md#wcag-em-archiwum-probki-a-srodowisko) · [Karta PPO (CSV)](materialy/26_1_karta_archiwum_probki.csv) · [Pytania GIFT](materialy/26_1_archiwum_probki.gift)
 - [26.1: Wewnętrzny zapis próby i raport z wynikami mają różne cele](26_1_koncowy_projekt_organizacyjny.md#wcag-em-wewnetrzny-zapis-a-raport) · [Karta WZA (CSV)](materialy/26_1_karta_wewnetrzny_zapis_a_raport.csv) · [Pytania GIFT](materialy/26_1_wewnetrzny_zapis_a_raport.gift)
+- [26.1: Zmiana metody punktacji może zmienić wynik bez poprawy dostępności](26_1_koncowy_projekt_organizacyjny.md#wcag-em-porownywalnosc-metody-punktacji) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_porownanie_metody_punktacji.csv)
+- [26.1: Wynik zbiorczy nie rozstrzyga o gotowości konkretnego procesu](26_1_koncowy_projekt_organizacyjny.md#wcag-em-skala-punktow-a-decyzja) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_wynik_i_gotowosc_procesu.csv)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

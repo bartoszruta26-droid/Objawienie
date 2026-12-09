@@ -4014,6 +4014,40 @@ WCAG-EM rozróżnia wyniki i dodatkowy, zwykle wewnętrzny zapis szczegółów o
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.2 (opcjonalny)](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 grudnia 2026 r.
 
+<a id="wcag-em-porownywalnosc-metody-punktacji"></a>
+
+### 30.25. Zmiana metody punktacji może zmienić wynik bez poprawy dostępności
+
+Opcjonalny wynik zbiorczy może wspierać monitorowanie w czasie, ale WCAG 2 nie przypisuje produktom punktów ani wag. W dokumentacji wskaż wersję metody, wagę jednostek i zasady zaokrąglania. Jeśli metoda się zmieniła, rozdziel wynik liczony nową metodą od porównania na wspólnej podstawie. Sam wzrost liczby nie dowodzi usunięcia bariery.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| ZMP1 | W obu turach zaliczono jeden z dwóch tych samych testów. W pierwszej każdy ma wagę 1; w drugiej zaliczony ma wagę 3, niezaliczony 1. | Wynik zmienia się z 50% na 75% wskutek wag, nie zmiany testów. |
+| ZMP2 | Zespół zmienił sposób punktacji i podał tylko nową liczbę oraz starą liczbę z poprzedniego raportu. | Zapisz przerwę w porównywalności albo przelicz obie tury wyraźnie opisaną wspólną metodą. |
+| ZMP3 | Dwa wyniki po zaokrągleniu mają 90%, chociaż wartości niezaokrąglone różnią się. | Nie twierdź, że wartości były identyczne; odnotuj precyzję i podstawę porównania. |
+| ZMP4 | Oceny wykonano tą samą metodą, lecz inny zestaw urządzeń wpłynął na liczbę potwierdzonych przypadków. | Zachowaj oddzielnie zgodność metody i różnicę warunków; nie przypisuj zmiany samemu produktowi. |
+
+**Praca własna:** [karta (CSV)](materialy/26_1_karta_porownanie_metody_punktacji.csv). To ćwiczenie papierowe, nie raport z oceny działającej usługi.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.4](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026.
+
+<a id="wcag-em-skala-punktow-a-decyzja"></a>
+
+### 30.26. Wynik zbiorczy nie rozstrzyga o gotowości konkretnego procesu
+
+Obok opcjonalnej liczby przedstaw wynik zadań, które rzeczywiście sprawdzono, pozostałe bariery i braki dowodów. Wewnętrzny próg projektu może służyć planowaniu poprawek, ale nie jest poziomem zgodności WCAG. Jeżeli odsetek rośnie, a nie działa ważny krok, opisz obie informacje bez ich wzajemnego zastępowania.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| WGP1 | Wskaźnik wzrósł, ale z klawiatury nadal nie da się dokończyć wysłania formularza. | Wymień blokadę procesu niezależnie od wyniku zbiorczego. |
+| WGP2 | Dwa formularze mają tyle samo punktów. W jednym brak odczytanej etykiety, w drugim nie sprawdzono etykiety. | Nie utożsamiaj stwierdzonej bariery z brakiem dowodu. Zachowaj status obok liczby. |
+| WGP3 | Wewnętrzny próg odbioru to 90 punktów. Autor chce opisać ten próg jako „poziom AA”. | Rozdziel lokalną regułę odbioru od oceny wymagań WCAG na danym poziomie. |
+| WGP4 | Właściciel prosi o zbiorczy wynik i listę czynności, których nie dało się wykonać. | Podaj metodę i zakres wskaźnika oraz wskaż oddzielnie dowody i otwarte blokady. |
+
+**Praca własna:** [karta (CSV)](materialy/26_1_karta_wynik_i_gotowosc_procesu.csv). To ćwiczenie papierowe, nie raport z oceny działającej usługi.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.4](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

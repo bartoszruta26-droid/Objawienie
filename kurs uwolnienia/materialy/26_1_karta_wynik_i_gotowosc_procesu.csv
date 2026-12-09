@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"WGP1","Wskaźnik wzrósł, ale z klawiatury nadal nie da się dokończyć wysłania formularza.","Wymień blokadę procesu niezależnie od wyniku zbiorczego."
+"WGP2","Dwa formularze mają tyle samo punktów. W jednym brak odczytanej etykiety, w drugim nie sprawdzono etykiety.","Nie utożsamiaj stwierdzonej bariery z brakiem dowodu. Zachowaj status obok liczby."
+"WGP3","Wewnętrzny próg odbioru to 90 punktów. Autor chce opisać ten próg jako „poziom AA”.","Rozdziel lokalną regułę odbioru od oceny wymagań WCAG na danym poziomie."
+"WGP4","Właściciel prosi o zbiorczy wynik i listę czynności, których nie dało się wykonać.","Podaj metodę i zakres wskaźnika oraz wskaż oddzielnie dowody i otwarte blokady."
