@@ -1,0 +1,6 @@
+id,sytuacja,nastepna_czynnosc
+"DWA1","Zleceniodawca chce pełnej listy wystąpień problemu, nie tylko przykładów jego typu.","Zapisz dodatkowy zakres wraz z granicami przeszukania. Nie przedstawiaj próbki jako pełnego wykazu."
+"DWA2","W zleceniu uzgodniono osobne sprawdzenie nietypowych widoków, po czym trzy z nich nie zostały ocenione.","W raporcie pokaż osobno rozszerzenie i jego wykonanie. Oznacz trzy widoki jako niesprawdzone."
+"DWA3","Wewnętrzny wzór raportu przewiduje krótsze opisy. Audytor stwierdził niespełnienie kryterium objętego oceną.","Stosuj wzór tak, aby nie pominąć ustalenia. Format raportu nie zastępuje kryteriów WCAG."
+"DWA4","Uzgodniono konsultacje z użytkownikami. Dwie osoby ukończyły zadanie podczas osobnej sesji.","Pokaż obserwację i jej zakres oddzielnie. Nie zastępuje ona sprawdzenia wszystkich kryteriów w badanych widokach."
+"DWA5","Przed oddaniem raportu poproszono o propozycje napraw, których nie było w uzgodnionym zakresie.","Zapisz prośbę i ewentualne uzgodnienie zmiany zakresu. Nie przedstawiaj propozycji jako wdrożonych lub sprawdzonych."

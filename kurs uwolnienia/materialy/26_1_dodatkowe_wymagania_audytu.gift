@@ -1,0 +1,11 @@
+::DWA01:: Umowa przewiduje osobne badanie dodatkowych widoków. Części z nich nie zbadano. Jak to ująć w raporcie? {
+=Zapisać uzgodniony zakres, wykonane próby i widoki niesprawdzone.#Plan i wynik są różnymi informacjami.
+~Oznaczyć wszystkie dodatkowe widoki jako zaliczone, bo są w umowie.#Umowa nie jest wynikiem próby.
+~Pominąć odniesienie do dodatkowych widoków.#Uzgodnione rozszerzenie i jego ograniczenia powinny być widoczne.
+}
+
+::DWA02:: Zespół uzgodnił udział użytkowników i zaobserwował, że dwie osoby ukończyły zadanie. Co można potwierdzić? {
+=Ukończenie zadania przez te osoby w badanej sytuacji, bez automatycznego wniosku o zgodności.#To dowód o zakresie konkretnej próby.
+~Spełnienie wszystkich kryteriów WCAG dla całego produktu.#Zakres próby nie uzasadnia takiego stwierdzenia.
+~Pominięcie oceny pozostałych kryteriów w próbie.#Dodatkowa obserwacja nie zastępuje oceny kryteriów.
+}

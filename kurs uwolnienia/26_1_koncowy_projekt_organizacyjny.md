@@ -3734,6 +3734,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta KWS (CSV)](materialy/26_1_karta_konfiguracji_wsparcia.csv) i [dwa pytania GIFT](materialy/26_1_konfiguracje_wsparcia.gift). W KWS2 zaznacz oczekiwaną, testowaną i niesprawdzoną konfigurację, a w KWS4 przypisz nowy wynik do właściwego widoku. Źródło odczytano 9 XII 2026. Scenki fikcyjne, bez testu rzeczywistego produktu.
 
+<a id="wcag-em-uzgodnione-wymagania-dodatkowe"></a>
+
+### 30.9. Uzgodnione wymagania dodatkowe a kryteria zgodności
+
+**Cel:** rozdziel, z jakim zakresem zlecono ocenę, co rzeczywiście wykonano i jak oceniono kryteria WCAG. [W3C WCAG-EM 2.0, krok 1.4](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) opisuje opcjonalne uzgodnienia z zamawiającym, np. ocenę dodatkowych widoków, dokumentowanie wszystkich wystąpień problemu czy udział użytkowników. Wymagania te należy wcześnie doprecyzować, zapisać i uwzględnić w raporcie. Nie stają się przez to dodatkowymi kryteriami WCAG. Mogą jednak wpływać na to, jakie widoki trafią do próby i które wyniki trzeba pokazać oddzielnie.
+
+| Karta | Scenka | Następna czynność |
+|---|---|---|
+| DWA1 | Zleceniodawca chce pełnej listy wystąpień problemu, nie tylko przykładów jego typu. | Zapisz dodatkowy zakres wraz z granicami przeszukania. Nie przedstawiaj próbki jako pełnego wykazu. |
+| DWA2 | W zleceniu uzgodniono osobne sprawdzenie nietypowych widoków, po czym trzy z nich nie zostały ocenione. | W raporcie pokaż osobno rozszerzenie i jego wykonanie. Oznacz trzy widoki jako niesprawdzone. |
+| DWA3 | Wewnętrzny wzór raportu przewiduje krótsze opisy. Audytor stwierdził niespełnienie kryterium objętego oceną. | Stosuj wzór tak, aby nie pominąć ustalenia. Format raportu nie zastępuje kryteriów WCAG. |
+| DWA4 | Uzgodniono konsultacje z użytkownikami. Dwie osoby ukończyły zadanie podczas osobnej sesji. | Pokaż obserwację i jej zakres oddzielnie. Nie zastępuje ona sprawdzenia wszystkich kryteriów w badanych widokach. |
+| DWA5 | Przed oddaniem raportu poproszono o propozycje napraw, których nie było w uzgodnionym zakresie. | Zapisz prośbę i ewentualne uzgodnienie zmiany zakresu. Nie przedstawiaj propozycji jako wdrożonych lub sprawdzonych. |
+
+**Praca własna:** [karta DWA (CSV)](materialy/26_1_karta_dodatkowych_wymagan_audytu.csv) i [dwa pytania GIFT](materialy/26_1_dodatkowe_wymagania_audytu.gift). W DWA2 zapisz trzy osobne pola: uzgodnienie, wykonanie i ograniczenie. W DWA4 wskaż, jakiego twierdzenia nie można oprzeć na dwóch ukończeniach zadania. Metodyka W3C jest informacyjna; fikcyjny scenariusz nie stanowi oceny zgodności rzeczywistego produktu. Źródło odczytano 9 XII 2026.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.
