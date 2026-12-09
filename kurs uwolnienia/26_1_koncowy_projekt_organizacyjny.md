@@ -3429,6 +3429,38 @@ W § 5.2.4 WCAG 2.2 podstawą spełnienia kryteriów mogą być tylko takie spos
 
 [Dwa pytania GIFT do §§29.91–29.92](materialy/26_1_deklaracja_i_czesciowa_zgodnosc.gift).
 
+<a id="czesciowa-zgodnosc-jezyk"></a>
+
+### 29.93. Częściowa zgodność z powodu braku wsparcia języka
+
+[WCAG 2.2, §5.5](https://www.w3.org/TR/WCAG22/#statement-of-partial-conformance-language) dotyczy sytuacji, w której strona nie jest zgodna, ale spełniłaby wskazany poziom, gdyby użyte języki miały potrzebne wsparcie dostępności. To nie jest wyjątek od obowiązku prawidłowego oznaczenia języka ani stwierdzenie, że czytanie w dowolnym środowisku już działa. Zapisz język, czynność, konfigurację i zaobserwowany wynik; nie utożsamiaj pojedynczego niepowodzenia z brakiem wsparcia w ogóle.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| JCP1 | Poprawnie oznaczony język ma udokumentowaną lukę we wsparciu funkcji; pozostałe wymagania poziomu AA spełniono. | Rozważ oświadczenie częściowe; wskaż język, funkcję i dowody. |
+| JCP2 | Dostępne narzędzie odczytuje użyty język, ale w HTML podano błędny kod języka. | Popraw oznaczenie i powtórz próbę; to nie dowód braku wsparcia języka. |
+| JCP3 | Jedna konfiguracja nie odczytała fragmentu, innych dostępnych konfiguracji nie sprawdzono. | Zapisz zakres próby i zbierz dalsze dowody przed uogólnieniem. |
+| JCP4 | Występuje luka językowa oraz niezależna pułapka klawiaturowa. | Oświadczenie z §5.5 nie jest uzasadnione; samo wsparcie języka nie wystarczy. |
+
+**Praca własna:** [karty JCP/ZTA (CSV)](materialy/26_1_karta_jezyk_i_testy.csv). W JCP4 wyjaśnij, dlaczego samo usunięcie bariery językowej nie wystarcza. Źródło odczytano 9 XII 2026.
+
+<a id="lista-narzedzi-testowanych"></a>
+
+### 29.94. Co mówi lista użytych narzędzi testowych
+
+[WCAG 2.2, §5.3.2](https://www.w3.org/TR/WCAG22/#optional-components-of-a-conformance-claim) zaleca podanie m.in. narzędzi użytych do sprawdzenia treści oraz dodatkowych spełnionych kryteriów. To informacje opcjonalne, które uzupełniają wymagane składniki deklaracji. Wersje narzędzi, zakres ścieżek i wyniki pomagają odtworzyć próbę, ale lista nazw nie potwierdza wszystkich trybów obsługi ani nie zastępuje kryteriów badanego poziomu.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| ZTA1 | Protokół podaje przeglądarkę, czytnik, wersje, trzy ścieżki i wyniki. | Podaj konfigurację jako opcjonalną informację o próbach, nie rozszerzaj zakresu. |
+| ZTA2 | Przeglądarkę i czytnik wpisano do planu, ale nie przeprowadzono prób. | Oznacz je jako planowane; nie wpisuj na listę wykorzystanych. |
+| ZTA3 | Skan automatyczny wykazał brak alarmów, ale nie sprawdzono obsługi klawiaturą. | Opisz zakres skanu; nie przedstawiaj go jako testu klawiatury. |
+| ZTA4 | Potwierdzono jedno dodatkowe kryterium AAA w zakresie pokrytym deklaracją AA. | Można je podać osobno, bez podnoszenia deklarowanego poziomu do AAA. |
+
+**Praca własna:** [karty JCP/ZTA (CSV)](materialy/26_1_karta_jezyk_i_testy.csv). W ZTA2 oddziel informacje o planowanych próbach od informacji o testach wykonanych. Źródło odczytano 9 XII 2026.
+
+[Dwa pytania GIFT do §§29.93–29.94](materialy/26_1_jezyk_i_testy.gift).
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

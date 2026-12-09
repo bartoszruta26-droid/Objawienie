@@ -1,0 +1,9 @@
+id,sytuacja,wniosek
+"JCP1","Poprawnie oznaczony język ma udokumentowaną lukę we wsparciu funkcji; pozostałe wymagania poziomu AA spełniono.","Rozważ oświadczenie częściowe; wskaż język, funkcję i dowody."
+"JCP2","Dostępne narzędzie odczytuje użyty język, ale w HTML podano błędny kod języka.","Popraw oznaczenie i powtórz próbę; to nie dowód braku wsparcia języka."
+"JCP3","Jedna konfiguracja nie odczytała fragmentu, innych dostępnych konfiguracji nie sprawdzono.","Zapisz zakres próby i zbierz dalsze dowody przed uogólnieniem."
+"JCP4","Występuje luka językowa oraz niezależna pułapka klawiaturowa.","Oświadczenie z §5.5 nie jest uzasadnione; samo wsparcie języka nie wystarczy."
+"ZTA1","Protokół podaje przeglądarkę, czytnik, wersje, trzy ścieżki i wyniki.","Podaj konfigurację jako opcjonalną informację o próbach, nie rozszerzaj zakresu."
+"ZTA2","Przeglądarkę i czytnik wpisano do planu, ale nie przeprowadzono prób.","Oznacz je jako planowane; nie wpisuj na listę wykorzystanych."
+"ZTA3","Skan automatyczny wykazał brak alarmów, ale nie sprawdzono obsługi klawiaturą.","Opisz zakres skanu; nie przedstawiaj go jako testu klawiatury."
+"ZTA4","Potwierdzono jedno dodatkowe kryterium AAA w zakresie pokrytym deklaracją AA.","Można je podać osobno, bez podnoszenia deklarowanego poziomu do AAA."

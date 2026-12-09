@@ -1,0 +1,11 @@
+::UW26_JCP::W scenariuszu JCP4 poza barierą językową stwierdzono pułapkę klawiaturową. Czy można użyć oświadczenia z §5.5 dla tej strony? {
+=Nie, samo uzyskanie wsparcia języka nie usunie drugiej bariery.#Dobrze. Warunkiem jest zgodność po zapewnieniu wsparcia językowego.
+~Tak, każda luka językowa daje podstawę do oświadczenia.#Nie. Należy sprawdzić, co pozostanie po usunięciu tej przyczyny.
+~Tak, jeżeli oznaczymy język poprawnym kodem.#Poprawny kod nie usuwa pułapki klawiaturowej.
+}
+
+::UW26_ZTA::W ZTA2 czytnik zaznaczono tylko na liście planowanych prób. Jak go opisać? {
+=Jako narzędzie do przyszłej próby, nie jako użyte w testach.#Dobrze. Lista faktycznie użytych narzędzi stanowi informację o wykonanych próbach.
+~Jako użyty, bo jest dostępny na stanowisku.#Dostępność narzędzia nie jest dowodem jego użycia.
+~Jako dowód obsługi wszystkich ścieżek.#Nie stwierdzono żadnego wyniku w tym środowisku.
+}
