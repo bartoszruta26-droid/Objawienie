@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "48767d67e6c2132c2c9a4a954b2e07c24312e37e",
-  "cycleUtc": "2026-12-09T12:24:00Z",
+  "verifiedContentHead": "cc88f9d040594d43d23d63c8c508d7516c90f5d9",
+  "cycleUtc": "2026-12-09T13:24:00Z",
   "mode": "DIRECT_GITHUB",
   "autopilot": null,
   "verifiedCommits": [
@@ -46,7 +46,8 @@
     "a480fd978a7fb806cf9afadfd47450735a5cedb3",
     "773f9ce5df005cedd4d7448e73a1e0062550f28c",
     "64b2354db292371a4a6c5dfc25ee8484381af72c",
-    "48767d67e6c2132c2c9a4a954b2e07c24312e37e"
+    "48767d67e6c2132c2c9a4a954b2e07c24312e37e",
+    "cc88f9d040594d43d23d63c8c508d7516c90f5d9"
   ],
   "resume": [
     {
@@ -496,8 +497,8 @@
     "kurs uwolnienia/materialy/26_1_proba_wcag_em.gift": "df60491853cb883d1dbac549e1c0f34be368cf67",
     "kurs uwolnienia/materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv": "a9d19b2269334ae8a13d63b92db3af15adbef2f5",
     "kurs uwolnienia/materialy/26_1_funkcja_i_widok_wcag_em.gift": "b81facc13f986b3a92b95d0dd26de121b6b86b12",
-    "26_1_koncowy_projekt_organizacyjny.md": "787648ac65f4d0b991450865fe7195eb60b1cf7d",
-    "spis_tresci_kursu_uwolnienia.md": "94913b6f547dd728e8f06548686dff23e4631708",
+    "26_1_koncowy_projekt_organizacyjny.md": "910941a2d7755ac81772ba32e8c4ad53f8caaa49",
+    "spis_tresci_kursu_uwolnienia.md": "5f81d4441e40260abf4094fbe6ebc2ed4862e8d2",
     "materialy/26_1_karta_wyniku_zbiorczego_audytu.csv": "67d8eac66bce1669ef63d76cc8551253c32f8ce9",
     "materialy/26_1_wynik_zbiorczy_audytu.gift": "dd5eaf23afad79626d2cf3eb498af26043336a98",
     "materialy/26_1_karta_dowodu_stanu_widoku.csv": "8c00590b43d74bfa94c1c16a1052195f64bb4bb3",
@@ -511,7 +512,9 @@
     "materialy/26_1_karta_oswiadczenia_oceny.csv": "a9eef0533d016693380d2c5e55bc18a2391d909a",
     "materialy/26_1_oswiadczenie_oceny.gift": "548612a685659011b7baf6ab3ba007ce9f245ef7",
     "materialy/26_1_karta_konfiguracji_wsparcia.csv": "c3318993bf17ecda1f0d4fade6d26d9989330d46",
-    "materialy/26_1_konfiguracje_wsparcia.gift": "9e4d8dc2b22aa7f4e8e6ff18ac4dcdc038ca0afd"
+    "materialy/26_1_konfiguracje_wsparcia.gift": "9e4d8dc2b22aa7f4e8e6ff18ac4dcdc038ca0afd",
+    "materialy/26_1_dodatkowe_wymagania_audytu.gift": "c4787b4fac6e8e507c4f9a06869653a41366ba98",
+    "materialy/26_1_karta_dodatkowych_wymagan_audytu.csv": "4eb277f2135abbd2dc4b859535dc55dc11bb3b4d"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -857,9 +860,19 @@
     "csvCases": 5,
     "xmlFeedback": 6,
     "independentReview": "PENDING",
-    "moodleImport": "NOT_RUN"
+    "moodleImport": "NOT_RUN",
+    "wcagAdditionalRequirements": {
+      "section": "30.9",
+      "cases": 5,
+      "html": "PASS",
+      "csv": "PASS",
+      "giftQuestions": 2,
+      "moodleXmlFeedback": 6,
+      "independentReview": "PENDING",
+      "moodle": "NOT_RUN"
+    }
   },
-  "startedAtUtc": "2026-12-09T12:28:32.720Z",
-  "deadlineAtUtc": "2026-12-09T13:03:32.720Z",
-  "lastVerified": "2026-12-09T12:29:51.947Z"
+  "startedAtUtc": "2026-12-09T13:22:47.332Z",
+  "deadlineAtUtc": "2026-12-09T13:57:47.332Z",
+  "lastVerified": "2026-12-09T13:24:01.655Z"
 }
