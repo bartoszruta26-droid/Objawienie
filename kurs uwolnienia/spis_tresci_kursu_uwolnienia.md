@@ -1376,6 +1376,8 @@
 - [Mapa pokrycia próby ustrukturyzowanej](26_1_koncowy_projekt_organizacyjny.md#wcag-em-macierz-pokrycia-proby) · [Karty MPP (CSV)](materialy/26_1_karta_mapa_pokrycia_proby.csv) · [Pytania GIFT](materialy/26_1_mapa_pokrycia_proby.gift)
 - [Rama losowania: kto ma szansę trafić do próby?](26_1_koncowy_projekt_organizacyjny.md#wcag-em-rama-losowania) · [Karty RLP (CSV)](materialy/26_1_karta_rama_losowania.csv) · [Pytania GIFT](materialy/26_1_rama_losowania.gift)
 - [Od wybranej próbki do początku i rozgałęzień procesu](26_1_koncowy_projekt_organizacyjny.md#wcag-em-od-probki-do-sciezki) · [Karty PSR (CSV)](materialy/26_1_karta_poczatek_i_galezie_procesu.csv) · [Pytania GIFT](materialy/26_1_poczatek_i_galezie_procesu.gift)
+- [Raport wyników łączy zakres, próbę i wykonane sprawdzenia](26_1_koncowy_projekt_organizacyjny.md#wcag-em-raport-sciezka-oceny) · [Karty RSO (CSV)](materialy/26_1_karta_raport_sciezka_oceny.csv) · [Pytania GIFT](materialy/26_1_raport_sciezka_oceny.gift)
+- [Jedno ustalenie może mieć kilka wystąpień](26_1_koncowy_projekt_organizacyjny.md#wcag-em-ustalenie-a-wystapienia) · [Karty UWW (CSV)](materialy/26_1_karta_ustalenie_wystapienia.csv) · [Pytania GIFT](materialy/26_1_ustalenie_wystapienia.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

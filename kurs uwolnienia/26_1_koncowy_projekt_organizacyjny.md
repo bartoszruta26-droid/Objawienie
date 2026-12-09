@@ -3874,6 +3874,42 @@ Gdy próbka ustrukturyzowana lub losowa należy do procesu, odszukaj jego począ
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 3.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
 
+<a id="wcag-em-raport-sciezka-oceny"></a>
+
+### 30.17. Raport wyników łączy zakres, próbę i wykonane sprawdzenia
+
+Krok 5.1 WCAG-EM opisuje dokumentowanie wyników z wcześniejszych etapów: zakresu i poziomu docelowego, rozpoznania produktu, doboru próby oraz wykonanej oceny. W raporcie rozdziel, co miało być sprawdzone, co wybrano i jaki wynik rzeczywiście odnotowano. Poziom docelowy nie jest wynikiem oceny. Raport roboczy nie musi być publiczny.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| RSO1 | Tytuł raportu podaje „AA”, ale nie określa, czy jest to cel, czy wynik. | Zaznacz cel i osobno wynik dla sprawdzonej wersji i zakresu; bez dowodu nie deklaruj osiągnięcia AA. |
+| RSO2 | Wykaz zawiera adresy próby, lecz nie rozróżnia doboru ustrukturyzowanego od losowego. | Dopisz podstawę doboru i metodę losowania w odpowiednich częściach. Sama lista adresów nie pokazuje metody. |
+| RSO3 | Sprawdzono stronę wyjściową formularza, ale jego koniec był niedostępny w środowisku testowym. | Utrzymaj zakres planowanego procesu, a oddzielnie odnotuj niewykonaną część oceny. Nie oznaczaj całego procesu jako sprawdzonego. |
+| RSO4 | Protokół podaje datę opracowania notatki bez dat wykonania testów. | Uzupełnij datę zakończenia lub przedział oceny według dowodów. Nie zastępuj ich datą redakcji. |
+| RSO5 | Zleceniodawca chce wewnętrznego raportu, a nie publicznego oświadczenia. | Przygotuj czytelną dokumentację dla odbiorcy o uzgodnionym dostępie. Nie publikuj jej bez decyzji. |
+
+**Praca własna:** [karty RSO (CSV)](materialy/26_1_karta_raport_sciezka_oceny.csv) i [dwa pytania GIFT](materialy/26_1_raport_sciezka_oceny.gift). Scenariusze są fikcyjne; nie oceniają zgodności rzeczywistego produktu.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 5.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
+<a id="wcag-em-ustalenie-a-wystapienia"></a>
+
+### 30.18. Jedno ustalenie może mieć kilka wystąpień
+
+Krok 5.1 dopuszcza raportowanie wyników według próbek albo zestawienie zbiorcze. Zestawienie powinno zachować co najmniej przykład dla każdego niespełnionego wymagania zgodności i kryterium sukcesu objętego oceną. Jeśli ten sam problem występuje wielokrotnie, zaznacz powtarzalność. Jeśli uzgodniono wykaz wszystkich wystąpień, pojedynczy przykład nie wystarczy do odbioru.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| UWW1 | W trzech widokach powtarza się ten sam błąd we wspólnym komponencie i potwierdzono go w trzech próbach. | Zgrupuj ustalenie, pokaż przykład i oznacz trzy potwierdzone miejsca; nie utożsamiaj jednego wpisu z jednym wystąpieniem. |
+| UWW2 | Dwa niezależne wyniki dotyczą odmiennych kryteriów, choć oba pojawiają się przy tym samym formularzu. | Zachowaj powiązanie z oboma właściwymi kryteriami i przykłady, które pozwalają zrozumieć każdą niezgodność. |
+| UWW3 | Uzgodniono pełny wykaz wystąpień, a podsumowanie daje po jednym przykładzie. | Dołącz odsyłacz do wykazu wszystkich stwierdzonych wystąpień. Przykład sam nie spełnia uzgodnionego zakresu. |
+| UWW4 | Ten sam komponent znajduje się także w widokach, których nie zbadano. | Oznacz je jako potencjalny zakres weryfikacji, nie doliczaj ich do potwierdzonych wystąpień. |
+| UWW5 | Trzy wpisy opisują ten sam ekran, stan i błąd, lecz dodano je z trzech kopii raportu. | Uzgodnij identyfikator obserwacji i usuń powielenie. Licz rzeczywiste ustalenia, nie kopie. |
+
+**Praca własna:** [karty UWW (CSV)](materialy/26_1_karta_ustalenie_wystapienia.csv) i [dwa pytania GIFT](materialy/26_1_ustalenie_wystapienia.gift). Scenariusze są fikcyjne; nie oceniają zgodności rzeczywistego produktu.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 5.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

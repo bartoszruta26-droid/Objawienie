@@ -1,0 +1,11 @@
+::UWW01:: Jeden błąd powtarza się w trzech sprawdzonych widokach, a raport ma formę zbiorczą. Jak go zapisać? {
+=Podać przykład i zaznaczyć trzy potwierdzone wystąpienia.#Agregacja nie zataja powtarzalności.
+~Podać, że problem wystąpił raz.#Jeden wpis to nie jedno wystąpienie.
+~Zaliczyć również wszystkie widoki, których nie sprawdzono.#Potencjalne miejsca nie są dowodem wystąpienia.
+}
+
+::UWW02:: W dodatkowym zakresie wymagano listy wszystkich wystąpień. Czy jeden przykład wystarczy? {
+=Nie, potrzebny jest wykaz wszystkich stwierdzonych miejsc w uzgodnionym zakresie.#Warunek odbioru jest bardziej szczegółowy.
+~Tak, pod warunkiem zmiany tytułu raportu.#Tytuł nie zmienia zapisanej umowy o zakresie.
+~Nie, trzeba publicznie udostępnić wszystkie dane.#Wykaz nie przesądza o publikacji.
+}

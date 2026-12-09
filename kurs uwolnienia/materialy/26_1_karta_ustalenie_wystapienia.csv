@@ -1,0 +1,6 @@
+"Karta","Fikcyjna sytuacja","Następna czynność"
+"UWW1","W trzech widokach powtarza się ten sam błąd we wspólnym komponencie i potwierdzono go w trzech próbach.","Zgrupuj ustalenie, pokaż przykład i oznacz trzy potwierdzone miejsca; nie utożsamiaj jednego wpisu z jednym wystąpieniem."
+"UWW2","Dwa niezależne wyniki dotyczą odmiennych kryteriów, choć oba pojawiają się przy tym samym formularzu.","Zachowaj powiązanie z oboma właściwymi kryteriami i przykłady, które pozwalają zrozumieć każdą niezgodność."
+"UWW3","Uzgodniono pełny wykaz wystąpień, a podsumowanie daje po jednym przykładzie.","Dołącz odsyłacz do wykazu wszystkich stwierdzonych wystąpień. Przykład sam nie spełnia uzgodnionego zakresu."
+"UWW4","Ten sam komponent znajduje się także w widokach, których nie zbadano.","Oznacz je jako potencjalny zakres weryfikacji, nie doliczaj ich do potwierdzonych wystąpień."
+"UWW5","Trzy wpisy opisują ten sam ekran, stan i błąd, lecz dodano je z trzech kopii raportu.","Uzgodnij identyfikator obserwacji i usuń powielenie. Licz rzeczywiste ustalenia, nie kopie."

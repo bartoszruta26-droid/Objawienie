@@ -1,0 +1,11 @@
+::RSO01:: W raporcie podano poziom docelowy AA i listę wybranych ekranów. Co dalej? {
+=Udokumentować faktyczne wyniki i ich granice.#Cel i próba nie potwierdzają wyniku.
+~Ogłosić spełnienie poziomu AA.#Brakuje wyników.
+~Usunąć informację o poziomie docelowym.#Poziom jest częścią zakresu.
+}
+
+::RSO02:: Osoba testująca dotarła tylko do pierwszego widoku procesu. Co należy odnotować? {
+=Oddzielnie zaplanowany proces i ograniczenie wykonanego sprawdzenia.#Raport musi odróżniać dobór od wykonania.
+~Cały proces bez usterek.#Pozostałych widoków nie sprawdzono.
+~Nie było żadnego testu.#Pierwszy widok sprawdzono.
+}

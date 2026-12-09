@@ -1,0 +1,6 @@
+"Karta","Fikcyjna sytuacja","Następna czynność"
+"RSO1","Tytuł raportu podaje „AA”, ale nie określa, czy jest to cel, czy wynik.","Zaznacz cel i osobno wynik dla sprawdzonej wersji i zakresu; bez dowodu nie deklaruj osiągnięcia AA."
+"RSO2","Wykaz zawiera adresy próby, lecz nie rozróżnia doboru ustrukturyzowanego od losowego.","Dopisz podstawę doboru i metodę losowania w odpowiednich częściach. Sama lista adresów nie pokazuje metody."
+"RSO3","Sprawdzono stronę wyjściową formularza, ale jego koniec był niedostępny w środowisku testowym.","Utrzymaj zakres planowanego procesu, a oddzielnie odnotuj niewykonaną część oceny. Nie oznaczaj całego procesu jako sprawdzonego."
+"RSO4","Protokół podaje datę opracowania notatki bez dat wykonania testów.","Uzupełnij datę zakończenia lub przedział oceny według dowodów. Nie zastępuj ich datą redakcji."
+"RSO5","Zleceniodawca chce wewnętrznego raportu, a nie publicznego oświadczenia.","Przygotuj czytelną dokumentację dla odbiorcy o uzgodnionym dostępie. Nie publikuj jej bez decyzji."
