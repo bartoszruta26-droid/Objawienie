@@ -1369,6 +1369,7 @@
 - [Oświadczenie o wyniku oceny](26_1_koncowy_projekt_organizacyjny.md#wcag-em-oswiadczenie-o-wyniku) · [Karty OWD (CSV)](materialy/26_1_karta_oswiadczenia_oceny.csv) · [Pytania GIFT](materialy/26_1_oswiadczenie_oceny.gift)
 - [Konfiguracje oczekiwane i sprawdzone](26_1_koncowy_projekt_organizacyjny.md#wcag-em-oczekiwane-konfiguracje-wsparcia) · [Karty KWS (CSV)](materialy/26_1_karta_konfiguracji_wsparcia.csv) · [Pytania GIFT](materialy/26_1_konfiguracje_wsparcia.gift)
 - [Uzgodnione wymagania dodatkowe](26_1_koncowy_projekt_organizacyjny.md#wcag-em-uzgodnione-wymagania-dodatkowe) · [Karty DWA (CSV)](materialy/26_1_karta_dodatkowych_wymagan_audytu.csv) · [Pytania GIFT](materialy/26_1_dodatkowe_wymagania_audytu.gift)
+- [Granice produktu i współdzielone widoki](26_1_koncowy_projekt_organizacyjny.md#wcag-em-granice-samodzielnego-produktu) · [Karty GSP (CSV)](materialy/26_1_karta_granic_produktu.csv) · [Pytania GIFT](materialy/26_1_granice_produktu.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

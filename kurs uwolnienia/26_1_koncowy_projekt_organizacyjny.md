@@ -3750,6 +3750,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta DWA (CSV)](materialy/26_1_karta_dodatkowych_wymagan_audytu.csv) i [dwa pytania GIFT](materialy/26_1_dodatkowe_wymagania_audytu.gift). W DWA2 zapisz trzy osobne pola: uzgodnienie, wykonanie i ograniczenie. W DWA4 wskaż, jakiego twierdzenia nie można oprzeć na dwóch ukończeniach zadania. Metodyka W3C jest informacyjna; fikcyjny scenariusz nie stanowi oceny zgodności rzeczywistego produktu. Źródło odczytano 9 XII 2026.
 
+<a id="wcag-em-granice-samodzielnego-produktu"></a>
+
+### 30.10. Granice ocenianego produktu a współdzielone etapy i widoki
+
+[W3C WCAG-EM 2.0, zasada kompletnego zakresu produktu i krok 1.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) rozróżnia ocenę całego portalu od oceny jego odrębnego obszaru. Jeśli przedmiotem jest odrębny obszar, opisz go tak, aby nie pominąć jego istotnych funkcji i stanów, widoków wspólnych ani etapów potrzebnych do ukończenia procesu. To, że etap jest współdzielony lub działa pod innym adresem, nie rozstrzyga jego przynależności. Granice produktu nie są też listą stron faktycznie wybranych do reprezentatywnej próby.
+
+| Karta | Scenka | Następna czynność |
+|---|---|---|
+| GSP1 | Przedmiotem oceny jest tylko moduł zapisów. Aby go użyć, każda osoba przechodzi przez wspólny ekran logowania. | Uwzględnij ekran potrzebny do procesu zapisów. Sam fakt, że służy innym modułom, nie usuwa go z zakresu tego procesu. |
+| GSP2 | Po wypełnieniu formularza potwierdzenie pojawia się na stronie w innej domenie operatora zapisów. | Sprawdź, czy krok jest integralny dla ukończenia zapisu. Granica domeny nie jest automatycznie granicą procesu. |
+| GSP3 | Moduł zapisów linkuje do niezależnego archiwum aktualności, które nie uczestniczy w procesie i nie jest częścią obszaru. | Opisz granicę produktu i uzasadnij odrębność archiwum. Nie rozszerzaj nagłówka raportu na cały portal. |
+| GSP4 | Zakres obejmuje formularz, ale z planu próby usunięto ekran odrzucenia. W raporcie pozostawiono tylko pomyślne wysłanie. | Odróżnij zakres od doboru próby. Nie przedstawiaj samej ścieżki sukcesu jako dowodu obejmującego ekran odrzucenia. |
+| GSP5 | Na wszystkich stronach modułu jest wspólny odsyłacz do kontaktu i mapy serwisu. Te widoki obsługują również inne moduły. | Sprawdź ich rolę w ocenianym obszarze i udokumentuj zakres wspólnych widoków, zamiast usuwać je tylko dlatego, że są współdzielone. |
+
+**Praca własna:** [karta GSP (CSV)](materialy/26_1_karta_granic_produktu.csv) i [dwa pytania GIFT](materialy/26_1_granice_produktu.gift). W GSP2 opisz, co następuje po formularzu i czy bez tego kroku zadanie jest ukończone. W GSP3 zapisz uzasadnienie granicy i nazwę produktu, której użyjesz w raporcie. Przykłady są fikcyjne; nie stanowią oświadczenia o zgodności. Odczyt źródła: 9 XII 2026.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

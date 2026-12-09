@@ -1,0 +1,11 @@
+::GSP01:: Osoba zapisuje się do kursu. Potwierdzenie zapisu wymaga przejścia przez osobną domenę. Jak ustalić zakres? {
+=Sprawdzić, czy to niezbędny etap ukończenia procesu, i ująć go w zakresie, jeśli jest integralny.#Domena nie wyznacza automatycznie granicy procesu.
+~Usunąć etap tylko dlatego, że ma inną domenę.#Adres nie mówi, czy proces jest już zakończony.
+~Uznać każdy link na portalu za część procesu zapisów.#Trzeba ocenić rolę danego kroku, a nie sam fakt istnienia linku.
+}
+
+::GSP02:: Ocena obejmuje odrębny moduł zapisów, ale nie niezależne archiwum newsów. Co można napisać w raporcie? {
+=Opisać zakres modułu, jego istotne etapy i uzasadnioną granicę względem archiwum.#Wniosek odnosi się do tak określonego produktu.
+~Ogłosić zgodność całego portalu.#Nie oceniono wszystkich jego obszarów.
+~Pominąć ekran logowania, nawet jeśli jest niezbędny do zapisu.#Współdzielony ekran pozostaje częścią tego procesu.
+}

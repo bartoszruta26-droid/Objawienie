@@ -1,0 +1,6 @@
+id,sytuacja,nastepna_czynnosc
+"GSP1","Przedmiotem oceny jest tylko moduł zapisów. Aby go użyć, każda osoba przechodzi przez wspólny ekran logowania.","Uwzględnij ekran potrzebny do procesu zapisów. Sam fakt, że służy innym modułom, nie usuwa go z zakresu tego procesu."
+"GSP2","Po wypełnieniu formularza potwierdzenie pojawia się na stronie w innej domenie operatora zapisów.","Sprawdź, czy krok jest integralny dla ukończenia zapisu. Granica domeny nie jest automatycznie granicą procesu."
+"GSP3","Moduł zapisów linkuje do niezależnego archiwum aktualności, które nie uczestniczy w procesie i nie jest częścią obszaru.","Opisz granicę produktu i uzasadnij odrębność archiwum. Nie rozszerzaj nagłówka raportu na cały portal."
+"GSP4","Zakres obejmuje formularz, ale z planu próby usunięto ekran odrzucenia. W raporcie pozostawiono tylko pomyślne wysłanie.","Odróżnij zakres od doboru próby. Nie przedstawiaj samej ścieżki sukcesu jako dowodu obejmującego ekran odrzucenia."
+"GSP5","Na wszystkich stronach modułu jest wspólny odsyłacz do kontaktu i mapy serwisu. Te widoki obsługują również inne moduły.","Sprawdź ich rolę w ocenianym obszarze i udokumentuj zakres wspólnych widoków, zamiast usuwać je tylko dlatego, że są współdzielone."
