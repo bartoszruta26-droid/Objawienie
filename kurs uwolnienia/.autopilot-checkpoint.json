@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "bca11a4800d63653170c7959475b01caaa63f615",
-  "cycleUtc": "2026-12-09T06:24:00Z",
+  "verifiedContentHead": "16a2f62fcb80b70a2299e581aba4368605662524",
+  "cycleUtc": "2026-12-09T07:24:00Z",
   "mode": "DIRECT_GITHUB",
   "autopilot": null,
   "verifiedCommits": [
@@ -40,7 +40,8 @@
     "821e4b5a7d35f962c3b8b3243f3fe85383556055",
     "3b595f4347f381681234e57cdc43b41d06b1827d",
     "4ed0ee538b357a31cb53b35bdba9fd5f291ff941",
-    "bca11a4800d63653170c7959475b01caaa63f615"
+    "bca11a4800d63653170c7959475b01caaa63f615",
+    "16a2f62fcb80b70a2299e581aba4368605662524"
   ],
   "resume": [
     {
@@ -490,10 +491,12 @@
     "kurs uwolnienia/materialy/26_1_proba_wcag_em.gift": "df60491853cb883d1dbac549e1c0f34be368cf67",
     "kurs uwolnienia/materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv": "a9d19b2269334ae8a13d63b92db3af15adbef2f5",
     "kurs uwolnienia/materialy/26_1_funkcja_i_widok_wcag_em.gift": "b81facc13f986b3a92b95d0dd26de121b6b86b12",
-    "26_1_koncowy_projekt_organizacyjny.md": "854a1246454a8432f168568a1c52def94aa5aa9d",
-    "spis_tresci_kursu_uwolnienia.md": "78eb8d5a558fb9fbf430a1aa7f018b075074a1f9",
+    "26_1_koncowy_projekt_organizacyjny.md": "67c774d50fdca72e53117aaa1f25c2cdb9f6a624",
+    "spis_tresci_kursu_uwolnienia.md": "4d11c28ecab35bca29009363b1029ad0d2ff3e6f",
     "materialy/26_1_karta_wyniku_zbiorczego_audytu.csv": "67d8eac66bce1669ef63d76cc8551253c32f8ce9",
-    "materialy/26_1_wynik_zbiorczy_audytu.gift": "dd5eaf23afad79626d2cf3eb498af26043336a98"
+    "materialy/26_1_wynik_zbiorczy_audytu.gift": "dd5eaf23afad79626d2cf3eb498af26043336a98",
+    "materialy/26_1_karta_dowodu_stanu_widoku.csv": "8c00590b43d74bfa94c1c16a1052195f64bb4bb3",
+    "materialy/26_1_dowod_stanu_widoku.gift": "1f8c1f06496f7a81fad55c31d0640b104326c737"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -812,9 +815,10 @@
     "wcagCriterionTechniqueVersion": "§29.97 · 6 fikcyjnych przypadków, HTML×2, kotwica, GIFT/XML 2/6; bez niezależnej recenzji, testu AT i Moodle.",
     "wcagStructuredAndRandomSample": "§29.98 · 5 fikcyjnych przypadków, HTML×2, kotwica, GIFT/XML 2/6; bez niezależnej recenzji, testu AT i Moodle.",
     "wcagCommonViewsAndEssentialTasks": "§29.99 · 5 fikcyjnych przypadków, HTML×2, kotwica, GIFT/XML 2/6 z jedną poprawną odpowiedzią na pytanie; niezależna recenzja, AT i Moodle otwarte.",
-    "wcagAggregateAuditExercise": "§30.2 · W3C WCAG-EM 2.0, kroki 5.1/5.4; 5 CSV, HTML×2, GIFT/XML 2/6 z jedną poprawną odpowiedzią, obliczenia wskaźników. Bez niezależnej recenzji, rzeczywistej oceny, AT i Moodle. Progi kursu bez zmian."
+    "wcagAggregateAuditExercise": "§30.2 · W3C WCAG-EM 2.0, kroki 5.1/5.4; 5 CSV, HTML×2, GIFT/XML 2/6 z jedną poprawną odpowiedzią, obliczenia wskaźników. Bez niezależnej recenzji, rzeczywistej oceny, AT i Moodle. Progi kursu bez zmian.",
+    "wcagViewStateEvidence": "§30.3 · W3C WCAG-EM 2.0, kroki 5.1/5.2; 5 CSV, HTML×2, GIFT/XML 2/6 z jedną poprawną odpowiedzią. Bez niezależnej recenzji, rzeczywistej oceny, AT i Moodle. Progi kursu bez zmian."
   },
-  "startedAtUtc": "2026-12-09T06:24:20.472Z",
-  "deadlineAtUtc": "2026-12-09T06:59:20.472Z",
-  "lastVerified": "2026-12-09T06:25:37.184Z"
+  "startedAtUtc": "2026-12-09T07:23:12.704Z",
+  "deadlineAtUtc": "2026-12-09T07:58:12.704Z",
+  "lastVerified": "2026-12-09T07:23:45.231Z"
 }
