@@ -3670,6 +3670,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta RCM (CSV)](materialy/26_1_karta_raportu_maszynowego.csv) i [dwa pytania GIFT](materialy/26_1_raport_maszynowy.gift). Zaproponuj dwa odrębne identyfikatory dla stanów RCM3 i dwa jednoznaczne statusy dla RCM2. Używaj fikcyjnych danych i nie dołączaj zbędnych informacji o osobach. Materiał nie zmienia progów kursu ani nie potwierdza zgodności realnego serwisu. Źródło odczytano 9 XII 2026.
 
+<a id="wcag-em-porownanie-wynikow-prob"></a>
+
+### 30.5. Porównanie wyników prób: powtórzenie nie musi oznaczać nowego ustalenia
+
+**Cel stacji:** zdecydować, co zapisać jako kolejne wystąpienie znanej bariery, a co wymaga poszerzenia doboru. [W3C WCAG-EM 2.0, krok 4.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) każe porównać, czy próbka losowa przynosi nowe typy treści lub nowe ustalenia względem doboru ustrukturyzowanego. Gdy przynosi jedno z nich, wróć do doboru (krok 3), a jeśli rozpoznanie produktu okazało się niepełne, popraw również krok 2. To uzupełnienie §29.98, które dotyczy wyników porównania, nie samego losowania. W raporcie pozostaw ślad pierwotnego znaleziska i późniejszego rozszerzenia zamiast wykreślać element, który zmienił ocenę pokrycia.
+
+| ID | Fikcyjna sytuacja | Klucz do raportu |
+|---|---|---|
+| PWP1 | W losowym widoku są inne ogłoszenia, ale ten sam typ treści i ta sama bariera widoczna już w próbie ustrukturyzowanej. | Zapisz dodatkowe wystąpienie bariery. Sama zmiana ogłoszenia nie dowodzi nowego typu treści ani nowego rodzaju ustalenia. |
+| PWP2 | Losowy formularz ma ten sam typ co zbadane wcześniej, lecz po zmianie ustawienia pojawia się nieznana dotąd bariera klawiaturowa. | Nowe ustalenie może dotyczyć tego samego typu treści. Opisz stan i wróć do kroku 3, aby dobrać dodatkowe próbki oddające tę barierę. |
+| PWP3 | Losowo trafiono na mapę interaktywną. W tej konkretnej próbie nie ujawniła bariery, ale map nie ma w pierwszym zbiorze. | Nowy typ treści wystarcza do ponownego sprawdzenia doboru. W razie potrzeby uzupełnij także wykaz typów i technologii z kroku 2. |
+| PWP4 | Po rozszerzeniu doboru porównanie nadal wykazuje kolejny nierozpoznany typ treści. | Udokumentuj iterację i poszerz dobór ponownie. Nie przedstawiaj pierwszej korekty jako automatycznego zakończenia oceny. |
+| PWP5 | Próby są zgodne pod względem rodzajów treści i ustaleń, ale nie obejmują każdej strony produktu. | Zapisz, co porównano i co pozostało poza bezpośrednim badaniem. Zgodność zakresów nie zamienia próbki w spis wszystkich widoków. |
+
+**Praca własna:** [karta PWP (CSV)](materialy/26_1_karta_porownania_prob.csv) i [dwa pytania GIFT](materialy/26_1_porownanie_prob.gift). Dla PWP2 i PWP3 zaproponuj po jednej dodatkowej próbce i zapisz, po czym poznasz, że reprezentuje właściwy przypadek. Źródło odczytano 9 XII 2026. To ćwiczenie z metodologii, nie audyt żywego serwisu ani zmiana progów kursu.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

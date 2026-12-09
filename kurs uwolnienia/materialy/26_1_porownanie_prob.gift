@@ -1,0 +1,11 @@
+::UW26_PWP1::W losowym formularzu tego samego typu stwierdzono nową barierę klawiaturową. Co wynika z porównania prób? {
+=Wróć do doboru próbek i uwzględnij nową barierę.#Tak. Nowe ustalenie może pojawić się w znanym typie treści.
+~Nie rozszerzaj próby, bo typ formularza już występował.#Typ treści i nowe ustalenie to osobne pytania.
+~Usuń znalezioną próbkę z dokumentacji.#Należy zachować informację o przyczynie zmiany doboru.
+}
+
+::UW26_PWP2::W próbie losowej pojawił się nowy typ treści bez stwierdzonego błędu. Co z zakresem próby? {
+=Sprawdź i w razie potrzeby poszerz próbę ustrukturyzowaną o ten typ.#Tak. Nowy typ jest informacją o pokryciu, nawet gdy ten widok nie wykazał bariery.
+~Nie zmieniaj doboru, chyba że jest już potwierdzony błąd.#Krok porównania bierze pod uwagę także typy treści.
+~Oznacz cały produkt jako sprawdzony bezpośrednio.#Porównanie nie oznacza zbadania każdego widoku.
+}

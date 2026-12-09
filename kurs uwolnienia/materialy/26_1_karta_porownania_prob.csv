@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"PWP1","W losowym widoku są inne ogłoszenia, ale ten sam typ treści i ta sama bariera widoczna już w próbie ustrukturyzowanej.","Zapisz dodatkowe wystąpienie bariery. Sama zmiana ogłoszenia nie dowodzi nowego typu treści ani nowego rodzaju ustalenia."
+"PWP2","Losowy formularz ma ten sam typ co zbadane wcześniej, lecz po zmianie ustawienia pojawia się nieznana dotąd bariera klawiaturowa.","Nowe ustalenie może dotyczyć tego samego typu treści. Opisz stan i wróć do kroku 3, aby dobrać dodatkowe próbki oddające tę barierę."
+"PWP3","Losowo trafiono na mapę interaktywną. W tej konkretnej próbie nie ujawniła bariery, ale map nie ma w pierwszym zbiorze.","Nowy typ treści wystarcza do ponownego sprawdzenia doboru. W razie potrzeby uzupełnij także wykaz typów i technologii z kroku 2."
+"PWP4","Po rozszerzeniu doboru porównanie nadal wykazuje kolejny nierozpoznany typ treści.","Udokumentuj iterację i poszerz dobór ponownie. Nie przedstawiaj pierwszej korekty jako automatycznego zakończenia oceny."
+"PWP5","Próby są zgodne pod względem rodzajów treści i ustaleń, ale nie obejmują każdej strony produktu.","Zapisz, co porównano i co pozostało poza bezpośrednim badaniem. Zgodność zakresów nie zamienia próbki w spis wszystkich widoków."
