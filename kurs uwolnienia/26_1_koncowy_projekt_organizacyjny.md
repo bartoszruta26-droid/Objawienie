@@ -3526,6 +3526,22 @@ Normatywną podstawą oceny są kryteria i wymagania wskazanej wersji WCAG. [Wpr
 
 **Praca własna:** [karty PWL (CSV)](materialy/26_1_karta_proby_wcag_em.csv) oraz [dwa pytania GIFT](materialy/26_1_proba_wcag_em.gift). Wyjaśnij różnicę między zakresem produktu, doborem próbki i zakresem bezpośredniego sprawdzenia. Źródło odczytano 9 XII 2026. Nie przeprowadzano audytu żywego serwisu, testu technologii asystujących ani próby Moodle.
 
+<a id="wcag-em-funkcja-i-widok"></a>
+
+### 29.99. Typowy widok i istotna funkcja to różne pozycje w planie audytu
+
+[WCAG-EM 2.0, kroki 2.1, 2.2 i 3.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) rozróżnia rozpoznanie typowych widoków od ustalenia funkcji istotnych dla celu produktu. Typowy widok może być także określonym stanem ekranu. Nie wszystkie istotne czynności zaczynają się w menu głównym: część pojawia się po zalogowaniu w konkretnej roli lub po wykonaniu wcześniejszego kroku. W fikcyjnym planie odbioru zapisz: **rola, zadanie, widok lub stan, powód doboru, wykonana próba**. Jeden widok może objąć różne funkcje, lecz tylko jeśli udokumentowano właściwe czynności. To zasada doboru próbki i odczytu dowodów, a nie odrębne kryterium WCAG.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| FWW1 | W kursie najczęściej otwierana jest strona startowa, ale obowiązkowe potwierdzenie oddania zadania wyświetla się dopiero po wysłaniu pracy. | Oznacz potwierdzenie jako stan istotnej funkcji. Popularność ekranu startowego nie zastępuje testu oddania pracy. |
+| FWW2 | Uczestnik i prowadzący widzą tę samą nazwę zakładki, lecz tylko prowadzący przekazuje ocenę i komentarz. | Zapisz różne czynności i role. Wspólna nazwa zakładki nie dowodzi pokrycia funkcji prowadzącego. |
+| FWW3 | Korekta błędu odbywa się w tym samym formularzu i pod tym samym adresem co poprawne zgłoszenie. | Rozróżnij stany formularza; jeden adres nie jest dowodem, że sprawdzono obsługę błędu. |
+| FWW4 | Pod jednym widokiem są jednocześnie pobieranie materiału i przejście do quizu. Przetestowano tylko pobieranie. | Zapisz, którą funkcję sprawdzono. Jeden widok może reprezentować kilka funkcji tylko w zakresie faktycznych prób. |
+| FWW5 | Zespół spisał wszystko z menu głównego, ale w badanej roli moderator ma osobny proces przyjmowania zgłoszeń. | Uzupełnij listę o istotną funkcję moderatora, jeśli mieści się w ustalonym zakresie. Nie wnioskuj z menu uczestnika o innych rolach. |
+
+**Praca własna:** [karty FWW (CSV)](materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv) oraz [dwa pytania GIFT](materialy/26_1_funkcja_i_widok_wcag_em.gift). W FWW2 zapisz osobno oba zadania i role; w FWW3 nazwij stan bez wymyślania nowego adresu. Źródło odczytano 9 XII 2026. Te karty nie są testem Moodle ani dowodem zgodności działającego kursu.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

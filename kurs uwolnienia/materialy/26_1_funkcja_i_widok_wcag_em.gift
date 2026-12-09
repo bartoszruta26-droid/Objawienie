@@ -1,0 +1,11 @@
+::UW26_FWW1::Dwie role widzą zakładkę o tej samej nazwie, lecz wykonują w niej inne czynności. Co wpisać w planie oceny? {
+=Role i ich odrębne zadania, nawet przy wspólnej nazwie widoku.#Tak. Nazwa widoku nie potwierdza wykonania obu funkcji.
+~Tylko nazwę zakładki, ponieważ jest identyczna.#Taki zapis nie rozróżnia czynności.
+~Wyłącznie czynność częściej wykonywaną.#Częstość nie zastępuje znaczenia funkcji dla celu.
+}
+
+::UW26_FWW2::Formularz zgłoszenia i poprawiania błędu ma jeden adres. Jak ocenić pokrycie? {
+=Rozróżnić stany formularza i sprawdzić, które czynności wykonano w każdym.#Tak. Jeden adres może obejmować więcej niż jeden stan.
+~Uznać, że próba wysłania bez błędu sprawdza jego obsługę.#Brak wykonania próby obsługi błędu.
+~Sprawdzać tylko stany posiadające osobny adres.#Stan może nie mieć własnego adresu.
+}

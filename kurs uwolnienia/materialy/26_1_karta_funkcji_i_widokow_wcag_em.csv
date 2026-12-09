@@ -1,0 +1,6 @@
+id,sytuacja,klucz
+"FWW1","W kursie najczęściej otwierana jest strona startowa, ale obowiązkowe potwierdzenie oddania zadania wyświetla się dopiero po wysłaniu pracy.","Oznacz potwierdzenie jako stan istotnej funkcji. Popularność ekranu startowego nie zastępuje testu oddania pracy."
+"FWW2","Uczestnik i prowadzący widzą tę samą nazwę zakładki, lecz tylko prowadzący przekazuje ocenę i komentarz.","Zapisz różne czynności i role. Wspólna nazwa zakładki nie dowodzi pokrycia funkcji prowadzącego."
+"FWW3","Korekta błędu odbywa się w tym samym formularzu i pod tym samym adresem co poprawne zgłoszenie.","Rozróżnij stany formularza; jeden adres nie jest dowodem, że sprawdzono obsługę błędu."
+"FWW4","Pod jednym widokiem są jednocześnie pobieranie materiału i przejście do quizu. Przetestowano tylko pobieranie.","Zapisz, którą funkcję sprawdzono. Jeden widok może reprezentować kilka funkcji tylko w zakresie faktycznych prób."
+"FWW5","Zespół spisał wszystko z menu głównego, ale w badanej roli moderator ma osobny proces przyjmowania zgłoszeń.","Uzupełnij listę o istotną funkcję moderatora, jeśli mieści się w ustalonym zakresie. Nie wnioskuj z menu uczestnika o innych rolach."
