@@ -3802,6 +3802,42 @@ Krok 2.5 uzupełnia listę częstych widoków o miejsca, które są istotne dla 
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 2.5](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
 
+<a id="wcag-em-typy-a-egzemplarze"></a>
+
+### 30.13. Typ treści to nie adres ani liczba stron
+
+Najpierw opisz typ treści lub interakcji oraz to, co odróżnia go od innych typów. Dopiero potem wybierz konkretne egzemplarze do sprawdzenia. Identyczny adres może mieć różne stany i kontrolki; różne adresy mogą używać tej samej wersji szablonu. Przy rozpoznaniu odnotuj istotne różnice struktury, realizacji, kontekstu lub zachowania, zamiast tworzyć osobną kategorię z samej różnicy nazwy.
+
+| Karta | Scenka | Następna czynność |
+| --- | --- | --- |
+| TTE1 | Dwanaście aktualności używa tego samego szablonu. Dwóm wpisom dodano wideo z osobnym odtwarzaczem. | W wykazie typów odróżnij artykuł tekstowy i odmianę z odtwarzaczem. Nie utożsamiaj 12 adresów z 12 różnymi typami. |
+| TTE2 | Ten sam adres po wyborze roli pokazuje prosty tekst albo tabelę z interaktywnymi filtrami. | Zapisz oba stany i różnice użytych komponentów; URL nie wyczerpuje opisu. |
+| TTE3 | Dwa przyciski noszą podobną nazwę. Jeden otwiera okno dialogowe, drugi prowadzi do nowej strony. | Porównaj zachowanie, nie samą etykietę. W planie próby uwzględnij oba wzorce interakcji, jeśli są w zakresie. |
+| TTE4 | Trzy formularze mają identyczne pola i wygląd, ale jeden ładuje komunikaty walidacyjne z innego szablonu. | Zapisz możliwą odmianę stanu błędu i sprawdź zachowanie. Podobieństwo widoku początkowego nie potwierdza podobieństwa w błędzie. |
+| TTE5 | Lista rozpoznania zawiera tylko adresy. Nie opisano, który egzemplarz pokazuje tabelę, plik PDF lub dynamiczny komunikat. | Uzupełnij opisy typów i dopiero w następnym kroku przypnij do nich konkretne egzemplarze. |
+
+**Praca własna:** [karta TTE (CSV)](materialy/26_1_karta_typy_tresci_i_egzemplarze.csv) i [dwa pytania GIFT](materialy/26_1_typy_tresci_i_egzemplarze.gift). Scenariusze są fikcyjne. Wskazanie próbki nie oznacza, że ją zbadano ani że spełnia WCAG.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 2.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
+<a id="wcag-em-macierz-pokrycia-proby"></a>
+
+### 30.14. Mapa pokrycia próby ustrukturyzowanej
+
+W kroku 3.1 wybierz konkretne, reprezentatywne próbki. W ćwiczeniu użyj mapy: wiersz to identyfikator próbki i jej stan, kolumny to wspólny widok, ważna funkcja, typ treści, technologia, od której zależy dostęp, i inne istotne zastosowania. Jedna próbka może pokryć kilka kolumn; zaznacz przy każdej, co rzeczywiście reprezentuje. Mapa służy wykazaniu pokrycia planu, a nie liczbie zaliczonych kryteriów ani zgodności produktu.
+
+| Karta | Scenka | Następna czynność |
+| --- | --- | --- |
+| MPP1 | Formularz zgłoszenia służy ważnej funkcji, zawiera tabelę i wykorzystuje JavaScript do zapisania wyniku. | Wpisz jedną próbkę z trzema uzasadnieniami, nie trzy rzekomo niezależne próbki. |
+| MPP2 | Mapa zawiera jeden widok formularza. Zaznaczono też kolumnę «błąd walidacji», mimo że wybór dotyczy tylko stanu pustego. | Dopisz konkretny stan błędu lub usuń nieuzasadnione pokrycie. Stan początkowy nie przedstawia komunikatu błędu. |
+| MPP3 | Projekt ma dwa osobne mechanizmy generowania PDF, lecz próba zawiera tylko plik jednego typu. | Zweryfikuj, czy oba mechanizmy mają dla dostępności różne skutki. W razie istotnej różnicy wybierz osobną próbkę. |
+| MPP4 | Wszystkie kolumny mają przypisane próbki, ale zespół jeszcze żadnej nie sprawdził. | Oznacz komplet planu, nie zaliczenie kontroli. Wyniki pozostają nieustalone. |
+| MPP5 | W trakcie mapowania wykryto pustą kolumnę dotyczącą istotnej, rzadkiej opcji kontaktu. | Dobierz reprezentatywny egzemplarz albo odnotuj konkretną blokadę uzyskania dostępu; nie wypełniaj luki inną niezwiązaną stroną. |
+
+**Praca własna:** [karta MPP (CSV)](materialy/26_1_karta_mapa_pokrycia_proby.csv) i [dwa pytania GIFT](materialy/26_1_mapa_pokrycia_proby.gift). Scenariusze są fikcyjne. Wskazanie próbki nie oznacza, że ją zbadano ani że spełnia WCAG.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 3.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

@@ -1,0 +1,11 @@
+::UW26_TTE1:: Czy dwa różne stany pod jednym adresem można zawsze liczyć jako jeden typ? {
+=Nie. Porównaj ich treść i zachowanie.#Ten sam adres nie zapewnia tej samej reprezentacji treści.
+~Tak, adres rozstrzyga typ.#Typ zależy m.in. od struktury i interakcji.
+~Tylko drugi stan jest ważny.#Ocena zależy od cech obu stanów.
+}
+
+::UW26_TTE2:: Co jest wynikiem kroku 2.3? {
+=Opis zróżnicowanych typów treści i interakcji.#Wybór konkretnych próbek następuje później.
+~Oświadczenie o zgodności produktu.#Rozpoznanie nie jest oceną zgodności.
+~Jedynie policzona liczba adresów.#Liczba adresów nie opisuje różnic.
+}

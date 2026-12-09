@@ -1,0 +1,6 @@
+id,scenka,nastepna_czynnosc
+"TTE1","Dwanaście aktualności używa tego samego szablonu. Dwóm wpisom dodano wideo z osobnym odtwarzaczem.","W wykazie typów odróżnij artykuł tekstowy i odmianę z odtwarzaczem. Nie utożsamiaj 12 adresów z 12 różnymi typami."
+"TTE2","Ten sam adres po wyborze roli pokazuje prosty tekst albo tabelę z interaktywnymi filtrami.","Zapisz oba stany i różnice użytych komponentów; URL nie wyczerpuje opisu."
+"TTE3","Dwa przyciski noszą podobną nazwę. Jeden otwiera okno dialogowe, drugi prowadzi do nowej strony.","Porównaj zachowanie, nie samą etykietę. W planie próby uwzględnij oba wzorce interakcji, jeśli są w zakresie."
+"TTE4","Trzy formularze mają identyczne pola i wygląd, ale jeden ładuje komunikaty walidacyjne z innego szablonu.","Zapisz możliwą odmianę stanu błędu i sprawdź zachowanie. Podobieństwo widoku początkowego nie potwierdza podobieństwa w błędzie."
+"TTE5","Lista rozpoznania zawiera tylko adresy. Nie opisano, który egzemplarz pokazuje tabelę, plik PDF lub dynamiczny komunikat.","Uzupełnij opisy typów i dopiero w następnym kroku przypnij do nich konkretne egzemplarze."

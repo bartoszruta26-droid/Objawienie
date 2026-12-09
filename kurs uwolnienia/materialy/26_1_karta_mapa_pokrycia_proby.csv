@@ -1,0 +1,6 @@
+id,scenka,nastepna_czynnosc
+"MPP1","Formularz zgłoszenia służy ważnej funkcji, zawiera tabelę i wykorzystuje JavaScript do zapisania wyniku.","Wpisz jedną próbkę z trzema uzasadnieniami, nie trzy rzekomo niezależne próbki."
+"MPP2","Mapa zawiera jeden widok formularza. Zaznaczono też kolumnę «błąd walidacji», mimo że wybór dotyczy tylko stanu pustego.","Dopisz konkretny stan błędu lub usuń nieuzasadnione pokrycie. Stan początkowy nie przedstawia komunikatu błędu."
+"MPP3","Projekt ma dwa osobne mechanizmy generowania PDF, lecz próba zawiera tylko plik jednego typu.","Zweryfikuj, czy oba mechanizmy mają dla dostępności różne skutki. W razie istotnej różnicy wybierz osobną próbkę."
+"MPP4","Wszystkie kolumny mają przypisane próbki, ale zespół jeszcze żadnej nie sprawdził.","Oznacz komplet planu, nie zaliczenie kontroli. Wyniki pozostają nieustalone."
+"MPP5","W trakcie mapowania wykryto pustą kolumnę dotyczącą istotnej, rzadkiej opcji kontaktu.","Dobierz reprezentatywny egzemplarz albo odnotuj konkretną blokadę uzyskania dostępu; nie wypełniaj luki inną niezwiązaną stroną."

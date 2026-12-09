@@ -1,0 +1,11 @@
+::UW26_MPP1:: Jeden formularz reprezentuje istotną funkcję i dwa typy treści. Jak go ująć? {
+=Jedna próbka z odrębnymi powiązaniami do kilku cech.#To oddziela liczbę egzemplarzy od uzasadnienia doboru.
+~Trzy odrębne próbki bez zmiany stanu.#Dodatkowe powiązania nie tworzą nowych egzemplarzy.
+~Pominąć go, gdy ma więcej niż jedną cechę.#Właśnie takie próbki mogą dobrze reprezentować produkt.
+}
+
+::UW26_MPP2:: Co oznacza pełna mapa pokrycia, przed wykonaniem jakiegokolwiek testu? {
+=Zaplanowano reprezentację typów, ale nie ma wyników kontroli.#Plan i dowody wykonania to różne informacje.
+~Produkt spełnia WCAG.#Nie wynika to z planu.
+~Sprawdzono każdą stronę.#Mapa próby nie oznacza pełnego odczytu.
+}
