@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "773f9ce5df005cedd4d7448e73a1e0062550f28c",
-  "cycleUtc": "2026-12-09T10:24:00Z",
+  "verifiedContentHead": "64b2354db292371a4a6c5dfc25ee8484381af72c",
+  "cycleUtc": "2026-12-09T11:24:00Z",
   "mode": "DIRECT_GITHUB",
   "autopilot": null,
   "verifiedCommits": [
@@ -44,7 +44,8 @@
     "16a2f62fcb80b70a2299e581aba4368605662524",
     "e29437b20f48b39edcb0061c8ec40739181062a4",
     "a480fd978a7fb806cf9afadfd47450735a5cedb3",
-    "773f9ce5df005cedd4d7448e73a1e0062550f28c"
+    "773f9ce5df005cedd4d7448e73a1e0062550f28c",
+    "64b2354db292371a4a6c5dfc25ee8484381af72c"
   ],
   "resume": [
     {
@@ -494,8 +495,8 @@
     "kurs uwolnienia/materialy/26_1_proba_wcag_em.gift": "df60491853cb883d1dbac549e1c0f34be368cf67",
     "kurs uwolnienia/materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv": "a9d19b2269334ae8a13d63b92db3af15adbef2f5",
     "kurs uwolnienia/materialy/26_1_funkcja_i_widok_wcag_em.gift": "b81facc13f986b3a92b95d0dd26de121b6b86b12",
-    "26_1_koncowy_projekt_organizacyjny.md": "e444a1cb4283342024f2466fb56e0c7e0cc533cf",
-    "spis_tresci_kursu_uwolnienia.md": "7f61ef7cd2fc1e4a0d7c6d2d8923ba590dde549b",
+    "26_1_koncowy_projekt_organizacyjny.md": "6391dfe1a22cd6471bee712c32d834cbe33408d3",
+    "spis_tresci_kursu_uwolnienia.md": "bc08876cc5259a7c1499636a7bbe223b1287f57e",
     "materialy/26_1_karta_wyniku_zbiorczego_audytu.csv": "67d8eac66bce1669ef63d76cc8551253c32f8ce9",
     "materialy/26_1_wynik_zbiorczy_audytu.gift": "dd5eaf23afad79626d2cf3eb498af26043336a98",
     "materialy/26_1_karta_dowodu_stanu_widoku.csv": "8c00590b43d74bfa94c1c16a1052195f64bb4bb3",
@@ -505,7 +506,9 @@
     "materialy/26_1_porownanie_prob.gift": "84d2b2cd7fc19f9b330182386f0a77f2392c718f",
     "materialy/26_1_karta_porownania_prob.csv": "5d2746f7b3ed52184fd0982b35c41b2b22f81814",
     "materialy/26_1_karta_przejscia_procesu.csv": "8fa3ac22011bf73cd28123d31a7264de4e4c93da",
-    "materialy/26_1_przejscie_procesu.gift": "c1695d225710da15c51cd3b69373ee1481ac8bbb"
+    "materialy/26_1_przejscie_procesu.gift": "c1695d225710da15c51cd3b69373ee1481ac8bbb",
+    "materialy/26_1_karta_oswiadczenia_oceny.csv": "a9eef0533d016693380d2c5e55bc18a2391d909a",
+    "materialy/26_1_oswiadczenie_oceny.gift": "548612a685659011b7baf6ab3ba007ce9f245ef7"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -853,7 +856,7 @@
     "independentReview": "PENDING",
     "moodleImport": "NOT_RUN"
   },
-  "startedAtUtc": "2026-12-09T10:25:09.653Z",
-  "deadlineAtUtc": "2026-12-09T11:00:09.653Z",
-  "lastVerified": "2026-12-09T10:26:16.036Z"
+  "startedAtUtc": "2026-12-09T11:27:50.945Z",
+  "deadlineAtUtc": "2026-12-09T12:02:50.945Z",
+  "lastVerified": "2026-12-09T11:28:53.332Z"
 }
