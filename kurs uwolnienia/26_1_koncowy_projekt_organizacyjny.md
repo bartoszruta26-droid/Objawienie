@@ -4048,6 +4048,23 @@ Obok opcjonalnej liczby przedstaw wynik zadań, które rzeczywiście sprawdzono,
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.4](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026.
 
+<a id="wcag-em-utrzymanie-aktualnosci-oswiadczenia"></a>
+
+### 30.27. Kto utrzymuje aktualność opublikowanego oświadczenia?
+
+Dzisiejsze opublikowanie oświadczenia i jego późniejsza aktualność to dwa różne obowiązki organizacyjne. W kroku 5.3 metodyki WCAG-EM 2.0 jednym z warunków publicznego oświadczenia o wynikach jest zobowiązanie właściciela do podtrzymywania jego trafności. Szkoleniowe rozwiązanie to imienna lub funkcyjna odpowiedzialność i reguła przeglądu po istotnej zmianie. Odnotuj datę sprawdzenia, zakres zmiany i zakres ponownej próby. Jeśli dowody nie odnoszą się do obecnego stanu, nie przedstawiaj historycznego wyniku jako aktualnego. Krok 5.3 nie narzuca w tym miejscu konkretnego kalendarza; podane działania są propozycją organizacyjną, a nie wykładnią prawa.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| UOA1 | Po zmianie zespołu nikt nie jest wskazany jako osoba utrzymująca oświadczenie. | Wyznacz odpowiedzialność i termin przeglądu, nie przypisuj braku zmiany produktu samemu przekazaniu dokumentu. |
+| UOA2 | Zespół zmienił bibliotekę obsługującą nawigację. Wygląd pozostał taki sam, a oświadczenie pozostaje publiczne. | Sprawdź, czy zmiana narusza podstawę wcześniejszego wyniku. Nie polegaj wyłącznie na wyglądzie. |
+| UOA3 | Pierwotna ocena jest zachowana. W nowej wersji wykryto barierę, której poprzednio nie wykazano. | Zachowaj historię oceny. Skoryguj zakres aktualnej informacji i wskaż, co trzeba ponownie sprawdzić. |
+| UOA4 | Osoba odpowiedzialna sprawdziła nową wersję treści redakcyjnej, ale nie zbadała zmienionego mechanizmu logowania. | Zapisz zakres ponownej kontroli i nie przenoś wyniku na mechanizm logowania. |
+
+**Praca własna:** [karta UOA (CSV)](materialy/26_1_karta_utrzymania_oswiadczenia.csv). Dopisz do każdej scenki, kto ma wykonać kolejny krok i które wyniki zachowa jako historyczne.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 10 XII 2026 czasu polskiego.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

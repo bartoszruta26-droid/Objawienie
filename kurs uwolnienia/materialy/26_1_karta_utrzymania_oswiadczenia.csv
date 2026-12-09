@@ -1,0 +1,5 @@
+"id","sytuacja","klucz"
+"UOA1","Po zmianie zespołu nikt nie jest wskazany jako osoba utrzymująca oświadczenie.","Wyznacz odpowiedzialność i termin przeglądu, nie przypisuj braku zmiany produktu samemu przekazaniu dokumentu."
+"UOA2","Zespół zmienił bibliotekę obsługującą nawigację. Wygląd pozostał taki sam, a oświadczenie pozostaje publiczne.","Sprawdź, czy zmiana narusza podstawę wcześniejszego wyniku. Nie polegaj wyłącznie na wyglądzie."
+"UOA3","Pierwotna ocena jest zachowana. W nowej wersji wykryto barierę, której poprzednio nie wykazano.","Zachowaj historię oceny. Skoryguj zakres aktualnej informacji i wskaż, co trzeba ponownie sprawdzić."
+"UOA4","Osoba odpowiedzialna sprawdziła nową wersję treści redakcyjnej, ale nie zbadała zmienionego mechanizmu logowania.","Zapisz zakres ponownej kontroli i nie przenoś wyniku na mechanizm logowania."
