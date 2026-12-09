@@ -1,0 +1,11 @@
+::UW26_KPA::Strona spełnia kryteria AA, ale nie spełnia jednego obowiązującego kryterium A i nie ma zgodnej alternatywy. Czy można deklarować AA? {
+=Nie, poziom AA obejmuje także kryteria A.#Dobrze. Poziomy są narastające.
+~Tak, jeśli zaliczono większość pozycji.#Zgodność nie jest wynikiem głosowania.
+~Tak, jeśli zaliczono jedno kryterium AAA.#Inne spełnione kryterium nie zastępuje wymagania A.
+}
+
+::UW26_AWE::Automatycznie podawane menu w wąskim widoku nie było sprawdzane. Na szerokim ekranie test zakończono pozytywnie. Co zapisać? {
+=Pozytywny wynik szerokiej wersji oraz brak próby wąskiej.#Dobrze. Ocena całej strony obejmuje oba automatycznie podawane warianty.
+~Pozytywny wynik obu, skoro mają ten sam adres.#Wspólny adres nie daje dowodu dla innej odmiany.
+~Usterkę w wąskiej wersji.#Brak próby nie oznacza potwierdzonej usterki.
+}

@@ -1,0 +1,9 @@
+id,sytuacja,wniosek
+"KPA1","Kryteria AA sprawdzono, ale jedno obowiązujące kryterium A pozostaje niespełnione. Nie ma zgodnej wersji alternatywnej.","Nie deklaruj AA; najpierw usuń barierę poziomu A."
+"KPA2","Spełniono wszystkie kryteria A i AA oraz pojedyncze kryterium AAA; pozostałe AAA nie są sprawdzone.","Nie podnoś poziomu do AAA. Dodatkowe spełnione kryterium można opisać osobno."
+"KPA3","W zestawieniu 95% pozycji ma wynik pozytywny, a przy pozostałych nie zaznaczono poziomu ani wyniku.","Procent nie potwierdza określonego poziomu; zweryfikuj brakujące pozycje i ich zakres."
+"KPA4","Oryginalny widok nie spełnia AA. Wersja alternatywna została niezależnie oceniona tylko na A.","To nie dowód spełnienia AA. Alternatywa musiałaby odpowiadać poziomowi objętemu oceną."
+"AWE1","Na szerokim ekranie kontakt jest dostępny; w automatycznie podanej wersji wąskiej nie da się go użyć klawiaturą.","Oceń wąski wariant i odnotuj barierę. Nie rozszerzaj pozytywnego wyniku z szerokiego ekranu."
+"AWE2","Ta sama strona w wąskim widoku używa innego menu. Test wykonała tylko osoba pracująca w układzie szerokim.","Opisz drugi wariant jako niesprawdzony, nie jako zgodny ani jako niespełniający wymagań."
+"AWE3","Szeroki i wąski układ mają różną kolejność wizualną. W każdej próbie czynność da się wykonać, ale zbadano tylko tę jedną czynność.","Zachowaj pozytywny wynik tej czynności osobno. Sam nie ustanawia zgodności całej strony."
+"AWE4","Widok mobilny ma link do alternatywy, lecz alternatywa nie zawiera kroku potrzebnego do wykonania zadania.","Sama obecność linku nie potwierdza zgodnej alternatywy, gdy brak równoważnej funkcji."

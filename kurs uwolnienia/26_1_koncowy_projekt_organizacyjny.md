@@ -3461,6 +3461,38 @@ W § 5.2.4 WCAG 2.2 podstawą spełnienia kryteriów mogą być tylko takie spos
 
 [Dwa pytania GIFT do §§29.93–29.94](materialy/26_1_jezyk_i_testy.gift).
 
+<a id="wcag-poziom-kumulatywny"></a>
+
+### 29.95. Poziom AA obejmuje także kryteria A
+
+[WCAG 2.2, §5.2.1](https://www.w3.org/TR/WCAG22/#conformance-level) opisuje poziomy narastająco: A obejmuje kryteria A, AA obejmuje A i AA, a AAA obejmuje A, AA i AAA. Ocenę można też oprzeć na zgodnej wersji alternatywnej na właściwym poziomie, z zachowaniem pozostałych wymagań zgodności. Nie przyznawaj poziomu przez liczenie zaliczonych pozycji ani przez zastąpienie brakującego kryterium innym.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| KPA1 | Kryteria AA sprawdzono, ale jedno obowiązujące kryterium A pozostaje niespełnione. Nie ma zgodnej wersji alternatywnej. | Nie deklaruj AA; najpierw usuń barierę poziomu A. |
+| KPA2 | Spełniono wszystkie kryteria A i AA oraz pojedyncze kryterium AAA; pozostałe AAA nie są sprawdzone. | Nie podnoś poziomu do AAA. Dodatkowe spełnione kryterium można opisać osobno. |
+| KPA3 | W zestawieniu 95% pozycji ma wynik pozytywny, a przy pozostałych nie zaznaczono poziomu ani wyniku. | Procent nie potwierdza określonego poziomu; zweryfikuj brakujące pozycje i ich zakres. |
+| KPA4 | Oryginalny widok nie spełnia AA. Wersja alternatywna została niezależnie oceniona tylko na A. | To nie dowód spełnienia AA. Alternatywa musiałaby odpowiadać poziomowi objętemu oceną. |
+
+**Praca własna:** [karty ćwiczeń (CSV)](materialy/26_1_karta_poziomu_i_wariantu.csv). Wskaż dokładny zakres dowodu i zapisz, czego nie sprawdzono. Źródło odczytano 9 XII 2026.
+
+<a id="wcag-warianty-ekranu"></a>
+
+### 29.96. Strona responsywna obejmuje automatycznie podawane warianty
+
+[WCAG 2.2, §5.2.2, uwaga 3](https://www.w3.org/TR/WCAG22/#full-pages) zalicza do pełnej strony warianty automatycznie prezentowane dla różnych rozmiarów ekranu. Każdy wariant ma spełniać wymagania albo mieć zgodną wersję alternatywną. Ten sam URL ani poprawny wynik na szerokim ekranie nie zastępują próby innego wariantu. W protokole zapisz, czym różnią się układy, który pokazano automatycznie i które czynności sprawdzono w każdym.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| AWE1 | Na szerokim ekranie kontakt jest dostępny; w automatycznie podanej wersji wąskiej nie da się go użyć klawiaturą. | Oceń wąski wariant i odnotuj barierę. Nie rozszerzaj pozytywnego wyniku z szerokiego ekranu. |
+| AWE2 | Ta sama strona w wąskim widoku używa innego menu. Test wykonała tylko osoba pracująca w układzie szerokim. | Opisz drugi wariant jako niesprawdzony, nie jako zgodny ani jako niespełniający wymagań. |
+| AWE3 | Szeroki i wąski układ mają różną kolejność wizualną. W każdej próbie czynność da się wykonać, ale zbadano tylko tę jedną czynność. | Zachowaj pozytywny wynik tej czynności osobno. Sam nie ustanawia zgodności całej strony. |
+| AWE4 | Widok mobilny ma link do alternatywy, lecz alternatywa nie zawiera kroku potrzebnego do wykonania zadania. | Sama obecność linku nie potwierdza zgodnej alternatywy, gdy brak równoważnej funkcji. |
+
+**Praca własna:** [karty ćwiczeń (CSV)](materialy/26_1_karta_poziomu_i_wariantu.csv). Wskaż dokładny zakres dowodu i zapisz, czego nie sprawdzono. Źródło odczytano 9 XII 2026.
+
+[Dwa pytania GIFT do §§29.95–29.96](materialy/26_1_poziom_i_wariant.gift).
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
