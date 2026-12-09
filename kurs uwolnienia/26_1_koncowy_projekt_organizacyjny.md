@@ -3493,6 +3493,23 @@ W § 5.2.4 WCAG 2.2 podstawą spełnienia kryteriów mogą być tylko takie spos
 
 [Dwa pytania GIFT do §§29.95–29.96](materialy/26_1_poziom_i_wariant.gift).
 
+<a id="wcag-kryterium-technika-wersja"></a>
+
+### 29.97. Kryterium, technika i wersja standardu odpowiadają na różne pytania
+
+Normatywną podstawą oceny są kryteria i wymagania wskazanej wersji WCAG. [Wprowadzenie W3C do materiałów objaśniających WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/intro.html) rozróżnia techniki wystarczające i doradcze. Techniki pomagają ocenić konkretne rozwiązanie i mogą działać w kombinacji, ale nie są jedynym dozwolonym sposobem spełnienia kryterium. Wersja standardu ma znaczenie: [WCAG 2.2](https://www.w3.org/TR/WCAG22/#parsing) oznacza 4.1.1 jako przestarzałe i usunięte. To nie zwalnia ze sprawdzenia obserwowalnej bariery według innego właściwego kryterium. W notatce zapisz wersję, kryterium, warunki próby i dowód; sprawdź to oddzielnie od umownego lub prawnego zakresu audytu.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| KTW1 | Raport wskazuje brak konkretnej techniki z katalogu W3C. Nie sprawdza działania w dostępny sposób za pomocą innej implementacji. | Sprawdź kryterium i zastosowaną alternatywną technikę. Brak jednej techniki nie dowodzi niespełnienia kryterium. |
+| KTW2 | Jedna wskazana technika została prawidłowo zastosowana do konkretnego pola formularza. Pozostałe pola nie były sprawdzane. | Nie rozszerzaj wniosku na cały formularz. Zapis dotyczy badanego zastosowania. |
+| KTW3 | Audyt wymienia niewdrożoną technikę wyłącznie doradczą, a kryteria objęte oceną udokumentowano osobno. | Opisz ją jako zalecenie poprawy, nie jako obniżenie deklarowanego poziomu. |
+| KTW4 | Narzędzie oznacza na czerwono 4.1.1 w raporcie nazwanym WCAG 2.2. | W tej wersji 4.1.1 usunięto. Skoryguj przypisanie; sprawdź, czy obserwacja wpływa na inne obowiązujące kryterium. |
+| KTW5 | Nieprawidłowa konstrukcja znacznika ma obserwowalny skutek: element sterujący nie ujawnia nazwy w sprawdzonym środowisku. | Nie zamykaj wyniku wyłącznie dlatego, że usunięto 4.1.1. Oddziel wynik walidatora od skutku i sprawdź właściwe kryterium, np. 4.1.2. |
+| KTW6 | Porównano dwa raporty oznaczone «AA». Jeden dotyczy 2.1, drugi 2.2, a pozostałe dane są niepełne. | Najpierw zapisz wersję i zakres każdego raportu. Skrót AA nie dowodzi porównywalności wszystkich pozycji. |
+
+**Praca własna:** [karty KTW (CSV)](materialy/26_1_karta_kryterium_i_techniki.csv) oraz [dwa pytania GIFT](materialy/26_1_kryterium_i_technika.gift). W KTW4 i KTW5 rozdziel etykietę narzędzia od zaobserwowanego skutku. Źródła odczytano 9 XII 2026. Te karty nie są oceną działającej strony ani deklaracją dostępności.
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.

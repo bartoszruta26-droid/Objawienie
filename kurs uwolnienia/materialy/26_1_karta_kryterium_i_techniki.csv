@@ -1,0 +1,7 @@
+id,sytuacja,wniosek
+"KTW1","Raport wskazuje brak konkretnej techniki z katalogu W3C. Nie sprawdza działania w dostępny sposób za pomocą innej implementacji.","Sprawdź kryterium i zastosowaną alternatywną technikę. Brak jednej techniki nie dowodzi niespełnienia kryterium."
+"KTW2","Jedna wskazana technika została prawidłowo zastosowana do konkretnego pola formularza. Pozostałe pola nie były sprawdzane.","Nie rozszerzaj wniosku na cały formularz. Zapis dotyczy badanego zastosowania."
+"KTW3","Audyt wymienia niewdrożoną technikę wyłącznie doradczą, a kryteria objęte oceną udokumentowano osobno.","Opisz ją jako zalecenie poprawy, nie jako obniżenie deklarowanego poziomu."
+"KTW4","Narzędzie oznacza na czerwono 4.1.1 w raporcie nazwanym WCAG 2.2.","W tej wersji 4.1.1 usunięto. Skoryguj przypisanie; sprawdź, czy obserwacja wpływa na inne obowiązujące kryterium."
+"KTW5","Nieprawidłowa konstrukcja znacznika ma obserwowalny skutek: element sterujący nie ujawnia nazwy w sprawdzonym środowisku.","Nie zamykaj wyniku wyłącznie dlatego, że usunięto 4.1.1. Oddziel wynik walidatora od skutku i sprawdź właściwe kryterium, np. 4.1.2."
+"KTW6","Porównano dwa raporty oznaczone «AA». Jeden dotyczy 2.1, drugi 2.2, a pozostałe dane są niepełne.","Najpierw zapisz wersję i zakres każdego raportu. Skrót AA nie dowodzi porównywalności wszystkich pozycji."

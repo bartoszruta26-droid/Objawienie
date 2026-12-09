@@ -1,0 +1,11 @@
+::UW26_KTW1::Narzędzie stwierdziło brak przykładowej techniki W3C, a innego sposobu realizacji nie sprawdzono. Co zrobić? {
+=Sprawdzić wymaganie kryterium oraz dowody dla użytej implementacji.#Dobrze. Techniki nie są jedynymi dozwolonymi rozwiązaniami.
+~Automatycznie uznać niezgodność, bo każda technika jest obowiązkowa.#Katalog technik jest informacyjny.
+~Pominąć wszelkie dalsze testy.#Trzeba ustalić wynik względem kryterium.
+}
+
+::UW26_KTW2::Walidator raportuje pozycję 4.1.1 w audycie WCAG 2.2, a pole nie ma dostępnej nazwy. Co zrobić? {
+=Skorygować przypisanie wersji i osobno sprawdzić właściwe kryterium dla dostępnej nazwy.#Dobrze. Usunięcie 4.1.1 nie usuwa zaobserwowanej bariery.
+~Zamknąć obie kwestie bez dalszej oceny.#Weryfikacja skutku pozostaje potrzebna.
+~Przypisać brak nazwy wyłącznie 4.1.1 w WCAG 2.2.#Wersja 2.2 nie zawiera już tego kryterium.
+}

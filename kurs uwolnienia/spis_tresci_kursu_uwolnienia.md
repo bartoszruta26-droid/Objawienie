@@ -1358,6 +1358,7 @@
 - [26.1: treść zewnętrzna i częściowa zgodność](26_1_koncowy_projekt_organizacyjny.md#czesciowa-zgodnosc-tresc-zewnetrzna) · [Karta CZT (CSV)](materialy/26_1_karta_tresci_zewnetrznej.csv) · [Pytania GIFT](materialy/26_1_deklaracja_i_czesciowa_zgodnosc.gift)
 - [26.1: brak wsparcia języka](26_1_koncowy_projekt_organizacyjny.md#czesciowa-zgodnosc-jezyk) · [Lista narzędzi użytych w testach](26_1_koncowy_projekt_organizacyjny.md#lista-narzedzi-testowanych) · [Karty JCP/ZTA (CSV)](materialy/26_1_karta_jezyk_i_testy.csv) · [Pytania GIFT](materialy/26_1_jezyk_i_testy.gift)
 - [Karty poziomu i wariantu (CSV)](materialy/26_1_karta_poziomu_i_wariantu.csv) · [Poziom AA obejmuje także kryteria A](26_1_koncowy_projekt_organizacyjny.md#wcag-poziom-kumulatywny) · [Strona responsywna obejmuje automatycznie podawane warianty](26_1_koncowy_projekt_organizacyjny.md#wcag-warianty-ekranu) · [Pytania GIFT](materialy/26_1_poziom_i_wariant.gift)
+- [Kryterium, technika i wersja WCAG](26_1_koncowy_projekt_organizacyjny.md#wcag-kryterium-technika-wersja) · [Karty KTW (CSV)](materialy/26_1_karta_kryterium_i_techniki.csv) · [Pytania GIFT](materialy/26_1_kryterium_i_technika.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 
