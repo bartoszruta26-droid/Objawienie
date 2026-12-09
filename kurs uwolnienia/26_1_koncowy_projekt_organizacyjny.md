@@ -3702,6 +3702,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta OPP (CSV)](materialy/26_1_karta_przejscia_procesu.csv) i [dwa pytania GIFT](materialy/26_1_przejscie_procesu.gift). Dla OPP2 i OPP4 zapisz stan początkowy, działanie, stan końcowy i faktycznie wykonaną kontrolę. Jeśli działania nie wykonano, oznacz „nietestowane”. Źródło odczytano 9 XII 2026. Scenki fikcyjne; nie zastępują odrębnej próby dostępności rzeczywistej usługi.
 
+<a id="wcag-em-oswiadczenie-o-wyniku"></a>
+
+### 30.7. Oświadczenie o wyniku oceny nie jest automatycznie deklaracją zgodności
+
+**Cel:** umieć podać wynik oceny bez rozszerzania go na niebadany zakres. [W3C WCAG-EM 2.0, krok 5.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) opisuje opcjonalne oświadczenie o wyniku oceny. Metodologia zaznacza, że w większości sytuacji jej zastosowanie samo nie uzasadnia deklaracji zgodności całego produktu z WCAG. Przy publicznym oświadczeniu według kroku 5.3 odróżnij wymagane etapy metody, zgodność wszystkich ocenionych próbek z celem i zobowiązanie właściciela do utrzymywania aktualności oświadczenia. Zapisz datę wydania, konkretną wersję wytycznych i ich adres, badany poziom, zakres produktu, technologie, na których się oparto, i przyjętą podstawę wsparcia dostępności. Nie utożsamiaj tego ćwiczenia z ustawową deklaracją dostępności.
+
+| Karta | Scenka | Następna czynność |
+|---|---|---|
+| OWD1 | Sprawdzono próbkę pięciu stanów według WCAG-EM; żaden nie wykazał bariery. Szkic mówi: „cały serwis jest zgodny z AA”. | Zastąp ten wniosek opisem zbadanej próbki, jej zakresu i granic. Nie zastępuj odrębnych warunków deklaracji zgodności wynikiem z próbki. |
+| OWD2 | Datę publikacji oświadczenia wpisano jako datę audytu. Między audytem a publikacją wymieniono formularz. | Rozdziel datę pomiaru, wersję produktu i datę oświadczenia. Nie obejmuj starszym wynikiem nowego formularza bez właściwej kontroli. |
+| OWD3 | Oświadczenie przywołuje „WCAG” bez wersji i nie mówi, które części produktu oraz konfiguracje objęto oceną. | Dodaj tytuł, wersję i adres wytycznych, badany poziom, definicję produktu, technologie stanowiące podstawę oraz opis przyjętej podstawy wsparcia dostępności. |
+| OWD4 | Po jednej nieudanej czynności raport nazywa aplikację „częściowo zgodną”, nie podając podstawy ani powodu. | Opisz konkretną barierę. Nie używaj terminu „częściowa zgodność” jako dowolnej kategorii punktowej; kroki metodologii odsyłają do odrębnych warunków WCAG. |
+| OWD5 | Wyniki są dostępne publicznie jako obraz bez alternatywy tekstowej, choć zespół ma tekst źródłowy. | Przygotuj czytelną, dostępną treść oświadczenia i towarzyszących wyników. Dostępność raportu to osobne wymaganie praktyczne, nie dowód dostępności produktu. |
+
+**Praca własna:** [karta OWD (CSV)](materialy/26_1_karta_oswiadczenia_oceny.csv) i [dwa pytania GIFT](materialy/26_1_oswiadczenie_oceny.gift). W OWD1 napisz zdanie, które nie wykracza poza to, co sprawdzono. W OWD2 wskaż, która część produktu wymaga świeżej weryfikacji. Źródło odczytano 9 XII 2026. To scenki szkoleniowe, nie oświadczenie o rzeczywistym produkcie.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

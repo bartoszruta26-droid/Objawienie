@@ -1366,6 +1366,7 @@
 - [Raport czytelny maszynowo](26_1_koncowy_projekt_organizacyjny.md#wcag-em-raport-czytelny-maszynowo) · [Karty RCM (CSV)](materialy/26_1_karta_raportu_maszynowego.csv) · [Pytania GIFT](materialy/26_1_raport_maszynowy.gift)
 - [Porównanie wyników prób](26_1_koncowy_projekt_organizacyjny.md#wcag-em-porownanie-wynikow-prob) · [Karty PWP (CSV)](materialy/26_1_karta_porownania_prob.csv) · [Pytania GIFT](materialy/26_1_porownanie_prob.gift)
 - [Sprawdzenie przejścia w procesie](26_1_koncowy_projekt_organizacyjny.md#wcag-em-ocena-przejscia-procesu) · [Karty OPP (CSV)](materialy/26_1_karta_przejscia_procesu.csv) · [Pytania GIFT](materialy/26_1_przejscie_procesu.gift)
+- [Oświadczenie o wyniku oceny](26_1_koncowy_projekt_organizacyjny.md#wcag-em-oswiadczenie-o-wyniku) · [Karty OWD (CSV)](materialy/26_1_karta_oswiadczenia_oceny.csv) · [Pytania GIFT](materialy/26_1_oswiadczenie_oceny.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

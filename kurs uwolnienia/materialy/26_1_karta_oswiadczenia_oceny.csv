@@ -1,0 +1,6 @@
+"id","scenka","następna czynność"
+"OWD1","Sprawdzono próbkę pięciu stanów według WCAG-EM; żaden nie wykazał bariery. Szkic mówi: „cały serwis jest zgodny z AA”.","Zastąp ten wniosek opisem zbadanej próbki, jej zakresu i granic. Nie zastępuj odrębnych warunków deklaracji zgodności wynikiem z próbki."
+"OWD2","Datę publikacji oświadczenia wpisano jako datę audytu. Między audytem a publikacją wymieniono formularz.","Rozdziel datę pomiaru, wersję produktu i datę oświadczenia. Nie obejmuj starszym wynikiem nowego formularza bez właściwej kontroli."
+"OWD3","Oświadczenie przywołuje „WCAG” bez wersji i nie mówi, które części produktu oraz konfiguracje objęto oceną.","Dodaj tytuł, wersję i adres wytycznych, badany poziom, definicję produktu, technologie stanowiące podstawę oraz opis przyjętej podstawy wsparcia dostępności."
+"OWD4","Po jednej nieudanej czynności raport nazywa aplikację „częściowo zgodną”, nie podając podstawy ani powodu.","Opisz konkretną barierę. Nie używaj terminu „częściowa zgodność” jako dowolnej kategorii punktowej; kroki metodologii odsyłają do odrębnych warunków WCAG."
+"OWD5","Wyniki są dostępne publicznie jako obraz bez alternatywy tekstowej, choć zespół ma tekst źródłowy.","Przygotuj czytelną, dostępną treść oświadczenia i towarzyszących wyników. Dostępność raportu to osobne wymaganie praktyczne, nie dowód dostępności produktu."

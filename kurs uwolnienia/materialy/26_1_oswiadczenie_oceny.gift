@@ -1,0 +1,11 @@
+::OWD Q1:: W wybranej próbce nie wykryto bariery. Czy można z tego powodu wpisać zgodność całego serwisu z WCAG AA? {
+  =Nie. Wynik opisz razem z zakresem i ograniczeniami próbki.#Metodologia oceny sama nie dowodzi zgodności całego produktu.
+  ~Tak, pod warunkiem opublikowania raportu.#Publikacja nie powiększa zakresu badania.
+  ~Tak, jeżeli wszystkich pięć stanów miało wynik pozytywny.#Pięć stanów to wciąż zakres próbki.
+}
+
+::OWD Q2:: Formularz zmieniono po ocenie, ale przed publikacją oświadczenia. Jak postąpić? {
+  =Rozdzielić daty i zakres wersji, a dla nowego formularza uzyskać świeży dowód.#Starsza obserwacja nie przesądza działania nowej wersji.
+  ~Uznać zmianę za ocenioną, bo adres został bez zmian.#Adres nie identyfikuje wersji formularza.
+  ~Podmienić datę oceny na datę publikacji.#Data komunikatu nie jest datą testu.
+}
