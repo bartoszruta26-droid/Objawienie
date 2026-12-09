@@ -3910,6 +3910,42 @@ Krok 5.1 dopuszcza raportowanie wyników według próbek albo zestawienie zbiorc
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 5.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
 
+<a id="wcag-em-brak-tresci-a-brak-testu"></a>
+
+### 30.19. Brak treści potrzebnej do oceny to nie to samo co brak testu
+
+Krok 4.1 WCAG-EM odróżnia kryterium spełnione z powodu braku odnoszącej się do niego treści od sytuacji, w której nie wiadomo, co dana próbka zawiera. Raport może wyróżnić stwierdzony brak odpowiedniej treści. Takie oznaczenie dotyczy sprawdzonej próbki lub stanu, nie pozostałych widoków produktu.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| BTT1 | W zbadanym widoku nie ma nagrania wideo; ocena dotyczy napisów do nagrania. | Oznacz brak treści związanej z tym kryterium w sprawdzonym widoku. Nie rozciągaj ustalenia na produkt. |
+| BTT2 | Wideo jest widoczne, lecz tester nie uruchomił go i nie zweryfikował napisów. | Zapisz brak kontroli. Nie oznaczaj braku treści, bo materiał jest obecny. |
+| BTT3 | Widok początkowy nie ma nagrania, ale po wejściu w szczegóły pojawia się materiał. | Zachowaj odrębne obserwacje stanów. Wynik widoku początkowego nie zastępuje sprawdzenia materiału. |
+| BTT4 | Środowisko testowe nie otworzyło widoku z powodu błędu ładowania. | Treść widoku pozostaje nieustalona. Nie zaliczaj kryterium z powodu rzekomego braku materiału. |
+| BTT5 | Sprawdzono jedną próbkę bez formularza, a inna próbka zawiera formularz. | Wniosek o braku formularza dotyczy pierwszej próbki. Druga wymaga własnej kontroli odnoszących się do niej kryteriów. |
+
+**Praca własna:** [karty BTT (CSV)](materialy/26_1_karta_brak_tresci_a_test.csv) i [dwa pytania GIFT](materialy/26_1_brak_tresci_a_test.gift). Scenariusze są fikcyjne; nie oceniają zgodności rzeczywistego produktu.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 4.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
+<a id="wcag-em-wersja-alternatywna-w-probie"></a>
+
+### 30.20. Próbka obejmuje również ewentualną wersję alternatywną
+
+W kroku 4.1 WCAG-EM wersje alternatywne rozpatruje się wraz z próbką, do której się odnoszą, zamiast liczyć je ponownie jako niezależne próbki. Oznaczenie pliku jako alternatywy nie czyni go wersją zgodną: trzeba zweryfikować warunki, m.in. równoważność treści i funkcji oraz dostępność drogi do wersji. To karta przygotowania oceny, nie potwierdzenie dostępności rzeczywistego produktu.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| WAP1 | Badany widok zawiera odsyłacz do wersji, która ma mieć te same informacje i funkcje. | Zanotuj powiązanie w ramach jednej próbki i sprawdź warunki właściwe dla wersji alternatywnej. |
+| WAP2 | Oceniono wyłącznie wersję z odsyłacza, bez sprawdzenia drogi od pierwszego widoku. | Zapisz brak dowodu dostępności drogi. Nie traktuj oceny wersji jako dowodu, że użytkownik może do niej dotrzeć. |
+| WAP3 | Wersja opisana jako alternatywa ma opis informacyjny, ale nie umożliwia wykonania funkcji wersji głównej. | Nie przypisuj jej równoważności funkcjonalnej; opisz brak i pozostaw wynik do oceny. |
+| WAP4 | Dwie wersje reprezentują początek i dalsze kroki tego samego procesu, a jedna ścieżka traci ważny etap. | Dokumentuj różnicę i nie przyjmuj, że zgodność jednego ekranu dowodzi kompletności ścieżki. |
+| WAP5 | Wykaz pokazuje stronę źródłową i jej alternatywę jako dwa rzekomo niezależne trafienia. | Połącz je w jednej pozycji oceny, zachowując odrębne dowody związane z każdą wersją. |
+
+**Praca własna:** [karty WAP (CSV)](materialy/26_1_karta_wersja_alternatywna_proby.csv) i [dwa pytania GIFT](materialy/26_1_wersja_alternatywna_proby.gift). Scenariusze są fikcyjne; nie oceniają zgodności rzeczywistego produktu.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 4.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

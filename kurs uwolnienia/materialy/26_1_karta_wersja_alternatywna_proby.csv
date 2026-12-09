@@ -1,0 +1,6 @@
+"Karta","Fikcyjna sytuacja","Następna czynność"
+"WAP1","Badany widok zawiera odsyłacz do wersji, która ma mieć te same informacje i funkcje.","Zanotuj powiązanie w ramach jednej próbki i sprawdź warunki właściwe dla wersji alternatywnej."
+"WAP2","Oceniono wyłącznie wersję z odsyłacza, bez sprawdzenia drogi od pierwszego widoku.","Zapisz brak dowodu dostępności drogi. Nie traktuj oceny wersji jako dowodu, że użytkownik może do niej dotrzeć."
+"WAP3","Wersja opisana jako alternatywa ma opis informacyjny, ale nie umożliwia wykonania funkcji wersji głównej.","Nie przypisuj jej równoważności funkcjonalnej; opisz brak i pozostaw wynik do oceny."
+"WAP4","Dwie wersje reprezentują początek i dalsze kroki tego samego procesu, a jedna ścieżka traci ważny etap.","Dokumentuj różnicę i nie przyjmuj, że zgodność jednego ekranu dowodzi kompletności ścieżki."
+"WAP5","Wykaz pokazuje stronę źródłową i jej alternatywę jako dwa rzekomo niezależne trafienia.","Połącz je w jednej pozycji oceny, zachowując odrębne dowody związane z każdą wersją."

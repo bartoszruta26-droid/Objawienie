@@ -1,0 +1,11 @@
+::BTT01:: Nagranie występuje, ale nikt nie sprawdził jego napisów. Jaki wpis pasuje? {
+=Kontroli napisów nie wykonano.#Treść związana z kryterium jest obecna.
+~Treść nie występuje.#Wideo zaobserwowano.
+~Kryterium zostało spełnione.#Nie przeprowadzono kontroli.
+}
+
+::BTT02:: W sprawdzonym widoku nie ma żadnego wideo, a drugi widok nie był dostępny. Co wolno zapisać? {
+=Brak wideo w pierwszym widoku; stan drugiego nieustalony.#Granice obu obserwacji są różne.
+~Brak wideo w całym produkcie.#Drugiego widoku nie zbadano.
+~Brak sprawdzenia pierwszego widoku.#Pierwszy widok zbadano.
+}

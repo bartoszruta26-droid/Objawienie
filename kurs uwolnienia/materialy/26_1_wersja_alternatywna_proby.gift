@@ -1,0 +1,11 @@
+::WAP01:: W wykazie zapisano stronę źródłową i jej właściwą wersję alternatywną. Jak je oceniać? {
+=Jako powiązaną próbkę, z dowodami dotyczącymi obu wersji.#Wersja jest częścią oceny próbki.
+~Jako dwa niezależne wyniki próby.#To sztucznie dubluje pozycję.
+~Tylko na podstawie nazwy wersji alternatywnej.#Nazwa nie zastępuje warunków zgodności.
+}
+
+::WAP02:: Wersja alternatywna ma te same informacje, ale nie daje wykonać istotnej funkcji. Co odnotować? {
+=Brak równoważności tej funkcji.#Sama zgodność informacji nie wystarcza.
+~Pełną równoważność z powodu zgodności tekstu.#Utracono funkcję.
+~Brak widoku źródłowego.#Opis nie potwierdza takiego braku.
+}

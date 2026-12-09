@@ -1,0 +1,6 @@
+"Karta","Fikcyjna sytuacja","Następna czynność"
+"BTT1","W zbadanym widoku nie ma nagrania wideo; ocena dotyczy napisów do nagrania.","Oznacz brak treści związanej z tym kryterium w sprawdzonym widoku. Nie rozciągaj ustalenia na produkt."
+"BTT2","Wideo jest widoczne, lecz tester nie uruchomił go i nie zweryfikował napisów.","Zapisz brak kontroli. Nie oznaczaj braku treści, bo materiał jest obecny."
+"BTT3","Widok początkowy nie ma nagrania, ale po wejściu w szczegóły pojawia się materiał.","Zachowaj odrębne obserwacje stanów. Wynik widoku początkowego nie zastępuje sprawdzenia materiału."
+"BTT4","Środowisko testowe nie otworzyło widoku z powodu błędu ładowania.","Treść widoku pozostaje nieustalona. Nie zaliczaj kryterium z powodu rzekomego braku materiału."
+"BTT5","Sprawdzono jedną próbkę bez formularza, a inna próbka zawiera formularz.","Wniosek o braku formularza dotyczy pierwszej próbki. Druga wymaga własnej kontroli odnoszących się do niej kryteriów."
