@@ -1,0 +1,6 @@
+id,scenka,nastepna_czynnosc
+"TZA1","Regulamin ma pełną wersję HTML. Opcjonalny obraz SVG powtarza jedynie widoczny znak dekoracyjny.","Nie uznawaj SVG za konieczne do odczytu regulaminu tylko dlatego, że występuje. Nadal uwzględnij, czy ten obraz nie przeszkadza w użyciu strony."
+"TZA2","Komunikat o zmianie terminu jest dostępny jedynie w PDF. Na stronie znajduje się tylko nazwa pliku.","Wskaż zależność dostępu do komunikatu od PDF i dobierz ten dokument jako próbkę. Sam wykaz technologii nie potwierdza dostępności PDF."
+"TZA3","Strona ma opis przycisku, ale zapis terminu działa wyłącznie w interaktywnym formularzu JavaScript.","Wskaż JavaScript jako zależność funkcji zapisu. Sam tekst opisujący zapis nie jest jego działającym odpowiednikiem."
+"TZA4","W eksporterze widnieje etykieta «oparty na szablonie X». W produkcie są dwie różne wersje szablonu ze zmienionymi kontrolkami.","Jeżeli wersje są znane, zapisz je oddzielnie i dobierz próby odpowiadające istotnym różnicom."
+"TZA5","W wykazie stron widnieje «HTML i CSS». Nie opisano funkcji, które zależą od skryptów i dokumentów.","Uzupełnij powiązanie technologii z informacją lub czynnością. Taka lista nie wystarcza do doboru próbek."

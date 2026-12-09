@@ -1370,6 +1370,8 @@
 - [Konfiguracje oczekiwane i sprawdzone](26_1_koncowy_projekt_organizacyjny.md#wcag-em-oczekiwane-konfiguracje-wsparcia) · [Karty KWS (CSV)](materialy/26_1_karta_konfiguracji_wsparcia.csv) · [Pytania GIFT](materialy/26_1_konfiguracje_wsparcia.gift)
 - [Uzgodnione wymagania dodatkowe](26_1_koncowy_projekt_organizacyjny.md#wcag-em-uzgodnione-wymagania-dodatkowe) · [Karty DWA (CSV)](materialy/26_1_karta_dodatkowych_wymagan_audytu.csv) · [Pytania GIFT](materialy/26_1_dodatkowe_wymagania_audytu.gift)
 - [Granice produktu i współdzielone widoki](26_1_koncowy_projekt_organizacyjny.md#wcag-em-granice-samodzielnego-produktu) · [Karty GSP (CSV)](materialy/26_1_karta_granic_produktu.csv) · [Pytania GIFT](materialy/26_1_granice_produktu.gift)
+- [Technologia użyta a technologia, od której zależy dostęp do funkcji](26_1_koncowy_projekt_organizacyjny.md#wcag-em-technologie-zaleznosci) · [Karty TZA (CSV)](materialy/26_1_karta_zaleznosci_technologiczne.csv) · [Pytania GIFT](materialy/26_1_zaleznosci_technologiczne.gift)
+- [Próbki istotne dla dostępności, choć rzadko odwiedzane](26_1_koncowy_projekt_organizacyjny.md#wcag-em-inne-istotne-probki) · [Karty IWP (CSV)](materialy/26_1_karta_istotne_probki.csv) · [Pytania GIFT](materialy/26_1_istotne_probki.gift)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

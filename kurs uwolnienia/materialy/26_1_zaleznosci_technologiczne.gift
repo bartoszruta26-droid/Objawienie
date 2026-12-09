@@ -1,0 +1,11 @@
+::UW26_TZA1:: Kiedy sam PDF jest zależnością, którą należy uwzględnić przy doborze próbek? {
+=Gdy kluczowa informacja jest tylko w PDF.#Wykaz wiąże format z informacją potrzebną odbiorcy.
+~Za każdym razem, gdy rozszerzenie PDF pojawia się na stronie.#Obecność formatu nie dowodzi zależności.
+~Wyłącznie po stwierdzeniu błędu w PDF.#Dobór próby poprzedza wynik kontroli.
+}
+
+::UW26_TZA2:: Co wynika z wpisu: formularz zapisu zależy od JavaScript? {
+=Plan próby powinien objąć tę funkcję w jej rzeczywistym wariancie.#Wykaz pomaga dobrać reprezentatywną próbę.
+~Zapis potwierdza wsparcie każdego czytnika.#Potrzebne są osobne dowody.
+~Opis formularza zastępuje jego działanie.#Opis nie wykonuje zadania.
+}

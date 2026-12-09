@@ -3766,6 +3766,42 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta GSP (CSV)](materialy/26_1_karta_granic_produktu.csv) i [dwa pytania GIFT](materialy/26_1_granice_produktu.gift). W GSP2 opisz, co następuje po formularzu i czy bez tego kroku zadanie jest ukończone. W GSP3 zapisz uzasadnienie granicy i nazwę produktu, której użyjesz w raporcie. Przykłady są fikcyjne; nie stanowią oświadczenia o zgodności. Odczyt źródła: 9 XII 2026.
 
+<a id="wcag-em-technologie-zaleznosci"></a>
+
+### 30.11. Technologia użyta a technologia, od której zależy dostęp do funkcji
+
+W kroku 2.4 WCAG-EM sporządź wykaz technologii, od których zależy spełnienie wymagań dostępności w ocenianym produkcie. Zadaj pytanie: jaką informację lub czynność tracimy, gdy danego sposobu użycia nie ma albo nie jest dostępny? Zapisz technologię obok funkcji i wariantu, a listę wykorzystaj do doboru reprezentatywnych próbek. To nie jest badanie wsparcia technologii asystujących z §29.89. Nazwy i wersje systemu redakcyjnego, biblioteki lub projektu interfejsu mogą pomóc później odtworzyć wynik, ale samo wymienienie narzędzia nie jest dowodem zgodności.
+
+| Karta | Scenka | Następna czynność |
+| --- | --- | --- |
+| TZA1 | Regulamin ma pełną wersję HTML. Opcjonalny obraz SVG powtarza jedynie widoczny znak dekoracyjny. | Nie uznawaj SVG za konieczne do odczytu regulaminu tylko dlatego, że występuje. Nadal uwzględnij, czy ten obraz nie przeszkadza w użyciu strony. |
+| TZA2 | Komunikat o zmianie terminu jest dostępny jedynie w PDF. Na stronie znajduje się tylko nazwa pliku. | Wskaż zależność dostępu do komunikatu od PDF i dobierz ten dokument jako próbkę. Sam wykaz technologii nie potwierdza dostępności PDF. |
+| TZA3 | Strona ma opis przycisku, ale zapis terminu działa wyłącznie w interaktywnym formularzu JavaScript. | Wskaż JavaScript jako zależność funkcji zapisu. Sam tekst opisujący zapis nie jest jego działającym odpowiednikiem. |
+| TZA4 | W eksporterze widnieje etykieta «oparty na szablonie X». W produkcie są dwie różne wersje szablonu ze zmienionymi kontrolkami. | Jeżeli wersje są znane, zapisz je oddzielnie i dobierz próby odpowiadające istotnym różnicom. |
+| TZA5 | W wykazie stron widnieje «HTML i CSS». Nie opisano funkcji, które zależą od skryptów i dokumentów. | Uzupełnij powiązanie technologii z informacją lub czynnością. Taka lista nie wystarcza do doboru próbek. |
+
+**Praca własna:** [karta TZA (CSV)](materialy/26_1_karta_zaleznosci_technologiczne.csv) i [dwa pytania GIFT](materialy/26_1_zaleznosci_technologiczne.gift). Scenariusze są fikcyjne. Wskazanie próbki nie oznacza, że ją zbadano ani że spełnia WCAG.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 2.4](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
+<a id="wcag-em-inne-istotne-probki"></a>
+
+### 30.12. Próbki istotne dla dostępności, choć rzadko odwiedzane
+
+Krok 2.5 uzupełnia listę częstych widoków o miejsca, które są istotne dla osób z niepełnosprawnościami albo dla bezpiecznego wykonania zadania. Mogą to być ustawienia dostępności, instrukcje, kanały pomocy lub ważne ekrany obsługi danych. Mały ruch nie przesądza o pominięciu. Dla każdej dodanej próbki odnotuj, dlaczego jest ważna i jaki stan lub zadanie ma objąć. Jeżeli dana próbka została już wybrana jako widok wspólny, dopisz powód zamiast powielać wiersz.
+
+| Karta | Scenka | Następna czynność |
+| --- | --- | --- |
+| IWP1 | Instrukcja zmiany wielkości tekstu jest dostępna tylko po wejściu do rzadko otwieranej pomocy. | Dodaj instrukcję jako istotną próbkę i zapisz, czy pokazuje, jak znaleźć ustawienie oraz wrócić do zadania. |
+| IWP2 | Kontakt w sprawie niedostępnego formularza widnieje już w próbie jako wspólny widok stopki. | Dodaj powód dotyczący dostępności, bez podwójnego liczenia tego samego widoku. |
+| IWP3 | Większość wejść prowadzi do strony głównej. Zmiana formy powiadomień jest rzadka, lecz potrzebna niektórym odbiorcom. | Dobierz stan ustawień i potwierdzenie zmiany, nawet przy małym ruchu. |
+| IWP4 | Próba widoków pomija rzadko wyświetlany ekran obsługi danych osobowych, który należy do ocenianego procesu. | Uwzględnij istotny ekran w planie i opisz sposób bezpiecznej próby na danych fikcyjnych. |
+| IWP5 | Zespół ma test pierwszego otwarcia panelu pomocy, ale nie ma próby wyszukania informacji o wsparciu. | Dopisz konkretną czynność oraz obserwowalny rezultat; samo otwarcie panelu nie odpowiada na pytanie o znalezienie informacji. |
+
+**Praca własna:** [karta IWP (CSV)](materialy/26_1_karta_istotne_probki.csv) i [dwa pytania GIFT](materialy/26_1_istotne_probki.gift). Scenariusze są fikcyjne. Wskazanie próbki nie oznacza, że ją zbadano ani że spełnia WCAG.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 2.5](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

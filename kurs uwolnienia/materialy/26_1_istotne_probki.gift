@@ -1,0 +1,11 @@
+::UW26_IWP1:: Czy mało odwiedzaną instrukcję ustawień dostępności można pominąć tylko ze względu na ruch? {
+=Nie. Wskaż jej znaczenie dla odbiorcy i dobierz odpowiednią próbkę.#Częstotliwość nie zastępuje oceny znaczenia.
+~Tak, do próby wchodzą tylko najczęstsze widoki.#Krok 2.5 uzupełnia właśnie widoki częste.
+~Tak, jeżeli istnieje dowolna strona pomocy.#Inna strona nie musi mieć tej samej informacji.
+}
+
+::UW26_IWP2:: Widok kontaktu jest już w próbie jako część wspólna. Co zrobić, gdy jest też ważny dla zgłaszania barier? {
+=Dodać drugie uzasadnienie przy tej samej próbce.#Jedna próbka może odpowiadać kilku kryteriom doboru.
+~Policzyć go dwa razy jako dwa różne widoki.#Dwa powody nie tworzą dwóch widoków.
+~Pominąć próbę, bo formularz nie jest na stronie głównej.#Miejsce w nawigacji nie rozstrzyga znaczenia.
+}
