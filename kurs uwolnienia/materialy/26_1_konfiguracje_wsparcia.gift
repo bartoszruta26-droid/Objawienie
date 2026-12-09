@@ -1,0 +1,11 @@
+::KWS Q1:: W uzgodnionym zestawie są trzy kombinacje. Dziennik dokumentuje użycie dwóch. Co zapisać o trzeciej? {
+  =Oczekiwana, ale niesprawdzona.#Uzgodniony zakres nie zastępuje udokumentowanej próby.
+  ~Pozytywnie zweryfikowana przez sam zapis w planie.#Plan nie jest wynikiem.
+  ~Niezgodna z WCAG bez dalszej próby.#Brak obserwacji nie rozstrzyga wyniku.
+}
+
+::KWS Q2:: W trakcie oceny użyto dodatkowej konfiguracji dla jednego widoku. Jak uzupełnić zapis? {
+  =Wskazać rozszerzoną konfigurację, powód i konkretny widok, w którym jej użyto.#To pozwala odtworzyć rzeczywisty zakres próby.
+  ~Wstecznie oznaczyć wszystkie wyniki jako uzyskane w obu konfiguracjach.#Nie wykonano takich powtórzeń.
+  ~Pominąć dodatkową konfigurację, skoro nie była w pierwotnym planie.#Krok 1.3 dopuszcza udokumentowane rozszerzenie.
+}

@@ -3718,6 +3718,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta OWD (CSV)](materialy/26_1_karta_oswiadczenia_oceny.csv) i [dwa pytania GIFT](materialy/26_1_oswiadczenie_oceny.gift). W OWD1 napisz zdanie, które nie wykracza poza to, co sprawdzono. W OWD2 wskaż, która część produktu wymaga świeżej weryfikacji. Źródło odczytano 9 XII 2026. To scenki szkoleniowe, nie oświadczenie o rzeczywistym produkcie.
 
+<a id="wcag-em-oczekiwane-konfiguracje-wsparcia"></a>
+
+### 30.8. Oczekiwane konfiguracje dostępności a konfiguracje faktycznie sprawdzone
+
+**Cel:** rozdziel, z czym produkt ma działać, od tego, na czym wykonano konkretną próbę. [W3C WCAG-EM 2.0, krok 1.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) opisuje uzgodnienie minimalnego zestawu kombinacji systemu, przeglądarki, technologii asystujących i innych programów po stronie użytkownika, odpowiednio do kontekstu produktu. Zestaw może być rozszerzony w trakcie oceny. W zapisie przypisz faktyczne środowisko do funkcji lub wyniku; nie przedstawiaj samego planu jako dowodu działania. Określenie poziomu WCAG i ustalenie konfiguracji służą różnym pytaniom i powinny występować osobno w raporcie.
+
+| Karta | Scenka | Następna czynność |
+|---|---|---|
+| KWS1 | Zlecenie podaje trzy osobne listy: systemy, przeglądarki i czytniki ekranu. Nie wskazano, które składniki mają działać razem. | Uzgodnij konkretne kombinacje używane przez odbiorców. Trzy listy nie są jeszcze listą sprawdzanych konfiguracji. |
+| KWS2 | Przyjęto trzy kombinacje, ale fikcyjny dziennik testów zawiera wynik dla dwóch. | Odróżnij oczekiwany zestaw od zrealizowanej próby. Trzecią kombinację oznacz jako niesprawdzoną. |
+| KWS3 | Audyt zamkniętego intranetu przyjął konfiguracje znane administratorowi. Ten sam skrót ma zostać użyty na portalu publicznym. | Ustal osobno typowych odbiorców portalu, technologię i język. Zestaw ograniczony do środowiska wewnętrznego nie jest automatycznie reprezentatywny na zewnątrz. |
+| KWS4 | Podczas oceny znaleziono widok, którego nie można rzetelnie ocenić w początkowym zestawie. Wykonano dodatkowy test w innej kombinacji. | Odnotuj rozszerzenie zestawu, przyczynę i dokładny zakres dodatkowej próby. Nie przypisuj jej wstecz do wszystkich wcześniejszych wyników. |
+| KWS5 | Fikcyjna aplikacja odtwarza nagrania i ma kontrolkę napisów. Test potwierdził przycisk tylko w jednej konfiguracji. | Zapisz konkretną funkcję i potwierdzoną kombinację. Pojedynczy wynik nie dowodzi wsparcia we wszystkich przeglądarkach i technologiach asystujących. |
+
+**Praca własna:** [karta KWS (CSV)](materialy/26_1_karta_konfiguracji_wsparcia.csv) i [dwa pytania GIFT](materialy/26_1_konfiguracje_wsparcia.gift). W KWS2 zaznacz oczekiwaną, testowaną i niesprawdzoną konfigurację, a w KWS4 przypisz nowy wynik do właściwego widoku. Źródło odczytano 9 XII 2026. Scenki fikcyjne, bez testu rzeczywistego produktu.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

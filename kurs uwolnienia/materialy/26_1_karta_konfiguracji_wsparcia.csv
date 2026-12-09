@@ -1,0 +1,6 @@
+"id","scenka","następna czynność"
+"KWS1","Zlecenie podaje trzy osobne listy: systemy, przeglądarki i czytniki ekranu. Nie wskazano, które składniki mają działać razem.","Uzgodnij konkretne kombinacje używane przez odbiorców. Trzy listy nie są jeszcze listą sprawdzanych konfiguracji."
+"KWS2","Przyjęto trzy kombinacje, ale fikcyjny dziennik testów zawiera wynik dla dwóch.","Odróżnij oczekiwany zestaw od zrealizowanej próby. Trzecią kombinację oznacz jako niesprawdzoną."
+"KWS3","Audyt zamkniętego intranetu przyjął konfiguracje znane administratorowi. Ten sam skrót ma zostać użyty na portalu publicznym.","Ustal osobno typowych odbiorców portalu, technologię i język. Zestaw ograniczony do środowiska wewnętrznego nie jest automatycznie reprezentatywny na zewnątrz."
+"KWS4","Podczas oceny znaleziono widok, którego nie można rzetelnie ocenić w początkowym zestawie. Wykonano dodatkowy test w innej kombinacji.","Odnotuj rozszerzenie zestawu, przyczynę i dokładny zakres dodatkowej próby. Nie przypisuj jej wstecz do wszystkich wcześniejszych wyników."
+"KWS5","Fikcyjna aplikacja odtwarza nagrania i ma kontrolkę napisów. Test potwierdził przycisk tylko w jednej konfiguracji.","Zapisz konkretną funkcję i potwierdzoną kombinację. Pojedynczy wynik nie dowodzi wsparcia we wszystkich przeglądarkach i technologiach asystujących."
