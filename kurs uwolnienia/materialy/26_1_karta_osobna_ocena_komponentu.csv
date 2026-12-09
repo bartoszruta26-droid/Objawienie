@@ -1,0 +1,5 @@
+id,sytuacja,decyzja
+"OOK1","Po zwężeniu widoku zwykłe odsyłacze zastąpiło menu otwierane przyciskiem.","Sprawdź odmienną postać na wąskim widoku, a działanie elementów po otwarciu zanotuj jako osobną próbę interakcji."
+"OOK2","Dwie wyszukiwarki wyglądają podobnie, ale tylko jedna po błędzie wyświetla dodatkowy komunikat.","Zachowaj dowód wspólnych cech i zbadaj odmienny komunikat w rzeczywistym stanie błędu próby."
+"OOK3","Zlecenie przewiduje sprawdzenie każdego wystąpienia nawigacji także wtedy, gdy niczym się nie różni.","Wykonaj i odnotuj uzgodnione kontrole osobno. Nie opisuj tego jako nowego kryterium WCAG."
+"OOK4","W dwóch próbkach przycisk ma tę samą ikonę. W jednej ma nazwę dostępną, a w drugiej nie ustalono jej.","Nie zastępuj nieznanego wyniku podobieństwem ikony. Zbadaj nazwę drugiego przycisku."

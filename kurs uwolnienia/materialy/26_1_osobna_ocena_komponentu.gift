@@ -1,0 +1,11 @@
+::UW26-OOK-1::Jak postąpić, gdy w wąskim widoku nawigacja zmienia się w przycisk menu? {
+=Sprawdzić tę odmianę osobno, w tym właściwą interakcję.#Zmiana wyglądu lub działania może zmienić wynik.
+~Użyć wyłącznie dowodu z szerokiego widoku.#Dowód z odmiennej wersji nie potwierdza tego stanu.
+~Wyłączyć wąski widok, bo adres jest ten sam.#Adres nie zastępuje ustalenia zakresu i stanu.
+}
+
+::UW26-OOK-2::Co zapisać, gdy zamówiono odrębną ocenę każdego wystąpienia należącego do próby? {
+=Wyniki każdego uzgodnionego sprawdzenia, z odróżnieniem dodatkowego zakresu od kryteriów WCAG.#Uzgodnienie wpływa na zakres dowodów, a nie na normę.
+~Jedynie wspólną nazwę komponentu zamiast wyników.#Nazwa nie dokumentuje wykonanych sprawdzeń.
+~Nowe kryterium WCAG stworzone przez zleceniodawcę.#Zleceniodawca może rozszerzyć ocenę, ale nie zmieni treści WCAG.
+}

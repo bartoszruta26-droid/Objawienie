@@ -1,0 +1,5 @@
+id,sytuacja,decyzja
+"PKM1","Nagłówek w dwóch próbkach ma tę samą wersję, tryb, nazwę i zachowanie pod klawiaturą; nie uzgodniono osobnych prób.","Przywołaj wspólny dowód tylko dla nagłówka. Treść główną obu stron oceń odrębnie."
+"PKM2","Arkusz opisuje wspólny nagłówek, ale drugi widok nie ma przypisanego dowodu.","Połącz go z konkretnym dowodem, jeśli potwierdzono tożsamość działania. W przeciwnym razie oznacz niewykonane sprawdzenie."
+"PKM3","Ta sama stopka ma potwierdzony kontrast w jasnym motywie. W aktualnej próbce oceniany jest motyw ciemny.","Nie przenoś wyniku kontrastu na drugą kombinację kolorów bez sprawdzenia."
+"PKM4","Dwa widoki mają identyczną stopkę, ale w drugim nie oceniono jeszcze głównej tabeli.","Nie przenoś wyniku stopki na tabelę ani na pełną zgodność próbki."

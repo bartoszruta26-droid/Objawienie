@@ -1,0 +1,11 @@
+::UW26-PKM-1::Co obejmuje wcześniejszy dowód dotyczący powtarzalnego nagłówka? {
+=Tylko sprawdzony komponent w równoważnych warunkach.#Ocena pozostałych części strony nadal jest potrzebna.
+~Całą stronę, jeśli nagłówek jest wspólny.#Wspólny komponent nie dowodzi zgodności reszty widoku.
+~Każdą odmianę motywu strony.#Inny motyw może zmieniać warunki oceny.
+}
+
+::UW26-PKM-2::Czy jedna ocena kontrastu stopki w jasnym motywie wystarcza dla ciemnego? {
+=Nie, trzeba ustalić faktyczne kolory użyte w ciemnym motywie.#Wynik dotyczy ocenionej kombinacji kolorów.
+~Tak, jeśli stopka ma identyczną nazwę.#Nazwa nie dowodzi identycznego wyglądu.
+~Tak, pod warunkiem że to ten sam adres.#Jeden adres może prowadzić do różnych stanów.
+}

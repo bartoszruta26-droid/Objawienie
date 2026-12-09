@@ -3946,6 +3946,40 @@ W kroku 4.1 WCAG-EM wersje alternatywne rozpatruje się wraz z próbką, do któ
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 4.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
 
+<a id="wcag-em-ponowne-uzycie-dowodu"></a>
+
+### 30.21. Kiedy można ponownie wykorzystać dowód dotyczący wspólnego komponentu
+
+Nagłówek wspólny dla kilku próbek nie wyłącza żadnej z nich z oceny pełnej strony. W kroku 4.1 można zwykle oprzeć się na wcześniejszej ocenie faktycznie powtarzalnego komponentu, gdy jego wygląd i zachowanie w odnośnych warunkach są takie same, a dodatkowy zakres nie wymaga osobnego sprawdzenia. W arkuszu zapisz identyfikator dowodu oraz warunki, w których można go wykorzystać. Resztę każdej strony oceń osobno.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| PKM1 | Nagłówek w dwóch próbkach ma tę samą wersję, tryb, nazwę i zachowanie pod klawiaturą; nie uzgodniono osobnych prób. | Przywołaj wspólny dowód tylko dla nagłówka. Treść główną obu stron oceń odrębnie. |
+| PKM2 | Arkusz opisuje wspólny nagłówek, ale drugi widok nie ma przypisanego dowodu. | Połącz go z konkretnym dowodem, jeśli potwierdzono tożsamość działania. W przeciwnym razie oznacz niewykonane sprawdzenie. |
+| PKM3 | Ta sama stopka ma potwierdzony kontrast w jasnym motywie. W aktualnej próbce oceniany jest motyw ciemny. | Nie przenoś wyniku kontrastu na drugą kombinację kolorów bez sprawdzenia. |
+| PKM4 | Dwa widoki mają identyczną stopkę, ale w drugim nie oceniono jeszcze głównej tabeli. | Nie przenoś wyniku stopki na tabelę ani na pełną zgodność próbki. |
+
+**Praca własna:** [karty PKM (CSV)](materialy/26_1_karta_powtarzalny_komponent.csv) i [dwa pytania GIFT](materialy/26_1_powtarzalny_komponent.gift). Przykłady nie są oceną rzeczywistej usługi.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 4.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
+<a id="wcag-em-komponent-zmieniony-lub-dodatkowy-zakres"></a>
+
+### 30.22. Kiedy sprawdzić kolejne wystąpienie komponentu
+
+Dokumentacja szablonu nie rozstrzyga, czy konkretne wystąpienie wygląda lub działa tak samo. Jeżeli różni się zachowanie, wygląd lub uzgodniono dodatkowe sprawdzenia, zaplanuj odrębny dowód w odpowiednim zakresie. Dodatkowe wymaganie oceny wpływa na plan i raport, a nie na treść kryteriów sukcesu WCAG.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| OOK1 | Po zwężeniu widoku zwykłe odsyłacze zastąpiło menu otwierane przyciskiem. | Sprawdź odmienną postać na wąskim widoku, a działanie elementów po otwarciu zanotuj jako osobną próbę interakcji. |
+| OOK2 | Dwie wyszukiwarki wyglądają podobnie, ale tylko jedna po błędzie wyświetla dodatkowy komunikat. | Zachowaj dowód wspólnych cech i zbadaj odmienny komunikat w rzeczywistym stanie błędu próby. |
+| OOK3 | Zlecenie przewiduje sprawdzenie każdego wystąpienia nawigacji także wtedy, gdy niczym się nie różni. | Wykonaj i odnotuj uzgodnione kontrole osobno. Nie opisuj tego jako nowego kryterium WCAG. |
+| OOK4 | W dwóch próbkach przycisk ma tę samą ikonę. W jednej ma nazwę dostępną, a w drugiej nie ustalono jej. | Nie zastępuj nieznanego wyniku podobieństwem ikony. Zbadaj nazwę drugiego przycisku. |
+
+**Praca własna:** [karty OOK (CSV)](materialy/26_1_karta_osobna_ocena_komponentu.csv) i [dwa pytania GIFT](materialy/26_1_osobna_ocena_komponentu.gift). Przykłady nie są oceną rzeczywistej usługi.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 4.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.
