@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "e29437b20f48b39edcb0061c8ec40739181062a4",
-  "cycleUtc": "2026-12-09T08:24:00Z",
+  "verifiedContentHead": "a480fd978a7fb806cf9afadfd47450735a5cedb3",
+  "cycleUtc": "2026-12-09T09:24:00Z",
   "mode": "DIRECT_GITHUB",
   "autopilot": null,
   "verifiedCommits": [
@@ -42,7 +42,8 @@
     "4ed0ee538b357a31cb53b35bdba9fd5f291ff941",
     "bca11a4800d63653170c7959475b01caaa63f615",
     "16a2f62fcb80b70a2299e581aba4368605662524",
-    "e29437b20f48b39edcb0061c8ec40739181062a4"
+    "e29437b20f48b39edcb0061c8ec40739181062a4",
+    "a480fd978a7fb806cf9afadfd47450735a5cedb3"
   ],
   "resume": [
     {
@@ -492,14 +493,16 @@
     "kurs uwolnienia/materialy/26_1_proba_wcag_em.gift": "df60491853cb883d1dbac549e1c0f34be368cf67",
     "kurs uwolnienia/materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv": "a9d19b2269334ae8a13d63b92db3af15adbef2f5",
     "kurs uwolnienia/materialy/26_1_funkcja_i_widok_wcag_em.gift": "b81facc13f986b3a92b95d0dd26de121b6b86b12",
-    "26_1_koncowy_projekt_organizacyjny.md": "d39aa7c9f3da287f7af5f5a51fdb71f12289a59e",
-    "spis_tresci_kursu_uwolnienia.md": "72bead43da96b6b8bf63312ac2dfd1106675e037",
+    "26_1_koncowy_projekt_organizacyjny.md": "6de6bd7240b95fbdf46a9be0dd144ff82a269fdc",
+    "spis_tresci_kursu_uwolnienia.md": "3c8e98119865b32a3face9fd1881b2af9bc74258",
     "materialy/26_1_karta_wyniku_zbiorczego_audytu.csv": "67d8eac66bce1669ef63d76cc8551253c32f8ce9",
     "materialy/26_1_wynik_zbiorczy_audytu.gift": "dd5eaf23afad79626d2cf3eb498af26043336a98",
     "materialy/26_1_karta_dowodu_stanu_widoku.csv": "8c00590b43d74bfa94c1c16a1052195f64bb4bb3",
     "materialy/26_1_dowod_stanu_widoku.gift": "1f8c1f06496f7a81fad55c31d0640b104326c737",
     "materialy/26_1_raport_maszynowy.gift": "d493fab61856e485e301487e994bc88e26932ed0",
-    "materialy/26_1_karta_raportu_maszynowego.csv": "ab3c4ab82fdd0e485404dce93eaa9fa4cee19b4d"
+    "materialy/26_1_karta_raportu_maszynowego.csv": "ab3c4ab82fdd0e485404dce93eaa9fa4cee19b4d",
+    "materialy/26_1_porownanie_prob.gift": "84d2b2cd7fc19f9b330182386f0a77f2392c718f",
+    "materialy/26_1_karta_porownania_prob.csv": "5d2746f7b3ed52184fd0982b35c41b2b22f81814"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -830,9 +833,19 @@
       "earlConformance": "NOT_TESTED",
       "independentReview": "PENDING",
       "moodle": "NOT_RUN"
+    },
+    "wcagSampleComparisonExercise": {
+      "section": "30.5",
+      "cases": 5,
+      "html": "PASS",
+      "csv": "PASS",
+      "giftQuestions": 2,
+      "moodleXmlFeedback": 6,
+      "independentReview": "PENDING",
+      "moodle": "NOT_RUN"
     }
   },
-  "startedAtUtc": "2026-12-09T08:25:32.903Z",
-  "deadlineAtUtc": "2026-12-09T09:00:32.903Z",
-  "lastVerified": "2026-12-09T08:26:59.261Z"
+  "startedAtUtc": "2026-12-09T09:21:27.607Z",
+  "deadlineAtUtc": "2026-12-09T09:56:27.607Z",
+  "lastVerified": "2026-12-09T09:22:53.750Z"
 }
