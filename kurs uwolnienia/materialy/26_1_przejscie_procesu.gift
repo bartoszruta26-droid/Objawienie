@@ -1,0 +1,11 @@
+::OPP Q1:: Oględziny pustego formularza zapisu wykazały prawidłowe etykiety. Po wyborze terminu pojawia się dialog. Co zrobić w kroku 4.2? {
+  =Wykonać przejście i sprawdzić nowy dialog.#Wynik dotyczy interakcji i zmieniającej się treści.
+  ~Oznaczyć dialog jako zweryfikowany na podstawie etykiet.#Etykiety formularza nie są dowodem zachowania dialogu.
+  ~Powtórzyć wyłącznie oględziny niezmienionej nawigacji.#To nie sprawdza działania procesu.
+}
+
+::OPP Q2:: Fikcyjne zgłoszenie poprawne dociera do potwierdzenia; w próbce jest również gałąź z błędem pola. Jak odnotować jej wynik, jeżeli jej nie przeprowadzono? {
+  =Jako nietestowaną; wykonać osobną próbę komunikatu i powrotu do formularza.#Nie przenoś wyniku pomiędzy gałęziami.
+  ~Jako zgodną, bo oba przypadki są pod tym samym URL.#Adres nie identyfikuje zachowania dynamicznego.
+  ~Jako niezgodną bez dowodów.#Nieprzeprowadzona próba nie rozstrzyga zgodności.
+}

@@ -3686,6 +3686,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta PWP (CSV)](materialy/26_1_karta_porownania_prob.csv) i [dwa pytania GIFT](materialy/26_1_porownanie_prob.gift). Dla PWP2 i PWP3 zaproponuj po jednej dodatkowej próbce i zapisz, po czym poznasz, że reprezentuje właściwy przypadek. Źródło odczytano 9 XII 2026. To ćwiczenie z metodologii, nie audyt żywego serwisu ani zmiana progów kursu.
 
+<a id="wcag-em-ocena-przejscia-procesu"></a>
+
+### 30.6. Od oględzin widoku do sprawdzenia przejścia w procesie
+
+**Cel:** rozdziel ocenę widoku początkowego od sprawdzenia tego, co zmienia się po działaniu użytkownika. W metodologii [WCAG-EM 2.0, kroki 4.1–4.2](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/#step4) najpierw ocenia się próbki spoza przebiegu procesu bez inicjowania działania, a następnie przechodzi przez wybrane sekwencje domyślne i gałęzie procesu. Podczas przejścia koncentruj się na zmieniającej się treści i interakcjach. Nie wyłączaj wymagań zgodności WCAG; nie uznawaj powtórnego sprawdzania identycznej treści za substytut próby działania.
+
+| Karta | Scenka | Następna czynność | Granica wniosku |
+|---|---|---|---|
+| OPP1 | Strona zapisu przed wyborem terminu ma prawidłowe etykiety; po wybraniu terminu pojawia się dialog z potwierdzeniem. | Sprawdź otwarcie, obsługę i zamknięcie dialogu; przy wyniku opisz użyty sposób interakcji. | Oględziny pustego formularza nie potwierdzają działania dialogu. |
+| OPP2 | Gałąź domyślna kończy się powodzeniem bez błędu; zapis z pustym polem ujawnia podsumowanie błędów. | W wybranej gałęzi wywołaj nieszkodliwy błąd na danych fikcyjnych, sprawdź komunikat i powrót do formularza. | Wynik ścieżki poprawnej nie obejmuje komunikatu o błędzie. |
+| OPP3 | Znana nawigacja nie zmienia się po zatwierdzeniu zgłoszenia, ale pojawia się nowa akcja pobrania potwierdzenia. | Przy ponownym kroku skup się na nowej treści i jej obsłudze; zachowaj odniesienie do wcześniejszej oceny nawigacji. | Sprawdzenie przejścia nie wymaga powtarzania identycznej kontroli całej nawigacji. |
+| OPP4 | Układ kompaktowy zamienia widoczny panel w szufladę, bez zmiany adresu. | Zapisz użyte ustawienie i sprawdź otwarcie, działanie oraz powrót z szuflady w tym układzie. | Ten sam URL nie jest dowodem tego samego zachowania. |
+| OPP5 | Po wyborze „bez powiadomień” część pól znika, a kontrolka zatwierdzenia pozostaje. | Sprawdź co się zmieniło i czy da się ukończyć tę gałąź; odnotuj efekt i metodę. | Ukrycie pól nie dowodzi wykonalności kroku końcowego. |
+
+**Praca własna:** [karta OPP (CSV)](materialy/26_1_karta_przejscia_procesu.csv) i [dwa pytania GIFT](materialy/26_1_przejscie_procesu.gift). Dla OPP2 i OPP4 zapisz stan początkowy, działanie, stan końcowy i faktycznie wykonaną kontrolę. Jeśli działania nie wykonano, oznacz „nietestowane”. Źródło odczytano 9 XII 2026. Scenki fikcyjne; nie zastępują odrębnej próby dostępności rzeczywistej usługi.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.
