@@ -1,0 +1,5 @@
+id;dane_fikcyjne;wniosek
+"DEK1";"Protokół obejmuje instrukcję i formularz. Nagłówek ogłasza zgodność całego portalu razem z subdomeną warsztatów, której nie oceniono.";"Zakres kontroli jest węższy. Nie przedstawiaj nieocenionej subdomeny jako objętej wynikiem; sprawdź też pełność procesu, gdy dotyczy."
+"DEK2";"Fikcyjny komunikat podaje AA i dokładne strony, ale nie datę ani wersję standardu i jej adres.";"Dopisz datę deklaracji i tytuł, wersję oraz URI wytycznych. Data publikacji witryny nie zastępuje daty deklaracji."
+"DEK3";"Protokół wymienia nazwę czytnika ekranu, ale nie technologie treści, na których opiera się zgodność.";"Czytnik jest informacją o środowisku testowym, a nie listą niezbędnych technologii treści. Te dwie listy pozostają odrębne."
+"DEK4";"Zespół ma roboczą tabelę testów, ale nie opublikował deklaracji W3C.";"Brak takiej dobrowolnej deklaracji nie rozstrzyga o zgodności technicznej. Ewentualne odrębne obowiązki prawne wymagają osobnej analizy."

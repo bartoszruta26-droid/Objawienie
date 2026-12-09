@@ -1,0 +1,11 @@
+::UW_26_1_DEK_01::Lista zawiera datę, wersję i adres WCAG, poziom AA oraz ocenione strony. Jest też wykaz czytników ekranu. Co jeszcze należy podać w deklaracji technicznej W3C? {
+=Technologie treści, na których opiera się deklarowana zgodność.#Lista użytych czytników opisuje środowisko prób, nie technologie treści.
+~Wyłącznie nazwę głównej przeglądarki.#Nazwa przeglądarki nie zastępuje pola wymaganego przez punkt 5.3.1.
+~Nic, bo deklaracja jest dobrowolna.#Dobrowolne jest jej złożenie, ale istnieje wymagany zakres, gdy ją składamy.
+}
+
+::UW_26_1_CZT_01::Usunięcie niekontrolowanego dodatku nie usuwa bariery w głównym formularzu. Czy zespół może twierdzić, że strona spełniałaby AA bez dodatku? {
+=Nie. Po jego odjęciu nadal istnieje bariera w ocenianym zakresie.#Warunek trzeba sprawdzić dla strony bez wskazanej treści, nie tylko dla dodatku.
+~Tak, jeżeli dodatek pochodzi od innej organizacji.#Pochodzenie nie usuwa bariery w formularzu.
+~Tak, jeżeli użytkownik zna nazwę dostawcy.#Umożliwienie identyfikacji części nie dowodzi spełnienia AA przez pozostałą stronę.
+}

@@ -1,0 +1,5 @@
+id;dane_fikcyjne;wniosek
+"CZT1";"Redakcja samodzielnie wybiera i wstawia plik dostawcy. Plik ma barierę, a redakcja może go zmienić albo usunąć.";"Sam zewnętrzny autor pliku nie uzasadnia oświadczenia z §5.4. Sprawdź, kto rzeczywiście kontroluje problematyczną część."
+"CZT2";"Źródło publikuje treść automatycznie, lecz notatka mówi tylko «elementy zewnętrzne nie są oceniane».";"Trzeba wskazać konkretne części tak, by można je rozpoznać. Samo pominięcie nie potwierdza zgodności strony."
+"CZT3";"Po odjęciu niekontrolowanego panelu nadal występuje bariera w głównym formularzu.";"Nie ma podstawy do stwierdzenia, że strona spełniałaby deklarowany poziom bez tego panelu. Barierę strony zapisz osobno."
+"CZT4";"Strona sprawdzona w scenariuszu nie spełnia poziomu AA z powodu rozpoznawalnego bloku z niekontrolowanego źródła. Bez tego bloku pozostały zakres spełnia warunki AA.";"Można rozważyć oświadczenie częściowe opisujące blok i obecny brak pełnej zgodności, nie zwykłą deklarację pełnego AA."

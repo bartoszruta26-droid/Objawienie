@@ -3397,6 +3397,38 @@ W § 5.2.4 WCAG 2.2 podstawą spełnienia kryteriów mogą być tylko takie spos
 
 **Ćwiczenie:** [karta WAL (CSV)](materialy/26_1_karta_wersji_alternatywnej.csv) i [dwa pytania GIFT](materialy/26_1_wersja_alternatywna.gift). W WAL2 wskaż, które pola powinny być jednakowo aktualne, a w WAL4 rozpocznij plan próby od punktu wejścia, nie od otwartej już alternatywy. Zapisz osobno informację, czynność do wykonania, język, aktualność i dowód dotarcia. To ćwiczenie z lektury standardu, nie deklaracja zgodności portalu ani próba w rzeczywistej przeglądarce. Źródło odczytano 9 XII 2026 czasu polskiego.
 
+<a id="zakres-deklaracji-wcag"></a>
+
+### 29.91. Co musi określać dobrowolna deklaracja zgodności
+
+[WCAG 2.2, §5.3.1](https://www.w3.org/TR/WCAG22/#required-components-of-a-conformance-claim) nie wymaga dobrowolnej deklaracji technicznej, ale jeśli ją sporządzono, wymaga określenia daty, tytułu, wersji i URI wytycznych, spełnionego poziomu, stron objętych deklaracją (w tym zakresu subdomen) oraz technologii treści niezbędnych do osiągnięcia zgodności. Wersja przeglądarki i lista narzędzi asystujących mogą opisać testy, ale nie zastępują tej ostatniej informacji. Komplet pól nie stanowi dowodu, że strony naprawdę spełniają zadeklarowany poziom.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| DEK1 | Protokół obejmuje instrukcję i formularz. Nagłówek ogłasza zgodność całego portalu razem z subdomeną warsztatów, której nie oceniono. | Zakres kontroli jest węższy. Nie przedstawiaj nieocenionej subdomeny jako objętej wynikiem; sprawdź też pełność procesu, gdy dotyczy. |
+| DEK2 | Fikcyjny komunikat podaje AA i dokładne strony, ale nie datę ani wersję standardu i jej adres. | Dopisz datę deklaracji i tytuł, wersję oraz URI wytycznych. Data publikacji witryny nie zastępuje daty deklaracji. |
+| DEK3 | Protokół wymienia nazwę czytnika ekranu, ale nie technologie treści, na których opiera się zgodność. | Czytnik jest informacją o środowisku testowym, a nie listą niezbędnych technologii treści. Te dwie listy pozostają odrębne. |
+| DEK4 | Zespół ma roboczą tabelę testów, ale nie opublikował deklaracji W3C. | Brak takiej dobrowolnej deklaracji nie rozstrzyga o zgodności technicznej. Ewentualne odrębne obowiązki prawne wymagają osobnej analizy. |
+
+**Praca własna:** [karta DEK (CSV)](materialy/26_1_karta_deklaracji_w3c.csv). Dla DEK1 zapisz węższy zakres, a w DEK3 oddziel technologie treści od środowiska próby. Scenariusze są szkoleniowe. Nie stanowią deklaracji dostępności w rozumieniu polskiego prawa ani oceny istniejącej witryny. Źródło odczytano 9 XII 2026.
+
+<a id="czesciowa-zgodnosc-tresc-zewnetrzna"></a>
+
+### 29.92. Treść zewnętrzna a oświadczenie o częściowej zgodności
+
+[WCAG 2.2, §5.4](https://www.w3.org/TR/WCAG22/#statement-of-partial-conformance-third-party-content) rozróżnia możliwość oceny przy monitorowaniu i doprowadzaniu niekontrolowanych treści do zgodności lub ich usuwaniu w ciągu dwóch dni roboczych od oświadczenia o częściowej zgodności. To drugie wskazuje, że strona w obecnej postaci nie jest zgodna, ale mogłaby spełnić wskazany poziom bez konkretnych części z niekontrolowanych źródeł. Użytkownik musi móc rozpoznać te części. Nie używaj tej formuły do pomijania bariery, którą autor kontroluje lub która pozostaje po usunięciu dodatku.
+
+| Karta | Fikcyjna sytuacja | Wniosek |
+|---|---|---|
+| CZT1 | Redakcja samodzielnie wybiera i wstawia plik dostawcy. Plik ma barierę, a redakcja może go zmienić albo usunąć. | Sam zewnętrzny autor pliku nie uzasadnia oświadczenia z §5.4. Sprawdź, kto rzeczywiście kontroluje problematyczną część. |
+| CZT2 | Źródło publikuje treść automatycznie, lecz notatka mówi tylko «elementy zewnętrzne nie są oceniane». | Trzeba wskazać konkretne części tak, by można je rozpoznać. Samo pominięcie nie potwierdza zgodności strony. |
+| CZT3 | Po odjęciu niekontrolowanego panelu nadal występuje bariera w głównym formularzu. | Nie ma podstawy do stwierdzenia, że strona spełniałaby deklarowany poziom bez tego panelu. Barierę strony zapisz osobno. |
+| CZT4 | Strona sprawdzona w scenariuszu nie spełnia poziomu AA z powodu rozpoznawalnego bloku z niekontrolowanego źródła. Bez tego bloku pozostały zakres spełnia warunki AA. | Można rozważyć oświadczenie częściowe opisujące blok i obecny brak pełnej zgodności, nie zwykłą deklarację pełnego AA. |
+
+**Praca własna:** [karta CZT (CSV)](materialy/26_1_karta_tresci_zewnetrznej.csv). W CZT3 wskaż barierę niezależną od dodatku. W CZT4 sformułuj notatkę, która nie obiecuje pełnego AA. Scenariusze są szkoleniowe. Nie stanowią deklaracji dostępności w rozumieniu polskiego prawa ani oceny istniejącej witryny. Źródło odczytano 9 XII 2026.
+
+[Dwa pytania GIFT do §§29.91–29.92](materialy/26_1_deklaracja_i_czesciowa_zgodnosc.gift).
+
 ## 30. Zadanie praktyczne uczestnika
 
 Na podstawie niniejszego modelu uczestnik przygotowuje własny projekt organizacyjny, nie kopiując automatycznie fikcyjnych danych.
