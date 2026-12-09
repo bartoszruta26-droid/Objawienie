@@ -1,0 +1,11 @@
+::RLP01:: Jak ocenić losowanie wyłącznie z publicznych URL, gdy panel uczestnika jest w zakresie? {
+=Odnotować niepełną pulę i uzupełnić ją, jeśli jest legalnie dostępna.#Przypadkowy wybór nie zastępuje pokrycia zakresu.
+~Uznać losowanie za kompletne.#Panel nie miał szansy trafić do próby.
+~Automatycznie usunąć panel z zakresu.#Ograniczenie puli nie zmienia uzgodnionego zakresu.
+}
+
+::RLP02:: Wylosowany widok jest tożsamy z wcześniejszym, a pula zawiera inne widoki. Jak postąpić? {
+=Wylosować inny i zapisać powód odrzucenia powtórki.#Powtórka nie zwiększa liczby unikatowych próbek.
+~Liczyć oba wpisy niezależnie.#Dwa wpisy opisują ten sam widok.
+~Zrezygnować z całej próby losowej.#Można wybrać inny widok z puli.
+}

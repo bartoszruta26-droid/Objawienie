@@ -1,0 +1,6 @@
+"Karta","Fikcyjna sytuacja","Następna czynność"
+"RLP1","Generator losuje wyłącznie adresy publiczne znalezione w wyszukiwarce, choć zakres zawiera panel uczestnika.","Dołącz listę stanów panelu z autoryzowanego źródła. Gdy nie można jej uzyskać, odnotuj ograniczenie puli; nie usuwaj panelu milcząco z zakresu."
+"RLP2","Wykaz łączy dwa języki w jeden adres, ale treść zależy od wybranej wersji.","Rozróżnij stany językowe, jeżeli oba są w zakresie. Nie polegaj wyłącznie na unikatowości URL."
+"RLP3","Dwa źródła automatycznie zwróciły ten sam widok i tę samą rolę.","Usuń powtórzenie w puli. Nie zwiększaj sztucznie udziału widoku przez dwa identyczne wpisy."
+"RLP4","Wylosowany widok okazał się identyczny z już wybraną próbką. W puli są inne rozróżnialne widoki.","Dobierz inny widok zgodnie z odnotowaną metodą; nie licz powtórzenia jako nowej próbki."
+"RLP5","Zespół porównał źródła i stwierdził, że poza próbą nie istnieje żaden nowy widok w dostępnym, kompletnym zakresie.","Zapisz, jak potwierdzono brak nowych widoków. Nie zastępuj tego sytuacją, gdy widoki istnieją, ale dostęp jest zablokowany."

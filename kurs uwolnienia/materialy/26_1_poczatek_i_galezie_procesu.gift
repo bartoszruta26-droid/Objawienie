@@ -1,0 +1,11 @@
+::PSR01:: Losowanie objęło tylko końcowy widok procesu. Co uwzględnić w wyborze próby? {
+=Dodać początek i zwykłą sekwencję oraz ocenić potrzebne gałęzie.#Jeden widok nie reprezentuje całej drogi.
+~Sprawdzić wyłącznie końcowy adres.#Nie obejmuje to kroków koniecznych do osiągnięcia celu.
+~Wykreślić proces jako niewylosowany.#Wylosowana próbka jest częścią procesu.
+}
+
+::PSR02:: Gałąź alternatywna wraca do wspólnego kroku. Jak zapisać ścieżkę? {
+=Opisać odcinek alternatywny i wskazać punkt powrotu.#Umożliwia odtworzenie ciągu bez powielania wspólnej części.
+~Pominąć odcinek alternatywny.#Wspólny koniec nie zastępuje odcinka rozgałęzienia.
+~Liczyć każdy wspólny widok jako nową próbkę.#Powtórzenie nie tworzy nowej treści.
+}

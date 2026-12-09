@@ -3838,6 +3838,42 @@ W kroku 3.1 wybierz konkretne, reprezentatywne próbki. W ćwiczeniu użyj mapy:
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 3.1](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
 
+<a id="wcag-em-rama-losowania"></a>
+
+### 30.15. Rama losowania: kto ma szansę trafić do próby?
+
+Oprócz liczby wylosowanych widoków sprawdź, z jakiej listy losowano. W kroku 3.2 zakres losowania obejmuje cały wcześniej określony produkt. Nieprzewidywalny wybór z listy pomijającej role, warianty językowe lub widoki po zalogowaniu nie usuwa tej luki. Zapisz podstawę doboru, źródła listy, odrzucone powtórzenia i ograniczenia dostępu. Przy braku dostępu nie oznaczaj tych widoków jako sprawdzonych.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| RLP1 | Generator losuje wyłącznie adresy publiczne znalezione w wyszukiwarce, choć zakres zawiera panel uczestnika. | Dołącz listę stanów panelu z autoryzowanego źródła. Gdy nie można jej uzyskać, odnotuj ograniczenie puli; nie usuwaj panelu milcząco z zakresu. |
+| RLP2 | Wykaz łączy dwa języki w jeden adres, ale treść zależy od wybranej wersji. | Rozróżnij stany językowe, jeżeli oba są w zakresie. Nie polegaj wyłącznie na unikatowości URL. |
+| RLP3 | Dwa źródła automatycznie zwróciły ten sam widok i tę samą rolę. | Usuń powtórzenie w puli. Nie zwiększaj sztucznie udziału widoku przez dwa identyczne wpisy. |
+| RLP4 | Wylosowany widok okazał się identyczny z już wybraną próbką. W puli są inne rozróżnialne widoki. | Dobierz inny widok zgodnie z odnotowaną metodą; nie licz powtórzenia jako nowej próbki. |
+| RLP5 | Zespół porównał źródła i stwierdził, że poza próbą nie istnieje żaden nowy widok w dostępnym, kompletnym zakresie. | Zapisz, jak potwierdzono brak nowych widoków. Nie zastępuj tego sytuacją, gdy widoki istnieją, ale dostęp jest zablokowany. |
+
+**Praca własna:** [karty RLP (CSV)](materialy/26_1_karta_rama_losowania.csv) i [dwa pytania GIFT](materialy/26_1_rama_losowania.gift). Przykłady są fikcyjne; nie przeprowadzono kontroli rzeczywistego produktu.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 3.2](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
+<a id="wcag-em-od-probki-do-sciezki"></a>
+
+### 30.16. Od wybranej próbki do początku i rozgałęzień procesu
+
+Gdy próbka ustrukturyzowana lub losowa należy do procesu, odszukaj jego początek i dołącz co najmniej zwykłą sekwencję od początku do celu. Wykaz uwzględnia też istotne gałęzie zgodnie z krokiem 3.3. Rozgałęzienie może kończyć się w punkcie ponownego wejścia na ścieżkę główną: w zapisie pokaż tę zależność zamiast kopiować całą końcówkę. To przygotowanie próby, a nie odnotowanie wykonanych testów z kroku 4.2.
+
+| Karta | Fikcyjna sytuacja | Następna czynność |
+| --- | --- | --- |
+| PSR1 | Wylosowano końcowe potwierdzenie rejestracji, bez stron wcześniejszych. | Ustal początek i zwykłą sekwencję całej rejestracji; zanotuj, które widoki należy dołączyć. |
+| PSR2 | Zmiana terminu wymaga wyboru nowej daty i przywraca ten sam krok potwierdzenia. | Opisz wejście, widok po wyborze i punkt powrotu do ścieżki głównej. Wspólny koniec zapisz raz z odnośnikiem. |
+| PSR3 | W planie jest tylko udane przesłanie formularza. Często używana, krytyczna opcja ręcznego uzupełnienia danych prowadzi do innego widoku. | Uwzględnij tę gałąź i jej relację z celem; sama droga domyślna nie reprezentuje alternatywy. |
+| PSR4 | Zgodnie z instrukcją ustalono cały przebieg, lecz nikt jeszcze nie wykonał prób w aplikacji. | Zapisz dobór jako zakończony, test procesu jako niewykonany. Nie zaznaczaj dostępności albo zgodności. |
+| PSR5 | Dwa warianty wyświetlają tę samą stronę końcową, ale mają różne stany wymagane do ukończenia. | Utrzymaj odrębne ścieżki do wspólnego końca i opisz, co się różni. Wspólne potwierdzenie nie czyni wejść tożsamymi. |
+
+**Praca własna:** [karty PSR (CSV)](materialy/26_1_karta_poczatek_i_galezie_procesu.csv) i [dwa pytania GIFT](materialy/26_1_poczatek_i_galezie_procesu.gift). Przykłady są fikcyjne; nie przeprowadzono kontroli rzeczywistego produktu.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. W3C Group Note; 2026 Jul 23. [Krok 3.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 9 XII 2026. Metodyka oceny, nie dodatkowe kryterium sukcesu WCAG.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

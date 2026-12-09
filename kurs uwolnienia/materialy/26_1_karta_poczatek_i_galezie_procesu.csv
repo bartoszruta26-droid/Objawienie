@@ -1,0 +1,6 @@
+"Karta","Fikcyjna sytuacja","Następna czynność"
+"PSR1","Wylosowano końcowe potwierdzenie rejestracji, bez stron wcześniejszych.","Ustal początek i zwykłą sekwencję całej rejestracji; zanotuj, które widoki należy dołączyć."
+"PSR2","Zmiana terminu wymaga wyboru nowej daty i przywraca ten sam krok potwierdzenia.","Opisz wejście, widok po wyborze i punkt powrotu do ścieżki głównej. Wspólny koniec zapisz raz z odnośnikiem."
+"PSR3","W planie jest tylko udane przesłanie formularza. Często używana, krytyczna opcja ręcznego uzupełnienia danych prowadzi do innego widoku.","Uwzględnij tę gałąź i jej relację z celem; sama droga domyślna nie reprezentuje alternatywy."
+"PSR4","Zgodnie z instrukcją ustalono cały przebieg, lecz nikt jeszcze nie wykonał prób w aplikacji.","Zapisz dobór jako zakończony, test procesu jako niewykonany. Nie zaznaczaj dostępności albo zgodności."
+"PSR5","Dwa warianty wyświetlają tę samą stronę końcową, ale mają różne stany wymagane do ukończenia.","Utrzymaj odrębne ścieżki do wspólnego końca i opisz, co się różni. Wspólne potwierdzenie nie czyni wejść tożsamymi."
