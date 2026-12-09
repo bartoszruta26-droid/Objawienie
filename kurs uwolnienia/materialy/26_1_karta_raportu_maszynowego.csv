@@ -1,0 +1,6 @@
+"id","sytuacja","klucz"
+"RCM1","Raport PDF podaje wynik i opis testu. Narzędzie do śledzenia usterek wymaga osobnych pól dla próbki, kryterium i wyniku.","Zachowaj dostępny raport dla ludzi. Przygotuj oddzielną reprezentację z polami, które narzędzie odczyta bez zgadywania z tekstu."
+"RCM2","Wymiana plików zapisuje w tej samej kolumnie zarówno brak sprawdzenia, jak i niezgodność, jako puste pole.","Rozdziel te wyniki. Puste pole nie może automatycznie oznaczać ani spełnienia, ani niepowodzenia testu."
+"RCM3","Dwa wiersze mają ten sam adres, ale dotyczą stanu przed wysłaniem i komunikatu po błędzie. Importer nadpisuje jeden z nich.","Dodaj identyfikator stanu do klucza obserwacji albo użyj osobnych identyfikatorów próbek; nie utożsamiaj adresu ze stanem."
+"RCM4","Zespół daje odbiorcy CSV ze znanymi kolumnami i nazywa go zgodnym z EARL bez sprawdzenia modelu wymiany.","CSV może być czytelny dla dedykowanego narzędzia. Sam format tabeli nie dowodzi zgodności z EARL. Opisz rzeczywisty schemat i jego zakres."
+"RCM5","Raport maszynowy można wczytać, lecz po imporcie widać inny wynik niż w wersji tekstowej albo widnieje nadmiarowy identyfikator osoby.","Porównaj oba odczyty z zatwierdzonymi obserwacjami, usuń zbędne dane i popraw mapowanie; sam udany import nie potwierdza wierności."

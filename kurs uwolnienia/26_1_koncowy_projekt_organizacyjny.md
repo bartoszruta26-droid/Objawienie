@@ -3654,6 +3654,22 @@ Kontrolę zapisz jako liczbę odtwarzalnych elementów z pięciu, np. 3/5. Oceni
 
 **Praca własna:** [karta DSW (CSV)](materialy/26_1_karta_dowodu_stanu_widoku.csv) i [dwa pytania GIFT](materialy/26_1_dowod_stanu_widoku.gift). Dla DSW1 zapisz krótką ścieżkę czynności zakończoną nazwą stanu, nie rzeczywiste wartości pól. Dla DSW2 i DSW3 nazwij dowód, którego brakuje, zamiast wnioskować o obsłudze technologii asystującej. Ćwiczenie nie zmienia progów kursu ani nie zastępuje testu działającego serwisu. Źródło odczytano 9 XII 2026.
 
+<a id="wcag-em-raport-czytelny-maszynowo"></a>
+
+### 30.4. Raport dla człowieka i dane dla narzędzia
+
+**Cel stacji:** przekazać wyniki oceny tak, aby można było je zrozumieć oraz odczytać w narzędziu bez utraty istotnych rozróżnień. [W3C WCAG-EM 2.0, krok 5.5](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/) opisuje raport maszynowy jako opcjonalny i zaleca do tego celu EARL. Nie oznacza to, że każdy plik CSV jest raportem EARL, ani że raport maszynowy zastępuje dostępną wersję dla ludzi. W tej stacji CSV jest kartą szkoleniową, nie przykładem zgodności z EARL. Przy projektowaniu wymiany ustal osobno identyfikator próbki i stanu, kryterium z wersją, wynik, zakres dowodu i słownik dozwolonych wartości. Po odczycie porównaj te informacje z raportem źródłowym.
+
+| ID | Fikcyjna sytuacja | Klucz do raportu |
+|---|---|---|
+| RCM1 | Raport PDF podaje wynik i opis testu. Narzędzie do śledzenia usterek wymaga osobnych pól dla próbki, kryterium i wyniku. | Zachowaj dostępny raport dla ludzi. Przygotuj oddzielną reprezentację z polami, które narzędzie odczyta bez zgadywania z tekstu. |
+| RCM2 | Wymiana plików zapisuje w tej samej kolumnie zarówno brak sprawdzenia, jak i niezgodność, jako puste pole. | Rozdziel te wyniki. Puste pole nie może automatycznie oznaczać ani spełnienia, ani niepowodzenia testu. |
+| RCM3 | Dwa wiersze mają ten sam adres, ale dotyczą stanu przed wysłaniem i komunikatu po błędzie. Importer nadpisuje jeden z nich. | Dodaj identyfikator stanu do klucza obserwacji albo użyj osobnych identyfikatorów próbek; nie utożsamiaj adresu ze stanem. |
+| RCM4 | Zespół daje odbiorcy CSV ze znanymi kolumnami i nazywa go zgodnym z EARL bez sprawdzenia modelu wymiany. | CSV może być czytelny dla dedykowanego narzędzia. Sam format tabeli nie dowodzi zgodności z EARL. Opisz rzeczywisty schemat i jego zakres. |
+| RCM5 | Raport maszynowy można wczytać, lecz po imporcie widać inny wynik niż w wersji tekstowej albo widnieje nadmiarowy identyfikator osoby. | Porównaj oba odczyty z zatwierdzonymi obserwacjami, usuń zbędne dane i popraw mapowanie; sam udany import nie potwierdza wierności. |
+
+**Praca własna:** [karta RCM (CSV)](materialy/26_1_karta_raportu_maszynowego.csv) i [dwa pytania GIFT](materialy/26_1_raport_maszynowy.gift). Zaproponuj dwa odrębne identyfikatory dla stanów RCM3 i dwa jednoznaczne statusy dla RCM2. Używaj fikcyjnych danych i nie dołączaj zbędnych informacji o osobach. Materiał nie zmienia progów kursu ani nie potwierdza zgodności realnego serwisu. Źródło odczytano 9 XII 2026.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.

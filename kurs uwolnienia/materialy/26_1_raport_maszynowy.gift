@@ -1,0 +1,11 @@
+::UW26_RCM1::Dwa wyniki audytu dotyczą jednego adresu, ale różnych stanów formularza. Co zachować przy eksporcie? {
+=Odrębne identyfikatory stanów i odpowiadające im wyniki.#Tak. Adres nie wystarcza do rozróżnienia obserwacji.
+~Tylko jeden wynik, bo adres jest ten sam.#To usuwa informację o drugim stanie.
+~Tylko lepszy wynik, by uniknąć zdublowanego adresu.#Nie wolno zastępować obu obserwacji wyborem najlepszego wyniku.
+}
+
+::UW26_RCM2::Czy plik CSV ze znanymi kolumnami potwierdza zgodność z EARL? {
+=Nie. CSV może służyć wymianie według odrębnego schematu, ale zgodność z EARL wymaga osobnej weryfikacji.#Tak. W ćwiczeniu nie wykonano takiej weryfikacji.
+~Tak, każda tabela CSV spełnia EARL.#Sama możliwość odczytu tabeli nie rozstrzyga zgodności formatu.
+~Tak, jeżeli transmisja pliku się udała.#Poprawna transmisja nie potwierdza modelu ani wierności danych.
+}
