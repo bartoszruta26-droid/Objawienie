@@ -3,8 +3,8 @@
   "course": "kurs uwolnienia",
   "branch": "autopilot/kurs-uwolnienia-rozwoj",
   "baseMain": "b71aaae32508f9d31483e61be1cb523663f651df",
-  "verifiedContentHead": "3b595f4347f381681234e57cdc43b41d06b1827d",
-  "cycleUtc": "2026-12-09T04:24:00Z",
+  "verifiedContentHead": "4ed0ee538b357a31cb53b35bdba9fd5f291ff941",
+  "cycleUtc": "2026-12-09T05:24:00Z",
   "mode": "DIRECT_GITHUB",
   "autopilot": null,
   "verifiedCommits": [
@@ -38,7 +38,8 @@
     "0b4823f612c86fc0bf324c08e32adf5a94e1d76a",
     "edd97553f6f4cf5529de537986d8daf38043dea5",
     "821e4b5a7d35f962c3b8b3243f3fe85383556055",
-    "3b595f4347f381681234e57cdc43b41d06b1827d"
+    "3b595f4347f381681234e57cdc43b41d06b1827d",
+    "4ed0ee538b357a31cb53b35bdba9fd5f291ff941"
   ],
   "resume": [
     {
@@ -325,7 +326,7 @@
     "kurs uwolnienia/27_1_czesc_teoretyczna_egzaminu_koncowego.md": "e65d18f1e11c580544503722224dca1ac17db651",
     "kurs uwolnienia/materialy/27_3_proba_graniczna_moodle.html": "ca7e0ad748fd52f8ae79322040f52a471306d0af",
     "kurs uwolnienia/materialy/27_3_bramki_oceny_samokontrola.gift": "745b9fba58f4dcb732cae9d0d902e05b61c5dfed",
-    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "8eea09e78e5ca3737c6c58d2a39d082937ba271a",
+    "kurs uwolnienia/spis_tresci_kursu_uwolnienia.md": "d75ff72944ec35dec3d8501852028bf6d2a6d985",
     "kurs uwolnienia/materialy/27_1_arkusz_cwiczeniowy_uczestnika.md": "f8dee1c54b0c9d8378c47552baab5440b946163a",
     "kurs uwolnienia/materialy/27_1_pusta_karta_odpowiedzi.csv": "c9f4b7dae0c63387f596a0cbab816c2322af736c",
     "kurs uwolnienia/materialy/27_2_proba_zgodnosci_oceny.md": "391dd8c9369e07b5397e95b79fbb484ef390582d",
@@ -339,7 +340,7 @@
     "kurs uwolnienia/materialy/27_3_proba_czytelnosci_informacji.csv": "dc6430b75af33002a6b60be5042a448712f1a721",
     "kurs uwolnienia/materialy/27_3_karta_zmiany_po_edycji.csv": "f091fb819cf11dcf67422f18a025f6284260d2fe",
     "kurs uwolnienia/materialy/27_2_karta_odbioru_zalacznikow.csv": "824ff48b4090ee1aba9665c69942eaea4157d636",
-    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "5c6e43b9b88b1d0f2ed82e8fdad731d0fce3e779",
+    "kurs uwolnienia/26_1_koncowy_projekt_organizacyjny.md": "92ccc5a5249e33b8728dfa57565bd2a35807f352",
     "kurs uwolnienia/materialy/26_1_przekazanie_otwartych_spraw.csv": "7fc00470b398cde16fceb296ab76a3b158d5322d",
     "kurs uwolnienia/materialy/26_1_przekazanie_samokontrola.gift": "a0998967ef79dda97d0204c3356ec8334d9a8fb8",
     "kurs uwolnienia/25_4_studium_przypadku_wieloobszarowa_dzialalnosc_fundacji.md": "09409601ea7a23959b129a7c8ebda27392544209",
@@ -485,7 +486,9 @@
     "kurs uwolnienia/materialy/26_1_karta_kryterium_i_techniki.csv": "604f971a0da3b6f572bb9efb7213edef1b30ae32",
     "kurs uwolnienia/materialy/26_1_kryterium_i_technika.gift": "30ac9573260e5c8d2bd89ab29da10e405350a0b3",
     "kurs uwolnienia/materialy/26_1_karta_proby_wcag_em.csv": "21ba87fbe5e5f1df2f76176189ab73ee33e6ea83",
-    "kurs uwolnienia/materialy/26_1_proba_wcag_em.gift": "df60491853cb883d1dbac549e1c0f34be368cf67"
+    "kurs uwolnienia/materialy/26_1_proba_wcag_em.gift": "df60491853cb883d1dbac549e1c0f34be368cf67",
+    "kurs uwolnienia/materialy/26_1_karta_funkcji_i_widokow_wcag_em.csv": "a9d19b2269334ae8a13d63b92db3af15adbef2f5",
+    "kurs uwolnienia/materialy/26_1_funkcja_i_widok_wcag_em.gift": "b81facc13f986b3a92b95d0dd26de121b6b86b12"
   },
   "validation": {
     "thresholdSamples": 9,
@@ -802,9 +805,10 @@
     "wcagLanguageAndTestEvidence": "§§29.93–29.94 · WCAG 2.2 §5.5 i §5.3.2; 8 fikcyjnych przypadków, HTML×2, 2 kotwice, GIFT/XML 2/6; bez niezależnej recenzji, testu AT i Moodle.",
     "wcagLevelsAndResponsiveVariants": "§§29.95–29.96 · WCAG 2.2 §5.2.1 i §5.2.2; 8 fikcyjnych przypadków, HTML×2, 2 kotwice, GIFT/XML 2/6; bez niezależnej recenzji, testu AT i Moodle.",
     "wcagCriterionTechniqueVersion": "§29.97 · 6 fikcyjnych przypadków, HTML×2, kotwica, GIFT/XML 2/6; bez niezależnej recenzji, testu AT i Moodle.",
-    "wcagStructuredAndRandomSample": "§29.98 · 5 fikcyjnych przypadków, HTML×2, kotwica, GIFT/XML 2/6; bez niezależnej recenzji, testu AT i Moodle."
+    "wcagStructuredAndRandomSample": "§29.98 · 5 fikcyjnych przypadków, HTML×2, kotwica, GIFT/XML 2/6; bez niezależnej recenzji, testu AT i Moodle.",
+    "wcagCommonViewsAndEssentialTasks": "§29.99 · 5 fikcyjnych przypadków, HTML×2, kotwica, GIFT/XML 2/6 z jedną poprawną odpowiedzią na pytanie; niezależna recenzja, AT i Moodle otwarte."
   },
-  "startedAtUtc": "2026-12-09T04:23:36.991Z",
-  "deadlineAtUtc": "2026-12-09T04:58:36.991Z",
-  "lastVerified": "2026-12-09T04:25:03.867Z"
+  "startedAtUtc": "2026-12-09T05:22:15.328Z",
+  "deadlineAtUtc": "2026-12-09T05:57:15.328Z",
+  "lastVerified": "2026-12-09T05:23:19.220Z"
 }
