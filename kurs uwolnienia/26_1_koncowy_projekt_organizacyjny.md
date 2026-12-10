@@ -2077,6 +2077,40 @@ Uzupełnij [kartę zmiany po odbiorze (CSV)](materialy/26_1_karta_zmiany_po_odbi
 
 Podstawa metodyczna: Komisja Europejska, [PM² Project Artefacts, „Project Change Management Plan”, etapy identyfikacji, oceny i decyzji](https://pm2.europa.eu/document/download/8e06613a-5a57-4424-b7ab-c8a92e36cb80_en?filename=PM2-Project-Artefacts-v3.1.v1.pdf#page=120), odczyt 5.12.2026. PM² rozdziela zgłoszenie, ocenę, decyzję i wdrożenie. To ćwiczenie nie tworzy obowiązku prawnego, nie zmienia kryteriów odbioru powyżej ani zakresu konkretnego grantu.
 
+<a id="pm2-kryterium-dowod-decyzja"></a>
+
+### 28.2. Kryterium, dowód i decyzja odbiorowa to trzy różne pola
+
+Kryterium mówi, co musi spełniać rezultat. Dowód pokazuje, co sprawdzono w określonej wersji i z jakim wynikiem. Decyzja potwierdza, czy właściwa rola przyjęła rezultat oraz w jakim zakresie. W przykładowym planie odbioru PM² kryteria definiuje się wcześniej, a formalną akceptację dokumentuje odrębnie. Nie należy przenosić nazwy roli z PM² wprost do regulaminu fundacji: sprawdź, kto rzeczywiście ma umocowanie w ćwiczonym projekcie.
+
+| Karta | Fikcyjna sytuacja | Jak zapisać stan |
+| --- | --- | --- |
+| KDD1 | Kryterium przewiduje podanie kontaktu zastępczego w każdej z czterech kart. Kontrola wykazała cztery zgodne wpisy. | Warunek sprawdzono dla wskazanej wersji. Brak zapisu decyzji nie pozwala oznaczyć kart jako odebranych. |
+| KDD2 | Podpisano odbiór materiału v2. Test, na który powołano się w protokole, opisuje v1. | Zachowaj decyzję i wskaż niezgodność dowodu. Nie zapisuj wyniku testu jako potwierdzenia v2. |
+| KDD3 | Zgodnie z planem przyjęto dokument roboczo tylko na potrzeby pilotażu. | Zapisz zakres decyzji. Odbiór warunkowy lub częściowy nie jest decyzją końcową dla całości. |
+| KDD4 | Wysłano listę kryteriów i kartę wyników. Odbiorca potwierdził odebranie wiadomości. | Potwierdzenie dostarczenia nie jest akceptacją rezultatu. Zachowaj datę i sprawdź, czy podjęto osobną decyzję. |
+
+**Ćwiczenie:** [karty KDD (CSV)](materialy/26_1_karta_kryterium_dowodu_i_decyzji.csv). Dla każdej sytuacji wskaż, co potwierdzono, czego nie udokumentowano i kto może to zweryfikować. Przykłady nie wprowadzają nowych wymogów prawnych ani warunków umowy.
+
+**Źródło metodyczne:** Komisja Europejska. [PM² Project Artefacts v3.1, Project Handbook, sekcja Deliverables Acceptance](https://pm2.europa.eu/document/download/8e06613a-5a57-4424-b7ab-c8a92e36cb80_en?filename=PM2-Project-Artefacts-v3.1.v1.pdf#page=47). Odczyt: 10 XII 2026.
+
+<a id="pm2-odbior-a-przekazanie"></a>
+
+### 28.3. Odebrano rezultat, ale czy przekazano go do użytkowania?
+
+Po decyzji odbiorowej sprawdź osobno przygotowanie do używania rezultatu. Lista kontrolna przejścia PM² obejmuje m.in. dokumentację, szkolenie, wsparcie i odpowiedzialność operacyjną. Zapisz wersję i datę odbioru, a w przekazaniu wskaż odbiorcę, etap i niezamknięte warunki. Nie wyciągaj wniosku o przekazaniu na podstawie samego podpisu ani o formalnym odbiorze na podstawie nieformalnego uruchomienia.
+
+| Karta | Fikcyjna sytuacja | Jak zapisać stan |
+| --- | --- | --- |
+| OPU1 | Odebrano instrukcję dyżurów, lecz nie wyznaczono osoby przejmującej jej aktualizację. | Status odbioru pozostaje udokumentowany. Przekazanie odpowiedzialności operacyjnej nadal nie jest potwierdzone. |
+| OPU2 | Zespół rozpoczął próbne korzystanie z wzoru zgłoszenia. Nie ma decyzji o odbiorze. | Oznacz pilotaż w określonym zakresie. Nie wpisuj, że rezultat odebrano końcowo. |
+| OPU3 | Odebrano instruktaż v3, ale do szkolenia udostępniono v2. | Nie wycofuj samodzielnie decyzji odbiorowej. W przekazaniu wskaż niezgodność wersji i do kogo ją zgłoszono. |
+| OPU4 | Odbiór obejmuje opis procesu. Przekazano pakiet, ale nie sprawdzono działania kanału pomocy. | Odnotuj przekazanie pakietu i osobno niepotwierdzoną gotowość wsparcia. Nie zaznaczaj całej listy jako zamkniętej. |
+
+**Ćwiczenie:** [karty OPU (CSV)](materialy/26_1_karta_odbioru_i_przekazania.csv). Dla każdej sytuacji wskaż, co potwierdzono, czego nie udokumentowano i kto może to zweryfikować. Przykłady nie wprowadzają nowych wymogów prawnych ani warunków umowy.
+
+**Źródło metodyczne:** Komisja Europejska. [PM² Glossary, hasła Approval i Transition Checklist](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en). Odczyt: 10 XII 2026.
+
 ## 29. Wnioski i zasady trwałości
 
 Dobrze zaprojektowana fundacja nie jest zbiorem przypadkowych wydarzeń, rachunków, regulaminów i grantów. Jest systemem, w którym cel, prawo, struktura, finanse, personel, dokumentacja i ocena rezultatów wzajemnie się uzupełniają.

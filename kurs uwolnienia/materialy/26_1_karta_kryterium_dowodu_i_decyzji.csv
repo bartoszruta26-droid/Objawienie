@@ -1,0 +1,5 @@
+id;sytuacja;zapis
+KDD1;Kryterium przewiduje podanie kontaktu zastępczego w każdej z czterech kart. Kontrola wykazała cztery zgodne wpisy.;Warunek sprawdzono dla wskazanej wersji. Brak zapisu decyzji nie pozwala oznaczyć kart jako odebranych.
+KDD2;Podpisano odbiór materiału v2. Test, na który powołano się w protokole, opisuje v1.;Zachowaj decyzję i wskaż niezgodność dowodu. Nie zapisuj wyniku testu jako potwierdzenia v2.
+KDD3;Zgodnie z planem przyjęto dokument roboczo tylko na potrzeby pilotażu.;Zapisz zakres decyzji. Odbiór warunkowy lub częściowy nie jest decyzją końcową dla całości.
+KDD4;Wysłano listę kryteriów i kartę wyników. Odbiorca potwierdził odebranie wiadomości.;Potwierdzenie dostarczenia nie jest akceptacją rezultatu. Zachowaj datę i sprawdź, czy podjęto osobną decyzję.

@@ -1,0 +1,5 @@
+id;sytuacja;zapis
+OPU1;Odebrano instrukcję dyżurów, lecz nie wyznaczono osoby przejmującej jej aktualizację.;Status odbioru pozostaje udokumentowany. Przekazanie odpowiedzialności operacyjnej nadal nie jest potwierdzone.
+OPU2;Zespół rozpoczął próbne korzystanie z wzoru zgłoszenia. Nie ma decyzji o odbiorze.;Oznacz pilotaż w określonym zakresie. Nie wpisuj, że rezultat odebrano końcowo.
+OPU3;Odebrano instruktaż v3, ale do szkolenia udostępniono v2.;Nie wycofuj samodzielnie decyzji odbiorowej. W przekazaniu wskaż niezgodność wersji i do kogo ją zgłoszono.
+OPU4;Odbiór obejmuje opis procesu. Przekazano pakiet, ale nie sprawdzono działania kanału pomocy.;Odnotuj przekazanie pakietu i osobno niepotwierdzoną gotowość wsparcia. Nie zaznaczaj całej listy jako zamkniętej.
