@@ -1,0 +1,7 @@
+"Karta","Fikcyjna sytuacja","Właściwy zapis"
+"RFD1","Zespół przygotował kartę odbioru i zestawił wyniki prób.","Zapisz wykonanie czynności R. Samo przygotowanie karty nie jest decyzją D."
+"RFD2","Osoba przypisana do A potwierdziła, że dostarczono kompletny pakiet. W macierzy formalne zatwierdzenie ma odrębną rolę D.","Odnotuj przyjęcie wyniku na poziomie A i brak udokumentowanej decyzji D."
+"RFD3","Ekspert z rolą C wydał zalecenie. Protokół nazywa je zatwierdzeniem.","Oznacz zalecenie jako opinię. Zweryfikuj, czy uprawniona rola wydała decyzję."
+"RFD4","Po spotkaniu wysłano wiadomość do osób z rolą I; nie zawiera decyzji ani odwołania do protokołu.","Rozesłanie informacji nie potwierdza zatwierdzenia. Wskaż brak zapisu decyzji."
+"RFD5","Jedna osoba występuje w fikcyjnym projekcie jako A i D. Podpisała notatkę wyłącznie jako A.","Ustal, w jakiej roli działała przy konkretnym zapisie. Wspólne nazwisko nie zastępuje udokumentowanej decyzji."
+"RFD6","Właściwa rola D zatwierdziła oddanie pakietu v2. W obiegu jest też v3.","Odróżnij zatwierdzoną wersję od nowej. Nie przenoś decyzji na v3 bez potwierdzenia."

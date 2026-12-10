@@ -2136,6 +2136,28 @@ Po decyzji odbiorowej sprawdź osobno przygotowanie do używania rezultatu. List
 **Źródło metodyczne:** Komisja Europejska. [PM² Project Management Methodology Overview, Project Phase Gates](https://pm2.europa.eu/document/download/01738ee9-eac4-4101-8ec6-b9032afb9052_en?filename=PM%C2%B2-PM-Overview.2025.v.1.2_0.pdf&prefLang=pl#page=14). Odczyt: 10 XII 2026.
 
 
+<a id="pm2-odpowiada-a-formalnie-decyduje"></a>
+
+### 28.5. Odpowiedzialność za wynik a formalna decyzja
+
+W macierzy D-ARSCI stosowanej w PM² **D** oznacza uprawnienie do formalnej decyzji, a **A** odpowiedzialność za wynik określonej czynności lub dokumentu. **R** wykonuje daną pracę, **C** wnosi konsultację, **I** otrzymuje informację. W kursowej macierzy RACI (§5.5) nie ma osobnej litery D; jeżeli projekt posługuje się właśnie takim wzorem, formalną rolę decyzyjną trzeba odczytać z jego przyjętych zasad, a nie dopisać ją przez analogię. Nazwa roli w ćwiczeniu nie nadaje uprawnień wynikających z umowy ani z prawa.
+
+Odczytując zapis odbioru, rozdziel: **kto przygotował dowód**, **kto potwierdził wynik w swojej roli** i **kto podjął formalną decyzję dla danej wersji**. Brak wskazania konkretnej roli przy podpisie trzeba wyjaśnić, nie uzupełniać domysłem.
+
+| Karta | Fikcyjna sytuacja | Właściwy zapis |
+| --- | --- | --- |
+| RFD1 | Zespół przygotował kartę odbioru i zestawił wyniki prób. | Zapisz wykonanie czynności R. Samo przygotowanie karty nie jest decyzją D. |
+| RFD2 | Osoba przypisana do A potwierdziła, że dostarczono kompletny pakiet. W macierzy formalne zatwierdzenie ma odrębną rolę D. | Odnotuj przyjęcie wyniku na poziomie A i brak udokumentowanej decyzji D. |
+| RFD3 | Ekspert z rolą C wydał zalecenie. Protokół nazywa je zatwierdzeniem. | Oznacz zalecenie jako opinię. Zweryfikuj, czy uprawniona rola wydała decyzję. |
+| RFD4 | Po spotkaniu wysłano wiadomość do osób z rolą I; nie zawiera decyzji ani odwołania do protokołu. | Rozesłanie informacji nie potwierdza zatwierdzenia. Wskaż brak zapisu decyzji. |
+| RFD5 | Jedna osoba występuje w fikcyjnym projekcie jako A i D. Podpisała notatkę wyłącznie jako A. | Ustal, w jakiej roli działała przy konkretnym zapisie. Wspólne nazwisko nie zastępuje udokumentowanej decyzji. |
+| RFD6 | Właściwa rola D zatwierdziła oddanie pakietu v2. W obiegu jest też v3. | Odróżnij zatwierdzoną wersję od nowej. Nie przenoś decyzji na v3 bez potwierdzenia. |
+
+**Ćwiczenie:** [karty RFD (CSV)](materialy/26_1_karta_rol_i_decyzji.csv). Dopisz do każdej sceny brakujący wpis w protokole albo nazwę dokumentu, który mógłby go potwierdzić. Uzasadnij, dlaczego samo wskazanie uczestnika spotkania nie wystarcza do przypisania decyzji.
+
+**Źródło metodyczne:** Komisja Europejska. [PM² Glossary: Accountable (D-ARSCI:A), Approval i model D-ARSCI](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en). Odczyt: 10 XII 2026.
+
+
 ## 29. Wnioski i zasady trwałości
 
 Dobrze zaprojektowana fundacja nie jest zbiorem przypadkowych wydarzeń, rachunków, regulaminów i grantów. Jest systemem, w którym cel, prawo, struktura, finanse, personel, dokumentacja i ocena rezultatów wzajemnie się uzupełniają.

@@ -1421,6 +1421,7 @@ Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
 - [26.1 §28.2: Kryterium, dowód i decyzja odbiorowa to trzy różne pola](26_1_koncowy_projekt_organizacyjny.md#pm2-kryterium-dowod-decyzja) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_kryterium_dowodu_i_decyzji.csv)
 - [26.1 §28.3: Odebrano rezultat, ale czy przekazano go do użytkowania?](26_1_koncowy_projekt_organizacyjny.md#pm2-odbior-a-przekazanie) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_odbioru_i_przekazania.csv)
 - [26.1 §28.4: Odbiór rezultatu a decyzja o zakończeniu fazy](26_1_koncowy_projekt_organizacyjny.md#pm2-bramka-fazy) · [Karty BRF (CSV)](materialy/26_1_karta_bramki_fazy.csv)
+- [26.1 §28.5: Odpowiedzialność za wynik a formalna decyzja](26_1_koncowy_projekt_organizacyjny.md#pm2-odpowiada-a-formalnie-decyduje) · [Karty RFD (CSV)](materialy/26_1_karta_rol_i_decyzji.csv)
 
 [Otwórz pełny projekt organizacyjny](26_1_koncowy_projekt_organizacyjny.md)
 
