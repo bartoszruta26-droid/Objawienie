@@ -1207,6 +1207,25 @@ Porównaj proponowane działanie z zatwierdzonym planem i kryteriami odbioru. Us
 
 [Karta ćwiczeń (CSV)](materialy/26_1_karta_rozwiazanie_i_zmiana.csv). Źródło: [Komisja Europejska, słownik PM²](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en) oraz [wzory rejestrów PM²](https://pm2.europa.eu/pm2-artefacts_en), odczyt 10.12.2026. Przykłady i skrócone karty są autorskie; PM² jest tu metodą organizacji pracy, nie wymogiem konkursu ani instrukcją obsługi incydentu.
 
+<a id="pm2-rozwiazano-a-zamknieto"></a>
+
+#### 17.3.3. Wykonano działanie a zweryfikowano rozwiązanie
+
+W rejestrze problemów PM² rozróżnia status oznaczający wykonanie wymaganych działań od zamknięcia po sprawdzeniu ich wykonania. Nie zamieniaj planu korekty, akceptacji decyzji ani potwierdzenia odebrania wiadomości w dowód, że problem został rozwiązany w uzgodnionym zakresie. Zanim zamkniesz wpis, porównaj **rzecz, wersję, warunek odbioru i wynik kontroli**. Jeżeli sprawdzono jedynie część, odnotuj ją dokładnie i wskaż, co pozostało.
+
+**Próba uczestnika:** w każdej karcie wskaż jedno kryterium zamknięcia i dowód, który rzeczywiście mu odpowiada. Jeżeli brakuje dowodu, nie dopisuj wykonania: wyznacz kolejny krok, odpowiedzialną rolę i termin sprawdzenia.
+
+| Karta | Sytuacja fikcyjna | Wniosek i brakujący dowód |
+| --- | --- | --- |
+| DZP1 | Zespół wysłał poprawiony wykaz załączników. Odbiorca potwierdził dostawę, ale nie porównał zawartości z listą. | Działanie wykonano. Potwierdzenie odbioru wiadomości nie sprawdza kompletności wykazu; wymagany odczyt zawartości. |
+| DZP2 | Korektę tekstu zatwierdzono, ale publiczna wersja materiału nadal jest wcześniejsza. | Decyzja nie jest wykonaniem korekty w opublikowanej wersji; problem nie jest zamknięty. |
+| DZP3 | Szkolenie przeniesiono. Administrator potwierdził nową salę i dopuszczenie w ustalonych godzinach, a uzgodniony kanał powiadomień potwierdził doręczenie. | Jeśli były to pełne kryteria zamknięcia w tej karcie, zapisz dowody, datę i osobę weryfikującą. |
+| DZP4 | Poprawka działa na wersji testowej karty, ale problem zgłoszono dla wersji wydawanej uczestnikom. | Dowód dotyczy innej wersji. Przed zamknięciem sprawdź wersję używaną przez odbiorców. |
+| DZP5 | Problem odłożono do poniedziałku, ponieważ osoba odbierająca jest nieobecna. | Odłożenie nie jest rozwiązaniem. Zapisz przyczynę, termin i właściciela, bez fikcyjnego potwierdzenia. |
+| DZP6 | Sprawdzono tylko dwa z trzech uzgodnionych warunków odbioru. | Zapisz zakres wykonanej kontroli i brakujący warunek. Nie używaj statusu zamknięty, dopóki brak dowodu trzeciego warunku. |
+
+[Karta ćwiczeń (CSV)](materialy/26_1_karta_dowodu_zamkniecia_problemu.csv). Źródło: [Komisja Europejska, słownik PM², hasło „Issue Status”](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en), odczyt 10.12.2026. Parafraza i fikcyjne przypadki służą pracy z rejestrem projektu; nie zastępują odrębnych procedur incydentowych.
+
 ### 17.4. Procedura incydentu
 
 1. zabezpieczenie osoby i życia;

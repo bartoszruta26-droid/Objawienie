@@ -1,0 +1,7 @@
+"Karta","Sytuacja fikcyjna","Wniosek i brakujący dowód"
+"DZP1","Zespół wysłał poprawiony wykaz załączników. Odbiorca potwierdził dostawę, ale nie porównał zawartości z listą.","Działanie wykonano. Potwierdzenie odbioru wiadomości nie sprawdza kompletności wykazu; wymagany odczyt zawartości."
+"DZP2","Korektę tekstu zatwierdzono, ale publiczna wersja materiału nadal jest wcześniejsza.","Decyzja nie jest wykonaniem korekty w opublikowanej wersji; problem nie jest zamknięty."
+"DZP3","Szkolenie przeniesiono. Administrator potwierdził nową salę i dopuszczenie w ustalonych godzinach, a uzgodniony kanał powiadomień potwierdził doręczenie.","Jeśli były to pełne kryteria zamknięcia w tej karcie, zapisz dowody, datę i osobę weryfikującą."
+"DZP4","Poprawka działa na wersji testowej karty, ale problem zgłoszono dla wersji wydawanej uczestnikom.","Dowód dotyczy innej wersji. Przed zamknięciem sprawdź wersję używaną przez odbiorców."
+"DZP5","Problem odłożono do poniedziałku, ponieważ osoba odbierająca jest nieobecna.","Odłożenie nie jest rozwiązaniem. Zapisz przyczynę, termin i właściciela, bez fikcyjnego potwierdzenia."
+"DZP6","Sprawdzono tylko dwa z trzech uzgodnionych warunków odbioru.","Zapisz zakres wykonanej kontroli i brakujący warunek. Nie używaj statusu zamknięty, dopóki brak dowodu trzeciego warunku."
