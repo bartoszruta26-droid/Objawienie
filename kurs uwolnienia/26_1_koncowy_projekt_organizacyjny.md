@@ -2111,6 +2111,31 @@ Po decyzji odbiorowej sprawdź osobno przygotowanie do używania rezultatu. List
 
 **Źródło metodyczne:** Komisja Europejska. [PM² Glossary, hasła Approval i Transition Checklist](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en). Odczyt: 10 XII 2026.
 
+<a id="pm2-bramka-fazy"></a>
+
+### 28.4. Odbiór rezultatu nie zastępuje decyzji o zakończeniu fazy
+
+**Cel ćwiczenia:** ustal, czy zapis dotyczy jednego rezultatu, gotowości do zmiany fazy, czy zamknięcia projektu. W PM² bramka to przegląd celów i czynności **całej fazy**. Dokument odebrany zgodnie z pkt 28.2 może być jednym dowodem, ale sam nie rozstrzyga o gotowości do następnej fazy. W notatce wpisz zakres przeglądu, wykaz wymaganych dowodów, ich brak lub wynik, właściwą rolę oraz faktyczną decyzję i jej datę.
+
+- **RfP:** koniec inicjowania, gotowość do planowania.
+- **RfE:** koniec planowania, gotowość do realizacji.
+- **RfC:** koniec realizacji, gotowość do rozpoczęcia zamykania.
+- **END:** projekt zamknięty. Późniejsze sprawdzanie użycia lub korzyści nie jest tym samym co decyzja o zamknięciu.
+
+| Karta | Fikcyjna sytuacja | Właściwy zapis |
+| --- | --- | --- |
+| BRF1 | Wstępny opis projektu zatwierdzono, ale brak przeglądu warunków rozpoczęcia planowania. | Zapisz akceptację dokumentu i brak udokumentowanej decyzji RfP. Tych faktów nie łącz w jeden status. |
+| BRF2 | Uzgodniono plan działania, lecz brak potwierdzenia warunku dostępności zasobów wskazanego w fikcyjnym planie bramki. | Zachowaj zaakceptowany plan. Nie odnotowuj RfE bez rozstrzygnięcia warunku przez właściwą rolę. |
+| BRF3 | Oddano instrukcję, lecz drugi wymagany rezultat czeka na sprawdzenie. | Odbiór instrukcji nie potwierdza RfC dla całej fazy. Wskaż oczekujący dowód. |
+| BRF4 | Właściwa rola zatwierdziła RfC na podstawie uzgodnionych warunków. Zespół nie zakończył archiwizacji. | Rozpoczęcie fazy zamykania nie jest statusem END. Zapisz oba stany osobno. |
+| BRF5 | Osoba przygotowująca pakiet przesłała e-mail, że wszystkie pliki są gotowe. Nie ma decyzji osoby uprawnionej. | Potwierdź przekazanie materiałów do przeglądu, nie wynik bramki. Zapisz brak decyzji. |
+| BRF6 | Ocenę zamknięcia i jej datę odnotowano. Pierwszy pomiar użycia rozwiązania wypada miesiąc później. | Odnotuj zamknięcie i późniejszy termin pomiaru jako różne zdarzenia. Nie zastępuj nieznanego wyniku ani zerem, ani sukcesem. |
+
+**Ćwiczenie:** [karty BRF (CSV)](materialy/26_1_karta_bramki_fazy.csv). Do każdej karty dopisz decyzję i dowód, nie przypisując jej osobie, która tylko wysłała plik. Jeśli dowód jest niepełny, nazwij brak i zaplanuj sprawdzenie. Nazwy bramek są elementem metody PM²; przykłady nie zmieniają warunków umowy ani przyznanych uprawnień.
+
+**Źródło metodyczne:** Komisja Europejska. [PM² Project Management Methodology Overview, Project Phase Gates](https://pm2.europa.eu/document/download/01738ee9-eac4-4101-8ec6-b9032afb9052_en?filename=PM%C2%B2-PM-Overview.2025.v.1.2_0.pdf&prefLang=pl#page=14). Odczyt: 10 XII 2026.
+
+
 ## 29. Wnioski i zasady trwałości
 
 Dobrze zaprojektowana fundacja nie jest zbiorem przypadkowych wydarzeń, rachunków, regulaminów i grantów. Jest systemem, w którym cel, prawo, struktura, finanse, personel, dokumentacja i ocena rezultatów wzajemnie się uzupełniają.
