@@ -2158,6 +2158,26 @@ Odczytując zapis odbioru, rozdziel: **kto przygotował dowód**, **kto potwierd
 **Źródło metodyczne:** Komisja Europejska. [PM² Glossary: Accountable (D-ARSCI:A), Approval i model D-ARSCI](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en). Odczyt: 10 XII 2026.
 
 
+<a id="pm2-wniosek-a-wdrozenie"></a>
+
+### 28.6. Wniosek z projektu to jeszcze nie wdrożona poprawka
+
+Rejestr wniosków z projektu w PM² pomaga zamienić doświadczenie w zalecenie i zaplanować dalszą pracę. Nie zastępuje harmonogramu wykonania, właściwej decyzji ani sprawdzenia rezultatu. Po odbiorze projektu odróżniaj **zaobserwowany fakt**, **zalecenie**, **uzgodniony zakres próby**, **dowód wykonania** i **dowód efektu**. Gdy stan jest niejasny, nie poprawiaj go samą zmianą etykiety. Wskaż, jakiego dokumentu, obserwacji albo decyzji brakuje.
+
+| Karta | Fikcyjna sytuacja | Właściwy zapis |
+| --- | --- | --- |
+| WDA1 | Na dwóch spotkaniach dyżurni użyli różnych wersji listy zadań. Nie ustalono przyczyny. | Zapisz obserwację z zakresem. Nie nazywaj jej jeszcze ustaloną przyczyną ani wdrożoną zmianą. |
+| WDA2 | Zespół retrospektywy zaleca jedną wspólną kartę z numerem wersji. Nikt nie podjął decyzji o jej użyciu. | Zapisz rekomendację i oznacz brak decyzji. Nie informuj o wprowadzeniu nowego obowiązku. |
+| WDA3 | Uprawniona osoba zgodziła się na próbę karty w jednym zespole. Termin próbny jest w przyszłym tygodniu. | Zapisz decyzję, ograniczony zakres, osobę odpowiedzialną i termin. Nie rozciągaj próby na inne zespoły. |
+| WDA4 | Szablon dodano do wspólnego katalogu; zespół nie skorzystał z niego na dyżurze próbnym. | Potwierdzono publikację szablonu, nie użycie w pracy. Wpisz oddzielnie brak dowodu wdrożenia w badanym miejscu. |
+| WDA5 | W próbnym zespole skorzystano z karty. Nie sprawdzono, czy następny dyżur odtworzył zadania bez pytań. | Użycie potwierdzono. Efekt pozostaje nieoceniony; zaplanuj niezależne sprawdzenie przekazania. |
+| WDA6 | W dwutygodniowej próbie trzy przekazania można było odtworzyć z karty, czwarte wymagało doprecyzowania. | Zapisz 3 z 4 w podanym oknie i pozostaw czwarte jako ograniczenie. Nie ogłaszaj pełnej skuteczności w całej fundacji. |
+
+**Ćwiczenie:** [karty WDA (CSV)](materialy/26_1_karta_wniosku_i_wdrozenia.csv). Dla WDA2 i WDA4 zapisz po jednym następnym kroku i wskaż, w którym dokumencie znalazłby się odpowiedni dowód. Dla WDA6 uzgodnij kryterium następnej próby przed zebraniem danych. Zapis roboczy powinien pozwolić komuś innemu odróżnić „zalecono” od „wykonano” oraz „wykonano” od „sprawdzono rezultat”. Podane role i liczby są fikcyjne; wzór nie tworzy uprawnień ani obowiązków prawnych.
+
+**Źródło metodyczne:** Komisja Europejska. [PM² Glossary: Lessons Log, Owner i Project Logs](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en). Odczyt: 10 XII 2026.
+
+
 ## 29. Wnioski i zasady trwałości
 
 Dobrze zaprojektowana fundacja nie jest zbiorem przypadkowych wydarzeń, rachunków, regulaminów i grantów. Jest systemem, w którym cel, prawo, struktura, finanse, personel, dokumentacja i ocena rezultatów wzajemnie się uzupełniają.
