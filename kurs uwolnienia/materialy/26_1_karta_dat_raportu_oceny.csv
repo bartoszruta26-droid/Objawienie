@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"DRO1","Widoki badano 2–4 marca. Oświadczenie wydano 12 marca.","Zapisz oba terminy i nie przedstawiaj 12 marca jako dnia zakończenia badania."
+"DRO2","15 marca poprawiono literówkę w raporcie i nie powtórzono żadnego testu.","Oznacz korektę raportu. Data dowodów pozostaje bez zmian."
+"DRO3","18 marca powtórzono tylko próbę formularza. Zespół nie badał ponownie pozostałych widoków.","Powiąż datę 18 marca tylko z ponowną próbą formularza; zachowaj pierwotne daty pozostałych sprawdzeń."
+"DRO4","W nowym wydaniu produktu zmieniła się nawigacja, ale najnowszy raport odnosi się do poprzedniego wydania.","Wskaż badaną wersję i oznacz wynik dla nowej nawigacji jako niepotwierdzony do czasu ponownej próby."

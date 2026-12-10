@@ -1,0 +1,5 @@
+"ID","Fikcyjna sytuacja","Klucz do dokumentacji"
+"DOR1","Dokładny raport opublikowano wyłącznie jako skan bez warstwy tekstowej.","Udostępnij czytelną wersję z pełną treścią i sprawdź jej strukturę oraz kolejność odczytu."
+"DOR2","Raport opisuje bariery w tabeli, a ich istotność jest widoczna wyłącznie jako kolor komórki.","Podaj poziom istotności również tekstem i sprawdź powiązanie komórek z nagłówkami."
+"DOR3","Oświadczenie HTML działa z klawiaturą, lecz załączony raport zawiera szczegóły niewystępujące w HTML.","Sprawdź oddzielnie załącznik albo udostępnij równoważny komplet szczegółów w dostępnym formacie."
+"DOR4","Automat nie zgłosił problemu, ale w próbie czytania dwukolumnowego raportu zdania przeplatają się.","Sprawdź odczyt ręcznie w rzeczywistym pliku i popraw kolejność przed potwierdzeniem wyniku."

@@ -1387,6 +1387,8 @@
 - [26.1: Zmiana metody punktacji może zmienić wynik bez poprawy dostępności](26_1_koncowy_projekt_organizacyjny.md#wcag-em-porownywalnosc-metody-punktacji) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_porownanie_metody_punktacji.csv)
 - [26.1: Wynik zbiorczy nie rozstrzyga o gotowości konkretnego procesu](26_1_koncowy_projekt_organizacyjny.md#wcag-em-skala-punktow-a-decyzja) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_wynik_i_gotowosc_procesu.csv)
 - [26.1: Kto utrzymuje aktualność opublikowanego oświadczenia?](26_1_koncowy_projekt_organizacyjny.md#wcag-em-utrzymanie-aktualnosci-oswiadczenia) · [Karta UOA (CSV)](materialy/26_1_karta_utrzymania_oswiadczenia.csv)
+- [26.1: Dostępność raportu trzeba sprawdzić osobno](26_1_koncowy_projekt_organizacyjny.md#wcag-em-dostepnosc-raportu) · [Karta DOR (CSV)](materialy/26_1_karta_dostepnosci_raportu.csv)
+- [26.1: Daty badania, wydania raportu i aktualizacji nie są zamienne](26_1_koncowy_projekt_organizacyjny.md#wcag-em-daty-raportu) · [Karta DRO (CSV)](materialy/26_1_karta_dat_raportu_oceny.csv)
 - [26.1: regulacja wyglądu bloków tekstu](26_1_koncowy_projekt_organizacyjny.md#regulacja-prezentacji-blokow-tekstu) · [Karta PTB (CSV)](materialy/26_1_karta_prezentacji_blokow_tekstu.csv)
 - [26.1: kalibracja oceny i warunki krytyczne](26_1_koncowy_projekt_organizacyjny.md#301-kalibracja-oceny-próg-punktowy-i-błędy-krytyczne) · [arkusze CSV](materialy/26_1_kalibracja_oceny.csv)
 

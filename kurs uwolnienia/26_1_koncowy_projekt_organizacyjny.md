@@ -4065,6 +4065,40 @@ Dzisiejsze opublikowanie oświadczenia i jego późniejsza aktualność to dwa r
 
 1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [Krok 5.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 10 XII 2026 czasu polskiego.
 
+<a id="wcag-em-dostepnosc-raportu"></a>
+
+### 30.28. Dostępność raportu trzeba sprawdzić osobno
+
+Sprawdzenie produktu i sprawdzenie pliku, w którym opisano wynik, to osobne czynności. Krok 5.3 WCAG-EM 2.0 zwraca uwagę na dostępny format samego oświadczenia i towarzyszących mu dokumentów. W tym ćwiczeniu sprawdź, czy odbiorca odnajdzie zakres oceny, ustalenia i ich ograniczenia w rzeczywistych materiałach, które otrzyma. Samo rozszerzenie pliku, ładny wygląd czy komunikat automatu nie rozstrzygają o dostępności dokumentu.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| DOR1 | Dokładny raport opublikowano wyłącznie jako skan bez warstwy tekstowej. | Udostępnij czytelną wersję z pełną treścią i sprawdź jej strukturę oraz kolejność odczytu. |
+| DOR2 | Raport opisuje bariery w tabeli, a ich istotność jest widoczna wyłącznie jako kolor komórki. | Podaj poziom istotności również tekstem i sprawdź powiązanie komórek z nagłówkami. |
+| DOR3 | Oświadczenie HTML działa z klawiaturą, lecz załączony raport zawiera szczegóły niewystępujące w HTML. | Sprawdź oddzielnie załącznik albo udostępnij równoważny komplet szczegółów w dostępnym formacie. |
+| DOR4 | Automat nie zgłosił problemu, ale w próbie czytania dwukolumnowego raportu zdania przeplatają się. | Sprawdź odczyt ręcznie w rzeczywistym pliku i popraw kolejność przed potwierdzeniem wyniku. |
+
+**Praca własna:** [karta DOR (CSV)](materialy/26_1_karta_dostepnosci_raportu.csv). Dla każdej sytuacji wskaż, co można już potwierdzić, a co wymaga dalszej próby.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [§5.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 10 XII 2026 czasu polskiego.
+
+<a id="wcag-em-daty-raportu"></a>
+
+### 30.29. Daty badania, wydania raportu i aktualizacji nie są zamienne
+
+Zakres czasowy badania odpowiada na pytanie, kiedy zebrano dowody. Data wydania oświadczenia pozwala ustalić, kiedy przekazano wynik; nie odświeża jednak automatycznie żadnego sprawdzenia. Krok 5.1 przewiduje podanie daty lub okresu oceny i pozwala także odnotować daty ponownych ocen. Krok 5.3 rozróżnia datę wydania oświadczenia od tych danych. Na potrzeby ćwiczenia odnotuj również wersję produktu i rozdziel korekty redakcyjne od nowych dowodów.
+
+| ID | Fikcyjna sytuacja | Klucz do dokumentacji |
+| --- | --- | --- |
+| DRO1 | Widoki badano 2–4 marca. Oświadczenie wydano 12 marca. | Zapisz oba terminy i nie przedstawiaj 12 marca jako dnia zakończenia badania. |
+| DRO2 | 15 marca poprawiono literówkę w raporcie i nie powtórzono żadnego testu. | Oznacz korektę raportu. Data dowodów pozostaje bez zmian. |
+| DRO3 | 18 marca powtórzono tylko próbę formularza. Zespół nie badał ponownie pozostałych widoków. | Powiąż datę 18 marca tylko z ponowną próbą formularza; zachowaj pierwotne daty pozostałych sprawdzeń. |
+| DRO4 | W nowym wydaniu produktu zmieniła się nawigacja, ale najnowszy raport odnosi się do poprzedniego wydania. | Wskaż badaną wersję i oznacz wynik dla nowej nawigacji jako niepotwierdzony do czasu ponownej próby. |
+
+**Praca własna:** [karta DRO (CSV)](materialy/26_1_karta_dat_raportu_oceny.csv). Dla każdej sytuacji wskaż, co można już potwierdzić, a co wymaga dalszej próby.
+
+1. World Wide Web Consortium. WCAG Evaluation Methodology (WCAG-EM) 2.0. Group Note. 23 lipca 2026 r. [§§5.1 i 5.3](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Odczyt 10 XII 2026 czasu polskiego.
+
 ## 31. Bibliografia i źródła urzędowe
 
 Stan prawny należy każdorazowo sprawdzać w Elektronicznym Dzienniku Ustaw i systemie ELI. Tekst jednolity nie zawsze obejmuje wszystkie późniejsze nowelizacje, dlatego przed podjęciem czynności trzeba sprawdzić metrykę aktu, przepisy zmieniające, daty wejścia w życie i przepisy przejściowe.
