@@ -1415,6 +1415,9 @@ Uczestnik opracowuje kompletny model działalności organizacji obejmujący:
 
 ### 26.1. Wzorcowe opracowanie końcowego projektu organizacyjnego
 
+- [26.1 §17.3.1: Ryzyko przyszłe a problem, który już wystąpił](26_1_koncowy_projekt_organizacyjny.md#pm2-ryzyko-a-problem) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_ryzyko_i_problem.csv)
+- [26.1 §17.3.2: Rozwiązanie problemu a zmiana zatwierdzonego planu](26_1_koncowy_projekt_organizacyjny.md#pm2-problem-a-zmiana) · [Karta ćwiczeń (CSV)](materialy/26_1_karta_rozwiazanie_i_zmiana.csv)
+
 [Otwórz pełny projekt organizacyjny](26_1_koncowy_projekt_organizacyjny.md)
 
 Dokument integruje wszystkie osiemnaście elementów zadania końcowego i zawiera model wdrożenia, budżet, strukturę odpowiedzialności, procedury kontroli oraz kryteria odbioru.

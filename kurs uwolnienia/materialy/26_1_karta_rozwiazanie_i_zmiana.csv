@@ -1,0 +1,5 @@
+"ID","Sytuacja fikcyjna","Rozpoznanie","Pierwszy krok i warunek dalszej pracy"
+"RZI-01","Odbiorca zgłosił brak podpisów pod wykresami, które wpisano w uzgodnione kryteria odbioru.","Usunięcie problemu","Uzupełnij podpisy i powtórz odbiór; nie przedstawiaj przywrócenia wymagania jako nowego zakresu."
+"RZI-02","Zespół chce zastąpić zaplanowany warsztat krótszym spotkaniem po utracie sali.","Problem i wniosek o zmianę","Prowadź sprawę sali osobno; oceń wpływ i skieruj modyfikację programu do uprawnionej osoby."
+"RZI-03","Nowy termin zaakceptowano, lecz uczestnicy nie dostali jeszcze informacji ani potwierdzenia sali.","Zatwierdzono, nie wdrożono","Zapisz decyzję oraz zaplanuj potwierdzenia; nie zamykaj problemu na podstawie samej zgody."
+"RZI-04","Odrzucono zmianę budżetu; wykonawca wciąż nie dostarczył zamówionych materiałów.","Zmiana odrzucona, problem otwarty","Zachowaj decyzję i szukaj działania mieszczącego się w ustalonym budżecie."

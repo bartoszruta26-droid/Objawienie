@@ -1,0 +1,5 @@
+"ID","Sytuacja fikcyjna","Rozpoznanie","Pierwszy krok i warunek dalszej pracy"
+"RPI-01","Zarządca ostrzega, że sala może być zajęta, ale rezerwacja nadal obowiązuje.","Ryzyko","Wyznacz termin potwierdzenia i przygotuj inną salę; nie raportuj odwołania."
+"RPI-02","Zarządca potwierdził odwołanie rezerwacji na przyszły tydzień.","Problem powiązany z ryzykiem","Zapisz datę potwierdzenia, właściciela działania i odnośnik do wpisu o ryzyku."
+"RPI-03","Podczas przygotowań ustalono, że brakuje uzgodnionego pliku szkoleniowego; ryzyka tego wcześniej nie wpisano.","Problem bez uprzedniego wpisu ryzyka","Zapisz fakt, skutek i termin odtworzenia; nie dopisuj wstecz fikcyjnego ostrzeżenia."
+"RPI-04","Szkolenie odbyło się w zastępczej sali; dostępność kolejnej rezerwacji nadal jest niepewna.","Dwa różne stany","Oddziel zamknięcie zweryfikowanego problemu od nadal aktualnego ryzyka kolejnego terminu."

@@ -1173,6 +1173,40 @@ Model jest dobrą praktyką organizacyjną, a nie automatycznym wymogiem utworze
 | Brak płynności | Średnie | Wysoki | Prognoza 13-tygodniowa |
 | Zależność od jednej osoby | Wysokie | Wysoki | Zastępstwa i dokumentowanie wiedzy |
 
+<a id="pm2-ryzyko-a-problem"></a>
+
+#### 17.3.1. Ryzyko przyszłe a problem, który już wystąpił
+
+W macierzy z §17.3 szacujemy zdarzenia niepewne. Gdy zdarzenie już wystąpiło i wymaga zarządzenia pracą, w rejestrze problemów zapisujemy fakt, wpływ, właściciela i termin następnego kroku. Fakt może dotyczyć przyszłego dnia: odwołanie rezerwacji potwierdzone dzisiaj już jest zdarzeniem. Rejestrów nie trzeba przepisywać; zamiast tego połącz wpisy identyfikatorami, zachowując pierwotną ocenę i historię reakcji.
+
+**Próba uczestnika:** w każdym przypadku podkreśl dowód, który zmienia stan, podaj rolę odpowiedzialną i wskaż, co pozwoli zamknąć problem. Jeśli wystąpienie nie jest potwierdzone, zaplanuj weryfikację, zamiast wpisywać przewidywany skutek jako fakt. Rozwiązanie jednego problemu nie świadczy automatycznie o usunięciu ryzyka jego powtórzenia.
+
+| ID | Sytuacja fikcyjna | Rozpoznanie | Pierwszy krok i warunek dalszej pracy |
+|---|---|---|---|
+| RPI-01 | Zarządca ostrzega, że sala może być zajęta, ale rezerwacja nadal obowiązuje. | Ryzyko | Wyznacz termin potwierdzenia i przygotuj inną salę; nie raportuj odwołania. |
+| RPI-02 | Zarządca potwierdził odwołanie rezerwacji na przyszły tydzień. | Problem powiązany z ryzykiem | Zapisz datę potwierdzenia, właściciela działania i odnośnik do wpisu o ryzyku. |
+| RPI-03 | Podczas przygotowań ustalono, że brakuje uzgodnionego pliku szkoleniowego; ryzyka tego wcześniej nie wpisano. | Problem bez uprzedniego wpisu ryzyka | Zapisz fakt, skutek i termin odtworzenia; nie dopisuj wstecz fikcyjnego ostrzeżenia. |
+| RPI-04 | Szkolenie odbyło się w zastępczej sali; dostępność kolejnej rezerwacji nadal jest niepewna. | Dwa różne stany | Oddziel zamknięcie zweryfikowanego problemu od nadal aktualnego ryzyka kolejnego terminu. |
+
+[Karta ćwiczeń (CSV)](materialy/26_1_karta_ryzyko_i_problem.csv). Źródło: [Komisja Europejska, słownik PM²](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en) oraz [wzory rejestrów PM²](https://pm2.europa.eu/pm2-artefacts_en), odczyt 10.12.2026. Przykłady i skrócone karty są autorskie; PM² jest tu metodą organizacji pracy, nie wymogiem konkursu ani instrukcją obsługi incydentu.
+
+<a id="pm2-problem-a-zmiana"></a>
+
+#### 17.3.2. Rozwiązanie problemu a zmiana zatwierdzonego planu
+
+Porównaj proponowane działanie z zatwierdzonym planem i kryteriami odbioru. Usunięcie usterki tak, by spełnić wcześniejsze uzgodnienie, nie jest tym samym co prośba o zmianę zakresu, terminu, kosztu lub kryterium. Gdy działanie zmienia uzgodnioną podstawę projektu, powiąż problem z wnioskiem o zmianę. Zatwierdzenie wniosku, wykonanie decyzji i sprawdzenie rozwiązania mają różne dowody.
+
+**Próba uczestnika:** zapisz, co miało być dostarczone, co już zaszło, co proponujesz zmienić i kto może to zatwierdzić. Następnie nazwij dokument potwierdzający wykonanie: protokół odbioru, potwierdzenie rezerwacji lub inny dowód adekwatny do fikcyjnego przypadku. Zmiana odrzucona nie zamyka powiązanego problemu.
+
+| ID | Sytuacja fikcyjna | Rozpoznanie | Pierwszy krok i warunek dalszej pracy |
+|---|---|---|---|
+| RZI-01 | Odbiorca zgłosił brak podpisów pod wykresami, które wpisano w uzgodnione kryteria odbioru. | Usunięcie problemu | Uzupełnij podpisy i powtórz odbiór; nie przedstawiaj przywrócenia wymagania jako nowego zakresu. |
+| RZI-02 | Zespół chce zastąpić zaplanowany warsztat krótszym spotkaniem po utracie sali. | Problem i wniosek o zmianę | Prowadź sprawę sali osobno; oceń wpływ i skieruj modyfikację programu do uprawnionej osoby. |
+| RZI-03 | Nowy termin zaakceptowano, lecz uczestnicy nie dostali jeszcze informacji ani potwierdzenia sali. | Zatwierdzono, nie wdrożono | Zapisz decyzję oraz zaplanuj potwierdzenia; nie zamykaj problemu na podstawie samej zgody. |
+| RZI-04 | Odrzucono zmianę budżetu; wykonawca wciąż nie dostarczył zamówionych materiałów. | Zmiana odrzucona, problem otwarty | Zachowaj decyzję i szukaj działania mieszczącego się w ustalonym budżecie. |
+
+[Karta ćwiczeń (CSV)](materialy/26_1_karta_rozwiazanie_i_zmiana.csv). Źródło: [Komisja Europejska, słownik PM²](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en) oraz [wzory rejestrów PM²](https://pm2.europa.eu/pm2-artefacts_en), odczyt 10.12.2026. Przykłady i skrócone karty są autorskie; PM² jest tu metodą organizacji pracy, nie wymogiem konkursu ani instrukcją obsługi incydentu.
+
 ### 17.4. Procedura incydentu
 
 1. zabezpieczenie osoby i życia;
